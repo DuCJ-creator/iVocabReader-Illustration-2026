@@ -1,0 +1,2077 @@
+{
+ "id": "III-R3",
+ "book": "III",
+ "units": "U11-15",
+ "unit_ids": [
+  "III-U11",
+  "III-U12",
+  "III-U13",
+  "III-U14",
+  "III-U15"
+ ],
+ "title_en": "The Marvels of Mathematics in Nature",
+ "title_zh": "自然界中數學的奇妙之處",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Mathematics is a subject that helps us understand science and the natural world.",
+     "zh": "數學是一門幫助我們了解科學和自然世界的科目。"
+    },
+    {
+     "en": "From their first day at school, students study numbers, shapes, and measurements.",
+     "zh": "從上學的第一天起，學生就學習數字、形狀和測量。"
+    },
+    {
+     "en": "At first, these ideas may seem like a new language.",
+     "zh": "起初，這些概念可能看起來像一種新語言。"
+    },
+    {
+     "en": "Students write notes in a notebook and turn each page carefully.",
+     "zh": "學生在筆記本上寫筆記，並小心地翻每一頁。"
+    },
+    {
+     "en": "A good story or poem can also contain numbers, such as three wishes or seven days.",
+     "zh": "一個好故事或一首詩也可以包含數字，例如三個願望或七天。"
+    },
+    {
+     "en": "When they read a novel, they may underline new vocabulary and learn how to pronounce each word.",
+     "zh": "閱讀小說時，他們可能會在生字下方畫線，並學習每個字的發音。"
+    },
+    {
+     "en": "Every word and sentence has a pattern, just as every number does.",
+     "zh": "每個字和每個句子都有規律，就像每個數字一樣。"
+    },
+    {
+     "en": "Each writer has a style, and each mathematician has a way of solving problems.",
+     "zh": "每位作家都有自己的風格，每位數學家也都有自己的解題方式。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In junior high school, students review ideas from physics, the science of forces and motion.",
+     "zh": "在國中，學生複習物理學的概念，也就是研究力和運動的科學。"
+    },
+    {
+     "en": "An angle is formed where two lines meet.",
+     "zh": "角度是在兩條線相交的地方形成的。"
+    },
+    {
+     "en": "Students use a ruler and a pencil to draw lines and measure angles.",
+     "zh": "學生用尺和鉛筆畫線，並測量角度。"
+    },
+    {
+     "en": "A right angle measures ninety degrees.",
+     "zh": "直角是九十度。"
+    },
+    {
+     "en": "They count the degrees carefully and check their work in the textbook.",
+     "zh": "他們仔細計算度數，並用教科書核對自己的計算。"
+    },
+    {
+     "en": "A curve, by contrast, bends smoothly and has no sharp corner.",
+     "zh": "相比之下，曲線平滑地彎曲，沒有尖銳的角。"
+    },
+    {
+     "en": "A dot can mark the center of a circle or the end of a sentence.",
+     "zh": "一個點可以標示圓心，也可以表示句子的結束。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Mathematics is not only memorizing; it is also creative problem-solving.",
+     "zh": "數學不只是記憶，也是有創意的問題解決。"
+    },
+    {
+     "en": "If a student has five apples and buys four more, the total is nine.",
+     "zh": "如果一個學生有五顆蘋果，又買了四顆，總數就是九顆。"
+    },
+    {
+     "en": "We can write this as five plus four equals nine.",
+     "zh": "我們可以把這寫成五加四等於九。"
+    },
+    {
+     "en": "The two amounts are equal, so the plus sign and the equal sign tell a clear story.",
+     "zh": "兩邊的數值相等，所以加號和等號清楚地說明了這件事。"
+    },
+    {
+     "en": "In the same way, nine minus four equals five.",
+     "zh": "同樣地，九減四等於五。"
+    },
+    {
+     "en": "A minus sign shows that something is taken away.",
+     "zh": "負號（減號）表示有東西被拿走了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Students practice in a workbook before a quiz, hoping to score well.",
+     "zh": "學生在小考前用作業簿練習，希望能得到好分數。"
+    },
+    {
+     "en": "A test near the end of the term shows what they have learned that semester.",
+     "zh": "學期末附近的一次考試，能顯示他們那個學期學到了什麼。"
+    },
+    {
+     "en": "If we divide a cake into two equal parts, each part is a half.",
+     "zh": "如果我們把一個蛋糕分成相等的兩份，每一份就是一半。"
+    },
+    {
+     "en": "If we divide it into four equal parts, each part is a quarter.",
+     "zh": "如果分成相等的四份，每一份就是四分之一。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In physical education (PE), measurement is also important.",
+     "zh": "在體育課中，測量也很重要。"
+    },
+    {
+     "en": "Students measure the height of a jump and the length of a run.",
+     "zh": "學生測量跳躍的高度和跑步的距離。"
+    },
+    {
+     "en": "One student may jump one meter high, while another runs one hundred meters.",
+     "zh": "一個學生可能跳一公尺高，另一個學生則跑一百公尺。"
+    },
+    {
+     "en": "A jump of eighteen inches is a little less than fifty centimeters.",
+     "zh": "跳十八英吋，略少於五十公分。"
+    },
+    {
+     "en": "A bottle may hold one liter of water, and a school bag may weigh five kilograms.",
+     "zh": "一個瓶子可能裝一公升水，一個書包可能重五公斤。"
+    },
+    {
+     "en": "A small packet of seeds may weigh only fifty grams.",
+     "zh": "一小包種子可能只有五十公克重。"
+    },
+    {
+     "en": "On a trip, students may walk two kilometers or ride a bus for ten miles.",
+     "zh": "在旅途中，學生可能步行兩公里，或搭公車走十英哩。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Students also explore shapes such as rectangles and circles.",
+     "zh": "學生也探索長方形和圓形等形狀。"
+    },
+    {
+     "en": "They measure the length and width of a rectangle to find its area.",
+     "zh": "他們測量長方形的長和寬，以求出它的面積。"
+    },
+    {
+     "en": "If a rectangle is ten centimeters long and five centimeters wide, its area is fifty square centimeters.",
+     "zh": "如果一個長方形長十公分、寬五公分，它的面積就是五十平方公分。"
+    },
+    {
+     "en": "A round clock or a coin shows how circles appear in daily life.",
+     "zh": "圓形的時鐘或硬幣，顯示圓形如何出現在日常生活中。"
+    },
+    {
+     "en": "The line around a circle is its circumference.",
+     "zh": "圓周圍的那條線就是它的圓周。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Before a test, students prepare their stationery: pencils, rulers, and erasers.",
+     "zh": "考試前，學生準備好文具：鉛筆、尺和橡皮擦。"
+    },
+    {
+     "en": "In one class, eleven students may finish early, while sixteen need more time.",
+     "zh": "在一個班級裡，十一個學生可能提早完成，十六個學生則需要更多時間。"
+    },
+    {
+     "en": "A quiz may have fifteen questions, and a score of eighty may be a good result.",
+     "zh": "一次小考可能有十五道題目，八十分可能是不錯的成績。"
+    },
+    {
+     "en": "Eight students may get every answer right, while the other nineteen make at least one small mistake.",
+     "zh": "八個學生可能每題都答對，其他十九個學生則至少犯了一個小錯誤。"
+    },
+    {
+     "en": "Their textbook has fourteen chapters, and the last chapter reviews every topic.",
+     "zh": "他們的教科書有十四章，最後一章複習所有主題。"
+    },
+    {
+     "en": "After forty minutes, the teacher collects the papers.",
+     "zh": "四十分鐘後，老師收回考卷。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As students move on to senior high school, mathematics becomes more complex.",
+     "zh": "當學生升上高中，數學變得更加複雜。"
+    },
+    {
+     "en": "They use it in physics and chemistry to explain motion, energy, and change.",
+     "zh": "他們在物理和化學中運用數學，來解釋運動、能量和變化。"
+    },
+    {
+     "en": "At university, they read longer texts and use a wider vocabulary.",
+     "zh": "到了大學，他們閱讀更長的文章，使用更廣泛的字彙。"
+    },
+    {
+     "en": "Some may study how a million measurements can reveal a pattern in nature.",
+     "zh": "有些人可能會研究一百萬次測量如何揭示自然界的規律。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Mathematics is not just a list of numbers and equations; it is a language for describing the world.",
+     "zh": "數學不只是一串數字和方程式，它是描述世界的一種語言。"
+    },
+    {
+     "en": "By measuring, counting, and calculating, students can see patterns in nature.",
+     "zh": "透過測量、計算和運算，學生能看見自然界的規律。"
+    },
+    {
+     "en": "Before their first quiz of the semester, they are not only learning answers; they are learning how to think.",
+     "zh": "在學期的第一次小考之前，他們不只是在學習答案，也在學習如何思考。"
+    },
+    {
+     "en": "When math becomes part of daily life, its value becomes clear.",
+     "zh": "當數學成為日常生活的一部分時，它的價值就變得清楚了。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 3,
+   "form": "subject",
+   "word": "subject",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "科目",
+   "example_en": "Math is her favorite subject.",
+   "example_zh": "數學是她最喜歡的科目。",
+   "n": 11
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 7,
+   "form": "understand",
+   "word": "understand",
+   "pos": "v.",
+   "unit_id": "III-U12",
+   "gloss_zh": "理解",
+   "example_en": "She doesn't understand the assignment.",
+   "example_zh": "她不理解這個作業。",
+   "n": 16
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 8,
+   "form": "science",
+   "word": "science",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "科學",
+   "example_en": "She's passionate about science.",
+   "example_zh": "她對科學充滿熱情。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 2,
+   "form": "first",
+   "word": "first",
+   "pos": "adj.",
+   "unit_id": "III-U14",
+   "gloss_zh": "第一的",
+   "example_en": "This is my first time visiting this city.",
+   "example_zh": "這是我第一次來這個城市。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 5,
+   "form": "school",
+   "word": "school",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "學校",
+   "example_en": "She's the principal of a high school.",
+   "example_zh": "她是一所高中的校長。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 7,
+   "form": "study",
+   "word": "study",
+   "pos": "v.",
+   "unit_id": "III-U12",
+   "gloss_zh": "學習",
+   "example_en": "She needs to study for her history test.",
+   "example_zh": "她需要準備她的歷史考試。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 8,
+   "form": "numbers",
+   "word": "number",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "號碼",
+   "example_en": "Please write your phone number here.",
+   "example_zh": "請把你的電話號碼寫在這裡。",
+   "n": 12
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 1,
+   "form": "first",
+   "word": "first",
+   "pos": "adv.",
+   "unit_id": "III-U14",
+   "gloss_zh": "首先",
+   "example_en": "She finished the race first.",
+   "example_zh": "她第一個完成了比賽。",
+   "n": 4
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 1,
+   "form": "write",
+   "word": "write",
+   "pos": "v.",
+   "unit_id": "III-U12",
+   "gloss_zh": "寫",
+   "example_en": "She likes to write stories in her free time.",
+   "example_zh": "她喜歡在空檔時間寫故事。",
+   "n": 21
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 2,
+   "form": "notes",
+   "word": "note",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "筆記;摘要",
+   "example_en": "She took notes during the lecture.",
+   "example_zh": "她在講座期間做了筆記。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 5,
+   "form": "notebook",
+   "word": "notebook",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "筆記本",
+   "example_en": "She always carries a notebook with her.",
+   "example_zh": "她總是隨身攜帶著一本筆記本。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 9,
+   "form": "page",
+   "word": "page",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "頁",
+   "example_en": "She turned the page of her book.",
+   "example_zh": "她翻開了書的一頁。",
+   "n": 4
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 2,
+   "form": "story",
+   "word": "story",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "故事",
+   "example_en": "She wrote a short story about her childhood.",
+   "example_zh": "她寫了一個關於她童年的短篇故事。",
+   "n": 8
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 4,
+   "form": "poem",
+   "word": "poem",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "詩",
+   "example_en": "She wrote a beautiful poem about nature.",
+   "example_zh": "她寫了一首關於自然的美麗詩歌。",
+   "n": 8
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 4,
+   "form": "novel",
+   "word": "novel",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "小說",
+   "example_en": "She loves to read mystery novels.",
+   "example_zh": "她喜歡讀推理小說。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 7,
+   "form": "underline",
+   "word": "underline",
+   "pos": "v.",
+   "unit_id": "III-U12",
+   "gloss_zh": "在…畫底線;強調",
+   "example_en": "She underlined the important parts of the text.",
+   "example_zh": "她在文本的重要部分劃了底線。",
+   "n": 15
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 9,
+   "form": "vocabulary",
+   "word": "vocabulary",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "字彙",
+   "example_en": "She's building her vocabulary by reading.",
+   "example_zh": "她通過閱讀來擴充她的字彙。",
+   "n": 18
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 14,
+   "form": "pronounce",
+   "word": "pronounce",
+   "pos": "v.",
+   "unit_id": "III-U11",
+   "gloss_zh": "發...音",
+   "example_en": "She pronounced the word correctly.",
+   "example_zh": "她正確地發音了這個詞。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 16,
+   "form": "word",
+   "word": "word",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "字",
+   "example_en": "She learned a new word today.",
+   "example_zh": "今天她學到了一個新單字。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 6,
+   "token_index": 3,
+   "form": "sentence",
+   "word": "sentence",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "句子",
+   "example_en": "She wrote a complex sentence.",
+   "example_zh": "她寫了一個複雜的句子。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "token_index": 4,
+   "form": "style",
+   "word": "style",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "風格;文體",
+   "example_en": "She has her own unique writing style.",
+   "example_zh": "她有自己獨特的寫作風格。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 5,
+   "form": "review",
+   "word": "review",
+   "pos": "v./n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "複習",
+   "example_en": "She spent the weekend reviewing for the test.",
+   "example_zh": "她花了週末時間複習考試。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 8,
+   "form": "physics",
+   "word": "physics",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "物理學",
+   "example_en": "Physics is challenging but fascinating.",
+   "example_zh": "物理學既有挑戰性又迷人。",
+   "n": 7
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 1,
+   "form": "angle",
+   "word": "angle",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "角度",
+   "example_en": "The angle between the two walls is 90 degrees.",
+   "example_zh": "兩堵牆之間的角度是90度。",
+   "n": 2
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 6,
+   "form": "lines",
+   "word": "line",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "線",
+   "example_en": "Please write your name on the dotted line.",
+   "example_zh": "請在虛線上寫下你的名字。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 3,
+   "form": "ruler",
+   "word": "ruler",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "尺",
+   "example_en": "She used a ruler to draw straight lines.",
+   "example_zh": "她用尺畫了直線。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 6,
+   "form": "pencil",
+   "word": "pencil",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "鉛筆",
+   "example_en": "She used a pencil to write her name.",
+   "example_zh": "她用鉛筆寫下了她的名字。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 11,
+   "form": "measure",
+   "word": "measure",
+   "pos": "v./n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "測量;尺寸",
+   "example_en": "We measure the room before buying a table.",
+   "example_zh": "我們在買桌子前先測量房間。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 4,
+   "form": "ninety",
+   "word": "ninety",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "九十(90)",
+   "example_en": "Ninety is nine times ten.",
+   "example_zh": "九十是九的十倍。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 1,
+   "form": "count",
+   "word": "count",
+   "pos": "v.",
+   "unit_id": "III-U13",
+   "gloss_zh": "計算",
+   "example_en": "Please count how many apples are in the basket.",
+   "example_zh": "請數一下籃子裡有多少蘋果。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 11,
+   "form": "textbook",
+   "word": "textbook",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "教科書",
+   "example_en": "She left her textbook in the classroom.",
+   "example_zh": "她把課本留在了教室裡。",
+   "n": 14
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 1,
+   "form": "curve",
+   "word": "curve",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "曲線",
+   "example_en": "Draw a curve on the paper.",
+   "example_zh": "在紙上畫一條曲線。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 1,
+   "form": "dot",
+   "word": "dot",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "點",
+   "example_en": "There's a dot at the end of this sentence.",
+   "example_zh": "這句話的末尾有一個句號。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 4,
+   "form": "five",
+   "word": "five",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "五（5）",
+   "example_en": "Five is my favorite number.",
+   "example_zh": "五是我最喜歡的數字。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 8,
+   "form": "four",
+   "word": "four",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "四（4）",
+   "example_en": "Four is an even number.",
+   "example_zh": "四是偶數。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 13,
+   "form": "nine",
+   "word": "nine",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "九（9）",
+   "example_en": "Nine is three times three.",
+   "example_zh": "九是三的三倍。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 6,
+   "form": "plus",
+   "word": "plus",
+   "pos": "prep.",
+   "unit_id": "III-U15",
+   "gloss_zh": "加(數學)",
+   "example_en": "Five plus three equals eight.",
+   "example_zh": "五加三等於八。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 8,
+   "form": "equals",
+   "word": "equal",
+   "pos": "adj.",
+   "unit_id": "III-U13",
+   "gloss_zh": "相等的",
+   "example_en": "The weights of the two boxes are equal.",
+   "example_zh": "這兩個盒子的重量相等。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 2,
+   "form": "amounts",
+   "word": "amount",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "總數",
+   "example_en": "The amount of sugar needed for this recipe is one cup.",
+   "example_zh": "這個食譜所需的糖量是一杯。",
+   "n": 1
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 4,
+   "form": "equal",
+   "word": "equal",
+   "pos": "v.",
+   "unit_id": "III-U13",
+   "gloss_zh": "等於",
+   "example_en": "Five plus five equals ten.",
+   "example_zh": "五加五等於十。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 7,
+   "form": "plus",
+   "word": "plus",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "正號",
+   "example_en": "Please write a plus before the number.",
+   "example_zh": "請在數字前面寫一個正號。",
+   "n": 15
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 5,
+   "form": "minus",
+   "word": "minus",
+   "pos": "prep.",
+   "unit_id": "III-U15",
+   "gloss_zh": "減（去）",
+   "example_en": "Five minus two equals three.",
+   "example_zh": "五減二等於三。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 1,
+   "form": "minus",
+   "word": "minus",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "負號",
+   "example_en": "Please write a minus before the number.",
+   "example_zh": "請在數字前面寫一個負號。",
+   "n": 8
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 4,
+   "form": "workbook",
+   "word": "workbook",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "作業簿",
+   "example_en": "She completed the exercises in her workbook.",
+   "example_zh": "她完成了她練習本中的練習。",
+   "n": 20
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 7,
+   "form": "quiz",
+   "word": "quiz",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "測驗;小考",
+   "example_en": "She's nervous about the history quiz.",
+   "example_zh": "她對歷史測驗感到緊張。",
+   "n": 10
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 10,
+   "form": "score",
+   "word": "score",
+   "pos": "v./n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "得分;分數",
+   "example_en": "She got a perfect score on her math test.",
+   "example_zh": "她在數學測驗中得了滿分。",
+   "n": 3
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 1,
+   "form": "test",
+   "word": "test",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "測試;小考",
+   "example_en": "She's worried about the upcoming test.",
+   "example_zh": "她擔心即將來臨的測驗。",
+   "n": 13
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 7,
+   "form": "term",
+   "word": "term",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "期限;學期",
+   "example_en": "She's been busy this term with her classes.",
+   "example_zh": "這學期她的課程很忙。",
+   "n": 12
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 14,
+   "form": "semester",
+   "word": "semester",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "學期",
+   "example_en": "She's taking four classes this semester.",
+   "example_zh": "她這學期修了四門課。",
+   "n": 4
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 2,
+   "form": "divide",
+   "word": "divide",
+   "pos": "v.",
+   "unit_id": "III-U13",
+   "gloss_zh": "分配;除以(數學)",
+   "example_en": "Let's divide the cake into eight equal pieces.",
+   "example_zh": "讓我們將蛋糕分成八等份。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 13,
+   "form": "half",
+   "word": "half",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "一半",
+   "example_en": "Can you give me half of your sandwich?",
+   "example_zh": "你能給我一半的三明治嗎？",
+   "n": 10
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 12,
+   "form": "quarter",
+   "word": "quarter",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "四分之一",
+   "example_en": "I need a quarter cup of sugar for this recipe.",
+   "example_zh": "我需要一杯四分之一的糖來做這個食譜。",
+   "n": 16
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 1,
+   "form": "physical education (PE)",
+   "word": "physical education (PE)",
+   "pos": "n.",
+   "unit_id": "III-U11",
+   "gloss_zh": "體育(=PE)",
+   "example_en": "She enjoys physical education class.",
+   "example_zh": "她喜歡體育課。",
+   "n": 6
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 3,
+   "form": "height",
+   "word": "height",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "高度",
+   "example_en": "The height of the mountain is over 2000 meters.",
+   "example_zh": "這座山的高度超過2000公尺。",
+   "n": 11
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 0,
+   "form": "One",
+   "word": "one",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "一（1）",
+   "example_en": "One is the first number.",
+   "example_zh": "一是第一個數字。",
+   "n": 13
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 5,
+   "form": "meter",
+   "word": "meter",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "公尺;計量器",
+   "example_en": "The garden hose is ten meters long.",
+   "example_zh": "這個花園水管有十公尺。",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 11,
+   "form": "hundred",
+   "word": "hundred",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "百",
+   "example_en": "One hundred is a big number.",
+   "example_zh": "一百是一個很大的數字。",
+   "n": 12
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 3,
+   "form": "eighteen",
+   "word": "eighteen",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "十八(18)",
+   "example_en": "Eighteen is an even number.",
+   "example_zh": "十八是偶數。",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 4,
+   "form": "inches",
+   "word": "inch",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "英吋",
+   "example_en": "The TV screen measures 32 inches diagonally.",
+   "example_zh": "電視螢幕對角線長32英吋。",
+   "n": 13
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 10,
+   "form": "fifty",
+   "word": "fifty",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "五十(50)",
+   "example_en": "Fifty is half of one hundred.",
+   "example_zh": "五十是一百的一半。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 11,
+   "form": "centimeters",
+   "word": "centimeter",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "公分",
+   "example_en": "The length of this pencil is 15 centimeters.",
+   "example_zh": "這支鉛筆的長度是15公分。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 5,
+   "form": "liter",
+   "word": "liter",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "公升",
+   "example_en": "She drank a liter of water after her workout.",
+   "example_zh": "她在運動後喝了一公升。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 15,
+   "form": "kilograms",
+   "word": "kilogram",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "公斤",
+   "example_en": "This bag of rice weighs one kilogram.",
+   "example_zh": "這袋米重一公斤。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 9,
+   "form": "grams",
+   "word": "gram",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "公克",
+   "example_en": "This packet of flour weighs 500 grams.",
+   "example_zh": "這包麵粉重500公克。",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 7,
+   "form": "kilometers",
+   "word": "kilometer",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "公里",
+   "example_en": "The distance between the two cities is 100 kilometers.",
+   "example_zh": "這兩個城市之間的距離是100公里。",
+   "n": 15
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 14,
+   "form": "miles",
+   "word": "mile",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "英哩",
+   "example_en": "The distance from here to the airport is five miles.",
+   "example_zh": "從這裡到機場的距離是五英哩。",
+   "n": 5
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 6,
+   "form": "rectangles",
+   "word": "rectangle",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "長方形",
+   "example_en": "The table top is shaped like a rectangle.",
+   "example_zh": "桌面呈長方形。",
+   "n": 17
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 1,
+   "form": "round",
+   "word": "round",
+   "pos": "adj.",
+   "unit_id": "III-U15",
+   "gloss_zh": "圓形的",
+   "example_en": "This table has a round top.",
+   "example_zh": "這張桌子的桌面是圓的。",
+   "n": 18
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 6,
+   "form": "stationery",
+   "word": "stationery",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "文具",
+   "example_en": "She bought new stationery for school.",
+   "example_zh": "她買了新的文具去上學。",
+   "n": 7
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 3,
+   "form": "eleven",
+   "word": "eleven",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "十一（11）",
+   "example_en": "Eleven comes after ten.",
+   "example_zh": "十一在十的後面。",
+   "n": 11
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 4,
+   "form": "fifteen",
+   "word": "fifteen",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "十五（15）",
+   "example_en": "Fifteen is five plus ten.",
+   "example_zh": "十五是五加十。",
+   "n": 1
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 10,
+   "form": "eighty",
+   "word": "eighty",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "八十(80)",
+   "example_en": "Eighty is ten times eight.",
+   "example_zh": "八十是八的十倍。",
+   "n": 10
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Eight",
+   "word": "eight",
+   "pos": "n.",
+   "unit_id": "III-U13",
+   "gloss_zh": "八（8）",
+   "example_en": "Eight is my lucky number.",
+   "example_zh": "八是我的幸運數字。",
+   "n": 8
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 10,
+   "form": "nineteen",
+   "word": "nineteen",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "十九(19)",
+   "example_en": "He turned nineteen last month.",
+   "example_zh": "他上個月滿十九歲。",
+   "n": 10
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 3,
+   "form": "fourteen",
+   "word": "fourteen",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "十四（14）",
+   "example_en": "Fourteen comes after thirteen.",
+   "example_zh": "十四在十三的後面。",
+   "n": 8
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 1,
+   "form": "forty",
+   "word": "forty",
+   "pos": "n.",
+   "unit_id": "III-U14",
+   "gloss_zh": "四十(40)",
+   "example_en": "Forty is four times ten.",
+   "example_zh": "四十是四的十倍。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 5,
+   "form": "senior high school",
+   "word": "senior high school",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "高中",
+   "example_en": "She studies at a senior high school.",
+   "example_zh": "她就讀於一所高中。",
+   "n": 5
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 1,
+   "form": "university",
+   "word": "university",
+   "pos": "n.",
+   "unit_id": "III-U12",
+   "gloss_zh": "大學",
+   "example_en": "She's studying psychology at university.",
+   "example_zh": "她在大學裡學習心理學。",
+   "n": 17
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 5,
+   "form": "million",
+   "word": "million",
+   "pos": "n.",
+   "unit_id": "III-U15",
+   "gloss_zh": "百萬",
+   "example_en": "One million is a very big number.",
+   "example_zh": "一百萬是一個非常大的數字。",
+   "n": 6
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "III-U11",
+   "n": 1,
+   "word": "note",
+   "pos": "n.",
+   "gloss_zh": "筆記;摘要",
+   "example_en": "She took notes during the lecture.",
+   "example_zh": "她在講座期間做了筆記。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 2,
+   "word": "notebook",
+   "pos": "n.",
+   "gloss_zh": "筆記本",
+   "example_en": "She always carries a notebook with her.",
+   "example_zh": "她總是隨身攜帶著一本筆記本。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 3,
+   "word": "novel",
+   "pos": "n.",
+   "gloss_zh": "小說",
+   "example_en": "She loves to read mystery novels.",
+   "example_zh": "她喜歡讀推理小說。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 4,
+   "word": "page",
+   "pos": "n.",
+   "gloss_zh": "頁",
+   "example_en": "She turned the page of her book.",
+   "example_zh": "她翻開了書的一頁。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 5,
+   "word": "pencil",
+   "pos": "n.",
+   "gloss_zh": "鉛筆",
+   "example_en": "She used a pencil to write her name.",
+   "example_zh": "她用鉛筆寫下了她的名字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 6,
+   "word": "physical education (PE)",
+   "pos": "n.",
+   "gloss_zh": "體育(=PE)",
+   "example_en": "She enjoys physical education class.",
+   "example_zh": "她喜歡體育課。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 7,
+   "word": "physics",
+   "pos": "n.",
+   "gloss_zh": "物理學",
+   "example_en": "Physics is challenging but fascinating.",
+   "example_zh": "物理學既有挑戰性又迷人。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 8,
+   "word": "poem",
+   "pos": "n.",
+   "gloss_zh": "詩",
+   "example_en": "She wrote a beautiful poem about nature.",
+   "example_zh": "她寫了一首關於自然的美麗詩歌。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 9,
+   "word": "pronounce",
+   "pos": "v.",
+   "gloss_zh": "發...音",
+   "example_en": "She pronounced the word correctly.",
+   "example_zh": "她正確地發音了這個詞。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 10,
+   "word": "quiz",
+   "pos": "n.",
+   "gloss_zh": "測驗;小考",
+   "example_en": "She's nervous about the history quiz.",
+   "example_zh": "她對歷史測驗感到緊張。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 11,
+   "word": "review",
+   "pos": "v./n.",
+   "gloss_zh": "複習",
+   "example_en": "She spent the weekend reviewing for the test.",
+   "example_zh": "她花了週末時間複習考試。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U11",
+   "n": 12,
+   "word": "ruler",
+   "pos": "n.",
+   "gloss_zh": "尺",
+   "example_en": "She used a ruler to draw straight lines.",
+   "example_zh": "她用尺畫了直線。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 1,
+   "word": "school",
+   "pos": "n.",
+   "gloss_zh": "學校",
+   "example_en": "She's the principal of a high school.",
+   "example_zh": "她是一所高中的校長。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 2,
+   "word": "science",
+   "pos": "n.",
+   "gloss_zh": "科學",
+   "example_en": "She's passionate about science.",
+   "example_zh": "她對科學充滿熱情。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 3,
+   "word": "score",
+   "pos": "v./n.",
+   "gloss_zh": "得分;分數",
+   "example_en": "She got a perfect score on her math test.",
+   "example_zh": "她在數學測驗中得了滿分。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 4,
+   "word": "semester",
+   "pos": "n.",
+   "gloss_zh": "學期",
+   "example_en": "She's taking four classes this semester.",
+   "example_zh": "她這學期修了四門課。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 5,
+   "word": "senior high school",
+   "pos": "n.",
+   "gloss_zh": "高中",
+   "example_en": "She studies at a senior high school.",
+   "example_zh": "她就讀於一所高中。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 6,
+   "word": "sentence",
+   "pos": "n.",
+   "gloss_zh": "句子",
+   "example_en": "She wrote a complex sentence.",
+   "example_zh": "她寫了一個複雜的句子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 7,
+   "word": "stationery",
+   "pos": "n.",
+   "gloss_zh": "文具",
+   "example_en": "She bought new stationery for school.",
+   "example_zh": "她買了新的文具去上學。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 8,
+   "word": "story",
+   "pos": "n.",
+   "gloss_zh": "故事",
+   "example_en": "She wrote a short story about her childhood.",
+   "example_zh": "她寫了一個關於她童年的短篇故事。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 9,
+   "word": "study",
+   "pos": "v.",
+   "gloss_zh": "學習",
+   "example_en": "She needs to study for her history test.",
+   "example_zh": "她需要準備她的歷史考試。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 10,
+   "word": "style",
+   "pos": "n.",
+   "gloss_zh": "風格;文體",
+   "example_en": "She has her own unique writing style.",
+   "example_zh": "她有自己獨特的寫作風格。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 11,
+   "word": "subject",
+   "pos": "n.",
+   "gloss_zh": "科目",
+   "example_en": "Math is her favorite subject.",
+   "example_zh": "數學是她最喜歡的科目。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 12,
+   "word": "term",
+   "pos": "n.",
+   "gloss_zh": "期限;學期",
+   "example_en": "She's been busy this term with her classes.",
+   "example_zh": "這學期她的課程很忙。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 13,
+   "word": "test",
+   "pos": "n.",
+   "gloss_zh": "測試;小考",
+   "example_en": "She's worried about the upcoming test.",
+   "example_zh": "她擔心即將來臨的測驗。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 14,
+   "word": "textbook",
+   "pos": "n.",
+   "gloss_zh": "教科書",
+   "example_en": "She left her textbook in the classroom.",
+   "example_zh": "她把課本留在了教室裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 15,
+   "word": "underline",
+   "pos": "v.",
+   "gloss_zh": "在…畫底線;強調",
+   "example_en": "She underlined the important parts of the text.",
+   "example_zh": "她在文本的重要部分劃了底線。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 16,
+   "word": "understand",
+   "pos": "v.",
+   "gloss_zh": "理解",
+   "example_en": "She doesn't understand the assignment.",
+   "example_zh": "她不理解這個作業。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 17,
+   "word": "university",
+   "pos": "n.",
+   "gloss_zh": "大學",
+   "example_en": "She's studying psychology at university.",
+   "example_zh": "她在大學裡學習心理學。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 18,
+   "word": "vocabulary",
+   "pos": "n.",
+   "gloss_zh": "字彙",
+   "example_en": "She's building her vocabulary by reading.",
+   "example_zh": "她通過閱讀來擴充她的字彙。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 19,
+   "word": "word",
+   "pos": "n.",
+   "gloss_zh": "字",
+   "example_en": "She learned a new word today.",
+   "example_zh": "今天她學到了一個新單字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 20,
+   "word": "workbook",
+   "pos": "n.",
+   "gloss_zh": "作業簿",
+   "example_en": "She completed the exercises in her workbook.",
+   "example_zh": "她完成了她練習本中的練習。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U12",
+   "n": 21,
+   "word": "write",
+   "pos": "v.",
+   "gloss_zh": "寫",
+   "example_en": "She likes to write stories in her free time.",
+   "example_zh": "她喜歡在空檔時間寫故事。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 1,
+   "word": "amount",
+   "pos": "n.",
+   "gloss_zh": "總數",
+   "example_en": "The amount of sugar needed for this recipe is one cup.",
+   "example_zh": "這個食譜所需的糖量是一杯。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 2,
+   "word": "angle",
+   "pos": "n.",
+   "gloss_zh": "角度",
+   "example_en": "The angle between the two walls is 90 degrees.",
+   "example_zh": "兩堵牆之間的角度是90度。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 3,
+   "word": "centimeter",
+   "pos": "n.",
+   "gloss_zh": "公分",
+   "example_en": "The length of this pencil is 15 centimeters.",
+   "example_zh": "這支鉛筆的長度是15公分。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 4,
+   "word": "count",
+   "pos": "v.",
+   "gloss_zh": "計算",
+   "example_en": "Please count how many apples are in the basket.",
+   "example_zh": "請數一下籃子裡有多少蘋果。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 5,
+   "word": "curve",
+   "pos": "n.",
+   "gloss_zh": "曲線",
+   "example_en": "Draw a curve on the paper.",
+   "example_zh": "在紙上畫一條曲線。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 6,
+   "word": "divide",
+   "pos": "v.",
+   "gloss_zh": "分配;除以(數學)",
+   "example_en": "Let's divide the cake into eight equal pieces.",
+   "example_zh": "讓我們將蛋糕分成八等份。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 7,
+   "word": "dot",
+   "pos": "n.",
+   "gloss_zh": "點",
+   "example_en": "There's a dot at the end of this sentence.",
+   "example_zh": "這句話的末尾有一個句號。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 8,
+   "word": "eight",
+   "pos": "n.",
+   "gloss_zh": "八（8）",
+   "example_en": "Eight is my lucky number.",
+   "example_zh": "八是我的幸運數字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 9,
+   "word": "eighteen",
+   "pos": "n.",
+   "gloss_zh": "十八(18)",
+   "example_en": "Eighteen is an even number.",
+   "example_zh": "十八是偶數。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 10,
+   "word": "eighty",
+   "pos": "n.",
+   "gloss_zh": "八十(80)",
+   "example_en": "Eighty is ten times eight.",
+   "example_zh": "八十是八的十倍。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 11,
+   "word": "eleven",
+   "pos": "n.",
+   "gloss_zh": "十一（11）",
+   "example_en": "Eleven comes after ten.",
+   "example_zh": "十一在十的後面。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 12,
+   "word": "equal",
+   "pos": "adj.",
+   "gloss_zh": "相等的",
+   "example_en": "The weights of the two boxes are equal.",
+   "example_zh": "這兩個盒子的重量相等。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U13",
+   "n": 13,
+   "word": "equal",
+   "pos": "v.",
+   "gloss_zh": "等於",
+   "example_en": "Five plus five equals ten.",
+   "example_zh": "五加五等於十。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 1,
+   "word": "fifteen",
+   "pos": "n.",
+   "gloss_zh": "十五（15）",
+   "example_en": "Fifteen is five plus ten.",
+   "example_zh": "十五是五加十。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 2,
+   "word": "fifty",
+   "pos": "n.",
+   "gloss_zh": "五十(50)",
+   "example_en": "Fifty is half of one hundred.",
+   "example_zh": "五十是一百的一半。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 3,
+   "word": "first",
+   "pos": "adj.",
+   "gloss_zh": "第一的",
+   "example_en": "This is my first time visiting this city.",
+   "example_zh": "這是我第一次來這個城市。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 4,
+   "word": "first",
+   "pos": "adv.",
+   "gloss_zh": "首先",
+   "example_en": "She finished the race first.",
+   "example_zh": "她第一個完成了比賽。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 5,
+   "word": "five",
+   "pos": "n.",
+   "gloss_zh": "五（5）",
+   "example_en": "Five is my favorite number.",
+   "example_zh": "五是我最喜歡的數字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 6,
+   "word": "forty",
+   "pos": "n.",
+   "gloss_zh": "四十(40)",
+   "example_en": "Forty is four times ten.",
+   "example_zh": "四十是四的十倍。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 7,
+   "word": "four",
+   "pos": "n.",
+   "gloss_zh": "四（4）",
+   "example_en": "Four is an even number.",
+   "example_zh": "四是偶數。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 8,
+   "word": "fourteen",
+   "pos": "n.",
+   "gloss_zh": "十四（14）",
+   "example_en": "Fourteen comes after thirteen.",
+   "example_zh": "十四在十三的後面。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 9,
+   "word": "gram",
+   "pos": "n.",
+   "gloss_zh": "公克",
+   "example_en": "This packet of flour weighs 500 grams.",
+   "example_zh": "這包麵粉重500公克。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 10,
+   "word": "half",
+   "pos": "n.",
+   "gloss_zh": "一半",
+   "example_en": "Can you give me half of your sandwich?",
+   "example_zh": "你能給我一半的三明治嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 11,
+   "word": "height",
+   "pos": "n.",
+   "gloss_zh": "高度",
+   "example_en": "The height of the mountain is over 2000 meters.",
+   "example_zh": "這座山的高度超過2000公尺。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 12,
+   "word": "hundred",
+   "pos": "n.",
+   "gloss_zh": "百",
+   "example_en": "One hundred is a big number.",
+   "example_zh": "一百是一個很大的數字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 13,
+   "word": "inch",
+   "pos": "n.",
+   "gloss_zh": "英吋",
+   "example_en": "The TV screen measures 32 inches diagonally.",
+   "example_zh": "電視螢幕對角線長32英吋。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 14,
+   "word": "kilogram",
+   "pos": "n.",
+   "gloss_zh": "公斤",
+   "example_en": "This bag of rice weighs one kilogram.",
+   "example_zh": "這袋米重一公斤。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U14",
+   "n": 15,
+   "word": "kilometer",
+   "pos": "n.",
+   "gloss_zh": "公里",
+   "example_en": "The distance between the two cities is 100 kilometers.",
+   "example_zh": "這兩個城市之間的距離是100公里。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 1,
+   "word": "line",
+   "pos": "n.",
+   "gloss_zh": "線",
+   "example_en": "Please write your name on the dotted line.",
+   "example_zh": "請在虛線上寫下你的名字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 2,
+   "word": "liter",
+   "pos": "n.",
+   "gloss_zh": "公升",
+   "example_en": "She drank a liter of water after her workout.",
+   "example_zh": "她在運動後喝了一公升。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 3,
+   "word": "measure",
+   "pos": "v./n.",
+   "gloss_zh": "測量;尺寸",
+   "example_en": "We measure the room before buying a table.",
+   "example_zh": "我們在買桌子前先測量房間。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 4,
+   "word": "meter",
+   "pos": "n.",
+   "gloss_zh": "公尺;計量器",
+   "example_en": "The garden hose is ten meters long.",
+   "example_zh": "這個花園水管有十公尺。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 5,
+   "word": "mile",
+   "pos": "n.",
+   "gloss_zh": "英哩",
+   "example_en": "The distance from here to the airport is five miles.",
+   "example_zh": "從這裡到機場的距離是五英哩。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 6,
+   "word": "million",
+   "pos": "n.",
+   "gloss_zh": "百萬",
+   "example_en": "One million is a very big number.",
+   "example_zh": "一百萬是一個非常大的數字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 7,
+   "word": "minus",
+   "pos": "prep.",
+   "gloss_zh": "減（去）",
+   "example_en": "Five minus two equals three.",
+   "example_zh": "五減二等於三。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 8,
+   "word": "minus",
+   "pos": "n.",
+   "gloss_zh": "負號",
+   "example_en": "Please write a minus before the number.",
+   "example_zh": "請在數字前面寫一個負號。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 9,
+   "word": "nine",
+   "pos": "n.",
+   "gloss_zh": "九（9）",
+   "example_en": "Nine is three times three.",
+   "example_zh": "九是三的三倍。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 10,
+   "word": "nineteen",
+   "pos": "n.",
+   "gloss_zh": "十九(19)",
+   "example_en": "He turned nineteen last month.",
+   "example_zh": "他上個月滿十九歲。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 11,
+   "word": "ninety",
+   "pos": "n.",
+   "gloss_zh": "九十(90)",
+   "example_en": "Ninety is nine times ten.",
+   "example_zh": "九十是九的十倍。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 12,
+   "word": "number",
+   "pos": "n.",
+   "gloss_zh": "號碼",
+   "example_en": "Please write your phone number here.",
+   "example_zh": "請把你的電話號碼寫在這裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 13,
+   "word": "one",
+   "pos": "n.",
+   "gloss_zh": "一（1）",
+   "example_en": "One is the first number.",
+   "example_zh": "一是第一個數字。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 14,
+   "word": "plus",
+   "pos": "prep.",
+   "gloss_zh": "加(數學)",
+   "example_en": "Five plus three equals eight.",
+   "example_zh": "五加三等於八。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 15,
+   "word": "plus",
+   "pos": "n.",
+   "gloss_zh": "正號",
+   "example_en": "Please write a plus before the number.",
+   "example_zh": "請在數字前面寫一個正號。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 16,
+   "word": "quarter",
+   "pos": "n.",
+   "gloss_zh": "四分之一",
+   "example_en": "I need a quarter cup of sugar for this recipe.",
+   "example_zh": "我需要一杯四分之一的糖來做這個食譜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 17,
+   "word": "rectangle",
+   "pos": "n.",
+   "gloss_zh": "長方形",
+   "example_en": "The table top is shaped like a rectangle.",
+   "example_zh": "桌面呈長方形。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U15",
+   "n": 18,
+   "word": "round",
+   "pos": "adj.",
+   "gloss_zh": "圓形的",
+   "example_en": "This table has a round top.",
+   "example_zh": "這張桌子的桌面是圓的。",
+   "used": true
+  }
+ ]
+}

@@ -1,0 +1,2138 @@
+{
+ "id": "IV-R1",
+ "book": "IV",
+ "units": "U1-5",
+ "unit_ids": [
+  "IV-U1",
+  "IV-U2",
+  "IV-U3",
+  "IV-U4",
+  "IV-U5"
+ ],
+ "title_en": "The Journey of Transportation in Our World",
+ "title_zh": "我們世界中的交通之旅",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Transportation plays a crucial role in our everyday lives, connecting us to different areas and allowing us to explore the world around us.",
+     "zh": "交通在我們的日常生活中扮演關鍵角色，把我們和不同的地區連結起來，讓我們能探索周遭的世界。"
+    },
+    {
+     "en": "Whether we are riding a bicycle to school or boarding an airplane for a flight abroad, transportation shapes our experiences.",
+     "zh": "無論是騎腳踏車上學，還是登上飛機搭乘出國的航班，交通都形塑了我們的經驗。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In a bustling city, the traffic is heavy, and the roads are crowded.",
+     "zh": "在繁忙的城市裡，交通繁忙，道路擁擠。"
+    },
+    {
+     "en": "Cars, buses, and trucks fill the streets, each trying to reach its destination.",
+     "zh": "汽車、公車和卡車擠滿街道，每一輛都想抵達目的地。"
+    },
+    {
+     "en": "If you take a bus, you will notice that it stops at every bus stop to pick up passengers before it finally reaches the station.",
+     "zh": "如果你搭公車，你會注意到它在抵達車站之前，會在每個公車站牌停下來載客。"
+    },
+    {
+     "en": "Sometimes, however, an accident blocks the way and causes long delays, so some people call a taxi instead.",
+     "zh": "然而，有時一場車禍會擋住道路，造成長時間延誤，於是有些人改搭計程車。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Imagine you pack your bags and get in a car on your way to the beach.",
+     "zh": "想像你打包好行李，坐上汽車，前往海灘。"
+    },
+    {
+     "en": "You drive east on the highway, enjoying the speed of the journey.",
+     "zh": "你沿著公路向東行駛，享受旅途的速度感。"
+    },
+    {
+     "en": "Road signs show the direction, and soon you cross a bridge over a river and pass a quiet farm.",
+     "zh": "路標指示著方向，不久你越過一座跨河的橋，經過一座寧靜的農場。"
+    },
+    {
+     "en": "However, if you get a flat tire, you have to pull over and change it.",
+     "zh": "然而，如果車子爆胎，你就必須靠邊停車，把輪胎換掉。"
+    },
+    {
+     "en": "Such moments can teach us patience and remind us to drive safely.",
+     "zh": "這樣的時刻能教我們耐心，也提醒我們安全駕駛。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In contrast, if you choose to ride a motorcycle or a scooter, the experience is different.",
+     "zh": "相對地，如果你選擇騎機車，體驗就很不一樣。"
+    },
+    {
+     "en": "These vehicles let you feel the wind on your face and move through traffic more easily.",
+     "zh": "這些交通工具讓你感受到風吹在臉上，也能更輕鬆地穿梭於車陣中。"
+    },
+    {
+     "en": "In Taipei, many people park their vehicles in a parking lot and take the MRT; in other cities, a similar system may be called the subway or the metro.",
+     "zh": "在臺北，許多人把車停在停車場，改搭捷運；在其他城市，類似的系統可能稱為捷運。"
+    },
+    {
+     "en": "On the platform, people gather and wait for their train to arrive.",
+     "zh": "人們聚集在月台上，等待火車到站。"
+    },
+    {
+     "en": "If you are lucky, you may even find a seat.",
+     "zh": "如果你運氣好，甚至還能找到座位。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Air travel is an exciting way to explore distant countries.",
+     "zh": "搭飛機旅行是探索遙遠國家的刺激方式。"
+    },
+    {
+     "en": "When you arrive at the airport, you see airlines preparing their airplanes for takeoff.",
+     "zh": "當你抵達機場時，會看到航空公司正在為飛機做起飛準備。"
+    },
+    {
+     "en": "Inside, a big board shows the times of international flights to America and other foreign lands.",
+     "zh": "機場裡，一塊大看板顯示著飛往美國和其他外國的國際航班時刻。"
+    },
+    {
+     "en": "Signs point you to the right entrance, and after you land, other signs lead you to the exit.",
+     "zh": "標誌會指引你到正確的入口；降落之後，其他標誌則帶你走向出口。"
+    },
+    {
+     "en": "Outside, the sound of a helicopter flying overhead reminds you of busy downtown life.",
+     "zh": "機場外，直升機飛過頭頂的聲音，讓人想起市區忙碌的生活。"
+    },
+    {
+     "en": "After all, flying is one of the fastest ways to cover long distances.",
+     "zh": "畢竟，搭飛機是跨越長距離最快的方式之一。"
+    },
+    {
+     "en": "Many travelers stay in a hotel near the airport, and some airline companies even offer a free bus to take them there.",
+     "zh": "許多旅客住在機場附近的旅館，有些航空公司甚至提供免費接駁車載他們前往。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Many places have railways and railroads that connect different areas.",
+     "zh": "許多地方都有鐵路，連結不同的地區。"
+    },
+    {
+     "en": "You can take a train to visit a nearby city or even a foreign country.",
+     "zh": "你可以搭火車去附近的城市，甚至去外國。"
+    },
+    {
+     "en": "Trains are often comfortable, with spacious seats and a dining car.",
+     "zh": "火車通常很舒適，有寬敞的座位和餐車。"
+    },
+    {
+     "en": "As you ride, you may see beautiful landscapes, and in the United Kingdom you might even spot an old castle from the window.",
+     "zh": "乘車時，你可能會看到美麗的風景；在英國，你甚至可能從窗外瞥見一座古老的城堡。"
+    },
+    {
+     "en": "Sit in the front row, and you can watch the ground rush past below you.",
+     "zh": "坐在前排，你就能看著地面在腳下飛快掠過。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "For those who prefer a more leisurely experience, taking a boat or a ship can be enjoyable.",
+     "zh": "對於喜歡悠閒體驗的人來說，搭小船或大船是種享受。"
+    },
+    {
+     "en": "You can sail across a lake or an ocean, feeling the gentle waves beneath you.",
+     "zh": "你可以航行穿越湖泊或海洋，感受腳下輕柔的波浪。"
+    },
+    {
+     "en": "Some people even take a ferry to reach an island or a beach.",
+     "zh": "有些人甚至搭渡輪前往島嶼或海灘。"
+    },
+    {
+     "en": "On a small lake, you might even row a little boat yourself.",
+     "zh": "在小湖上，你甚至可以自己划一艘小船。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In addition to traditional transportation, new technologies such as electric scooters and bicycles offer eco-friendly options.",
+     "zh": "除了傳統交通工具，電動機車和電動腳踏車等新科技也提供了環保的選擇。"
+    },
+    {
+     "en": "You can easily park these outside a convenience store or a department store after your ride.",
+     "zh": "騎乘結束後，你可以輕鬆地把車停在便利商店或百貨公司外面。"
+    },
+    {
+     "en": "Many cities are also building dedicated bike lanes next to their sidewalks to ensure the safety of cyclists.",
+     "zh": "許多城市也在人行道旁設置專用腳踏車道，以確保騎士的安全。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Transportation is not only about long trips; most days, we simply walk around our own neighborhood.",
+     "zh": "交通不只是長途旅行；大多數日子，我們只是在自己的社區裡走動。"
+    },
+    {
+     "en": "I live in an apartment two blocks from my school.",
+     "zh": "我住在離學校兩個街區的公寓裡。"
+    },
+    {
+     "en": "On the corner there is a bakery, and across the street are a bank and a bookstore.",
+     "zh": "街角有一家麵包店，街對面則有銀行和書店。"
+    },
+    {
+     "en": "Next to them, a drugstore and a gym are always full of people, and behind the gym is a tennis court.",
+     "zh": "它們旁邊的藥妝店和體育館總是擠滿人，體育館後面則有一座網球場。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In China, transportation has also changed a great deal over the years.",
+     "zh": "在中國，交通多年來也發生了很大的變化。"
+    },
+    {
+     "en": "You can find tunnels and underpasses that help reduce traffic and make travel smoother.",
+     "zh": "你可以看到隧道和地下道，幫助減少交通壅塞，讓出行更順暢。"
+    },
+    {
+     "en": "In urban areas, it is common to see jeeps and ambulances rushing through the streets, always ready to help when needed.",
+     "zh": "在都市地區，常見吉普車和救護車在街上疾駛，隨時準備在需要時伸出援手。"
+    },
+    {
+     "en": "Hospitals rely on quick transportation for emergencies.",
+     "zh": "醫院仰賴快速的交通來處理緊急狀況。"
+    },
+    {
+     "en": "Trucks, too, carry goods from factories to stores in every city.",
+     "zh": "卡車也把貨物從工廠運送到各城市的商店。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As you can see, transportation is an essential part of our lives.",
+     "zh": "由此可見，交通是我們生活中不可或缺的一部分。"
+    },
+    {
+     "en": "Whether you are taking a bus to school, an airplane on vacation, or a train to visit friends, each mode of transport plays a significant role in how we connect with the world.",
+     "zh": "無論是搭公車上學、搭飛機度假，還是搭火車探訪朋友，每種交通方式都在我們與世界的連結中扮演重要角色。"
+    },
+    {
+     "en": "Next time you step outside, take a moment to appreciate the many ways we reach our destinations, whether near or far.",
+     "zh": "下次出門時，花一點時間欣賞我們抵達目的地——無論遠近——的各種方式吧。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 13,
+   "form": "areas",
+   "word": "area",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "區域",
+   "example_en": "This area is known for its beautiful scenery.",
+   "example_zh": "這個地區以其美麗的風景而聞名。",
+   "n": 5
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 5,
+   "form": "bicycle",
+   "word": "bicycle",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "腳踏車",
+   "example_en": "He rides his bicycle to work.",
+   "example_zh": "他騎腳踏車上班。",
+   "n": 5
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 9,
+   "form": "boarding",
+   "word": "board",
+   "pos": "v.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "上(交通工具);",
+   "example_en": "We need to board the plane now.",
+   "example_zh": "我們現在需要登上飛機。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 11,
+   "form": "airplane",
+   "word": "airplane",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "飛機",
+   "example_en": "We're traveling by airplane.",
+   "example_zh": "我們正在乘坐飛機旅行。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 14,
+   "form": "flight",
+   "word": "flight",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "飛機班次",
+   "example_en": "Our flight is delayed.",
+   "example_zh": "我們的航班延誤了。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 15,
+   "form": "abroad",
+   "word": "abroad",
+   "pos": "adv.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "到國外",
+   "example_en": "He traveled abroad for vacation.",
+   "example_zh": "他出國度假了。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 5,
+   "form": "traffic",
+   "word": "traffic",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "交通",
+   "example_en": "There was heavy traffic.",
+   "example_zh": "交通非常擁擠。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 10,
+   "form": "roads",
+   "word": "road",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "道路",
+   "example_en": "The road was closed for repairs.",
+   "example_zh": "該路段因修理而封閉。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 12,
+   "form": "crowded",
+   "word": "crowded",
+   "pos": "adj.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "擁擠的",
+   "example_en": "The train station was crowded with commuters.",
+   "example_zh": "車站擠滿了上下班的人。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 3,
+   "form": "trucks",
+   "word": "truck",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "卡車",
+   "example_en": "The truck was loaded with goods.",
+   "example_zh": "卡車裝滿了貨物。",
+   "n": 13
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 4,
+   "form": "bus",
+   "word": "bus",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "公車",
+   "example_en": "She takes the bus to school.",
+   "example_zh": "她乘公車上學。",
+   "n": 9
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 14,
+   "form": "stop",
+   "word": "stop",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "公車站牌",
+   "example_en": "The bus stop is ahead.",
+   "example_zh": "公車站就在前面。",
+   "n": 8
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 24,
+   "form": "station",
+   "word": "station",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "車站",
+   "example_en": "We arrived at the station.",
+   "example_zh": "我們抵達了車站。",
+   "n": 7
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 3,
+   "form": "accident",
+   "word": "accident",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "車禍;意外事件",
+   "example_en": "He had a minor car accident.",
+   "example_zh": "他發生了一個小型車禍。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 6,
+   "form": "way",
+   "word": "way",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "道路",
+   "example_en": "We took a different way home.",
+   "example_zh": "我們回家走了一條不同的路徑。",
+   "n": 16
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 16,
+   "form": "taxi",
+   "word": "taxi",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "計程車",
+   "example_en": "She hailed a taxi.",
+   "example_zh": "她叫了一輛計程車。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 2,
+   "form": "pack",
+   "word": "pack",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "打包;裝箱",
+   "example_en": "Don't forget to pack your luggage.",
+   "example_zh": "別忘了打包你的行李。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 9,
+   "form": "car",
+   "word": "car",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "汽車",
+   "example_en": "He drives a red car.",
+   "example_zh": "他開一輛紅色汽車。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 15,
+   "form": "beach",
+   "word": "beach",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "海灘",
+   "example_en": "They spent the day relaxing on the beach.",
+   "example_zh": "他們在海灘上度過了一天。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 1,
+   "form": "drive",
+   "word": "drive",
+   "pos": "v.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "駕駛",
+   "example_en": "She learned to drive last year.",
+   "example_zh": "她去年學會了開車。",
+   "n": 11
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 2,
+   "form": "east",
+   "word": "east",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "東方",
+   "example_en": "The sun rises in the east.",
+   "example_zh": "太陽從東方升起。",
+   "n": 6
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 5,
+   "form": "highway",
+   "word": "highway",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "公路;幹道",
+   "example_en": "The highway was closed due to an accident.",
+   "example_zh": "高速公路因事故而封閉。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 8,
+   "form": "speed",
+   "word": "speed",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "速度",
+   "example_en": "He was driving at a high speed.",
+   "example_zh": "他以高速行駛。",
+   "n": 6
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 4,
+   "form": "direction",
+   "word": "direction",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "方向; 說明",
+   "example_en": "Can you give me directions to the nearest gas station?",
+   "example_zh": "你能告訴我去最近的加油站的路嗎？",
+   "n": 2
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 10,
+   "form": "bridge",
+   "word": "bridge",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "橋",
+   "example_en": "They crossed the bridge to reach the other side.",
+   "example_zh": "他們穿過橋到達了另一邊。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 18,
+   "form": "farm",
+   "word": "farm",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "農場;飼養場",
+   "example_en": "They live on a farm in the countryside.",
+   "example_zh": "他們住在鄉下的一個農場裡。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 5,
+   "form": "flat tire",
+   "word": "flat tire",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "爆胎",
+   "example_en": "We got a flat tire on the way.",
+   "example_zh": "我們途中車胎爆了。",
+   "n": 12
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 6,
+   "form": "ride",
+   "word": "ride",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "騎",
+   "example_en": "She likes to ride her bike in the park.",
+   "example_zh": "她喜歡在公園裡騎腳踏車。",
+   "n": 10
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 8,
+   "form": "motorcycle",
+   "word": "motorcycle",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "機車",
+   "example_en": "He rides his motorcycle to work.",
+   "example_zh": "他騎機車上班。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 11,
+   "form": "scooter",
+   "word": "scooter",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "機車",
+   "example_en": "He rides his scooter to work.",
+   "example_zh": "他騎機車上班。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 4,
+   "form": "park",
+   "word": "park",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "停車",
+   "example_en": "He parks his car in the garage.",
+   "example_zh": "他把車停在車庫裡。",
+   "n": 5
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 9,
+   "form": "parking lot",
+   "word": "parking lot",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "停車場",
+   "example_en": "The parking lot is full.",
+   "example_zh": "停車場已滿。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 14,
+   "form": "MRT",
+   "word": "MRT",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "捷運",
+   "example_en": "The MRT system is very efficient.",
+   "example_zh": "捷運系統非常有效率。",
+   "n": 3
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 25,
+   "form": "subway",
+   "word": "subway",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "捷運;地下道",
+   "example_en": "He takes the subway to work.",
+   "example_zh": "他搭捷運上班。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 28,
+   "form": "metro",
+   "word": "metro",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "捷運",
+   "example_en": "She commutes by metro.",
+   "example_zh": "她搭乘捷運上下班。",
+   "n": 1
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 2,
+   "form": "platform",
+   "word": "platform",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "月台;平台",
+   "example_en": "We're waiting on the platform.",
+   "example_zh": "我們在月台等待。",
+   "n": 7
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 9,
+   "form": "train",
+   "word": "train",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "火車",
+   "example_en": "We caught the last train home.",
+   "example_zh": "我們趕上了最後一班回家的火車。",
+   "n": 12
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 11,
+   "form": "arrive",
+   "word": "arrive",
+   "pos": "v.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "到達",
+   "example_en": "They arrived at their destination late.",
+   "example_zh": "他們到達目的地晚了。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 9,
+   "form": "seat",
+   "word": "seat",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "座位",
+   "example_en": "Please take a seat.",
+   "example_zh": "請坐下。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 9,
+   "form": "countries",
+   "word": "country",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "國家",
+   "example_en": "He's from a small country in Europe.",
+   "example_zh": "他來自歐洲的一個小國家。",
+   "n": 18
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 5,
+   "form": "airport",
+   "word": "airport",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "機場",
+   "example_en": "They arrived at the airport early.",
+   "example_zh": "他們早早到達了機場。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 8,
+   "form": "airlines",
+   "word": "airline",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "航線;航空公司",
+   "example_en": "She works for a major airline.",
+   "example_zh": "她在一家主要的航空公司工作。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 3,
+   "form": "board",
+   "word": "board",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "木板",
+   "example_en": "The notice is on the board.",
+   "example_zh": "公告貼在黑板上。",
+   "n": 7
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 8,
+   "form": "international",
+   "word": "international",
+   "pos": "adj.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "國際的",
+   "example_en": "He works for an international organization.",
+   "example_zh": "他在一家國際組織工作。",
+   "n": 17
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 11,
+   "form": "America",
+   "word": "America",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "美國",
+   "example_en": "He's from America.",
+   "example_zh": "他來自美國。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 14,
+   "form": "foreign",
+   "word": "foreign",
+   "pos": "adj.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "外國的",
+   "example_en": "They're studying a foreign language.",
+   "example_zh": "他們正在學習一門外語。",
+   "n": 11
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 6,
+   "form": "entrance",
+   "word": "entrance",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "入口",
+   "example_en": "The entrance to the park is on the left.",
+   "example_zh": "公園的入口在左邊。",
+   "n": 7
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 17,
+   "form": "exit",
+   "word": "exit",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "出口",
+   "example_en": "Please use the exit on your right.",
+   "example_zh": "請使用右側的出口。",
+   "n": 8
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 5,
+   "form": "helicopter",
+   "word": "helicopter",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "直升機",
+   "example_en": "The helicopter landed nearby.",
+   "example_zh": "直升機降落在附近。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 12,
+   "form": "downtown",
+   "word": "downtown",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "市區;鬧區",
+   "example_en": "Downtown is busy on weekends.",
+   "example_zh": "市區在週末很熱鬧。",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 12,
+   "form": "distances",
+   "word": "distance",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "距離",
+   "example_en": "The distance from here to the city center is 10 miles.",
+   "example_zh": "從這裡到市中心的距離是10英哩。",
+   "n": 3
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 5,
+   "form": "hotel",
+   "word": "hotel",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "旅館;飯店",
+   "example_en": "They stayed at a five-star hotel.",
+   "example_zh": "他們住在一家五星級飯店。",
+   "n": 16
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 12,
+   "form": "companies",
+   "word": "company",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "公司",
+   "example_en": "She works for a large tech company.",
+   "example_zh": "她在一家大型科技公司工作。",
+   "n": 15
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 3,
+   "form": "railways",
+   "word": "railway",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "鐵路",
+   "example_en": "The railway connects the cities.",
+   "example_zh": "鐵路連接了各個城市。",
+   "n": 9
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 5,
+   "form": "railroads",
+   "word": "railroad",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "鐵路",
+   "example_en": "The train travels on the railroad.",
+   "example_zh": "火車行駛在鐵路上。",
+   "n": 8
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 12,
+   "form": "Kingdom",
+   "word": "kingdom",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "王國",
+   "example_en": "They visited the ancient kingdom.",
+   "example_zh": "他們參觀了古代王國。",
+   "n": 18
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 19,
+   "form": "castle",
+   "word": "castle",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "城堡",
+   "example_en": "They visited the ancient castle on the hill.",
+   "example_zh": "他們參觀了山上的古堡。",
+   "n": 13
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 4,
+   "form": "row",
+   "word": "row",
+   "pos": "v.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "划(船)",
+   "example_en": "They rowed across the lake.",
+   "example_zh": "他們划船穿過湖泊。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 10,
+   "form": "ground",
+   "word": "ground",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "地面",
+   "example_en": "They played soccer on the school ground.",
+   "example_zh": "他們在學校的操場上踢足球。",
+   "n": 12
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 10,
+   "form": "boat",
+   "word": "boat",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "小船",
+   "example_en": "They went fishing on a boat.",
+   "example_zh": "他們搭船去釣魚。",
+   "n": 8
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 13,
+   "form": "ship",
+   "word": "ship",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "大船",
+   "example_en": "The ship sailed across the ocean.",
+   "example_zh": "該船航行過大洋。",
+   "n": 4
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 2,
+   "form": "sail",
+   "word": "sail",
+   "pos": "v.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "揚帆;航行",
+   "example_en": "They plan to sail around the world.",
+   "example_zh": "他們計畫環遊世界。",
+   "n": 1
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 7,
+   "form": "row",
+   "word": "row",
+   "pos": "n.",
+   "unit_id": "IV-U2",
+   "gloss_zh": "排;列",
+   "example_en": "She sat in the front row.",
+   "example_zh": "她坐在前排。",
+   "n": 13
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 7,
+   "form": "convenience store",
+   "word": "convenience store",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "便利商店",
+   "example_en": "He stopped by the convenience store to buy snacks.",
+   "example_zh": "他順便到便利商店買了些零食。",
+   "n": 16
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 11,
+   "form": "department store",
+   "word": "department store",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "百貨公司",
+   "example_en": "She bought a dress at the department store.",
+   "example_zh": "她在百貨公司買了一件洋裝。",
+   "n": 1
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 11,
+   "form": "sidewalks",
+   "word": "sidewalk",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "人行道",
+   "example_en": "She walks on the sidewalk.",
+   "example_zh": "她走在人行道上。",
+   "n": 5
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 4,
+   "form": "apartment",
+   "word": "apartment",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "公寓",
+   "example_en": "She lives in a small apartment downtown.",
+   "example_zh": "她住在市中心的一間小公寓裡。",
+   "n": 4
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 6,
+   "form": "blocks",
+   "word": "block",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "街道",
+   "example_en": "The store is just around the block.",
+   "example_zh": "商店就在附近。",
+   "n": 10
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 2,
+   "form": "corner",
+   "word": "corner",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "轉角處;街角",
+   "example_en": "The store is located on the corner of the street.",
+   "example_zh": "商店位於街角。",
+   "n": 17
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 6,
+   "form": "bakery",
+   "word": "bakery",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "麵包店",
+   "example_en": "The bakery sells fresh bread every morning.",
+   "example_zh": "這家麵包店每天早晨都賣新鮮的麵包。",
+   "n": 7
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 13,
+   "form": "bank",
+   "word": "bank",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "銀行",
+   "example_en": "She deposited her paycheck at the bank.",
+   "example_zh": "她把薪水存入了銀行。",
+   "n": 8
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 16,
+   "form": "bookstore",
+   "word": "bookstore",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "書店",
+   "example_en": "She bought a novel at the bookstore.",
+   "example_zh": "她在書店買了一本小說。",
+   "n": 11
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 4,
+   "form": "drugstore",
+   "word": "drugstore",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "藥妝店",
+   "example_en": "She bought some medicine at the drugstore.",
+   "example_zh": "她在藥局買了些藥。",
+   "n": 5
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 7,
+   "form": "gym",
+   "word": "gym",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "體育館",
+   "example_en": "She goes to the gym every morning.",
+   "example_zh": "她每天早上都去健身房。",
+   "n": 13
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 20,
+   "form": "court",
+   "word": "court",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "法庭;(網球等的)場地",
+   "example_en": "They play basketball at the court every weekend.",
+   "example_zh": "他們每個週末在球場上打籃球。",
+   "n": 19
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 1,
+   "form": "China",
+   "word": "China",
+   "pos": "n.",
+   "unit_id": "IV-U4",
+   "gloss_zh": "中國",
+   "example_en": "He's traveling to China next month.",
+   "example_zh": "他下個月將前往中國旅行。",
+   "n": 14
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 3,
+   "form": "tunnels",
+   "word": "tunnel",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "隧道",
+   "example_en": "They drove through the tunnel.",
+   "example_zh": "他們開車穿過了隧道。",
+   "n": 14
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 5,
+   "form": "underpasses",
+   "word": "underpass",
+   "pos": "n.",
+   "unit_id": "IV-U3",
+   "gloss_zh": "地下道",
+   "example_en": "We walked through the underpass.",
+   "example_zh": "我們走過地下道。",
+   "n": 15
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 8,
+   "form": "jeeps",
+   "word": "jeep",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "吉普車",
+   "example_en": "They went off-roading in a jeep.",
+   "example_zh": "他們開吉普車進行越野行駛。",
+   "n": 15
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 10,
+   "form": "ambulances",
+   "word": "ambulance",
+   "pos": "n.",
+   "unit_id": "IV-U1",
+   "gloss_zh": "救護車",
+   "example_en": "Call an ambulance!",
+   "example_zh": "快叫救護車！",
+   "n": 4
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 0,
+   "form": "Hospitals",
+   "word": "hospital",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "醫院",
+   "example_en": "He's in the hospital recovering from surgery.",
+   "example_zh": "他在醫院復原手術。",
+   "n": 15
+  },
+  {
+   "para": 9,
+   "sent": 4,
+   "token_index": 5,
+   "form": "factories",
+   "word": "factory",
+   "pos": "n.",
+   "unit_id": "IV-U5",
+   "gloss_zh": "工廠",
+   "example_en": "He works at a factory that produces cars.",
+   "example_zh": "他在一家生產汽車的工廠工作。",
+   "n": 9
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "IV-U1",
+   "n": 1,
+   "word": "accident",
+   "pos": "n.",
+   "gloss_zh": "車禍;意外事件",
+   "example_en": "He had a minor car accident.",
+   "example_zh": "他發生了一個小型車禍。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 2,
+   "word": "airline",
+   "pos": "n.",
+   "gloss_zh": "航線;航空公司",
+   "example_en": "She works for a major airline.",
+   "example_zh": "她在一家主要的航空公司工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 3,
+   "word": "airplane",
+   "pos": "n.",
+   "gloss_zh": "飛機",
+   "example_en": "We're traveling by airplane.",
+   "example_zh": "我們正在乘坐飛機旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 4,
+   "word": "ambulance",
+   "pos": "n.",
+   "gloss_zh": "救護車",
+   "example_en": "Call an ambulance!",
+   "example_zh": "快叫救護車！",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 5,
+   "word": "bicycle",
+   "pos": "n.",
+   "gloss_zh": "腳踏車",
+   "example_en": "He rides his bicycle to work.",
+   "example_zh": "他騎腳踏車上班。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 6,
+   "word": "board",
+   "pos": "v.",
+   "gloss_zh": "上(交通工具);",
+   "example_en": "We need to board the plane now.",
+   "example_zh": "我們現在需要登上飛機。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 7,
+   "word": "board",
+   "pos": "n.",
+   "gloss_zh": "木板",
+   "example_en": "The notice is on the board.",
+   "example_zh": "公告貼在黑板上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 8,
+   "word": "boat",
+   "pos": "n.",
+   "gloss_zh": "小船",
+   "example_en": "They went fishing on a boat.",
+   "example_zh": "他們搭船去釣魚。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 9,
+   "word": "bus",
+   "pos": "n.",
+   "gloss_zh": "公車",
+   "example_en": "She takes the bus to school.",
+   "example_zh": "她乘公車上學。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 10,
+   "word": "car",
+   "pos": "n.",
+   "gloss_zh": "汽車",
+   "example_en": "He drives a red car.",
+   "example_zh": "他開一輛紅色汽車。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 11,
+   "word": "drive",
+   "pos": "v.",
+   "gloss_zh": "駕駛",
+   "example_en": "She learned to drive last year.",
+   "example_zh": "她去年學會了開車。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 12,
+   "word": "flat tire",
+   "pos": "n.",
+   "gloss_zh": "爆胎",
+   "example_en": "We got a flat tire on the way.",
+   "example_zh": "我們途中車胎爆了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 13,
+   "word": "flight",
+   "pos": "n.",
+   "gloss_zh": "飛機班次",
+   "example_en": "Our flight is delayed.",
+   "example_zh": "我們的航班延誤了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 14,
+   "word": "helicopter",
+   "pos": "n.",
+   "gloss_zh": "直升機",
+   "example_en": "The helicopter landed nearby.",
+   "example_zh": "直升機降落在附近。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U1",
+   "n": 15,
+   "word": "jeep",
+   "pos": "n.",
+   "gloss_zh": "吉普車",
+   "example_en": "They went off-roading in a jeep.",
+   "example_zh": "他們開吉普車進行越野行駛。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 1,
+   "word": "metro",
+   "pos": "n.",
+   "gloss_zh": "捷運",
+   "example_en": "She commutes by metro.",
+   "example_zh": "她搭乘捷運上下班。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 2,
+   "word": "motorcycle",
+   "pos": "n.",
+   "gloss_zh": "機車",
+   "example_en": "He rides his motorcycle to work.",
+   "example_zh": "他騎機車上班。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 3,
+   "word": "MRT",
+   "pos": "n.",
+   "gloss_zh": "捷運",
+   "example_en": "The MRT system is very efficient.",
+   "example_zh": "捷運系統非常有效率。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 4,
+   "word": "pack",
+   "pos": "v.",
+   "gloss_zh": "打包;裝箱",
+   "example_en": "Don't forget to pack your luggage.",
+   "example_zh": "別忘了打包你的行李。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 5,
+   "word": "park",
+   "pos": "v.",
+   "gloss_zh": "停車",
+   "example_en": "He parks his car in the garage.",
+   "example_zh": "他把車停在車庫裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 6,
+   "word": "parking lot",
+   "pos": "n.",
+   "gloss_zh": "停車場",
+   "example_en": "The parking lot is full.",
+   "example_zh": "停車場已滿。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 7,
+   "word": "platform",
+   "pos": "n.",
+   "gloss_zh": "月台;平台",
+   "example_en": "We're waiting on the platform.",
+   "example_zh": "我們在月台等待。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 8,
+   "word": "railroad",
+   "pos": "n.",
+   "gloss_zh": "鐵路",
+   "example_en": "The train travels on the railroad.",
+   "example_zh": "火車行駛在鐵路上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 9,
+   "word": "railway",
+   "pos": "n.",
+   "gloss_zh": "鐵路",
+   "example_en": "The railway connects the cities.",
+   "example_zh": "鐵路連接了各個城市。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 10,
+   "word": "ride",
+   "pos": "v.",
+   "gloss_zh": "騎",
+   "example_en": "She likes to ride her bike in the park.",
+   "example_zh": "她喜歡在公園裡騎腳踏車。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 11,
+   "word": "road",
+   "pos": "n.",
+   "gloss_zh": "道路",
+   "example_en": "The road was closed for repairs.",
+   "example_zh": "該路段因修理而封閉。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 12,
+   "word": "row",
+   "pos": "v.",
+   "gloss_zh": "划(船)",
+   "example_en": "They rowed across the lake.",
+   "example_zh": "他們划船穿過湖泊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U2",
+   "n": 13,
+   "word": "row",
+   "pos": "n.",
+   "gloss_zh": "排;列",
+   "example_en": "She sat in the front row.",
+   "example_zh": "她坐在前排。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 1,
+   "word": "sail",
+   "pos": "v.",
+   "gloss_zh": "揚帆;航行",
+   "example_en": "They plan to sail around the world.",
+   "example_zh": "他們計畫環遊世界。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 2,
+   "word": "scooter",
+   "pos": "n.",
+   "gloss_zh": "機車",
+   "example_en": "He rides his scooter to work.",
+   "example_zh": "他騎機車上班。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 3,
+   "word": "seat",
+   "pos": "n.",
+   "gloss_zh": "座位",
+   "example_en": "Please take a seat.",
+   "example_zh": "請坐下。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 4,
+   "word": "ship",
+   "pos": "n.",
+   "gloss_zh": "大船",
+   "example_en": "The ship sailed across the ocean.",
+   "example_zh": "該船航行過大洋。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 5,
+   "word": "sidewalk",
+   "pos": "n.",
+   "gloss_zh": "人行道",
+   "example_en": "She walks on the sidewalk.",
+   "example_zh": "她走在人行道上。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 6,
+   "word": "speed",
+   "pos": "n.",
+   "gloss_zh": "速度",
+   "example_en": "He was driving at a high speed.",
+   "example_zh": "他以高速行駛。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 7,
+   "word": "station",
+   "pos": "n.",
+   "gloss_zh": "車站",
+   "example_en": "We arrived at the station.",
+   "example_zh": "我們抵達了車站。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 8,
+   "word": "stop",
+   "pos": "n.",
+   "gloss_zh": "公車站牌",
+   "example_en": "The bus stop is ahead.",
+   "example_zh": "公車站就在前面。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 9,
+   "word": "subway",
+   "pos": "n.",
+   "gloss_zh": "捷運;地下道",
+   "example_en": "He takes the subway to work.",
+   "example_zh": "他搭捷運上班。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 10,
+   "word": "taxi",
+   "pos": "n.",
+   "gloss_zh": "計程車",
+   "example_en": "She hailed a taxi.",
+   "example_zh": "她叫了一輛計程車。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 11,
+   "word": "traffic",
+   "pos": "n.",
+   "gloss_zh": "交通",
+   "example_en": "There was heavy traffic.",
+   "example_zh": "交通非常擁擠。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 12,
+   "word": "train",
+   "pos": "n.",
+   "gloss_zh": "火車",
+   "example_en": "We caught the last train home.",
+   "example_zh": "我們趕上了最後一班回家的火車。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 13,
+   "word": "truck",
+   "pos": "n.",
+   "gloss_zh": "卡車",
+   "example_en": "The truck was loaded with goods.",
+   "example_zh": "卡車裝滿了貨物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 14,
+   "word": "tunnel",
+   "pos": "n.",
+   "gloss_zh": "隧道",
+   "example_en": "They drove through the tunnel.",
+   "example_zh": "他們開車穿過了隧道。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 15,
+   "word": "underpass",
+   "pos": "n.",
+   "gloss_zh": "地下道",
+   "example_en": "We walked through the underpass.",
+   "example_zh": "我們走過地下道。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U3",
+   "n": 16,
+   "word": "way",
+   "pos": "n.",
+   "gloss_zh": "道路",
+   "example_en": "We took a different way home.",
+   "example_zh": "我們回家走了一條不同的路徑。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 1,
+   "word": "abroad",
+   "pos": "adv.",
+   "gloss_zh": "到國外",
+   "example_en": "He traveled abroad for vacation.",
+   "example_zh": "他出國度假了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 2,
+   "word": "airport",
+   "pos": "n.",
+   "gloss_zh": "機場",
+   "example_en": "They arrived at the airport early.",
+   "example_zh": "他們早早到達了機場。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 3,
+   "word": "America",
+   "pos": "n.",
+   "gloss_zh": "美國",
+   "example_en": "He's from America.",
+   "example_zh": "他來自美國。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 4,
+   "word": "apartment",
+   "pos": "n.",
+   "gloss_zh": "公寓",
+   "example_en": "She lives in a small apartment downtown.",
+   "example_zh": "她住在市中心的一間小公寓裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 5,
+   "word": "area",
+   "pos": "n.",
+   "gloss_zh": "區域",
+   "example_en": "This area is known for its beautiful scenery.",
+   "example_zh": "這個地區以其美麗的風景而聞名。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 6,
+   "word": "arrive",
+   "pos": "v.",
+   "gloss_zh": "到達",
+   "example_en": "They arrived at their destination late.",
+   "example_zh": "他們到達目的地晚了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 7,
+   "word": "bakery",
+   "pos": "n.",
+   "gloss_zh": "麵包店",
+   "example_en": "The bakery sells fresh bread every morning.",
+   "example_zh": "這家麵包店每天早晨都賣新鮮的麵包。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 8,
+   "word": "bank",
+   "pos": "n.",
+   "gloss_zh": "銀行",
+   "example_en": "She deposited her paycheck at the bank.",
+   "example_zh": "她把薪水存入了銀行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 9,
+   "word": "beach",
+   "pos": "n.",
+   "gloss_zh": "海灘",
+   "example_en": "They spent the day relaxing on the beach.",
+   "example_zh": "他們在海灘上度過了一天。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 10,
+   "word": "block",
+   "pos": "n.",
+   "gloss_zh": "街道",
+   "example_en": "The store is just around the block.",
+   "example_zh": "商店就在附近。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 11,
+   "word": "bookstore",
+   "pos": "n.",
+   "gloss_zh": "書店",
+   "example_en": "She bought a novel at the bookstore.",
+   "example_zh": "她在書店買了一本小說。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 12,
+   "word": "bridge",
+   "pos": "n.",
+   "gloss_zh": "橋",
+   "example_en": "They crossed the bridge to reach the other side.",
+   "example_zh": "他們穿過橋到達了另一邊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 13,
+   "word": "castle",
+   "pos": "n.",
+   "gloss_zh": "城堡",
+   "example_en": "They visited the ancient castle on the hill.",
+   "example_zh": "他們參觀了山上的古堡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 14,
+   "word": "China",
+   "pos": "n.",
+   "gloss_zh": "中國",
+   "example_en": "He's traveling to China next month.",
+   "example_zh": "他下個月將前往中國旅行。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 15,
+   "word": "company",
+   "pos": "n.",
+   "gloss_zh": "公司",
+   "example_en": "She works for a large tech company.",
+   "example_zh": "她在一家大型科技公司工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 16,
+   "word": "convenience store",
+   "pos": "n.",
+   "gloss_zh": "便利商店",
+   "example_en": "He stopped by the convenience store to buy snacks.",
+   "example_zh": "他順便到便利商店買了些零食。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 17,
+   "word": "corner",
+   "pos": "n.",
+   "gloss_zh": "轉角處;街角",
+   "example_en": "The store is located on the corner of the street.",
+   "example_zh": "商店位於街角。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 18,
+   "word": "country",
+   "pos": "n.",
+   "gloss_zh": "國家",
+   "example_en": "He's from a small country in Europe.",
+   "example_zh": "他來自歐洲的一個小國家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 19,
+   "word": "court",
+   "pos": "n.",
+   "gloss_zh": "法庭;(網球等的)場地",
+   "example_en": "They play basketball at the court every weekend.",
+   "example_zh": "他們每個週末在球場上打籃球。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U4",
+   "n": 20,
+   "word": "crowded",
+   "pos": "adj.",
+   "gloss_zh": "擁擠的",
+   "example_en": "The train station was crowded with commuters.",
+   "example_zh": "車站擠滿了上下班的人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 1,
+   "word": "department store",
+   "pos": "n.",
+   "gloss_zh": "百貨公司",
+   "example_en": "She bought a dress at the department store.",
+   "example_zh": "她在百貨公司買了一件洋裝。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 2,
+   "word": "direction",
+   "pos": "n.",
+   "gloss_zh": "方向; 說明",
+   "example_en": "Can you give me directions to the nearest gas station?",
+   "example_zh": "你能告訴我去最近的加油站的路嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 3,
+   "word": "distance",
+   "pos": "n.",
+   "gloss_zh": "距離",
+   "example_en": "The distance from here to the city center is 10 miles.",
+   "example_zh": "從這裡到市中心的距離是10英哩。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 4,
+   "word": "downtown",
+   "pos": "n.",
+   "gloss_zh": "市區;鬧區",
+   "example_en": "Downtown is busy on weekends.",
+   "example_zh": "市區在週末很熱鬧。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 5,
+   "word": "drugstore",
+   "pos": "n.",
+   "gloss_zh": "藥妝店",
+   "example_en": "She bought some medicine at the drugstore.",
+   "example_zh": "她在藥局買了些藥。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 6,
+   "word": "east",
+   "pos": "n.",
+   "gloss_zh": "東方",
+   "example_en": "The sun rises in the east.",
+   "example_zh": "太陽從東方升起。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 7,
+   "word": "entrance",
+   "pos": "n.",
+   "gloss_zh": "入口",
+   "example_en": "The entrance to the park is on the left.",
+   "example_zh": "公園的入口在左邊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 8,
+   "word": "exit",
+   "pos": "n.",
+   "gloss_zh": "出口",
+   "example_en": "Please use the exit on your right.",
+   "example_zh": "請使用右側的出口。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 9,
+   "word": "factory",
+   "pos": "n.",
+   "gloss_zh": "工廠",
+   "example_en": "He works at a factory that produces cars.",
+   "example_zh": "他在一家生產汽車的工廠工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 10,
+   "word": "farm",
+   "pos": "n.",
+   "gloss_zh": "農場;飼養場",
+   "example_en": "They live on a farm in the countryside.",
+   "example_zh": "他們住在鄉下的一個農場裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 11,
+   "word": "foreign",
+   "pos": "adj.",
+   "gloss_zh": "外國的",
+   "example_en": "They're studying a foreign language.",
+   "example_zh": "他們正在學習一門外語。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 12,
+   "word": "ground",
+   "pos": "n.",
+   "gloss_zh": "地面",
+   "example_en": "They played soccer on the school ground.",
+   "example_zh": "他們在學校的操場上踢足球。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 13,
+   "word": "gym",
+   "pos": "n.",
+   "gloss_zh": "體育館",
+   "example_en": "She goes to the gym every morning.",
+   "example_zh": "她每天早上都去健身房。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 14,
+   "word": "highway",
+   "pos": "n.",
+   "gloss_zh": "公路;幹道",
+   "example_en": "The highway was closed due to an accident.",
+   "example_zh": "高速公路因事故而封閉。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 15,
+   "word": "hospital",
+   "pos": "n.",
+   "gloss_zh": "醫院",
+   "example_en": "He's in the hospital recovering from surgery.",
+   "example_zh": "他在醫院復原手術。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 16,
+   "word": "hotel",
+   "pos": "n.",
+   "gloss_zh": "旅館;飯店",
+   "example_en": "They stayed at a five-star hotel.",
+   "example_zh": "他們住在一家五星級飯店。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 17,
+   "word": "international",
+   "pos": "adj.",
+   "gloss_zh": "國際的",
+   "example_en": "He works for an international organization.",
+   "example_zh": "他在一家國際組織工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U5",
+   "n": 18,
+   "word": "kingdom",
+   "pos": "n.",
+   "gloss_zh": "王國",
+   "example_en": "They visited the ancient kingdom.",
+   "example_zh": "他們參觀了古代王國。",
+   "used": true
+  }
+ ]
+}

@@ -1,0 +1,3410 @@
+{
+ "id": "IV-R3",
+ "book": "IV",
+ "units": "U11-15",
+ "unit_ids": [
+  "IV-U11",
+  "IV-U12",
+  "IV-U13",
+  "IV-U14",
+  "IV-U15"
+ ],
+ "title_en": "The Wonders of Weather",
+ "title_zh": "天氣的奇妙之處",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Weather is an excellent topic to explore, full of curious phenomena that can make us feel a wide range of emotions.",
+     "zh": "天氣是個極佳的探索主題，充滿奇特的現象，能讓我們感受到各式各樣的情緒。"
+    },
+    {
+     "en": "Whether you love sunny days or find rainy days sad, weather affects our daily lives.",
+     "zh": "無論你喜歡晴天，還是覺得雨天令人悲傷，天氣都影響著我們的日常生活。"
+    },
+    {
+     "en": "It is important to understand how the climate can change and influence the air around us.",
+     "zh": "了解氣候如何變化、如何影響我們周遭的空氣，是很重要的。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Imagine a warm, sunny day when the temperature is just right.",
+     "zh": "想像一個溫暖的晴天，溫度恰到好處。"
+    },
+    {
+     "en": "You might feel happy and energetic, ready to go outside and play.",
+     "zh": "你可能感到快樂又精力充沛，準備好出門玩耍。"
+    },
+    {
+     "en": "On the other hand, a stormy day with dark clouds can make people feel sad or even angry.",
+     "zh": "另一方面，烏雲密布的暴風雨天會讓人感到悲傷，甚至生氣。"
+    },
+    {
+     "en": "Some might think that storms are bad, but they are essential for nature.",
+     "zh": "有些人可能覺得暴風雨不好，但它們對大自然不可或缺。"
+    },
+    {
+     "en": "When it rains, plants can grow, and that is a good thing.",
+     "zh": "下雨時植物能生長，這是一件好事。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Weather can be funny sometimes.",
+     "zh": "天氣有時很有趣。"
+    },
+    {
+     "en": "One moment it is cold and cloudy, and the next moment you can see a bright rainbow in the sky.",
+     "zh": "前一刻還寒冷多雲，下一刻你就能在天空看到一道明亮的彩虹。"
+    },
+    {
+     "en": "This can make anyone feel surprised and excited.",
+     "zh": "這會讓任何人感到驚訝又興奮。"
+    },
+    {
+     "en": "The clever way nature works is truly a wonder to admire.",
+     "zh": "大自然運作的巧妙方式，真是令人欽佩的奇蹟。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When you think of snow, you often think of snowmen and fun times in snowy weather.",
+     "zh": "想到雪，你常會想到雪人和下雪天裡的歡樂時光。"
+    },
+    {
+     "en": "The joy of building a snowman makes everyone feel childlike and happy.",
+     "zh": "堆雪人的喜悅讓每個人都感到天真又快樂。"
+    },
+    {
+     "en": "However, if the weather gets too cold or freezing, it can be dangerous if you are not careful.",
+     "zh": "然而，如果天氣太冷或酷寒，不小心就會有危險。"
+    },
+    {
+     "en": "It is essential to dress warmly and be responsible so you do not get sick.",
+     "zh": "穿得保暖、對自己負責，才不會生病，這一點非常重要。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Sometimes, people can be careless when it comes to weather safety.",
+     "zh": "有時，人們在天氣安全上會粗心大意。"
+    },
+    {
+     "en": "They might go outside without a jacket when it is cold.",
+     "zh": "天冷時，他們可能不穿外套就出門。"
+    },
+    {
+     "en": "This can lead to a feeling of sickness, or even make them unhappy.",
+     "zh": "這可能讓人生病，甚至感到不快樂。"
+    },
+    {
+     "en": "It is vital to be smart and careful, especially when the weather is bad.",
+     "zh": "保持聰明和仔細非常重要，尤其是在天氣不好的時候。"
+    },
+    {
+     "en": "You do not want to end up sick and sleepy when you could be out enjoying the sun!",
+     "zh": "你不會想在可以出門享受陽光時，卻病懨懨又想睡覺吧！"
+    },
+    {
+     "en": "On a rainy morning, even a lazy student who feels bored at home will regret going out without an umbrella and may feel sorry for himself all day.",
+     "zh": "在下雨的早晨，就連在家感到無聊的懶學生，也會後悔沒帶傘就出門，還可能整天為自己感到難過。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The climate can also affect animals.",
+     "zh": "氣候也會影響動物。"
+    },
+    {
+     "en": "Some creatures are very brave and can handle extreme weather conditions.",
+     "zh": "有些生物非常勇敢，能應付極端的天氣狀況。"
+    },
+    {
+     "en": "For example, a cowboy working on a ranch might have to deal with windy days or even a typhoon warning.",
+     "zh": "例如，在牧場工作的牛仔可能得應付多風的日子，甚至颱風警報。"
+    },
+    {
+     "en": "They need to be hard-working and clever to keep everything safe.",
+     "zh": "他們必須勤勉又聰明，才能確保一切安全。"
+    },
+    {
+     "en": "In summer, the heat can make the air hot and humid, and people long for a cool evening breeze.",
+     "zh": "夏天，熱氣會讓空氣又熱又潮濕，人們渴望傍晚涼爽的微風。"
+    },
+    {
+     "en": "On foggy mornings, thick fog hides the road, and during a storm, lightning flashes while the wind howls.",
+     "zh": "多霧的早晨，濃霧遮住了道路；暴風雨中，閃電劃破天空，風聲呼嘯。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "On the other hand, there are also cute animals that might not handle weather changes as well.",
+     "zh": "另一方面，也有些可愛的動物不太能適應天氣變化。"
+    },
+    {
+     "en": "A baby sitter might take care of young kids who enjoy playing outside but need to be brought in when it starts to rain.",
+     "zh": "保母照顧喜歡在戶外玩耍的年幼孩子，但下雨時必須把他們帶進屋裡。"
+    },
+    {
+     "en": "It is important to keep them safe and warm.",
+     "zh": "讓他們安全又溫暖很重要。"
+    },
+    {
+     "en": "A gentle voice and a warm blanket can comfort even the dearest little ones.",
+     "zh": "溫和的聲音和溫暖的毯子，能安慰最親愛的小寶貝。"
+    },
+    {
+     "en": "Naughty children may jump in puddles in a childish game, laughing all the while.",
+     "zh": "頑皮的孩子可能在水窪裡跳來跳去，玩著孩子氣的遊戲，一路笑個不停。"
+    },
+    {
+     "en": "A sneaky cat, meanwhile, hides under the roof until the rain stops.",
+     "zh": "同時，一隻鬼鬼祟祟的貓躲在屋簷下，直到雨停為止。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Not everyone is kind in how they face the weather, either.",
+     "zh": "面對天氣時，也不是每個人都那麼友善。"
+    },
+    {
+     "en": "Some become impolite, even rude, when the rain spoils their plans.",
+     "zh": "有些人在雨打亂計畫時變得沒禮貌，甚至無禮。"
+    },
+    {
+     "en": "Others are generous and share their umbrellas, while a selfish or stingy person keeps his own umbrella dry and a greedy one takes two.",
+     "zh": "有些人慷慨地分享雨傘，自私或小氣的人卻只顧自己不淋濕，貪心的人甚至拿兩把。"
+    },
+    {
+     "en": "A polite, friendly word can make a bad situation feel much better.",
+     "zh": "一句有禮貌、親切的話，能讓糟糕的情況感覺好得多。"
+    },
+    {
+     "en": "Honest people admit they forgot their umbrellas; a dishonest excuse helps no one.",
+     "zh": "誠實的人會承認自己忘了帶傘；不誠實的藉口幫不了任何人。"
+    },
+    {
+     "en": "True goodness needs no praise: a humble, sincere helper shows honesty in small acts.",
+     "zh": "真正的善良不需要讚美：謙虛真誠的助人者，在小小的行動中展現誠實。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The humor in weather can also be found in how people react to it.",
+     "zh": "天氣中的幽默，也能在人們的反應中找到。"
+    },
+    {
+     "en": "For instance, some might make silly jokes about getting soaked in the rain.",
+     "zh": "例如，有些人會拿自己被雨淋濕來開傻傻的玩笑。"
+    },
+    {
+     "en": "Their humorous approach can lighten the mood and make everyone feel more comfortable.",
+     "zh": "他們幽默的態度能讓氣氛輕鬆，讓每個人感覺更自在。"
+    },
+    {
+     "en": "We feel glad when the sun returns, pleased with a clear sky, and take pleasure in a walk outside.",
+     "zh": "陽光回來時我們感到高興，對晴朗的天空感到滿意，並享受在戶外散步的愉快。"
+    },
+    {
+     "en": "Some envy friends who live in sunny places and feel jealous of their blue skies, but hating the rain will not stop it.",
+     "zh": "有些人羨慕住在陽光充足之地的朋友，嫉妒他們的藍天，但憎恨雨並不能讓雨停下來。"
+    },
+    {
+     "en": "Anger and fear are natural too: thunder can make children afraid and nervous, and parents worry until everyone is home safe.",
+     "zh": "憤怒和恐懼也是自然的：雷聲會讓孩子害怕緊張，父母則擔心到每個人平安回家為止。"
+    },
+    {
+     "en": "Getting mad at the clouds, however, never changes them.",
+     "zh": "然而，對雲朵生氣，永遠改變不了它們。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "People differ in the weather they love.",
+     "zh": "人們喜歡的天氣各不相同。"
+    },
+    {
+     "en": "Some people seem born for winter, while others come alive in summer.",
+     "zh": "有些人彷彿天生屬於冬天，有些人則在夏天充滿活力。"
+    },
+    {
+     "en": "An independent hiker walks alone in the snow; a shy girl watches the rain from her window; social, talkative friends plan a picnic as soon as the sky clears.",
+     "zh": "獨立的登山者在雪中獨行；害羞的女孩從窗邊看雨；愛交際、多話的朋友則在天一放晴就計畫野餐。"
+    },
+    {
+     "en": "A diligent, skillful farmer reads the sky like a book, and a wise, intelligent one knows when to plant.",
+     "zh": "勤勉熟練的農夫像讀書一樣讀懂天空，聰明有智慧的農夫知道何時播種。"
+    },
+    {
+     "en": "When the harvest is good, he feels proud and successful.",
+     "zh": "豐收時，他感到驕傲又成功。"
+    },
+    {
+     "en": "Weather itself is neither cruel nor evil; it would be foolish, even stupid, to blame it for a lonely day.",
+     "zh": "天氣本身既不殘忍也不邪惡；把寂寞的一天怪罪於天氣，是愚蠢的，甚至是笨的。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Weather shapes work, too.",
+     "zh": "天氣也影響著工作。"
+    },
+    {
+     "en": "A handsome actor and a nice-looking actress may have to film a love scene in the rain.",
+     "zh": "英俊的男演員和好看的女演員，可能得在雨中拍攝愛情戲。"
+    },
+    {
+     "en": "An artist paints the rainbow after the storm.",
+     "zh": "藝術家描繪暴風雨後的彩虹。"
+    },
+    {
+     "en": "In a TV studio, an assistant points to a chart while another copies the forecast from a computer.",
+     "zh": "在電視攝影棚裡，一位助理指著圖表，另一位從電腦複製天氣預報。"
+    },
+    {
+     "en": "A boss might call a businessman to sign a contract, rain or shine, because business cannot wait for perfect weather.",
+     "zh": "老闆可能打電話給商人簽合約，風雨無阻，因為生意等不了完美的天氣。"
+    },
+    {
+     "en": "The barber opens his shop early, and the clerk at the post office keeps working through the storm.",
+     "zh": "理髮師早早開店，郵局的職員在暴風雨中繼續工作。"
+    },
+    {
+     "en": "A coach checks the field before the game, and a ship’s captain checks the wind before sailing.",
+     "zh": "教練在比賽前檢查球場，船長在啟航前檢查風向。"
+    },
+    {
+     "en": "Even a married couple walking home in the rain can laugh and share one umbrella.",
+     "zh": "就連在雨中走回家的已婚夫妻，也能笑著共撐一把傘。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In conclusion, weather has a significant impact on our lives.",
+     "zh": "總而言之，天氣對我們的生活有重大影響。"
+    },
+    {
+     "en": "From the lovely days that fill us with joy to the stormy nights that might leave us feeling lonely, it is a constant part of our existence.",
+     "zh": "從讓我們充滿喜悅的可愛日子，到可能讓我們感到寂寞的暴風雨之夜，天氣始終是我們生活的一部分。"
+    },
+    {
+     "en": "By being responsible, careful, and kind, we can enjoy every season, whether it is sunny, cloudy, or snowy.",
+     "zh": "只要負責任、仔細又友善，我們就能享受每個季節，無論晴天、多雲還是下雪。"
+    },
+    {
+     "en": "Let us always remember to respect the weather and learn from its many lessons.",
+     "zh": "讓我們永遠記得尊敬天氣，並從它給的許多功課中學習。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 0,
+   "form": "Weather",
+   "word": "weather",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "天氣",
+   "example_en": "How's the weather today?",
+   "example_zh": "今天的天氣怎麼樣？",
+   "n": 26
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 3,
+   "form": "excellent",
+   "word": "excellent",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "傑出的",
+   "example_en": "She received excellent grades in all her subjects.",
+   "example_zh": "她在所有科目中都獲得了優秀的成績。",
+   "n": 17
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 9,
+   "form": "curious",
+   "word": "curious",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "好奇的",
+   "example_en": "Children are naturally curious about the world around them.",
+   "example_zh": "孩子們對周圍的世界自然而然地充滿了好奇。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 15,
+   "form": "feel",
+   "word": "feel",
+   "pos": "v.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "感覺;覺得",
+   "example_en": "He felt a sense of accomplishment.",
+   "example_zh": "他感到一種成就感。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 20,
+   "form": "emotions",
+   "word": "emotion",
+   "pos": "n.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "情緒",
+   "example_en": "Love is a powerful emotion.",
+   "example_zh": "愛是一種強大的情感。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 3,
+   "form": "sunny",
+   "word": "sunny",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "晴朗的",
+   "example_en": "It's sunny and warm today.",
+   "example_zh": "今天天氣晴朗，很暖和。",
+   "n": 22
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 7,
+   "form": "rainy",
+   "word": "rainy",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "下雨的",
+   "example_en": "It's the rainy season now.",
+   "example_zh": "現在是多雨的季節。",
+   "n": 16
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 9,
+   "form": "sad",
+   "word": "sad",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "悲傷的",
+   "example_en": "She felt sad after hearing the news.",
+   "example_zh": "她聽到這個消息後感到悲傷。",
+   "n": 24
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 7,
+   "form": "climate",
+   "word": "climate",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "氣候",
+   "example_en": "The climate here is tropical.",
+   "example_zh": "這裡的氣候屬於熱帶氣候。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 13,
+   "form": "air",
+   "word": "air",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "空氣",
+   "example_en": "We need fresh air to breathe.",
+   "example_zh": "我們需要新鮮的空氣來呼吸。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 2,
+   "form": "warm",
+   "word": "warm",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "溫暖的",
+   "example_en": "The weather is warm today.",
+   "example_zh": "今天天氣很暖和。",
+   "n": 25
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 7,
+   "form": "temperature",
+   "word": "temperature",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "溫度",
+   "example_en": "What's the temperature?",
+   "example_zh": "溫度多少？",
+   "n": 23
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 3,
+   "form": "happy",
+   "word": "happy",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "快樂的",
+   "example_en": "She felt happy after receiving good news.",
+   "example_zh": "她收到好消息後感到開心。",
+   "n": 13
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 5,
+   "form": "energetic",
+   "word": "energetic",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "精力充沛的",
+   "example_en": "The children were full of energetic excitement.",
+   "example_zh": "孩子們充滿了活力和興奮。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 5,
+   "form": "stormy",
+   "word": "stormy",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "暴風雨的",
+   "example_en": "It's going to be stormy tonight.",
+   "example_zh": "今晚會有暴風。",
+   "n": 21
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 9,
+   "form": "clouds",
+   "word": "cloud",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "雲",
+   "example_en": "Look at the fluffy cloud.",
+   "example_zh": "看那朵蓬鬆的雲。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 17,
+   "form": "angry",
+   "word": "angry",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "生氣的",
+   "example_en": "He was angry at the unfair treatment.",
+   "example_zh": "他對不公平對待感到生氣。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 4,
+   "form": "storms",
+   "word": "storm",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "風暴",
+   "example_en": "The storm is approaching.",
+   "example_zh": "暴風雨正在逼近。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 6,
+   "form": "bad",
+   "word": "bad",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "壞的",
+   "example_en": "He has a bad temper.",
+   "example_zh": "他脾氣很壞。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 2,
+   "form": "rains",
+   "word": "rain",
+   "pos": "v.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "下雨",
+   "example_en": "It's going to rain soon.",
+   "example_zh": "快要下雨了。",
+   "n": 14
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 10,
+   "form": "good",
+   "word": "good",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "好的",
+   "example_en": "He has a good heart.",
+   "example_zh": "他有一顆好心。",
+   "n": 23
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 3,
+   "form": "funny",
+   "word": "funny",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "滑稽的",
+   "example_en": "His jokes always make everyone laugh; he's very funny.",
+   "example_zh": "他的笑話總是讓每個人笑，他很有趣。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 4,
+   "form": "cold",
+   "word": "cold",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "冷的",
+   "example_en": "It's cold outside.",
+   "example_zh": "外面很冷。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 6,
+   "form": "cloudy",
+   "word": "cloudy",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "多雲的",
+   "example_en": "It's a bit cloudy today.",
+   "example_zh": "今天有點多雲。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 16,
+   "form": "rainbow",
+   "word": "rainbow",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "彩虹",
+   "example_en": "We saw a beautiful rainbow.",
+   "example_zh": "我們看到了一道美麗的彩虹。",
+   "n": 15
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 5,
+   "form": "surprised",
+   "word": "surprised",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "感到驚訝的",
+   "example_en": "They were surprised by the sudden storm.",
+   "example_zh": "他們對突然的風暴感到驚訝。",
+   "n": 26
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 7,
+   "form": "excited",
+   "word": "excited",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "感到興奮的",
+   "example_en": "They were excited about the trip.",
+   "example_zh": "他們對這次旅行感到興奮。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 1,
+   "form": "clever",
+   "word": "clever",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "聰明的",
+   "example_en": "She came up with a clever solution to the problem.",
+   "example_zh": "她想出了一個聰明的解決方案。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 10,
+   "form": "admire",
+   "word": "admire",
+   "pos": "v.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "欽佩;愛慕",
+   "example_en": "She admires her mentor's dedication.",
+   "example_zh": "她欽佩她的導師的奉獻精神。",
+   "n": 1
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 4,
+   "form": "snow",
+   "word": "snow",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "雪",
+   "example_en": "Snow fell on the mountain last night.",
+   "example_zh": "昨晚山上下了雪。",
+   "n": 17
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 14,
+   "form": "snowy",
+   "word": "snowy",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "下雪的",
+   "example_en": "It's snowy in the mountains.",
+   "example_zh": "山上多雪。",
+   "n": 19
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 1,
+   "form": "joy",
+   "word": "joy",
+   "pos": "n.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "喜悅",
+   "example_en": "The birth of their child brought them joy.",
+   "example_zh": "孩子的出生給他們帶來了歡樂。",
+   "n": 16
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 5,
+   "form": "snowman",
+   "word": "snowman",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "雪人",
+   "example_en": "They built a snowman outside.",
+   "example_zh": "他們在外面堆了一個雪人。",
+   "n": 18
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 9,
+   "form": "childlike",
+   "word": "childlike",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "天真(單純)的",
+   "example_en": "Her childlike innocence was endearing.",
+   "example_zh": "她孩子般的純真令人感動。",
+   "n": 7
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 8,
+   "form": "freezing",
+   "word": "freezing",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "酷寒的",
+   "example_en": "The temperature is freezing.",
+   "example_zh": "溫度非常低，幾乎冷得要凍結。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 17,
+   "form": "careful",
+   "word": "careful",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "仔細的",
+   "example_en": "Be careful not to spill the water.",
+   "example_zh": "小心不要濺水。",
+   "n": 4
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 8,
+   "form": "responsible",
+   "word": "responsible",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "負責任的",
+   "example_en": "She's a responsible employee who never misses a deadline.",
+   "example_zh": "她是一個負責的員工，從不錯過任何截止日期。",
+   "n": 12
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 4,
+   "form": "careless",
+   "word": "careless",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "粗心的",
+   "example_en": "He made a careless mistake on the test.",
+   "example_zh": "他在測驗中犯了一個粗心的錯誤。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 5,
+   "form": "feeling",
+   "word": "feeling",
+   "pos": "n.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "感覺;感受",
+   "example_en": "She couldn't shake the feeling of unease.",
+   "example_zh": "她無法擺脫不安的感覺。",
+   "n": 11
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 12,
+   "form": "unhappy",
+   "word": "unhappy",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "不快樂的",
+   "example_en": "She was unhappy with her job.",
+   "example_zh": "她對自己的工作感到不滿。",
+   "n": 27
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 5,
+   "form": "smart",
+   "word": "smart",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "聰明的",
+   "example_en": "She's a smart student who always gets top grades.",
+   "example_zh": "她是一個聰明的學生，總是獲得最好的成績。",
+   "n": 20
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 9,
+   "form": "sleepy",
+   "word": "sleepy",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "想睡的",
+   "example_en": "She felt sleepy after staying up all night studying.",
+   "example_zh": "她整晚熬夜讀書後感到昏昏欲睡。",
+   "n": 19
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 6,
+   "form": "lazy",
+   "word": "lazy",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "懶惰的",
+   "example_en": "He's too lazy to do his homework.",
+   "example_zh": "他太懶了，不想做作業。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 10,
+   "form": "bored",
+   "word": "bored",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "感到厭煩/無聊的",
+   "example_en": "She felt bored during the lecture.",
+   "example_zh": "她在講座期間感到無聊。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 14,
+   "form": "regret",
+   "word": "regret",
+   "pos": "v.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "懊悔",
+   "example_en": "He regretted not taking the job offer.",
+   "example_zh": "他後悔沒有接受這份工作提議。",
+   "n": 22
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 23,
+   "form": "sorry",
+   "word": "sorry",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "抱歉的",
+   "example_en": "He felt sorry for his mistake.",
+   "example_zh": "他為自己的錯誤感到抱歉。",
+   "n": 25
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 4,
+   "form": "brave",
+   "word": "brave",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "勇敢的",
+   "example_en": "The soldier showed brave determination in battle.",
+   "example_zh": "這名士兵在戰鬥中展現了勇敢的決心。",
+   "n": 3
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 3,
+   "form": "cowboy",
+   "word": "cowboy",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "牛仔",
+   "example_en": "He dresses like a cowboy.",
+   "example_zh": "他穿得像個牛仔。",
+   "n": 18
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 13,
+   "form": "windy",
+   "word": "windy",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "有風的",
+   "example_en": "It's windy outside.",
+   "example_zh": "外面風很大。",
+   "n": 28
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 18,
+   "form": "typhoon",
+   "word": "typhoon",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "颱風",
+   "example_en": "A typhoon is approaching.",
+   "example_zh": "颱風正在逼近。",
+   "n": 24
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 4,
+   "form": "hard-working",
+   "word": "hard-working",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "勤勉的",
+   "example_en": "She's known for her hard-working attitude and dedication.",
+   "example_zh": "她以她勤勞的態度和奉獻精神而聞名。",
+   "n": 27
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 3,
+   "form": "heat",
+   "word": "heat",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "熱度",
+   "example_en": "The heat was unbearable.",
+   "example_zh": "熱得令人無法忍受。",
+   "n": 10
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 8,
+   "form": "hot",
+   "word": "hot",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "熱的",
+   "example_en": "It's hot in the summer.",
+   "example_zh": "夏天很熱。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 10,
+   "form": "humid",
+   "word": "humid",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "潮濕的",
+   "example_en": "The weather is humid today.",
+   "example_zh": "今天的天氣潮濕。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 16,
+   "form": "cool",
+   "word": "cool",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "涼爽的",
+   "example_en": "The weather is cool today.",
+   "example_zh": "今天天氣很涼爽。",
+   "n": 6
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 1,
+   "form": "foggy",
+   "word": "foggy",
+   "pos": "adj.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "有濃霧的",
+   "example_en": "It's foggy in the morning.",
+   "example_zh": "早上多霧。",
+   "n": 8
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 4,
+   "form": "fog",
+   "word": "fog",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "霧",
+   "example_en": "The fog enveloped the city.",
+   "example_zh": "霧籠罩著這座城市。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 12,
+   "form": "lightning",
+   "word": "lightning",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "閃電",
+   "example_en": "The lightning struck nearby.",
+   "example_zh": "閃電擊中了附近的地方。",
+   "n": 13
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 16,
+   "form": "wind",
+   "word": "wind",
+   "pos": "n.",
+   "unit_id": "IV-U13",
+   "gloss_zh": "風",
+   "example_en": "The wind is blowing strongly.",
+   "example_zh": "風很大。",
+   "n": 27
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 7,
+   "form": "cute",
+   "word": "cute",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "可愛的",
+   "example_en": "The puppy's cute antics melted everyone's heart.",
+   "example_zh": "小狗可愛的動作融化了每個人的心。",
+   "n": 11
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 1,
+   "form": "baby sitter",
+   "word": "baby sitter",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "保母",
+   "example_en": "She hired a baby sitter.",
+   "example_zh": "她雇了一位保母。",
+   "n": 5
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 7,
+   "form": "young",
+   "word": "young",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "年輕的",
+   "example_en": "He's still young and has a lot to learn.",
+   "example_zh": "他還很年輕，有很多東西要學習。",
+   "n": 28
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 1,
+   "form": "gentle",
+   "word": "gentle",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "溫和的",
+   "example_en": "The teacher spoke to the students in a gentle tone.",
+   "example_zh": "老師用溫和的口吻對學生說話。",
+   "n": 22
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 11,
+   "form": "dearest",
+   "word": "dear",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "親愛的",
+   "example_en": "Dear friend, I miss you.",
+   "example_zh": "親愛的朋友，我想你。",
+   "n": 12
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Naughty",
+   "word": "naughty",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "頑皮的",
+   "example_en": "The naughty children played pranks on their teacher.",
+   "example_zh": "這些淘氣的孩子給老師捉弄。",
+   "n": 8
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 8,
+   "form": "childish",
+   "word": "childish",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "幼稚的;孩子氣的",
+   "example_en": "His childish behavior annoyed his classmates.",
+   "example_zh": "他幼稚的行為惹惱了他的同學。",
+   "n": 6
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 1,
+   "form": "sneaky",
+   "word": "sneaky",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "鬼鬼祟祟的",
+   "example_en": "He's always sneaky, trying to hide his actions.",
+   "example_zh": "他總是偷偷摸摸，試圖隱藏他的行為。",
+   "n": 21
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 3,
+   "form": "kind",
+   "word": "kind",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "親切的;友善的",
+   "example_en": "He's always been kind to animals.",
+   "example_zh": "他一直對動物很友善。",
+   "n": 4
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 2,
+   "form": "impolite",
+   "word": "impolite",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "沒禮貌的",
+   "example_en": "It's impolite to interrupt someone when they're speaking.",
+   "example_zh": "當別人在說話時打斷是不禮貌的。",
+   "n": 1
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 4,
+   "form": "rude",
+   "word": "rude",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "無禮的",
+   "example_en": "His rude behavior offended everyone at the party.",
+   "example_zh": "他粗魯的行為冒犯了派對上的所有人。",
+   "n": 13
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 2,
+   "form": "generous",
+   "word": "generous",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "慷慨的",
+   "example_en": "She's always very generous with her time and money.",
+   "example_zh": "她總是非常慷慨地花自己的時間和金錢。",
+   "n": 21
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 9,
+   "form": "selfish",
+   "word": "selfish",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "自私的",
+   "example_en": "She's too selfish to share her toys with her brother.",
+   "example_zh": "她太自私了，不肯和弟弟分享她的玩具。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 11,
+   "form": "stingy",
+   "word": "stingy",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "小氣的",
+   "example_en": "He's so stingy; he never shares anything with anyone.",
+   "example_zh": "他太吝嗇了，從不和任何人分享任何東西。",
+   "n": 23
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 20,
+   "form": "greedy",
+   "word": "greedy",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "貪婪的",
+   "example_en": "The greedy businessman only cared about money.",
+   "example_zh": "這個貪婪的商人只關心錢。",
+   "n": 25
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 1,
+   "form": "polite",
+   "word": "polite",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "有禮貌的",
+   "example_en": "He's always polite and respectful to everyone.",
+   "example_zh": "他對每個人都禮貌而尊重。",
+   "n": 10
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 2,
+   "form": "friendly",
+   "word": "friendly",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "親切的",
+   "example_en": "She's very friendly and easy to talk to.",
+   "example_zh": "她非常友善，很容易交談。",
+   "n": 19
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Honest",
+   "word": "honest",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "誠實的",
+   "example_en": "He's an honest person who always tells the truth.",
+   "example_zh": "他是一個誠實的人，總是說實話。",
+   "n": 28
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 8,
+   "form": "dishonest",
+   "word": "dishonest",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "不誠實的",
+   "example_en": "He was caught being dishonest about his grades.",
+   "example_zh": "他因在成績方面不誠實而被抓住了。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 1,
+   "form": "goodness",
+   "word": "goodness",
+   "pos": "n.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "善良",
+   "example_en": "His acts of goodness earned him respect from everyone.",
+   "example_zh": "他的善良行為贏得了所有人的尊重。",
+   "n": 24
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 6,
+   "form": "humble",
+   "word": "humble",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "謙虛的;卑微的",
+   "example_en": "Despite his success, he remained humble and kind.",
+   "example_zh": "儘管他成功了，他仍然保持謙虛和善良。",
+   "n": 30
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 7,
+   "form": "sincere",
+   "word": "sincere",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "真誠的",
+   "example_en": "Her sincere apology was accepted by everyone.",
+   "example_zh": "她真誠的道歉被所有人接受了。",
+   "n": 17
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 10,
+   "form": "honesty",
+   "word": "honesty",
+   "pos": "n.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "誠實",
+   "example_en": "Honesty is the best policy.",
+   "example_zh": "誠實是最好的策略。",
+   "n": 29
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 1,
+   "form": "humor",
+   "word": "humor",
+   "pos": "n.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "幽默",
+   "example_en": "His sense of humor always lightens the mood.",
+   "example_zh": "他的幽默感總是能讓情緒變得輕鬆。",
+   "n": 31
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 5,
+   "form": "silly",
+   "word": "silly",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "傻的",
+   "example_en": "It was silly of her to believe such a ridiculous story.",
+   "example_zh": "她相信這樣一個荒謬的故事是愚蠢的。",
+   "n": 16
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 1,
+   "form": "humorous",
+   "word": "humorous",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "幽默的",
+   "example_en": "She's a humorous storyteller who keeps everyone entertained.",
+   "example_zh": "她是一個幽默的故事說書人，能讓每個人都開心。",
+   "n": 32
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 2,
+   "form": "glad",
+   "word": "glad",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "高興的",
+   "example_en": "They were glad to see each other again.",
+   "example_zh": "他們很高興再次見面。",
+   "n": 12
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 7,
+   "form": "pleased",
+   "word": "pleased",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "滿意的;高興的",
+   "example_en": "She was pleased with the results.",
+   "example_zh": "她對結果感到滿意。",
+   "n": 20
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 14,
+   "form": "pleasure",
+   "word": "pleasure",
+   "pos": "n.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "愉快;高興",
+   "example_en": "Reading brings her pleasure.",
+   "example_zh": "閱讀給她帶來了樂趣。",
+   "n": 21
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 1,
+   "form": "envy",
+   "word": "envy",
+   "pos": "v.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "羨慕;嫉妒",
+   "example_en": "She envies her friend's success.",
+   "example_zh": "她羨慕她朋友的成功。",
+   "n": 7
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 10,
+   "form": "jealous",
+   "word": "jealous",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "嫉妒的",
+   "example_en": "He felt jealous of his friend's success.",
+   "example_zh": "他因為朋友的成功而感到嫉妒。",
+   "n": 15
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 16,
+   "form": "hating",
+   "word": "hate",
+   "pos": "v.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "仇恨;憎恨",
+   "example_en": "She hated doing the dishes.",
+   "example_zh": "她討厭洗碗。",
+   "n": 14
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 0,
+   "form": "Anger",
+   "word": "anger",
+   "pos": "v./n.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "激怒;憤怒",
+   "example_en": "She tried to control her anger.",
+   "example_zh": "她試圖控制自己的憤怒。",
+   "n": 3
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 2,
+   "form": "fear",
+   "word": "fear",
+   "pos": "v./n.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "畏懼;恐懼",
+   "example_en": "She fears failure.",
+   "example_zh": "她害怕失敗。",
+   "n": 9
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 10,
+   "form": "afraid",
+   "word": "afraid",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "害怕的",
+   "example_en": "He is afraid of spiders.",
+   "example_zh": "他害怕蜘蛛。",
+   "n": 2
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 12,
+   "form": "nervous",
+   "word": "nervous",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "緊張的",
+   "example_en": "She was nervous before her presentation.",
+   "example_zh": "她在演講前感到緊張。",
+   "n": 19
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 15,
+   "form": "worry",
+   "word": "worry",
+   "pos": "v.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "擔心;發愁",
+   "example_en": "She worried about her upcoming exam.",
+   "example_zh": "她為即將到來的考試擔心。",
+   "n": 28
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 1,
+   "form": "mad",
+   "word": "mad",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "生氣的;發瘋的",
+   "example_en": "He was mad at himself for forgetting.",
+   "example_zh": "他對自己的遺忘感到生氣。",
+   "n": 18
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 3,
+   "form": "born",
+   "word": "born",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "出生的、天生的",
+   "example_en": "She is a born leader.",
+   "example_zh": "她是一個天生的領導者。",
+   "n": 2
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 1,
+   "form": "independent",
+   "word": "independent",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "獨立的",
+   "example_en": "She's fiercely independent and likes to do things her own way.",
+   "example_zh": "她非常獨立，喜歡按照自己的方式做事。",
+   "n": 2
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 9,
+   "form": "shy",
+   "word": "shy",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "害羞的",
+   "example_en": "He's too shy to speak up in class.",
+   "example_zh": "他太害羞了，不敢在課堂上發言。",
+   "n": 15
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 17,
+   "form": "social",
+   "word": "social",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "社會的;交際的",
+   "example_en": "She's very social and enjoys spending time with friends.",
+   "example_zh": "她很喜歡社交，喜歡和朋友們一起度過時間。",
+   "n": 22
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 18,
+   "form": "talkative",
+   "word": "talkative",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "愛說話的",
+   "example_en": "She's very talkative; she can talk for hours.",
+   "example_zh": "她很健談，可以聊上幾個小時。",
+   "n": 26
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 1,
+   "form": "diligent",
+   "word": "diligent",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "勤勉的",
+   "example_en": "She was praised for her diligent work ethic.",
+   "example_zh": "她因勤勉的工作態度而受到表揚。",
+   "n": 13
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 2,
+   "form": "skillful",
+   "word": "skillful",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "有技術的;熟練的",
+   "example_en": "He's a skillful carpenter who can build anything.",
+   "example_zh": "他是一個熟練的木匠，可以製造任何東西。",
+   "n": 18
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 12,
+   "form": "wise",
+   "word": "wise",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "有智慧的",
+   "example_en": "He's a wise old man with a lot of life experience.",
+   "example_zh": "他是一個聰明的老人，擁有豐富的人生經驗。",
+   "n": 27
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "token_index": 13,
+   "form": "intelligent",
+   "word": "intelligent",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "明智的",
+   "example_en": "She's an intelligent student who excels in every subject.",
+   "example_zh": "她是一個聰明的學生，在每個科目都表現出色。",
+   "n": 3
+  },
+  {
+   "para": 9,
+   "sent": 4,
+   "token_index": 7,
+   "form": "proud",
+   "word": "proud",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "驕傲的",
+   "example_en": "She was proud of her son's achievements.",
+   "example_zh": "她為兒子的成就感到自豪。",
+   "n": 11
+  },
+  {
+   "para": 9,
+   "sent": 4,
+   "token_index": 9,
+   "form": "successful",
+   "word": "successful",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "成功的",
+   "example_en": "She's a successful businesswoman with her own company.",
+   "example_zh": "她是一個成功的女商人，擁有自己的公司。",
+   "n": 25
+  },
+  {
+   "para": 9,
+   "sent": 5,
+   "token_index": 4,
+   "form": "cruel",
+   "word": "cruel",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "殘忍的",
+   "example_en": "The dictator was known for his cruel regime.",
+   "example_zh": "這個獨裁者以他殘酷的統治而聞名。",
+   "n": 9
+  },
+  {
+   "para": 9,
+   "sent": 5,
+   "token_index": 6,
+   "form": "evil",
+   "word": "evil",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "邪惡的",
+   "example_en": "The villain's evil plan was foiled by the hero.",
+   "example_zh": "反派的邪惡計畫被英雄挫敗了。",
+   "n": 16
+  },
+  {
+   "para": 9,
+   "sent": 5,
+   "token_index": 10,
+   "form": "foolish",
+   "word": "foolish",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "愚蠢的",
+   "example_en": "It was foolish of him to think he could cheat and not get caught.",
+   "example_zh": "他認為自己可以欺騙而不會被抓是愚蠢的。",
+   "n": 18
+  },
+  {
+   "para": 9,
+   "sent": 5,
+   "token_index": 12,
+   "form": "stupid",
+   "word": "stupid",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "愚笨的",
+   "example_en": "It was stupid of him to jump into the water without checking.",
+   "example_zh": "他沒有檢查就跳進水裡是愚蠢的。",
+   "n": 24
+  },
+  {
+   "para": 9,
+   "sent": 5,
+   "token_index": 18,
+   "form": "lonely",
+   "word": "lonely",
+   "pos": "adj.",
+   "unit_id": "IV-U14",
+   "gloss_zh": "寂寞的",
+   "example_en": "She felt lonely in the big city.",
+   "example_zh": "她在大城市裡感到孤單。",
+   "n": 17
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 1,
+   "form": "handsome",
+   "word": "handsome",
+   "pos": "adj.",
+   "unit_id": "IV-U11",
+   "gloss_zh": "英俊的",
+   "example_en": "He's a tall, handsome man with piercing blue eyes.",
+   "example_zh": "他是一個高大、英俊的男人，眼睛是炯炯有神的藍色。",
+   "n": 26
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 2,
+   "form": "actor",
+   "word": "actor",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "男演員",
+   "example_en": "He's a famous actor.",
+   "example_zh": "他是一位著名的演員。",
+   "n": 1
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 5,
+   "form": "nice-looking",
+   "word": "nice-looking",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "(外表)好看的",
+   "example_en": "She's always admired for her nice-looking appearance.",
+   "example_zh": "她的好看外表總是受人欽佩。",
+   "n": 9
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 6,
+   "form": "actress",
+   "word": "actress",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "女演員",
+   "example_en": "She's a talented actress.",
+   "example_zh": "她是一位才華橫溢的女演員。",
+   "n": 2
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "token_index": 1,
+   "form": "artist",
+   "word": "artist",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "藝術家",
+   "example_en": "She's a famous artist.",
+   "example_zh": "她是一位著名的藝術家。",
+   "n": 3
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 5,
+   "form": "assistant",
+   "word": "assistant",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "助理",
+   "example_en": "She works as an assistant.",
+   "example_zh": "她工作為一位助理。",
+   "n": 4
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 9,
+   "form": "chart",
+   "word": "chart",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "圖表",
+   "example_en": "Let me show you the chart.",
+   "example_zh": "讓我給你看看這個圖表。",
+   "n": 12
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 12,
+   "form": "copies",
+   "word": "copy",
+   "pos": "n./v",
+   "unit_id": "IV-U15",
+   "gloss_zh": "副本;複製;抄襲",
+   "example_en": "I need to copy this document.",
+   "example_zh": "我需要複製這份文件。",
+   "n": 17
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "token_index": 17,
+   "form": "computer",
+   "word": "computer",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "電腦",
+   "example_en": "He's an expert in computers.",
+   "example_zh": "他是電腦方面的專家。",
+   "n": 15
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 1,
+   "form": "boss",
+   "word": "boss",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "老闆",
+   "example_en": "The boss is in a meeting.",
+   "example_zh": "老闆正在開會。",
+   "n": 7
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 3,
+   "form": "call",
+   "word": "call",
+   "pos": "v.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "打電話",
+   "example_en": "I'll call you later.",
+   "example_zh": "我會晚點打電話給你。",
+   "n": 10
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 5,
+   "form": "businessman",
+   "word": "businessman",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "商人",
+   "example_en": "He's a successful businessman.",
+   "example_zh": "他是一位成功的商人。",
+   "n": 9
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 9,
+   "form": "contract",
+   "word": "contract",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "合約",
+   "example_en": "Let's sign the contract.",
+   "example_zh": "讓我們簽署這份合約。",
+   "n": 16
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 14,
+   "form": "business",
+   "word": "business",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "生意;事情",
+   "example_en": "He's busy with business.",
+   "example_zh": "他忙於處理生意。",
+   "n": 8
+  },
+  {
+   "para": 10,
+   "sent": 5,
+   "token_index": 1,
+   "form": "barber",
+   "word": "barber",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "理髮師",
+   "example_en": "He's a skilled barber.",
+   "example_zh": "他是一位技術嫻熟的理髮師。",
+   "n": 6
+  },
+  {
+   "para": 10,
+   "sent": 5,
+   "token_index": 8,
+   "form": "clerk",
+   "word": "clerk",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "職員",
+   "example_en": "She works as a clerk.",
+   "example_zh": "她是一位職員。",
+   "n": 13
+  },
+  {
+   "para": 10,
+   "sent": 6,
+   "token_index": 1,
+   "form": "coach",
+   "word": "coach",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "教練",
+   "example_en": "He's a professional coach.",
+   "example_zh": "他是一位專業的教練。",
+   "n": 14
+  },
+  {
+   "para": 10,
+   "sent": 6,
+   "token_index": 11,
+   "form": "captain",
+   "word": "captain",
+   "pos": "n.",
+   "unit_id": "IV-U15",
+   "gloss_zh": "隊長;機長",
+   "example_en": "He's the captain of the ship.",
+   "example_zh": "他是這艘船的船長。",
+   "n": 11
+  },
+  {
+   "para": 10,
+   "sent": 7,
+   "token_index": 2,
+   "form": "married",
+   "word": "married",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "已婚的",
+   "example_en": "They've been happily married for 25 years.",
+   "example_zh": "他們已經幸福地結婚25年了。",
+   "n": 7
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "token_index": 2,
+   "form": "lovely",
+   "word": "lovely",
+   "pos": "adj.",
+   "unit_id": "IV-U12",
+   "gloss_zh": "可愛的",
+   "example_en": "She looked lovely in her new dress.",
+   "example_zh": "她穿上新裙子看起來很可愛。",
+   "n": 6
+  },
+  {
+   "para": 11,
+   "sent": 3,
+   "token_index": 5,
+   "form": "respect",
+   "word": "respect",
+   "pos": "v./n",
+   "unit_id": "IV-U14",
+   "gloss_zh": "尊敬; 敬意",
+   "example_en": "She respects her elders.",
+   "example_zh": "她尊敬長輩。",
+   "n": 23
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "IV-U11",
+   "n": 1,
+   "word": "bad",
+   "pos": "adj.",
+   "gloss_zh": "壞的",
+   "example_en": "He has a bad temper.",
+   "example_zh": "他脾氣很壞。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 2,
+   "word": "born",
+   "pos": "adj.",
+   "gloss_zh": "出生的、天生的",
+   "example_en": "She is a born leader.",
+   "example_zh": "她是一個天生的領導者。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 3,
+   "word": "brave",
+   "pos": "adj.",
+   "gloss_zh": "勇敢的",
+   "example_en": "The soldier showed brave determination in battle.",
+   "example_zh": "這名士兵在戰鬥中展現了勇敢的決心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 4,
+   "word": "careful",
+   "pos": "adj.",
+   "gloss_zh": "仔細的",
+   "example_en": "Be careful not to spill the water.",
+   "example_zh": "小心不要濺水。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 5,
+   "word": "careless",
+   "pos": "adj.",
+   "gloss_zh": "粗心的",
+   "example_en": "He made a careless mistake on the test.",
+   "example_zh": "他在測驗中犯了一個粗心的錯誤。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 6,
+   "word": "childish",
+   "pos": "adj.",
+   "gloss_zh": "幼稚的;孩子氣的",
+   "example_en": "His childish behavior annoyed his classmates.",
+   "example_zh": "他幼稚的行為惹惱了他的同學。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 7,
+   "word": "childlike",
+   "pos": "adj.",
+   "gloss_zh": "天真(單純)的",
+   "example_en": "Her childlike innocence was endearing.",
+   "example_zh": "她孩子般的純真令人感動。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 8,
+   "word": "clever",
+   "pos": "adj.",
+   "gloss_zh": "聰明的",
+   "example_en": "She came up with a clever solution to the problem.",
+   "example_zh": "她想出了一個聰明的解決方案。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 9,
+   "word": "cruel",
+   "pos": "adj.",
+   "gloss_zh": "殘忍的",
+   "example_en": "The dictator was known for his cruel regime.",
+   "example_zh": "這個獨裁者以他殘酷的統治而聞名。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 10,
+   "word": "curious",
+   "pos": "adj.",
+   "gloss_zh": "好奇的",
+   "example_en": "Children are naturally curious about the world around them.",
+   "example_zh": "孩子們對周圍的世界自然而然地充滿了好奇。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 11,
+   "word": "cute",
+   "pos": "adj.",
+   "gloss_zh": "可愛的",
+   "example_en": "The puppy's cute antics melted everyone's heart.",
+   "example_zh": "小狗可愛的動作融化了每個人的心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 12,
+   "word": "dear",
+   "pos": "adj.",
+   "gloss_zh": "親愛的",
+   "example_en": "Dear friend, I miss you.",
+   "example_zh": "親愛的朋友，我想你。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 13,
+   "word": "diligent",
+   "pos": "adj.",
+   "gloss_zh": "勤勉的",
+   "example_en": "She was praised for her diligent work ethic.",
+   "example_zh": "她因勤勉的工作態度而受到表揚。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 14,
+   "word": "dishonest",
+   "pos": "adj.",
+   "gloss_zh": "不誠實的",
+   "example_en": "He was caught being dishonest about his grades.",
+   "example_zh": "他因在成績方面不誠實而被抓住了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 15,
+   "word": "energetic",
+   "pos": "adj.",
+   "gloss_zh": "精力充沛的",
+   "example_en": "The children were full of energetic excitement.",
+   "example_zh": "孩子們充滿了活力和興奮。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 16,
+   "word": "evil",
+   "pos": "adj.",
+   "gloss_zh": "邪惡的",
+   "example_en": "The villain's evil plan was foiled by the hero.",
+   "example_zh": "反派的邪惡計畫被英雄挫敗了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 17,
+   "word": "excellent",
+   "pos": "adj.",
+   "gloss_zh": "傑出的",
+   "example_en": "She received excellent grades in all her subjects.",
+   "example_zh": "她在所有科目中都獲得了優秀的成績。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 18,
+   "word": "foolish",
+   "pos": "adj.",
+   "gloss_zh": "愚蠢的",
+   "example_en": "It was foolish of him to think he could cheat and not get caught.",
+   "example_zh": "他認為自己可以欺騙而不會被抓是愚蠢的。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 19,
+   "word": "friendly",
+   "pos": "adj.",
+   "gloss_zh": "親切的",
+   "example_en": "She's very friendly and easy to talk to.",
+   "example_zh": "她非常友善，很容易交談。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 20,
+   "word": "funny",
+   "pos": "adj.",
+   "gloss_zh": "滑稽的",
+   "example_en": "His jokes always make everyone laugh; he's very funny.",
+   "example_zh": "他的笑話總是讓每個人笑，他很有趣。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 21,
+   "word": "generous",
+   "pos": "adj.",
+   "gloss_zh": "慷慨的",
+   "example_en": "She's always very generous with her time and money.",
+   "example_zh": "她總是非常慷慨地花自己的時間和金錢。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 22,
+   "word": "gentle",
+   "pos": "adj.",
+   "gloss_zh": "溫和的",
+   "example_en": "The teacher spoke to the students in a gentle tone.",
+   "example_zh": "老師用溫和的口吻對學生說話。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 23,
+   "word": "good",
+   "pos": "adj.",
+   "gloss_zh": "好的",
+   "example_en": "He has a good heart.",
+   "example_zh": "他有一顆好心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 24,
+   "word": "goodness",
+   "pos": "n.",
+   "gloss_zh": "善良",
+   "example_en": "His acts of goodness earned him respect from everyone.",
+   "example_zh": "他的善良行為贏得了所有人的尊重。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 25,
+   "word": "greedy",
+   "pos": "adj.",
+   "gloss_zh": "貪婪的",
+   "example_en": "The greedy businessman only cared about money.",
+   "example_zh": "這個貪婪的商人只關心錢。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 26,
+   "word": "handsome",
+   "pos": "adj.",
+   "gloss_zh": "英俊的",
+   "example_en": "He's a tall, handsome man with piercing blue eyes.",
+   "example_zh": "他是一個高大、英俊的男人，眼睛是炯炯有神的藍色。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 27,
+   "word": "hard-working",
+   "pos": "adj.",
+   "gloss_zh": "勤勉的",
+   "example_en": "She's known for her hard-working attitude and dedication.",
+   "example_zh": "她以她勤勞的態度和奉獻精神而聞名。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 28,
+   "word": "honest",
+   "pos": "adj.",
+   "gloss_zh": "誠實的",
+   "example_en": "He's an honest person who always tells the truth.",
+   "example_zh": "他是一個誠實的人，總是說實話。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 29,
+   "word": "honesty",
+   "pos": "n.",
+   "gloss_zh": "誠實",
+   "example_en": "Honesty is the best policy.",
+   "example_zh": "誠實是最好的策略。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 30,
+   "word": "humble",
+   "pos": "adj.",
+   "gloss_zh": "謙虛的;卑微的",
+   "example_en": "Despite his success, he remained humble and kind.",
+   "example_zh": "儘管他成功了，他仍然保持謙虛和善良。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 31,
+   "word": "humor",
+   "pos": "n.",
+   "gloss_zh": "幽默",
+   "example_en": "His sense of humor always lightens the mood.",
+   "example_zh": "他的幽默感總是能讓情緒變得輕鬆。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U11",
+   "n": 32,
+   "word": "humorous",
+   "pos": "adj.",
+   "gloss_zh": "幽默的",
+   "example_en": "She's a humorous storyteller who keeps everyone entertained.",
+   "example_zh": "她是一個幽默的故事說書人，能讓每個人都開心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 1,
+   "word": "impolite",
+   "pos": "adj.",
+   "gloss_zh": "沒禮貌的",
+   "example_en": "It's impolite to interrupt someone when they're speaking.",
+   "example_zh": "當別人在說話時打斷是不禮貌的。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 2,
+   "word": "independent",
+   "pos": "adj.",
+   "gloss_zh": "獨立的",
+   "example_en": "She's fiercely independent and likes to do things her own way.",
+   "example_zh": "她非常獨立，喜歡按照自己的方式做事。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 3,
+   "word": "intelligent",
+   "pos": "adj.",
+   "gloss_zh": "明智的",
+   "example_en": "She's an intelligent student who excels in every subject.",
+   "example_zh": "她是一個聰明的學生，在每個科目都表現出色。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 4,
+   "word": "kind",
+   "pos": "adj.",
+   "gloss_zh": "親切的;友善的",
+   "example_en": "He's always been kind to animals.",
+   "example_zh": "他一直對動物很友善。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 5,
+   "word": "lazy",
+   "pos": "adj.",
+   "gloss_zh": "懶惰的",
+   "example_en": "He's too lazy to do his homework.",
+   "example_zh": "他太懶了，不想做作業。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 6,
+   "word": "lovely",
+   "pos": "adj.",
+   "gloss_zh": "可愛的",
+   "example_en": "She looked lovely in her new dress.",
+   "example_zh": "她穿上新裙子看起來很可愛。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 7,
+   "word": "married",
+   "pos": "adj.",
+   "gloss_zh": "已婚的",
+   "example_en": "They've been happily married for 25 years.",
+   "example_zh": "他們已經幸福地結婚25年了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 8,
+   "word": "naughty",
+   "pos": "adj.",
+   "gloss_zh": "頑皮的",
+   "example_en": "The naughty children played pranks on their teacher.",
+   "example_zh": "這些淘氣的孩子給老師捉弄。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 9,
+   "word": "nice-looking",
+   "pos": "adj.",
+   "gloss_zh": "(外表)好看的",
+   "example_en": "She's always admired for her nice-looking appearance.",
+   "example_zh": "她的好看外表總是受人欽佩。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 10,
+   "word": "polite",
+   "pos": "adj.",
+   "gloss_zh": "有禮貌的",
+   "example_en": "He's always polite and respectful to everyone.",
+   "example_zh": "他對每個人都禮貌而尊重。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 11,
+   "word": "proud",
+   "pos": "adj.",
+   "gloss_zh": "驕傲的",
+   "example_en": "She was proud of her son's achievements.",
+   "example_zh": "她為兒子的成就感到自豪。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 12,
+   "word": "responsible",
+   "pos": "adj.",
+   "gloss_zh": "負責任的",
+   "example_en": "She's a responsible employee who never misses a deadline.",
+   "example_zh": "她是一個負責的員工，從不錯過任何截止日期。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 13,
+   "word": "rude",
+   "pos": "adj.",
+   "gloss_zh": "無禮的",
+   "example_en": "His rude behavior offended everyone at the party.",
+   "example_zh": "他粗魯的行為冒犯了派對上的所有人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 14,
+   "word": "selfish",
+   "pos": "adj.",
+   "gloss_zh": "自私的",
+   "example_en": "She's too selfish to share her toys with her brother.",
+   "example_zh": "她太自私了，不肯和弟弟分享她的玩具。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 15,
+   "word": "shy",
+   "pos": "adj.",
+   "gloss_zh": "害羞的",
+   "example_en": "He's too shy to speak up in class.",
+   "example_zh": "他太害羞了，不敢在課堂上發言。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 16,
+   "word": "silly",
+   "pos": "adj.",
+   "gloss_zh": "傻的",
+   "example_en": "It was silly of her to believe such a ridiculous story.",
+   "example_zh": "她相信這樣一個荒謬的故事是愚蠢的。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 17,
+   "word": "sincere",
+   "pos": "adj.",
+   "gloss_zh": "真誠的",
+   "example_en": "Her sincere apology was accepted by everyone.",
+   "example_zh": "她真誠的道歉被所有人接受了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 18,
+   "word": "skillful",
+   "pos": "adj.",
+   "gloss_zh": "有技術的;熟練的",
+   "example_en": "He's a skillful carpenter who can build anything.",
+   "example_zh": "他是一個熟練的木匠，可以製造任何東西。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 19,
+   "word": "sleepy",
+   "pos": "adj.",
+   "gloss_zh": "想睡的",
+   "example_en": "She felt sleepy after staying up all night studying.",
+   "example_zh": "她整晚熬夜讀書後感到昏昏欲睡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 20,
+   "word": "smart",
+   "pos": "adj.",
+   "gloss_zh": "聰明的",
+   "example_en": "She's a smart student who always gets top grades.",
+   "example_zh": "她是一個聰明的學生，總是獲得最好的成績。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 21,
+   "word": "sneaky",
+   "pos": "adj.",
+   "gloss_zh": "鬼鬼祟祟的",
+   "example_en": "He's always sneaky, trying to hide his actions.",
+   "example_zh": "他總是偷偷摸摸，試圖隱藏他的行為。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 22,
+   "word": "social",
+   "pos": "adj.",
+   "gloss_zh": "社會的;交際的",
+   "example_en": "She's very social and enjoys spending time with friends.",
+   "example_zh": "她很喜歡社交，喜歡和朋友們一起度過時間。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 23,
+   "word": "stingy",
+   "pos": "adj.",
+   "gloss_zh": "小氣的",
+   "example_en": "He's so stingy; he never shares anything with anyone.",
+   "example_zh": "他太吝嗇了，從不和任何人分享任何東西。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 24,
+   "word": "stupid",
+   "pos": "adj.",
+   "gloss_zh": "愚笨的",
+   "example_en": "It was stupid of him to jump into the water without checking.",
+   "example_zh": "他沒有檢查就跳進水裡是愚蠢的。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 25,
+   "word": "successful",
+   "pos": "adj.",
+   "gloss_zh": "成功的",
+   "example_en": "She's a successful businesswoman with her own company.",
+   "example_zh": "她是一個成功的女商人，擁有自己的公司。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 26,
+   "word": "talkative",
+   "pos": "adj.",
+   "gloss_zh": "愛說話的",
+   "example_en": "She's very talkative; she can talk for hours.",
+   "example_zh": "她很健談，可以聊上幾個小時。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 27,
+   "word": "wise",
+   "pos": "adj.",
+   "gloss_zh": "有智慧的",
+   "example_en": "He's a wise old man with a lot of life experience.",
+   "example_zh": "他是一個聰明的老人，擁有豐富的人生經驗。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U12",
+   "n": 28,
+   "word": "young",
+   "pos": "adj.",
+   "gloss_zh": "年輕的",
+   "example_en": "He's still young and has a lot to learn.",
+   "example_zh": "他還很年輕，有很多東西要學習。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 1,
+   "word": "air",
+   "pos": "n.",
+   "gloss_zh": "空氣",
+   "example_en": "We need fresh air to breathe.",
+   "example_zh": "我們需要新鮮的空氣來呼吸。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 2,
+   "word": "climate",
+   "pos": "n.",
+   "gloss_zh": "氣候",
+   "example_en": "The climate here is tropical.",
+   "example_zh": "這裡的氣候屬於熱帶氣候。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 3,
+   "word": "cloud",
+   "pos": "n.",
+   "gloss_zh": "雲",
+   "example_en": "Look at the fluffy cloud.",
+   "example_zh": "看那朵蓬鬆的雲。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 4,
+   "word": "cloudy",
+   "pos": "adj.",
+   "gloss_zh": "多雲的",
+   "example_en": "It's a bit cloudy today.",
+   "example_zh": "今天有點多雲。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 5,
+   "word": "cold",
+   "pos": "adj.",
+   "gloss_zh": "冷的",
+   "example_en": "It's cold outside.",
+   "example_zh": "外面很冷。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 6,
+   "word": "cool",
+   "pos": "adj.",
+   "gloss_zh": "涼爽的",
+   "example_en": "The weather is cool today.",
+   "example_zh": "今天天氣很涼爽。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 7,
+   "word": "fog",
+   "pos": "n.",
+   "gloss_zh": "霧",
+   "example_en": "The fog enveloped the city.",
+   "example_zh": "霧籠罩著這座城市。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 8,
+   "word": "foggy",
+   "pos": "adj.",
+   "gloss_zh": "有濃霧的",
+   "example_en": "It's foggy in the morning.",
+   "example_zh": "早上多霧。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 9,
+   "word": "freezing",
+   "pos": "adj.",
+   "gloss_zh": "酷寒的",
+   "example_en": "The temperature is freezing.",
+   "example_zh": "溫度非常低，幾乎冷得要凍結。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 10,
+   "word": "heat",
+   "pos": "n.",
+   "gloss_zh": "熱度",
+   "example_en": "The heat was unbearable.",
+   "example_zh": "熱得令人無法忍受。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 11,
+   "word": "hot",
+   "pos": "adj.",
+   "gloss_zh": "熱的",
+   "example_en": "It's hot in the summer.",
+   "example_zh": "夏天很熱。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 12,
+   "word": "humid",
+   "pos": "adj.",
+   "gloss_zh": "潮濕的",
+   "example_en": "The weather is humid today.",
+   "example_zh": "今天的天氣潮濕。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 13,
+   "word": "lightning",
+   "pos": "n.",
+   "gloss_zh": "閃電",
+   "example_en": "The lightning struck nearby.",
+   "example_zh": "閃電擊中了附近的地方。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 14,
+   "word": "rain",
+   "pos": "v.",
+   "gloss_zh": "下雨",
+   "example_en": "It's going to rain soon.",
+   "example_zh": "快要下雨了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 15,
+   "word": "rainbow",
+   "pos": "n.",
+   "gloss_zh": "彩虹",
+   "example_en": "We saw a beautiful rainbow.",
+   "example_zh": "我們看到了一道美麗的彩虹。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 16,
+   "word": "rainy",
+   "pos": "adj.",
+   "gloss_zh": "下雨的",
+   "example_en": "It's the rainy season now.",
+   "example_zh": "現在是多雨的季節。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 17,
+   "word": "snow",
+   "pos": "n.",
+   "gloss_zh": "雪",
+   "example_en": "Snow fell on the mountain last night.",
+   "example_zh": "昨晚山上下了雪。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 18,
+   "word": "snowman",
+   "pos": "n.",
+   "gloss_zh": "雪人",
+   "example_en": "They built a snowman outside.",
+   "example_zh": "他們在外面堆了一個雪人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 19,
+   "word": "snowy",
+   "pos": "adj.",
+   "gloss_zh": "下雪的",
+   "example_en": "It's snowy in the mountains.",
+   "example_zh": "山上多雪。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 20,
+   "word": "storm",
+   "pos": "n.",
+   "gloss_zh": "風暴",
+   "example_en": "The storm is approaching.",
+   "example_zh": "暴風雨正在逼近。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 21,
+   "word": "stormy",
+   "pos": "adj.",
+   "gloss_zh": "暴風雨的",
+   "example_en": "It's going to be stormy tonight.",
+   "example_zh": "今晚會有暴風。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 22,
+   "word": "sunny",
+   "pos": "adj.",
+   "gloss_zh": "晴朗的",
+   "example_en": "It's sunny and warm today.",
+   "example_zh": "今天天氣晴朗，很暖和。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 23,
+   "word": "temperature",
+   "pos": "n.",
+   "gloss_zh": "溫度",
+   "example_en": "What's the temperature?",
+   "example_zh": "溫度多少？",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 24,
+   "word": "typhoon",
+   "pos": "n.",
+   "gloss_zh": "颱風",
+   "example_en": "A typhoon is approaching.",
+   "example_zh": "颱風正在逼近。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 25,
+   "word": "warm",
+   "pos": "adj.",
+   "gloss_zh": "溫暖的",
+   "example_en": "The weather is warm today.",
+   "example_zh": "今天天氣很暖和。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 26,
+   "word": "weather",
+   "pos": "n.",
+   "gloss_zh": "天氣",
+   "example_en": "How's the weather today?",
+   "example_zh": "今天的天氣怎麼樣？",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 27,
+   "word": "wind",
+   "pos": "n.",
+   "gloss_zh": "風",
+   "example_en": "The wind is blowing strongly.",
+   "example_zh": "風很大。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U13",
+   "n": 28,
+   "word": "windy",
+   "pos": "adj.",
+   "gloss_zh": "有風的",
+   "example_en": "It's windy outside.",
+   "example_zh": "外面風很大。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 1,
+   "word": "admire",
+   "pos": "v.",
+   "gloss_zh": "欽佩;愛慕",
+   "example_en": "She admires her mentor's dedication.",
+   "example_zh": "她欽佩她的導師的奉獻精神。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 2,
+   "word": "afraid",
+   "pos": "adj.",
+   "gloss_zh": "害怕的",
+   "example_en": "He is afraid of spiders.",
+   "example_zh": "他害怕蜘蛛。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 3,
+   "word": "anger",
+   "pos": "v./n.",
+   "gloss_zh": "激怒;憤怒",
+   "example_en": "She tried to control her anger.",
+   "example_zh": "她試圖控制自己的憤怒。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 4,
+   "word": "angry",
+   "pos": "adj.",
+   "gloss_zh": "生氣的",
+   "example_en": "He was angry at the unfair treatment.",
+   "example_zh": "他對不公平對待感到生氣。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 5,
+   "word": "bored",
+   "pos": "adj.",
+   "gloss_zh": "感到厭煩/無聊的",
+   "example_en": "She felt bored during the lecture.",
+   "example_zh": "她在講座期間感到無聊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 6,
+   "word": "emotion",
+   "pos": "n.",
+   "gloss_zh": "情緒",
+   "example_en": "Love is a powerful emotion.",
+   "example_zh": "愛是一種強大的情感。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 7,
+   "word": "envy",
+   "pos": "v.",
+   "gloss_zh": "羨慕;嫉妒",
+   "example_en": "She envies her friend's success.",
+   "example_zh": "她羨慕她朋友的成功。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 8,
+   "word": "excited",
+   "pos": "adj.",
+   "gloss_zh": "感到興奮的",
+   "example_en": "They were excited about the trip.",
+   "example_zh": "他們對這次旅行感到興奮。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 9,
+   "word": "fear",
+   "pos": "v./n.",
+   "gloss_zh": "畏懼;恐懼",
+   "example_en": "She fears failure.",
+   "example_zh": "她害怕失敗。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 10,
+   "word": "feel",
+   "pos": "v.",
+   "gloss_zh": "感覺;覺得",
+   "example_en": "He felt a sense of accomplishment.",
+   "example_zh": "他感到一種成就感。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 11,
+   "word": "feeling",
+   "pos": "n.",
+   "gloss_zh": "感覺;感受",
+   "example_en": "She couldn't shake the feeling of unease.",
+   "example_zh": "她無法擺脫不安的感覺。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 12,
+   "word": "glad",
+   "pos": "adj.",
+   "gloss_zh": "高興的",
+   "example_en": "They were glad to see each other again.",
+   "example_zh": "他們很高興再次見面。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 13,
+   "word": "happy",
+   "pos": "adj.",
+   "gloss_zh": "快樂的",
+   "example_en": "She felt happy after receiving good news.",
+   "example_zh": "她收到好消息後感到開心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 14,
+   "word": "hate",
+   "pos": "v.",
+   "gloss_zh": "仇恨;憎恨",
+   "example_en": "She hated doing the dishes.",
+   "example_zh": "她討厭洗碗。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 15,
+   "word": "jealous",
+   "pos": "adj.",
+   "gloss_zh": "嫉妒的",
+   "example_en": "He felt jealous of his friend's success.",
+   "example_zh": "他因為朋友的成功而感到嫉妒。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 16,
+   "word": "joy",
+   "pos": "n.",
+   "gloss_zh": "喜悅",
+   "example_en": "The birth of their child brought them joy.",
+   "example_zh": "孩子的出生給他們帶來了歡樂。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 17,
+   "word": "lonely",
+   "pos": "adj.",
+   "gloss_zh": "寂寞的",
+   "example_en": "She felt lonely in the big city.",
+   "example_zh": "她在大城市裡感到孤單。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 18,
+   "word": "mad",
+   "pos": "adj.",
+   "gloss_zh": "生氣的;發瘋的",
+   "example_en": "He was mad at himself for forgetting.",
+   "example_zh": "他對自己的遺忘感到生氣。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 19,
+   "word": "nervous",
+   "pos": "adj.",
+   "gloss_zh": "緊張的",
+   "example_en": "She was nervous before her presentation.",
+   "example_zh": "她在演講前感到緊張。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 20,
+   "word": "pleased",
+   "pos": "adj.",
+   "gloss_zh": "滿意的;高興的",
+   "example_en": "She was pleased with the results.",
+   "example_zh": "她對結果感到滿意。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 21,
+   "word": "pleasure",
+   "pos": "n.",
+   "gloss_zh": "愉快;高興",
+   "example_en": "Reading brings her pleasure.",
+   "example_zh": "閱讀給她帶來了樂趣。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 22,
+   "word": "regret",
+   "pos": "v.",
+   "gloss_zh": "懊悔",
+   "example_en": "He regretted not taking the job offer.",
+   "example_zh": "他後悔沒有接受這份工作提議。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 23,
+   "word": "respect",
+   "pos": "v./n",
+   "gloss_zh": "尊敬; 敬意",
+   "example_en": "She respects her elders.",
+   "example_zh": "她尊敬長輩。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 24,
+   "word": "sad",
+   "pos": "adj.",
+   "gloss_zh": "悲傷的",
+   "example_en": "She felt sad after hearing the news.",
+   "example_zh": "她聽到這個消息後感到悲傷。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 25,
+   "word": "sorry",
+   "pos": "adj.",
+   "gloss_zh": "抱歉的",
+   "example_en": "He felt sorry for his mistake.",
+   "example_zh": "他為自己的錯誤感到抱歉。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 26,
+   "word": "surprised",
+   "pos": "adj.",
+   "gloss_zh": "感到驚訝的",
+   "example_en": "They were surprised by the sudden storm.",
+   "example_zh": "他們對突然的風暴感到驚訝。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 27,
+   "word": "unhappy",
+   "pos": "adj.",
+   "gloss_zh": "不快樂的",
+   "example_en": "She was unhappy with her job.",
+   "example_zh": "她對自己的工作感到不滿。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U14",
+   "n": 28,
+   "word": "worry",
+   "pos": "v.",
+   "gloss_zh": "擔心;發愁",
+   "example_en": "She worried about her upcoming exam.",
+   "example_zh": "她為即將到來的考試擔心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 1,
+   "word": "actor",
+   "pos": "n.",
+   "gloss_zh": "男演員",
+   "example_en": "He's a famous actor.",
+   "example_zh": "他是一位著名的演員。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 2,
+   "word": "actress",
+   "pos": "n.",
+   "gloss_zh": "女演員",
+   "example_en": "She's a talented actress.",
+   "example_zh": "她是一位才華橫溢的女演員。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 3,
+   "word": "artist",
+   "pos": "n.",
+   "gloss_zh": "藝術家",
+   "example_en": "She's a famous artist.",
+   "example_zh": "她是一位著名的藝術家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 4,
+   "word": "assistant",
+   "pos": "n.",
+   "gloss_zh": "助理",
+   "example_en": "She works as an assistant.",
+   "example_zh": "她工作為一位助理。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 5,
+   "word": "baby sitter",
+   "pos": "n.",
+   "gloss_zh": "保母",
+   "example_en": "She hired a baby sitter.",
+   "example_zh": "她雇了一位保母。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 6,
+   "word": "barber",
+   "pos": "n.",
+   "gloss_zh": "理髮師",
+   "example_en": "He's a skilled barber.",
+   "example_zh": "他是一位技術嫻熟的理髮師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 7,
+   "word": "boss",
+   "pos": "n.",
+   "gloss_zh": "老闆",
+   "example_en": "The boss is in a meeting.",
+   "example_zh": "老闆正在開會。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 8,
+   "word": "business",
+   "pos": "n.",
+   "gloss_zh": "生意;事情",
+   "example_en": "He's busy with business.",
+   "example_zh": "他忙於處理生意。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 9,
+   "word": "businessman",
+   "pos": "n.",
+   "gloss_zh": "商人",
+   "example_en": "He's a successful businessman.",
+   "example_zh": "他是一位成功的商人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 10,
+   "word": "call",
+   "pos": "v.",
+   "gloss_zh": "打電話",
+   "example_en": "I'll call you later.",
+   "example_zh": "我會晚點打電話給你。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 11,
+   "word": "captain",
+   "pos": "n.",
+   "gloss_zh": "隊長;機長",
+   "example_en": "He's the captain of the ship.",
+   "example_zh": "他是這艘船的船長。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 12,
+   "word": "chart",
+   "pos": "n.",
+   "gloss_zh": "圖表",
+   "example_en": "Let me show you the chart.",
+   "example_zh": "讓我給你看看這個圖表。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 13,
+   "word": "clerk",
+   "pos": "n.",
+   "gloss_zh": "職員",
+   "example_en": "She works as a clerk.",
+   "example_zh": "她是一位職員。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 14,
+   "word": "coach",
+   "pos": "n.",
+   "gloss_zh": "教練",
+   "example_en": "He's a professional coach.",
+   "example_zh": "他是一位專業的教練。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 15,
+   "word": "computer",
+   "pos": "n.",
+   "gloss_zh": "電腦",
+   "example_en": "He's an expert in computers.",
+   "example_zh": "他是電腦方面的專家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 16,
+   "word": "contract",
+   "pos": "n.",
+   "gloss_zh": "合約",
+   "example_en": "Let's sign the contract.",
+   "example_zh": "讓我們簽署這份合約。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 17,
+   "word": "copy",
+   "pos": "n./v",
+   "gloss_zh": "副本;複製;抄襲",
+   "example_en": "I need to copy this document.",
+   "example_zh": "我需要複製這份文件。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U15",
+   "n": 18,
+   "word": "cowboy",
+   "pos": "n.",
+   "gloss_zh": "牛仔",
+   "example_en": "He dresses like a cowboy.",
+   "example_zh": "他穿得像個牛仔。",
+   "used": true
+  }
+ ]
+}

@@ -1,0 +1,2351 @@
+{
+ "id": "III-R1",
+ "book": "III",
+ "units": "U1-5",
+ "unit_ids": [
+  "III-U1",
+  "III-U2",
+  "III-U3",
+  "III-U4",
+  "III-U5"
+ ],
+ "title_en": "The Importance of Air Quality in Our Homes",
+ "title_zh": "我們家中空氣品質的重要性",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "In every room of our home, the quality of the air we breathe is important for our health.",
+     "zh": "在我們家中的每個房間裡，我們呼吸的空氣品質對健康都很重要。"
+    },
+    {
+     "en": "A hall connects the rooms and lets air move through the house.",
+     "zh": "走廊連接各個房間，也讓空氣能在房子裡流通。"
+    },
+    {
+     "en": "An air conditioner helps control the temperature and humidity, making our living spaces comfortable.",
+     "zh": "冷氣機有助於控制溫度與濕度，讓我們的生活空間舒適宜人。"
+    },
+    {
+     "en": "When the weather gets hot, we can switch it on and relax in an armchair or on the sofa in the living room.",
+     "zh": "天氣變熱時，我們可以打開冷氣，在客廳的扶手椅或沙發上放鬆休息。"
+    },
+    {
+     "en": "An electric fan mounted on the ceiling can also move the air around.",
+     "zh": "天花板上的電扇也能讓空氣流通。"
+    },
+    {
+     "en": "If we do not clean these machines regularly, dust and other harmful substances may spread through the house.",
+     "zh": "如果我們不定期清潔這些機器，灰塵和其他有害物質可能會散布到整個房子裡。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Many houses have an alarm that warns us about smoke or carbon monoxide.",
+     "zh": "許多房子都裝有警鈴，能警告我們煙霧或一氧化碳的危險。"
+    },
+    {
+     "en": "We should test it regularly to keep everyone safe.",
+     "zh": "我們應該定期測試它，以確保每個人的安全。"
+    },
+    {
+     "en": "In the kitchen, we bake bread and cookies, and we boil water for tea.",
+     "zh": "在廚房裡，我們烤麵包和餅乾，也煮開水泡茶。"
+    },
+    {
+     "en": "We slice bread and vegetables on a board, and a lid on the pot keeps the steam in while food cooks.",
+     "zh": "我們在砧板上切麵包和蔬菜，鍋蓋則能在食物烹煮時留住蒸氣。"
+    },
+    {
+     "en": "A gas stove must be checked carefully so that it does not leak.",
+     "zh": "瓦斯爐必須仔細檢查，以免漏氣。"
+    },
+    {
+     "en": "After dinner, we may sit on the balcony and watch the sunset over the garden.",
+     "zh": "晚餐後，我們可以坐在陽台上，欣賞花園上方的夕陽。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The bathroom is where we bathe and get ready for the day.",
+     "zh": "浴室是我們洗澡和為一天做準備的地方。"
+    },
+    {
+     "en": "After a long day, a warm bath in the tub or a quick shower helps us relax.",
+     "zh": "漫長的一天之後，在浴缸裡泡個溫水澡或快速淋浴，能幫助我們放鬆。"
+    },
+    {
+     "en": "We brush our teeth with a toothbrush, wash with soap, and dry our hands with a towel.",
+     "zh": "我們用牙刷刷牙、用肥皂洗手，再用毛巾擦乾雙手。"
+    },
+    {
+     "en": "Keeping this room clean is part of our housework, from scrubbing the sink to wiping the mirror.",
+     "zh": "保持這個房間清潔是家事的一部分，從刷洗水槽到擦拭鏡子都是。"
+    },
+    {
+     "en": "A clean toilet and a dry floor also make the room safer and more pleasant.",
+     "zh": "乾淨的馬桶和乾燥的地板，也讓這個房間更安全、更舒適。"
+    },
+    {
+     "en": "Guests may ask where the restroom is, so it should always be clean and ready.",
+     "zh": "客人可能會問洗手間在哪裡，所以它應該隨時保持乾淨、準備好使用。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Each bedroom should be quiet and comfortable for sleep.",
+     "zh": "每間臥室都應該安靜舒適，適合睡眠。"
+    },
+    {
+     "en": "A bed with soft blankets and pillows helps us rest well.",
+     "zh": "一張鋪著柔軟毯子和枕頭的床，能幫助我們好好休息。"
+    },
+    {
+     "en": "Before sleep, some people take a book from the bookcase or listen to the radio.",
+     "zh": "睡前，有些人會從書架上拿一本書，或聽收音機。"
+    },
+    {
+     "en": "Clothes hang in the closet, and small things are kept in a drawer of the dresser.",
+     "zh": "衣服掛在衣櫥裡，小東西則收在梳妝台的抽屜裡。"
+    },
+    {
+     "en": "In the morning, sunlight comes through the window, and we open the curtain to let in fresh air.",
+     "zh": "早上，陽光從窗戶照進來，我們拉開窗簾，讓新鮮空氣進入。"
+    },
+    {
+     "en": "A clock on the wall tells us when it is time to get up.",
+     "zh": "牆上的時鐘告訴我們起床的時間到了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The basement can be used to store boxes, tools, and other things we do not use every day.",
+     "zh": "地下室可以用來存放箱子、工具和其他不常使用的東西。"
+    },
+    {
+     "en": "A locker there keeps important items safe.",
+     "zh": "那裡的置物櫃能妥善保管重要物品。"
+    },
+    {
+     "en": "We may keep a bucket and a mop in a corner for cleaning.",
+     "zh": "我們可以在角落放一個水桶和一把拖把，方便打掃。"
+    },
+    {
+     "en": "When the floor gets dirty, we sweep it first and then mop it.",
+     "zh": "地板變髒時，我們先清掃，再拖地。"
+    },
+    {
+     "en": "Old boxes should not block the stairs or the door.",
+     "zh": "舊箱子不應該擋住樓梯或門。"
+    },
+    {
+     "en": "A small lamp gives us light when we go down to look for something.",
+     "zh": "我們下樓找東西時，一盞小檯燈能提供光線。"
+    },
+    {
+     "en": "In a tall building, a lift carries heavy boxes between floors.",
+     "zh": "在高樓裡，電梯能載著沉重的箱子上下樓層。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Outside, the yard is a space for play and relaxation.",
+     "zh": "戶外的庭院是玩耍和放鬆的空間。"
+    },
+    {
+     "en": "Some families build a fence with a gate to keep children and pets safe.",
+     "zh": "有些家庭會蓋一道有大門的柵欄，以保護孩子和寵物的安全。"
+    },
+    {
+     "en": "On a fine day, we can eat lunch on a bench under a tree, using chopsticks for noodles or rice.",
+     "zh": "天氣好的日子，我們可以坐在樹下的長椅上吃午餐，用筷子吃麵或飯。"
+    },
+    {
+     "en": "We carry the food out in a basket, with bowls, plates, cups, and glasses of water.",
+     "zh": "我們用籃子把食物帶出去，還帶著碗、盤子、杯子和幾杯水。"
+    },
+    {
+     "en": "The garage is where we keep our car and tools.",
+     "zh": "車庫是我們停放汽車和存放工具的地方。"
+    },
+    {
+     "en": "From the roof, rainwater should flow away from the walls.",
+     "zh": "雨水應該從屋頂流走，遠離牆壁。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Air quality is not only about the air outside; it is also about the air inside.",
+     "zh": "空氣品質不只是戶外空氣的問題，也關係到室內的空氣。"
+    },
+    {
+     "en": "A heater keeps us warm in winter, but it must be used safely and checked often.",
+     "zh": "暖氣機讓我們在冬天保持溫暖，但必須安全使用並經常檢查。"
+    },
+    {
+     "en": "Cooking smoke should go out through a window or a fan.",
+     "zh": "烹飪的油煙應該經由窗戶或電扇排出。"
+    },
+    {
+     "en": "If we smell gas, we should leave at once and use a telephone outside to call for help.",
+     "zh": "如果聞到瓦斯味，我們應該立刻離開，並在戶外用電話求助。"
+    },
+    {
+     "en": "We can also decorate our rooms with green plants, which make the space feel fresh and alive.",
+     "zh": "我們也可以用綠色植物裝飾房間，讓空間感覺清新而有生氣。"
+    },
+    {
+     "en": "Plants do not replace fresh air, however, so we should still open the windows every day.",
+     "zh": "不過，植物不能取代新鮮空氣，所以我們每天仍應打開窗戶。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Good furniture makes each room useful and comfortable.",
+     "zh": "好的家具讓每個房間都實用又舒適。"
+    },
+    {
+     "en": "In the living room, a couch, lamps, and a television (TV) are common.",
+     "zh": "在客廳裡，沙發、檯燈和電視都很常見。"
+    },
+    {
+     "en": "A carpet on the floor makes the room warmer and quieter.",
+     "zh": "地板上的地毯讓房間更溫暖、更安靜。"
+    },
+    {
+     "en": "Books and photos can stand on a shelf near the sofa.",
+     "zh": "書和照片可以放在沙發旁的架子上。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In the kitchen, a faucet over the sink gives us clean water for cooking and washing.",
+     "zh": "在廚房裡，水槽上方的水龍頭提供我們烹飪和洗滌用的乾淨水。"
+    },
+    {
+     "en": "Wet clothes can go into a dryer, but they dry more naturally in fresh air on the balcony.",
+     "zh": "濕衣服可以放進烘衣機，但在陽台的新鮮空氣中晾乾更自然。"
+    },
+    {
+     "en": "Empty cans and bottles should be recycled, not left on the counter.",
+     "zh": "空罐頭和空瓶子應該回收，不應留在流理台上。"
+    },
+    {
+     "en": "The design of a room should help air and light move freely.",
+     "zh": "房間的設計應該有助於空氣和光線自由流通。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Cleaning also protects the air we breathe.",
+     "zh": "打掃也能保護我們呼吸的空氣。"
+    },
+    {
+     "en": "Dust on the floor can make some people cough or sneeze.",
+     "zh": "地板上的灰塵會讓有些人咳嗽或打噴嚏。"
+    },
+    {
+     "en": "We sweep up crumbs and put garbage and trash in covered bins.",
+     "zh": "我們掃起碎屑，把垃圾和廢棄物放進有蓋的垃圾桶裡。"
+    },
+    {
+     "en": "Soap and water help us wash dirty surfaces.",
+     "zh": "肥皂和水能幫助我們清洗骯髒的表面。"
+    },
+    {
+     "en": "We should empty the bins often so that bad smells do not stay in the house.",
+     "zh": "我們應該經常倒垃圾，以免難聞的氣味留在房子裡。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "At the end of the day, our home is a place of comfort, safety, and love.",
+     "zh": "一天結束時，我們的家是充滿舒適、安全與愛的地方。"
+    },
+    {
+     "en": "With good design and daily care, we can keep the air clean and healthy.",
+     "zh": "只要有好的設計和日常的照顧，我們就能保持空氣乾淨健康。"
+    },
+    {
+     "en": "Whether we watch a movie in the living room, eat dinner in the kitchen, or rest in the bedroom, we should feel relaxed.",
+     "zh": "無論我們在客廳看電影、在廚房吃晚餐，還是在臥室休息，都應該感到放鬆。"
+    },
+    {
+     "en": "Clean air, safe rooms, and a little housework each day can turn a house into a true home.",
+     "zh": "乾淨的空氣、安全的房間，以及每天做一點家事，就能讓一棟房子成為真正的家。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 2,
+   "form": "room",
+   "word": "room",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "房間",
+   "example_en": "She decorated her room with posters.",
+   "example_zh": "她用海報裝飾了她的房間。",
+   "n": 15
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 5,
+   "form": "home",
+   "word": "home",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "家",
+   "example_en": "They felt safe and comfortable in their home.",
+   "example_zh": "他們在家裡感到安全和舒適。",
+   "n": 15
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 1,
+   "form": "hall",
+   "word": "hall",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "大廳;走廊",
+   "example_en": "They walked down the hall to their rooms.",
+   "example_zh": "他們沿著走廊走到他們的房間。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 11,
+   "form": "house",
+   "word": "house",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "房子",
+   "example_en": "They live in a small house by the lake.",
+   "example_zh": "他們住在湖邊的一所小房子裡。",
+   "n": 16
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 1,
+   "form": "air conditioner",
+   "word": "air conditioner",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "冷氣機",
+   "example_en": "The air conditioner keeps the room cool in summer.",
+   "example_zh": "冷氣在夏天保持房間涼爽。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 14,
+   "form": "armchair",
+   "word": "armchair",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "扶手椅",
+   "example_en": "He sat comfortably in the armchair.",
+   "example_zh": "他舒服地坐在扶手椅上。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 18,
+   "form": "sofa",
+   "word": "sofa",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "沙發",
+   "example_en": "They sat together on the sofa.",
+   "example_zh": "他們一起坐在沙發上。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 21,
+   "form": "living room",
+   "word": "living room",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "客廳",
+   "example_en": "They relaxed in the living room after dinner.",
+   "example_zh": "他們在晚餐後在客廳裡放鬆。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 1,
+   "form": "electric",
+   "word": "electric",
+   "pos": "adj.",
+   "unit_id": "III-U3",
+   "gloss_zh": "電的",
+   "example_en": "They installed an electric oven in the kitchen.",
+   "example_zh": "他們在廚房裡安裝了一臺電烤箱。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 2,
+   "form": "fan",
+   "word": "fan",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "電扇;歌迷;粉絲",
+   "example_en": "They turned on the fan to cool down the room.",
+   "example_zh": "他們打開電風扇降溫。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 6,
+   "form": "ceiling",
+   "word": "ceiling",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "天花板",
+   "example_en": "The ceiling of the room was painted white.",
+   "example_zh": "房間的天花板被刷成了白色。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 4,
+   "form": "alarm",
+   "word": "alarm",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "鬧鐘;警鈴",
+   "example_en": "Set the alarm for 7 a.m.",
+   "example_zh": "將鬧鐘設置為上午7點。",
+   "n": 2
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 2,
+   "form": "kitchen",
+   "word": "kitchen",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "廚房",
+   "example_en": "She cooked dinner in the kitchen.",
+   "example_zh": "她在廚房裡做了晚餐。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 4,
+   "form": "bake",
+   "word": "bake",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "烤",
+   "example_en": "She loves to bake cookies on weekends.",
+   "example_zh": "她喜歡在週末烤餅乾。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 10,
+   "form": "boil",
+   "word": "boil",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "沸騰;煮沸",
+   "example_en": "Boil the water before adding the pasta.",
+   "example_zh": "先把水煮沸，再加義大利麵。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 1,
+   "form": "slice",
+   "word": "slice",
+   "pos": "v./n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "(切成)薄片",
+   "example_en": "She sliced the bread for sandwiches.",
+   "example_zh": "她切麵包做三明治。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 10,
+   "form": "lid",
+   "word": "lid",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "蓋子",
+   "example_en": "She lifted the lid of the pot to check the soup.",
+   "example_zh": "她掀起鍋蓋檢查湯。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 1,
+   "form": "gas",
+   "word": "gas",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "瓦斯;氣體",
+   "example_en": "They cooked dinner on a gas stove.",
+   "example_zh": "他們在瓦斯爐上做了晚餐。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 7,
+   "form": "balcony",
+   "word": "balcony",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "陽台",
+   "example_en": "They enjoy breakfast on the balcony.",
+   "example_zh": "他們喜歡在陽台上吃早餐。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 14,
+   "form": "garden",
+   "word": "garden",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "花園",
+   "example_en": "They planted flowers in the garden.",
+   "example_zh": "他們在花園裡種植花卉。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 1,
+   "form": "bathroom",
+   "word": "bathroom",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "浴室",
+   "example_en": "The bathroom needs to be cleaned.",
+   "example_zh": "浴室需要清潔了。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 5,
+   "form": "bathe",
+   "word": "bathe",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "把…浸入;為…洗澡",
+   "example_en": "He likes to bathe in the morning.",
+   "example_zh": "他喜歡早上洗澡。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 6,
+   "form": "bath",
+   "word": "bath",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "沐浴",
+   "example_en": "She took a relaxing bath after work.",
+   "example_zh": "她下班後泡了一個放鬆的澡。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 9,
+   "form": "tub",
+   "word": "tub",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "浴缸;澡盆",
+   "example_en": "She relaxed in the tub after a long day.",
+   "example_zh": "她在一天辛苦後泡了個澡。",
+   "n": 16
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 13,
+   "form": "shower",
+   "word": "shower",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "陣雨;淋浴",
+   "example_en": "She took a quick shower before work.",
+   "example_zh": "她上班前快速沖了個淋浴。",
+   "n": 2
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 1,
+   "form": "brush",
+   "word": "brush",
+   "pos": "v./n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "刷(子)",
+   "example_en": "She brushed her hair before going out.",
+   "example_zh": "她出門前梳理了頭髮。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 6,
+   "form": "toothbrush",
+   "word": "toothbrush",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "牙刷",
+   "example_en": "She brushed her teeth with a toothbrush.",
+   "example_zh": "她用牙刷刷牙。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 9,
+   "form": "soap",
+   "word": "soap",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "肥皂",
+   "example_en": "She washed her hands with soap.",
+   "example_zh": "她用肥皂洗手。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 16,
+   "form": "towel",
+   "word": "towel",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "毛巾",
+   "example_en": "She dried her hands with a towel.",
+   "example_zh": "她用毛巾擦乾了手。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 8,
+   "form": "housework",
+   "word": "housework",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "家事",
+   "example_en": "She does the housework every Saturday morning.",
+   "example_zh": "她每個星期六早上做家事。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 12,
+   "form": "sink",
+   "word": "sink",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "水槽",
+   "example_en": "She washed the dishes in the kitchen sink.",
+   "example_zh": "她在廚房水槽裡洗碗。",
+   "n": 3
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 16,
+   "form": "mirror",
+   "word": "mirror",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "鏡子",
+   "example_en": "She looked at herself in the mirror.",
+   "example_zh": "她看著鏡子裡的自己。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 2,
+   "form": "toilet",
+   "word": "toilet",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "馬桶",
+   "example_en": "Please flush the toilet after use.",
+   "example_zh": "使用後請沖洗馬桶。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 6,
+   "form": "floor",
+   "word": "floor",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "地板",
+   "example_en": "The floor was covered in polished hardwood.",
+   "example_zh": "地板被拋光的硬木覆蓋著。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "token_index": 5,
+   "form": "restroom",
+   "word": "restroom",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "洗手間",
+   "example_en": "The restroom was clean and well-maintained.",
+   "example_zh": "洗手間乾淨整潔。",
+   "n": 13
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 1,
+   "form": "bedroom",
+   "word": "bedroom",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "臥室",
+   "example_en": "The bedroom is painted blue.",
+   "example_zh": "臥室被刷成藍色。",
+   "n": 12
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 1,
+   "form": "bed",
+   "word": "bed",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "床",
+   "example_en": "She fell asleep as soon as she got into bed.",
+   "example_zh": "她一上床就睡著了。",
+   "n": 11
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 4,
+   "form": "blankets",
+   "word": "blanket",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "毯子",
+   "example_en": "She wrapped herself in a warm blanket.",
+   "example_zh": "她把自己裹在一條暖暖的毯子裡。",
+   "n": 14
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 6,
+   "form": "pillows",
+   "word": "pillow",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "枕頭",
+   "example_en": "She fluffed her pillow before going to bed.",
+   "example_zh": "她在睡前把枕頭拍鬆。",
+   "n": 10
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 9,
+   "form": "bookcase",
+   "word": "bookcase",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "書架",
+   "example_en": "The bookcase is filled with novels.",
+   "example_zh": "書櫃裡擺滿了小說。",
+   "n": 16
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 14,
+   "form": "radio",
+   "word": "radio",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "收音機",
+   "example_en": "She turned on the radio to listen to music.",
+   "example_zh": "她打開收音機聽音樂。",
+   "n": 12
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 4,
+   "form": "closet",
+   "word": "closet",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "衣櫥",
+   "example_en": "She hung her clothes in the closet.",
+   "example_zh": "她把衣服掛在了衣櫥裡。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 12,
+   "form": "drawer",
+   "word": "drawer",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "抽屜",
+   "example_en": "He keeps his socks in the top drawer.",
+   "example_zh": "他把襪子放在上抽屜裡。",
+   "n": 14
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 15,
+   "form": "dresser",
+   "word": "dresser",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "梳妝台",
+   "example_en": "She keeps her clothes in the dresser.",
+   "example_zh": "她把衣服放在梳妝台上。",
+   "n": 15
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 7,
+   "form": "window",
+   "word": "window",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "窗戶",
+   "example_en": "She opened the window to let in fresh air.",
+   "example_zh": "她打開窗戶讓新鮮空氣進來。",
+   "n": 18
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 12,
+   "form": "curtain",
+   "word": "curtain",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "窗簾;(舞台上的)幕",
+   "example_en": "She drew back the curtain to let in the sunlight.",
+   "example_zh": "她拉開窗簾讓陽光進來。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 1,
+   "form": "clock",
+   "word": "clock",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "時鐘",
+   "example_en": "The clock on the wall chimed midnight.",
+   "example_zh": "牆上的時鐘敲響了午夜。",
+   "n": 5
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 4,
+   "form": "wall",
+   "word": "wall",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "牆壁",
+   "example_en": "They hung pictures on the wall.",
+   "example_zh": "他們把畫掛在了牆上。",
+   "n": 17
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 1,
+   "form": "basement",
+   "word": "basement",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "地下室",
+   "example_en": "The basement is used for storage.",
+   "example_zh": "地下室用作存放。",
+   "n": 6
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 6,
+   "form": "store",
+   "word": "store",
+   "pos": "v.",
+   "unit_id": "III-U5",
+   "gloss_zh": "貯存",
+   "example_en": "They decided to store their luggage in the garage.",
+   "example_zh": "他們決定把行李存放在車庫裡。",
+   "n": 8
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 1,
+   "form": "locker",
+   "word": "locker",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "(加鎖的)置物櫃",
+   "example_en": "She stored her belongings in the locker.",
+   "example_zh": "她把她的物品存放在櫃子裡。",
+   "n": 7
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 4,
+   "form": "bucket",
+   "word": "bucket",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "水桶",
+   "example_en": "They filled the bucket with water.",
+   "example_zh": "他們把水裝進了桶裡。",
+   "n": 20
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 7,
+   "form": "mop",
+   "word": "mop",
+   "pos": "v./n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "拖地;拖把",
+   "example_en": "She mopped the floor after the spill.",
+   "example_zh": "她把地板拖乾了。",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 4,
+   "form": "dirty",
+   "word": "dirty",
+   "pos": "adj.",
+   "unit_id": "III-U2",
+   "gloss_zh": "骯髒的",
+   "example_en": "She washed the dirty dishes after dinner.",
+   "example_zh": "她在晚餐後洗了髒盤子。",
+   "n": 12
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 6,
+   "form": "sweep",
+   "word": "sweep",
+   "pos": "v./n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "清掃",
+   "example_en": "She swept the floor before mopping it.",
+   "example_zh": "她在拖地之前掃了地板。",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 6,
+   "form": "stairs",
+   "word": "stairs",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "樓梯",
+   "example_en": "They climbed the stairs to the second floor.",
+   "example_zh": "他們爬樓梯到了二樓。",
+   "n": 7
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 9,
+   "form": "door",
+   "word": "door",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "門",
+   "example_en": "Close the door behind you when you leave.",
+   "example_zh": "離開時把門關上。",
+   "n": 13
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 2,
+   "form": "lamp",
+   "word": "lamp",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "檯燈",
+   "example_en": "They turned on the lamp for extra light.",
+   "example_zh": "他們打開燈提供額外的光線。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 5,
+   "form": "light",
+   "word": "light",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "燈光;光線",
+   "example_en": "She switched off the light before leaving.",
+   "example_zh": "她離開前關掉了燈。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 3,
+   "form": "building",
+   "word": "building",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "建築物;房屋",
+   "example_en": "The building has twenty floors.",
+   "example_zh": "這棟建築有二十層樓。",
+   "n": 22
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 5,
+   "form": "lift",
+   "word": "lift",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "電梯",
+   "example_en": "They took the lift to the tenth floor.",
+   "example_zh": "他們搭電梯到了十樓。",
+   "n": 4
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 2,
+   "form": "yard",
+   "word": "yard",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "庭院",
+   "example_en": "They played soccer in the yard.",
+   "example_zh": "他們在院子裡踢足球。",
+   "n": 19
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 2,
+   "form": "build",
+   "word": "build",
+   "pos": "v.",
+   "unit_id": "III-U1",
+   "gloss_zh": "蓋(房子)",
+   "example_en": "They plan to build a new house next year.",
+   "example_zh": "他們計畫明年建一座新房子。",
+   "n": 21
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 4,
+   "form": "fence",
+   "word": "fence",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "柵欄;籬笆",
+   "example_en": "They installed a fence around the garden.",
+   "example_zh": "他們在花園周圍安裝了一道籬笆。",
+   "n": 4
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 7,
+   "form": "gate",
+   "word": "gate",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "大門",
+   "example_en": "They entered through the garden gate.",
+   "example_zh": "他們從花園的大門進去。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 10,
+   "form": "bench",
+   "word": "bench",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "長椅",
+   "example_en": "They sat on the bench in the park.",
+   "example_zh": "他們坐在公園的長椅上。",
+   "n": 13
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 15,
+   "form": "chopsticks",
+   "word": "chopsticks",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "筷子",
+   "example_en": "She used chopsticks to eat her noodles.",
+   "example_zh": "她用筷子吃她的麵條。",
+   "n": 4
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 7,
+   "form": "basket",
+   "word": "basket",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "籃子",
+   "example_en": "She carried a basket of fruit.",
+   "example_zh": "她提著一籃水果。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 9,
+   "form": "bowls",
+   "word": "bowl",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "碗",
+   "example_en": "She ate her soup from a bowl.",
+   "example_zh": "她用碗吃湯。",
+   "n": 18
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 10,
+   "form": "plates",
+   "word": "plate",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "盤子",
+   "example_en": "She placed the plate on the table.",
+   "example_zh": "她把盤子放在桌子上。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 11,
+   "form": "cups",
+   "word": "cup",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "杯子",
+   "example_en": "She sipped her tea from a delicate cup.",
+   "example_zh": "她從一個精緻的杯子裡啜飲茶水。",
+   "n": 8
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 13,
+   "form": "glasses",
+   "word": "glass",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "玻璃杯",
+   "example_en": "She drank water from a glass.",
+   "example_zh": "她從玻璃杯子喝水。",
+   "n": 12
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 1,
+   "form": "garage",
+   "word": "garage",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "車庫",
+   "example_en": "They parked their car in the garage.",
+   "example_zh": "他們把車停在了車庫裡。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 2,
+   "form": "roof",
+   "word": "roof",
+   "pos": "n.",
+   "unit_id": "III-U4",
+   "gloss_zh": "屋頂",
+   "example_en": "They had a picnic on the roof of the building.",
+   "example_zh": "他們在大樓的屋頂上野餐。",
+   "n": 14
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 1,
+   "form": "heater",
+   "word": "heater",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "暖氣機",
+   "example_en": "They turned on the heater to warm up the room.",
+   "example_zh": "他們打開暖氣來暖房。",
+   "n": 14
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 12,
+   "form": "telephone",
+   "word": "telephone",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "電話",
+   "example_en": "She picked up the telephone to call her friend.",
+   "example_zh": "她拿起電話給她的朋友打電話。",
+   "n": 10
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 3,
+   "form": "decorate",
+   "word": "decorate",
+   "pos": "v.",
+   "unit_id": "III-U2",
+   "gloss_zh": "裝飾;布置",
+   "example_en": "They decorated the house for the holidays.",
+   "example_zh": "他們為節日期間裝飾了房子。",
+   "n": 10
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 1,
+   "form": "furniture",
+   "word": "furniture",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "家具",
+   "example_en": "They bought new furniture for the living room.",
+   "example_zh": "他們為客廳買了新的家具。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 5,
+   "form": "couch",
+   "word": "couch",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "沙發",
+   "example_en": "They sat together on the couch.",
+   "example_zh": "他們一起坐在沙發上。",
+   "n": 7
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 9,
+   "form": "television (TV)",
+   "word": "television (TV)",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "電視",
+   "example_en": "They watched a movie on television.",
+   "example_zh": "他們在電視上看電影。",
+   "n": 11
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 1,
+   "form": "carpet",
+   "word": "carpet",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "地毯",
+   "example_en": "They have a plush carpet in the living room.",
+   "example_zh": "他們客廳裡有一塊絨毛地毯。",
+   "n": 2
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 7,
+   "form": "shelf",
+   "word": "shelf",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "架子",
+   "example_en": "He placed the books on the top shelf.",
+   "example_zh": "他把書放在頂層的書架上。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 4,
+   "form": "faucet",
+   "word": "faucet",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "水龍頭",
+   "example_en": "She turned off the faucet to stop the water.",
+   "example_zh": "她關掉水龍頭停止水流。",
+   "n": 3
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 6,
+   "form": "dryer",
+   "word": "dryer",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "烘衣機",
+   "example_en": "She put her wet clothes in the dryer.",
+   "example_zh": "她把濕衣服放進了烘衣機。",
+   "n": 16
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 1,
+   "form": "cans",
+   "word": "can",
+   "pos": "n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "罐頭;桶子",
+   "example_en": "He put the empty can in the recycling bin.",
+   "example_zh": "他把空罐子放進了回收箱。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 3,
+   "form": "bottles",
+   "word": "bottle",
+   "pos": "n.",
+   "unit_id": "III-U1",
+   "gloss_zh": "瓶子",
+   "example_en": "She filled the bottle with cold water.",
+   "example_zh": "她把瓶子裝滿了冷水。",
+   "n": 17
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 1,
+   "form": "design",
+   "word": "design",
+   "pos": "v./n.",
+   "unit_id": "III-U2",
+   "gloss_zh": "設計",
+   "example_en": "She helped design the layout of the room.",
+   "example_zh": "她幫忙設計了房間的布局。",
+   "n": 11
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 6,
+   "form": "garbage",
+   "word": "garbage",
+   "pos": "n.",
+   "unit_id": "III-U3",
+   "gloss_zh": "垃圾",
+   "example_en": "He took out the garbage after dinner.",
+   "example_zh": "他晚餐後倒了垃圾。",
+   "n": 8
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "token_index": 8,
+   "form": "trash",
+   "word": "trash",
+   "pos": "n.",
+   "unit_id": "III-U5",
+   "gloss_zh": "垃圾",
+   "example_en": "He threw the trash into the bin.",
+   "example_zh": "他把垃圾扔進了垃圾桶。",
+   "n": 15
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "III-U1",
+   "n": 1,
+   "word": "air conditioner",
+   "pos": "n.",
+   "gloss_zh": "冷氣機",
+   "example_en": "The air conditioner keeps the room cool in summer.",
+   "example_zh": "冷氣在夏天保持房間涼爽。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 2,
+   "word": "alarm",
+   "pos": "n.",
+   "gloss_zh": "鬧鐘;警鈴",
+   "example_en": "Set the alarm for 7 a.m.",
+   "example_zh": "將鬧鐘設置為上午7點。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 3,
+   "word": "armchair",
+   "pos": "n.",
+   "gloss_zh": "扶手椅",
+   "example_en": "He sat comfortably in the armchair.",
+   "example_zh": "他舒服地坐在扶手椅上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 4,
+   "word": "bake",
+   "pos": "v.",
+   "gloss_zh": "烤",
+   "example_en": "She loves to bake cookies on weekends.",
+   "example_zh": "她喜歡在週末烤餅乾。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 5,
+   "word": "balcony",
+   "pos": "n.",
+   "gloss_zh": "陽台",
+   "example_en": "They enjoy breakfast on the balcony.",
+   "example_zh": "他們喜歡在陽台上吃早餐。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 6,
+   "word": "basement",
+   "pos": "n.",
+   "gloss_zh": "地下室",
+   "example_en": "The basement is used for storage.",
+   "example_zh": "地下室用作存放。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 7,
+   "word": "basket",
+   "pos": "n.",
+   "gloss_zh": "籃子",
+   "example_en": "She carried a basket of fruit.",
+   "example_zh": "她提著一籃水果。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 8,
+   "word": "bath",
+   "pos": "n.",
+   "gloss_zh": "沐浴",
+   "example_en": "She took a relaxing bath after work.",
+   "example_zh": "她下班後泡了一個放鬆的澡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 9,
+   "word": "bathe",
+   "pos": "v.",
+   "gloss_zh": "把…浸入;為…洗澡",
+   "example_en": "He likes to bathe in the morning.",
+   "example_zh": "他喜歡早上洗澡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 10,
+   "word": "bathroom",
+   "pos": "n.",
+   "gloss_zh": "浴室",
+   "example_en": "The bathroom needs to be cleaned.",
+   "example_zh": "浴室需要清潔了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 11,
+   "word": "bed",
+   "pos": "n.",
+   "gloss_zh": "床",
+   "example_en": "She fell asleep as soon as she got into bed.",
+   "example_zh": "她一上床就睡著了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 12,
+   "word": "bedroom",
+   "pos": "n.",
+   "gloss_zh": "臥室",
+   "example_en": "The bedroom is painted blue.",
+   "example_zh": "臥室被刷成藍色。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 13,
+   "word": "bench",
+   "pos": "n.",
+   "gloss_zh": "長椅",
+   "example_en": "They sat on the bench in the park.",
+   "example_zh": "他們坐在公園的長椅上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 14,
+   "word": "blanket",
+   "pos": "n.",
+   "gloss_zh": "毯子",
+   "example_en": "She wrapped herself in a warm blanket.",
+   "example_zh": "她把自己裹在一條暖暖的毯子裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 15,
+   "word": "boil",
+   "pos": "v.",
+   "gloss_zh": "沸騰;煮沸",
+   "example_en": "Boil the water before adding the pasta.",
+   "example_zh": "先把水煮沸，再加義大利麵。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 16,
+   "word": "bookcase",
+   "pos": "n.",
+   "gloss_zh": "書架",
+   "example_en": "The bookcase is filled with novels.",
+   "example_zh": "書櫃裡擺滿了小說。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 17,
+   "word": "bottle",
+   "pos": "n.",
+   "gloss_zh": "瓶子",
+   "example_en": "She filled the bottle with cold water.",
+   "example_zh": "她把瓶子裝滿了冷水。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 18,
+   "word": "bowl",
+   "pos": "n.",
+   "gloss_zh": "碗",
+   "example_en": "She ate her soup from a bowl.",
+   "example_zh": "她用碗吃湯。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 19,
+   "word": "brush",
+   "pos": "v./n.",
+   "gloss_zh": "刷(子)",
+   "example_en": "She brushed her hair before going out.",
+   "example_zh": "她出門前梳理了頭髮。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 20,
+   "word": "bucket",
+   "pos": "n.",
+   "gloss_zh": "水桶",
+   "example_en": "They filled the bucket with water.",
+   "example_zh": "他們把水裝進了桶裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 21,
+   "word": "build",
+   "pos": "v.",
+   "gloss_zh": "蓋(房子)",
+   "example_en": "They plan to build a new house next year.",
+   "example_zh": "他們計畫明年建一座新房子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U1",
+   "n": 22,
+   "word": "building",
+   "pos": "n.",
+   "gloss_zh": "建築物;房屋",
+   "example_en": "The building has twenty floors.",
+   "example_zh": "這棟建築有二十層樓。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 1,
+   "word": "can",
+   "pos": "n.",
+   "gloss_zh": "罐頭;桶子",
+   "example_en": "He put the empty can in the recycling bin.",
+   "example_zh": "他把空罐子放進了回收箱。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 2,
+   "word": "carpet",
+   "pos": "n.",
+   "gloss_zh": "地毯",
+   "example_en": "They have a plush carpet in the living room.",
+   "example_zh": "他們客廳裡有一塊絨毛地毯。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 3,
+   "word": "ceiling",
+   "pos": "n.",
+   "gloss_zh": "天花板",
+   "example_en": "The ceiling of the room was painted white.",
+   "example_zh": "房間的天花板被刷成了白色。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 4,
+   "word": "chopsticks",
+   "pos": "n.",
+   "gloss_zh": "筷子",
+   "example_en": "She used chopsticks to eat her noodles.",
+   "example_zh": "她用筷子吃她的麵條。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 5,
+   "word": "clock",
+   "pos": "n.",
+   "gloss_zh": "時鐘",
+   "example_en": "The clock on the wall chimed midnight.",
+   "example_zh": "牆上的時鐘敲響了午夜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 6,
+   "word": "closet",
+   "pos": "n.",
+   "gloss_zh": "衣櫥",
+   "example_en": "She hung her clothes in the closet.",
+   "example_zh": "她把衣服掛在了衣櫥裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 7,
+   "word": "couch",
+   "pos": "n.",
+   "gloss_zh": "沙發",
+   "example_en": "They sat together on the couch.",
+   "example_zh": "他們一起坐在沙發上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 8,
+   "word": "cup",
+   "pos": "n.",
+   "gloss_zh": "杯子",
+   "example_en": "She sipped her tea from a delicate cup.",
+   "example_zh": "她從一個精緻的杯子裡啜飲茶水。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 9,
+   "word": "curtain",
+   "pos": "n.",
+   "gloss_zh": "窗簾;(舞台上的)幕",
+   "example_en": "She drew back the curtain to let in the sunlight.",
+   "example_zh": "她拉開窗簾讓陽光進來。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 10,
+   "word": "decorate",
+   "pos": "v.",
+   "gloss_zh": "裝飾;布置",
+   "example_en": "They decorated the house for the holidays.",
+   "example_zh": "他們為節日期間裝飾了房子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 11,
+   "word": "design",
+   "pos": "v./n.",
+   "gloss_zh": "設計",
+   "example_en": "She helped design the layout of the room.",
+   "example_zh": "她幫忙設計了房間的布局。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 12,
+   "word": "dirty",
+   "pos": "adj.",
+   "gloss_zh": "骯髒的",
+   "example_en": "She washed the dirty dishes after dinner.",
+   "example_zh": "她在晚餐後洗了髒盤子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 13,
+   "word": "door",
+   "pos": "n.",
+   "gloss_zh": "門",
+   "example_en": "Close the door behind you when you leave.",
+   "example_zh": "離開時把門關上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 14,
+   "word": "drawer",
+   "pos": "n.",
+   "gloss_zh": "抽屜",
+   "example_en": "He keeps his socks in the top drawer.",
+   "example_zh": "他把襪子放在上抽屜裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 15,
+   "word": "dresser",
+   "pos": "n.",
+   "gloss_zh": "梳妝台",
+   "example_en": "She keeps her clothes in the dresser.",
+   "example_zh": "她把衣服放在梳妝台上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U2",
+   "n": 16,
+   "word": "dryer",
+   "pos": "n.",
+   "gloss_zh": "烘衣機",
+   "example_en": "She put her wet clothes in the dryer.",
+   "example_zh": "她把濕衣服放進了烘衣機。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 1,
+   "word": "electric",
+   "pos": "adj.",
+   "gloss_zh": "電的",
+   "example_en": "They installed an electric oven in the kitchen.",
+   "example_zh": "他們在廚房裡安裝了一臺電烤箱。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 2,
+   "word": "fan",
+   "pos": "n.",
+   "gloss_zh": "電扇;歌迷;粉絲",
+   "example_en": "They turned on the fan to cool down the room.",
+   "example_zh": "他們打開電風扇降溫。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 3,
+   "word": "faucet",
+   "pos": "n.",
+   "gloss_zh": "水龍頭",
+   "example_en": "She turned off the faucet to stop the water.",
+   "example_zh": "她關掉水龍頭停止水流。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 4,
+   "word": "fence",
+   "pos": "n.",
+   "gloss_zh": "柵欄;籬笆",
+   "example_en": "They installed a fence around the garden.",
+   "example_zh": "他們在花園周圍安裝了一道籬笆。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 5,
+   "word": "floor",
+   "pos": "n.",
+   "gloss_zh": "地板",
+   "example_en": "The floor was covered in polished hardwood.",
+   "example_zh": "地板被拋光的硬木覆蓋著。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 6,
+   "word": "furniture",
+   "pos": "n.",
+   "gloss_zh": "家具",
+   "example_en": "They bought new furniture for the living room.",
+   "example_zh": "他們為客廳買了新的家具。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 7,
+   "word": "garage",
+   "pos": "n.",
+   "gloss_zh": "車庫",
+   "example_en": "They parked their car in the garage.",
+   "example_zh": "他們把車停在了車庫裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 8,
+   "word": "garbage",
+   "pos": "n.",
+   "gloss_zh": "垃圾",
+   "example_en": "He took out the garbage after dinner.",
+   "example_zh": "他晚餐後倒了垃圾。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 9,
+   "word": "garden",
+   "pos": "n.",
+   "gloss_zh": "花園",
+   "example_en": "They planted flowers in the garden.",
+   "example_zh": "他們在花園裡種植花卉。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 10,
+   "word": "gas",
+   "pos": "n.",
+   "gloss_zh": "瓦斯;氣體",
+   "example_en": "They cooked dinner on a gas stove.",
+   "example_zh": "他們在瓦斯爐上做了晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 11,
+   "word": "gate",
+   "pos": "n.",
+   "gloss_zh": "大門",
+   "example_en": "They entered through the garden gate.",
+   "example_zh": "他們從花園的大門進去。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 12,
+   "word": "glass",
+   "pos": "n.",
+   "gloss_zh": "玻璃杯",
+   "example_en": "She drank water from a glass.",
+   "example_zh": "她從玻璃杯子喝水。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 13,
+   "word": "hall",
+   "pos": "n.",
+   "gloss_zh": "大廳;走廊",
+   "example_en": "They walked down the hall to their rooms.",
+   "example_zh": "他們沿著走廊走到他們的房間。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 14,
+   "word": "heater",
+   "pos": "n.",
+   "gloss_zh": "暖氣機",
+   "example_en": "They turned on the heater to warm up the room.",
+   "example_zh": "他們打開暖氣來暖房。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 15,
+   "word": "home",
+   "pos": "n.",
+   "gloss_zh": "家",
+   "example_en": "They felt safe and comfortable in their home.",
+   "example_zh": "他們在家裡感到安全和舒適。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 16,
+   "word": "house",
+   "pos": "n.",
+   "gloss_zh": "房子",
+   "example_en": "They live in a small house by the lake.",
+   "example_zh": "他們住在湖邊的一所小房子裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U3",
+   "n": 17,
+   "word": "housework",
+   "pos": "n.",
+   "gloss_zh": "家事",
+   "example_en": "She does the housework every Saturday morning.",
+   "example_zh": "她每個星期六早上做家事。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 1,
+   "word": "kitchen",
+   "pos": "n.",
+   "gloss_zh": "廚房",
+   "example_en": "She cooked dinner in the kitchen.",
+   "example_zh": "她在廚房裡做了晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 2,
+   "word": "lamp",
+   "pos": "n.",
+   "gloss_zh": "檯燈",
+   "example_en": "They turned on the lamp for extra light.",
+   "example_zh": "他們打開燈提供額外的光線。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 3,
+   "word": "lid",
+   "pos": "n.",
+   "gloss_zh": "蓋子",
+   "example_en": "She lifted the lid of the pot to check the soup.",
+   "example_zh": "她掀起鍋蓋檢查湯。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 4,
+   "word": "lift",
+   "pos": "n.",
+   "gloss_zh": "電梯",
+   "example_en": "They took the lift to the tenth floor.",
+   "example_zh": "他們搭電梯到了十樓。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 5,
+   "word": "light",
+   "pos": "n.",
+   "gloss_zh": "燈光;光線",
+   "example_en": "She switched off the light before leaving.",
+   "example_zh": "她離開前關掉了燈。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 6,
+   "word": "living room",
+   "pos": "n.",
+   "gloss_zh": "客廳",
+   "example_en": "They relaxed in the living room after dinner.",
+   "example_zh": "他們在晚餐後在客廳裡放鬆。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 7,
+   "word": "locker",
+   "pos": "n.",
+   "gloss_zh": "(加鎖的)置物櫃",
+   "example_en": "She stored her belongings in the locker.",
+   "example_zh": "她把她的物品存放在櫃子裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 8,
+   "word": "mirror",
+   "pos": "n.",
+   "gloss_zh": "鏡子",
+   "example_en": "She looked at herself in the mirror.",
+   "example_zh": "她看著鏡子裡的自己。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 9,
+   "word": "mop",
+   "pos": "v./n.",
+   "gloss_zh": "拖地;拖把",
+   "example_en": "She mopped the floor after the spill.",
+   "example_zh": "她把地板拖乾了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 10,
+   "word": "pillow",
+   "pos": "n.",
+   "gloss_zh": "枕頭",
+   "example_en": "She fluffed her pillow before going to bed.",
+   "example_zh": "她在睡前把枕頭拍鬆。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 11,
+   "word": "plate",
+   "pos": "n.",
+   "gloss_zh": "盤子",
+   "example_en": "She placed the plate on the table.",
+   "example_zh": "她把盤子放在桌子上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 12,
+   "word": "radio",
+   "pos": "n.",
+   "gloss_zh": "收音機",
+   "example_en": "She turned on the radio to listen to music.",
+   "example_zh": "她打開收音機聽音樂。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 13,
+   "word": "restroom",
+   "pos": "n.",
+   "gloss_zh": "洗手間",
+   "example_en": "The restroom was clean and well-maintained.",
+   "example_zh": "洗手間乾淨整潔。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 14,
+   "word": "roof",
+   "pos": "n.",
+   "gloss_zh": "屋頂",
+   "example_en": "They had a picnic on the roof of the building.",
+   "example_zh": "他們在大樓的屋頂上野餐。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U4",
+   "n": 15,
+   "word": "room",
+   "pos": "n.",
+   "gloss_zh": "房間",
+   "example_en": "She decorated her room with posters.",
+   "example_zh": "她用海報裝飾了她的房間。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 1,
+   "word": "shelf",
+   "pos": "n.",
+   "gloss_zh": "架子",
+   "example_en": "He placed the books on the top shelf.",
+   "example_zh": "他把書放在頂層的書架上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 2,
+   "word": "shower",
+   "pos": "n.",
+   "gloss_zh": "陣雨;淋浴",
+   "example_en": "She took a quick shower before work.",
+   "example_zh": "她上班前快速沖了個淋浴。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 3,
+   "word": "sink",
+   "pos": "n.",
+   "gloss_zh": "水槽",
+   "example_en": "She washed the dishes in the kitchen sink.",
+   "example_zh": "她在廚房水槽裡洗碗。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 4,
+   "word": "slice",
+   "pos": "v./n.",
+   "gloss_zh": "(切成)薄片",
+   "example_en": "She sliced the bread for sandwiches.",
+   "example_zh": "她切麵包做三明治。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 5,
+   "word": "soap",
+   "pos": "n.",
+   "gloss_zh": "肥皂",
+   "example_en": "She washed her hands with soap.",
+   "example_zh": "她用肥皂洗手。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 6,
+   "word": "sofa",
+   "pos": "n.",
+   "gloss_zh": "沙發",
+   "example_en": "They sat together on the sofa.",
+   "example_zh": "他們一起坐在沙發上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 7,
+   "word": "stairs",
+   "pos": "n.",
+   "gloss_zh": "樓梯",
+   "example_en": "They climbed the stairs to the second floor.",
+   "example_zh": "他們爬樓梯到了二樓。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 8,
+   "word": "store",
+   "pos": "v.",
+   "gloss_zh": "貯存",
+   "example_en": "They decided to store their luggage in the garage.",
+   "example_zh": "他們決定把行李存放在車庫裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 9,
+   "word": "sweep",
+   "pos": "v./n.",
+   "gloss_zh": "清掃",
+   "example_en": "She swept the floor before mopping it.",
+   "example_zh": "她在拖地之前掃了地板。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 10,
+   "word": "telephone",
+   "pos": "n.",
+   "gloss_zh": "電話",
+   "example_en": "She picked up the telephone to call her friend.",
+   "example_zh": "她拿起電話給她的朋友打電話。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 11,
+   "word": "television (TV)",
+   "pos": "n.",
+   "gloss_zh": "電視",
+   "example_en": "They watched a movie on television.",
+   "example_zh": "他們在電視上看電影。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 12,
+   "word": "toilet",
+   "pos": "n.",
+   "gloss_zh": "馬桶",
+   "example_en": "Please flush the toilet after use.",
+   "example_zh": "使用後請沖洗馬桶。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 13,
+   "word": "toothbrush",
+   "pos": "n.",
+   "gloss_zh": "牙刷",
+   "example_en": "She brushed her teeth with a toothbrush.",
+   "example_zh": "她用牙刷刷牙。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 14,
+   "word": "towel",
+   "pos": "n.",
+   "gloss_zh": "毛巾",
+   "example_en": "She dried her hands with a towel.",
+   "example_zh": "她用毛巾擦乾了手。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 15,
+   "word": "trash",
+   "pos": "n.",
+   "gloss_zh": "垃圾",
+   "example_en": "He threw the trash into the bin.",
+   "example_zh": "他把垃圾扔進了垃圾桶。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 16,
+   "word": "tub",
+   "pos": "n.",
+   "gloss_zh": "浴缸;澡盆",
+   "example_en": "She relaxed in the tub after a long day.",
+   "example_zh": "她在一天辛苦後泡了個澡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 17,
+   "word": "wall",
+   "pos": "n.",
+   "gloss_zh": "牆壁",
+   "example_en": "They hung pictures on the wall.",
+   "example_zh": "他們把畫掛在了牆上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 18,
+   "word": "window",
+   "pos": "n.",
+   "gloss_zh": "窗戶",
+   "example_en": "She opened the window to let in fresh air.",
+   "example_zh": "她打開窗戶讓新鮮空氣進來。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U5",
+   "n": 19,
+   "word": "yard",
+   "pos": "n.",
+   "gloss_zh": "庭院",
+   "example_en": "They played soccer in the yard.",
+   "example_zh": "他們在院子裡踢足球。",
+   "used": true
+  }
+ ]
+}

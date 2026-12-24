@@ -1,0 +1,2633 @@
+{
+ "id": "IV-R4",
+ "book": "IV",
+ "units": "U16-20",
+ "unit_ids": [
+  "IV-U16",
+  "IV-U17",
+  "IV-U18",
+  "IV-U19",
+  "IV-U20"
+ ],
+ "title_en": "The Role of Scientists in Society",
+ "title_zh": "科學家在社會中的角色",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "The world of natural science is vast and filled with intriguing information that connects various fields, from biology to physics.",
+     "zh": "自然科學的世界浩瀚無邊，充滿引人入勝的資訊，連結著從生物學到物理學的各個領域。"
+    },
+    {
+     "en": "Each scientist plays a crucial role in uncovering the mysteries of our universe.",
+     "zh": "每位科學家在揭開宇宙奧秘方面都扮演關鍵角色。"
+    },
+    {
+     "en": "They belong to different departments, focusing on specific areas such as chemistry, ecology, or geology.",
+     "zh": "他們分屬不同的部門，專注於化學、生態學或地質學等特定領域。"
+    },
+    {
+     "en": "For instance, a biologist might study fish with the help of a fisherman, while an engineer designs machines that help extract resources.",
+     "zh": "例如，生物學家可能在漁夫的協助下研究魚類，工程師則設計幫助開採資源的機器。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In today’s digital age, many scientists share their findings by e-mail and other online platforms.",
+     "zh": "在今日的數位時代，許多科學家透過電子郵件和其他線上平台分享研究成果。"
+    },
+    {
+     "en": "With the Internet, they can easily share a report, a letter, or a link to new data with colleagues worldwide.",
+     "zh": "有了網路，他們能輕鬆地與世界各地的同事分享報告、信件，或新資料的連結。"
+    },
+    {
+     "en": "Research teams elect a leader and form small groups to work on different questions.",
+     "zh": "研究團隊選出一位領導者，並組成小組處理不同的問題。"
+    },
+    {
+     "en": "For example, a professor might hire a student to assist with a project, giving the student experience for a future job.",
+     "zh": "例如，教授可能僱用一名學生協助專案，讓學生累積未來工作所需的經驗。"
+    },
+    {
+     "en": "On the screen of a computer, a scientist keeps every file in order, from the first e-mail to the final report.",
+     "zh": "在電腦螢幕上，科學家把每個資料夾整理得井井有條，從第一封電子郵件到最終報告都不例外。"
+    },
+    {
+     "en": "Even today, some journals still send important news by mail.",
+     "zh": "即使在今天，有些期刊仍以郵件寄送重要消息。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "During a meeting, scientists often discuss their research methods and findings.",
+     "zh": "在會議中，科學家常討論他們的研究方法和發現。"
+    },
+    {
+     "en": "In an interview, a scientist might ask a doctor how certain drugs affect human health.",
+     "zh": "在一次採訪中，科學家可能詢問醫生某些藥物如何影響人體健康。"
+    },
+    {
+     "en": "Such collaboration can lead to groundbreaking discoveries.",
+     "zh": "這樣的合作能帶來突破性的發現。"
+    },
+    {
+     "en": "Similarly, a politician or a diplomat might seek the advice of a scientist on environmental matters that affect society.",
+     "zh": "同樣地，政治人物或外交官可能就影響社會的環境問題，徵詢科學家的意見。"
+    },
+    {
+     "en": "In a good meeting, people listen carefully and do not interrupt one another.",
+     "zh": "在良好的會議中，人們仔細聆聽，不打斷彼此。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The role of scientists is not limited to laboratories.",
+     "zh": "科學家的角色並不局限於實驗室。"
+    },
+    {
+     "en": "Many become journalists who report on critical issues.",
+     "zh": "許多人成為報導重大議題的新聞記者。"
+    },
+    {
+     "en": "For instance, a scientist may work as a reporter for a science magazine, sharing knowledge with the general public.",
+     "zh": "例如，科學家可能擔任科學雜誌的記者，與大眾分享知識。"
+    },
+    {
+     "en": "They often list the latest discoveries and explain what they mean, making complex topics accessible to a broader audience.",
+     "zh": "他們常列出最新發現並解釋其意義，讓複雜的主題更容易被廣大讀者理解。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Similarly, farmers rely on scientific research to improve crop yields.",
+     "zh": "同樣地，農夫仰賴科學研究來提高作物產量。"
+    },
+    {
+     "en": "They use methods that scientists develop, ensuring that their trade remains sustainable.",
+     "zh": "他們使用科學家發展的方法，確保自己的買賣能永續經營。"
+    },
+    {
+     "en": "A hairdresser, too, may understand the chemistry behind hair products thanks to scientific advances.",
+     "zh": "美髮師也可能因科學進步而了解美髮產品背後的化學原理。"
+    },
+    {
+     "en": "In this way, scientists are important to many professions, from a mechanic who understands the physics of engines to a painter who chooses colors based on chemical properties.",
+     "zh": "就這樣，科學家對許多職業都很重要，從了解引擎物理原理的技工，到依化學性質挑選顏色的油畫家都是如此。"
+    },
+    {
+     "en": "A company may employ a manager, a secretary, and many others; in the office, a printer hums while the team follows its plan for the week.",
+     "zh": "公司可能僱用經理、秘書和許多其他人；在辦公室裡，印表機嗡嗡作響，團隊則按照本週的計畫工作。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In our families, we often discuss what our children hope to become.",
+     "zh": "在家庭裡，我們常討論孩子希望成為什麼樣的人。"
+    },
+    {
+     "en": "A boy might dream of becoming a scientist or a doctor, while a girl may wish to be a musician or a writer.",
+     "zh": "男孩可能夢想成為科學家或醫生，女孩則可能希望成為音樂家或作家。"
+    },
+    {
+     "en": "A father may hope his daughter becomes a teacher, while her brother and their cousin dream of traveling the world, and their aunt smiles at them all.",
+     "zh": "父親可能希望女兒成為老師，她的兄弟和表親則夢想環遊世界，阿姨在一旁對他們微笑。"
+    },
+    {
+     "en": "Even the baby of the family will one day grow into an adult, guided by parents and every elder at home; a housewife who runs the home is no less a worker than anyone else.",
+     "zh": "就連家裡的嬰孩有一天也會長大成人，在父母和家中每位長輩的引導下成長；操持家事的家庭主婦，和任何人一樣都是工作者。"
+    },
+    {
+     "en": "An elder sister can be a guide and a model for the younger ones.",
+     "zh": "年長的姊姊可以成為弟妹的嚮導和榜樣。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Regardless of their choice, the influence of scientists is evident.",
+     "zh": "無論他們選擇什麼，科學家的影響都顯而易見。"
+    },
+    {
+     "en": "They guide our understanding of the world and provide solutions to complex problems.",
+     "zh": "他們引導我們理解世界，並為複雜的問題提供解決方案。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As a member of society, each individual can contribute.",
+     "zh": "身為社會的一員，每個人都能有所貢獻。"
+    },
+    {
+     "en": "Whether as a shopkeeper, a salesman, or even a waiter, everyone plays a role in supporting the community.",
+     "zh": "無論是店主、推銷員，甚至是服務生，每個人都在支持社區方面扮演角色。"
+    },
+    {
+     "en": "For instance, a customer at a café might talk with the waitress about the latest scientific advances, linking everyday life to the broader world of science.",
+     "zh": "例如，咖啡廳的顧客可能和女服務生談論最新的科學進展，把日常生活與更廣闊的科學世界連結起來。"
+    },
+    {
+     "en": "At a night market, a vendor sells snacks, a singer performs for a crowd, and a magician makes a coin disappear.",
+     "zh": "在夜市裡，小販賣著小吃，歌手為民眾表演，魔術師讓一枚硬幣消失。"
+    },
+    {
+     "en": "A driver, a sailor, and a soldier all depend on science, and so do the police and every officer who keeps the streets safe.",
+     "zh": "司機、水手和士兵都仰賴科學，警察和每位維護街道安全的官員也是如此。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In a school, the principal and the teachers encourage students to ask questions.",
+     "zh": "在學校裡，校長和老師鼓勵學生提出問題。"
+    },
+    {
+     "en": "A nurse and a dentist use science every day to keep people healthy.",
+     "zh": "護士和牙醫每天運用科學來維護人們的健康。"
+    },
+    {
+     "en": "A lawyer argues in court, and a judge must weigh the evidence fairly.",
+     "zh": "律師在法庭上辯論，法官必須公平地衡量證據。"
+    },
+    {
+     "en": "A priest comforts families in hard times.",
+     "zh": "牧師在困難時期安慰家庭。"
+    },
+    {
+     "en": "Citizens vote for a president, and the government then decides how much to spend on research.",
+     "zh": "公民投票選出總統，政府再決定在研究上投入多少經費。"
+    },
+    {
+     "en": "Good scientists rarely quit when the work is hard; they keep going until they find an answer.",
+     "zh": "優秀的科學家很少在工作艱難時放棄；他們會堅持下去，直到找到答案。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Science also brings people together across borders: an American researcher, a foreigner in a new land, or a female engineer in a field once closed to women can all find a place in the lab.",
+     "zh": "科學也跨越國界把人們連結起來：美國研究者、在異鄉的外國人，或在曾經不對女性開放的領域工作的女工程師，都能在實驗室找到自己的位置。"
+    },
+    {
+     "en": "Children meet science in stories, too, where every character—an angel, a dragon, a beauty, or a fool—teaches a lesson, and even an enemy can become a friend.",
+     "zh": "孩子們也在故事中遇見科學，其中每個角色——天使、龍、美人或傻瓜——都教人一課，甚至敵人也能成為朋友。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In conclusion, the connection between scientists and various professions is deep and significant.",
+     "zh": "總而言之，科學家與各種職業之間的連結既深且重要。"
+    },
+    {
+     "en": "As the government supports scientific research and education, it ensures that the next generation has the skills and knowledge to tackle future challenges.",
+     "zh": "政府支持科學研究和教育，確保下一代具備應對未來挑戰的技能和知識。"
+    },
+    {
+     "en": "The journey of a scientist is not just about personal achievement; it is about contributing to the greater good.",
+     "zh": "科學家的旅程不只是個人的成就，更是為更大的福祉做出貢獻。"
+    },
+    {
+     "en": "Each worker, whether in a lab or in a field, plays a part in this intricate web of discovery and understanding.",
+     "zh": "每位工作者，無論在實驗室還是在田野，都在這張錯綜複雜的發現與理解之網中扮演角色。"
+    },
+    {
+     "en": "So the next time you dial a friend or send a message, think about how science influences your everyday life and choices.",
+     "zh": "所以，下次你撥電話給朋友或傳訊息時，想想科學如何影響你的日常生活和選擇。"
+    },
+    {
+     "en": "And when the mail carrier brings a letter to your door, remember the science behind that simple journey, too.",
+     "zh": "當郵差把信送到你家門口時，也別忘了那趟簡單旅程背後的科學。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 11,
+   "form": "information",
+   "word": "information",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "資訊",
+   "example_en": "He's searching for information.",
+   "example_zh": "他正在尋找資訊。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 1,
+   "form": "scientist",
+   "word": "scientist",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "科學家",
+   "example_en": "He's a brilliant scientist.",
+   "example_zh": "他是一位傑出的科學家。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 4,
+   "form": "departments",
+   "word": "department",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "部門",
+   "example_en": "He works in the HR department.",
+   "example_zh": "他在人力資源部門工作。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 12,
+   "form": "fisherman",
+   "word": "fisherman",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "漁夫",
+   "example_en": "He's a skilled fisherman.",
+   "example_zh": "他是一位技術嫻熟的漁夫。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 15,
+   "form": "engineer",
+   "word": "engineer",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "工程師",
+   "example_en": "He's an experienced engineer.",
+   "example_zh": "他是一位經驗豐富的工程師。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 10,
+   "form": "e-mail",
+   "word": "e-mail",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "電子郵件",
+   "example_en": "I'll send you an e-mail.",
+   "example_zh": "我會發送一封電子郵件給你。",
+   "n": 7
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 2,
+   "form": "Internet",
+   "word": "Internet",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "網路",
+   "example_en": "He spends a lot of time on the Internet.",
+   "example_zh": "他在網際網路上花了很多時間。",
+   "n": 2
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 8,
+   "form": "report",
+   "word": "report",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "報告",
+   "example_en": "He's writing a report.",
+   "example_zh": "他正在撰寫一份報告。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 10,
+   "form": "letter",
+   "word": "letter",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "信件",
+   "example_en": "He received a letter from her.",
+   "example_zh": "他收到了她的一封信。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 13,
+   "form": "link",
+   "word": "link",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "(網路上的)連結",
+   "example_en": "Click on the link to learn more.",
+   "example_zh": "點擊連結以了解更多。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 1,
+   "form": "teams",
+   "word": "team",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "團隊",
+   "example_en": "They're part of the same team.",
+   "example_zh": "他們是同一個團隊的一部分。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 2,
+   "form": "elect",
+   "word": "elect",
+   "pos": "v.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "選舉; 選擇",
+   "example_en": "They will elect a new president.",
+   "example_zh": "他們將選舉一位新總統。",
+   "n": 8
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 6,
+   "form": "form",
+   "word": "form",
+   "pos": "v./n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "形成;表格",
+   "example_en": "Please fill out this form.",
+   "example_zh": "請填寫這份表格。",
+   "n": 14
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 3,
+   "form": "professor",
+   "word": "professor",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "教授",
+   "example_en": "He's a renowned professor.",
+   "example_zh": "他是一位著名的教授。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 5,
+   "form": "hire",
+   "word": "hire",
+   "pos": "v.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "僱用",
+   "example_en": "They decided to hire him.",
+   "example_zh": "他們決定聘請他。",
+   "n": 18
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 7,
+   "form": "student",
+   "word": "student",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "學生",
+   "example_en": "She's a diligent student.",
+   "example_zh": "她是一位用功的學生。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 12,
+   "form": "project",
+   "word": "project",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "專案;企劃案",
+   "example_en": "We're working on a new project.",
+   "example_zh": "我們正在進行一個新專案。",
+   "n": 13
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 20,
+   "form": "job",
+   "word": "job",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "職業;工作",
+   "example_en": "She found a new job.",
+   "example_zh": "她找到了一份新工作。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 2,
+   "form": "screen",
+   "word": "screen",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "螢幕",
+   "example_en": "The screen is broken.",
+   "example_zh": "這個螢幕壞了。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 10,
+   "form": "file",
+   "word": "file",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "資料夾",
+   "example_en": "She put the papers in a blue file.",
+   "example_zh": "她把文件放進一個藍色資料夾裡。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 9,
+   "form": "mail",
+   "word": "mail",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "郵件",
+   "example_en": "I'll send you the mail tomorrow.",
+   "example_zh": "我明天會把郵件寄給你。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 2,
+   "form": "meeting",
+   "word": "meeting",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "會議;集會",
+   "example_en": "He's in a meeting right now.",
+   "example_zh": "他現在正在開會。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 8,
+   "form": "methods",
+   "word": "method",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "方法",
+   "example_en": "She uses a unique method.",
+   "example_zh": "她使用了一種獨特的方法。",
+   "n": 22
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 2,
+   "form": "interview",
+   "word": "interview",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "面試;採訪",
+   "example_en": "He has an interview tomorrow.",
+   "example_zh": "他明天有一次面試。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 8,
+   "form": "doctor",
+   "word": "doctor",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "醫生",
+   "example_en": "She's a kind doctor.",
+   "example_zh": "她是一位和善的醫生。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 5,
+   "form": "diplomat",
+   "word": "diplomat",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "外交官",
+   "example_en": "He's a diplomat from France.",
+   "example_zh": "他是法國的一位外交官。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 15,
+   "form": "matters",
+   "word": "matter",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "事情;問題",
+   "example_en": "It's a serious matter.",
+   "example_zh": "這是一個嚴重的問題。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 10,
+   "form": "interrupt",
+   "word": "interrupt",
+   "pos": "v.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "打斷(談話和工作等)",
+   "example_en": "Please don't interrupt.",
+   "example_zh": "請不要打斷。",
+   "n": 3
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 2,
+   "form": "journalists",
+   "word": "journalist",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "新聞記者",
+   "example_en": "She works as a journalist.",
+   "example_zh": "她是一位新聞記者。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 8,
+   "form": "reporter",
+   "word": "reporter",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "記者",
+   "example_en": "She works as a reporter.",
+   "example_zh": "她是一位記者。",
+   "n": 16
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 14,
+   "form": "knowledge",
+   "word": "knowledge",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "知識",
+   "example_en": "He has vast knowledge.",
+   "example_zh": "他擁有豐富的知識。",
+   "n": 8
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 2,
+   "form": "list",
+   "word": "list",
+   "pos": "v./n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "列出來;清單;名冊",
+   "example_en": "She made a list of groceries.",
+   "example_zh": "她列了一個雜貨清單。",
+   "n": 12
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 1,
+   "form": "farmers",
+   "word": "farmer",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "農夫",
+   "example_en": "He's a hardworking farmer.",
+   "example_zh": "他是一位勤勞的農夫。",
+   "n": 11
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 9,
+   "form": "trade",
+   "word": "trade",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "交易;買賣",
+   "example_en": "He works in the import/export trade.",
+   "example_zh": "他在進出口貿易工作。",
+   "n": 13
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 1,
+   "form": "hairdresser",
+   "word": "hairdresser",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "美髮師",
+   "example_en": "She's a professional hairdresser.",
+   "example_zh": "她是一位專業的美髮師。",
+   "n": 17
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 11,
+   "form": "mechanic",
+   "word": "mechanic",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "技工",
+   "example_en": "He's a skilled mechanic.",
+   "example_zh": "他是一位技藝高超的技工。",
+   "n": 18
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 20,
+   "form": "painter",
+   "word": "painter",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "油漆工;油畫家",
+   "example_en": "He's a talented painter.",
+   "example_zh": "他是一位才華橫溢的畫家。",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 3,
+   "form": "employ",
+   "word": "employ",
+   "pos": "v.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "僱用",
+   "example_en": "They plan to employ new staff.",
+   "example_zh": "他們計畫僱用新的員工。",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 5,
+   "form": "manager",
+   "word": "manager",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "經理",
+   "example_en": "She's the manager of this store.",
+   "example_zh": "她是這家店的經理。",
+   "n": 16
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 7,
+   "form": "secretary",
+   "word": "secretary",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "秘書",
+   "example_en": "She works as a secretary.",
+   "example_zh": "她是一位秘書。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 13,
+   "form": "office",
+   "word": "office",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "辦公室",
+   "example_en": "She works in an office.",
+   "example_zh": "她在一個辦公室工作。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 15,
+   "form": "printer",
+   "word": "printer",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "印表機;印刷業者",
+   "example_en": "The printer is out of ink.",
+   "example_zh": "這個印表機沒墨水了。",
+   "n": 10
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 22,
+   "form": "plan",
+   "word": "plan",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "計畫;方案",
+   "example_en": "Let's discuss the plan.",
+   "example_zh": "讓我們討論一下這個計畫。",
+   "n": 5
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 2,
+   "form": "families",
+   "word": "family",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "家庭",
+   "example_en": "Family is important to him.",
+   "example_zh": "家庭對他很重要。",
+   "n": 19
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 8,
+   "form": "children",
+   "word": "child",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "小孩子",
+   "example_en": "She is very good with children.",
+   "example_zh": "她對孩子很有耐心。",
+   "n": 10
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 1,
+   "form": "boy",
+   "word": "boy",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "男孩",
+   "example_en": "The boy is playing with his toy car.",
+   "example_zh": "男孩正在玩他的玩具車。",
+   "n": 7
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 19,
+   "form": "musician",
+   "word": "musician",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "音樂家",
+   "example_en": "He's a talented musician.",
+   "example_zh": "他是一位才華橫溢的音樂家。",
+   "n": 24
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 22,
+   "form": "writer",
+   "word": "writer",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "作家",
+   "example_en": "She's a talented writer.",
+   "example_zh": "她是一位才華橫溢的作家。",
+   "n": 20
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 1,
+   "form": "father",
+   "word": "father",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "爸爸",
+   "example_en": "His father works as a doctor.",
+   "example_zh": "他的父親是一名醫生。",
+   "n": 20
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 5,
+   "form": "daughter",
+   "word": "daughter",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "女兒",
+   "example_en": "His daughter is getting married next month.",
+   "example_zh": "他的女兒下個月就要結婚了。",
+   "n": 14
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 8,
+   "form": "teacher",
+   "word": "teacher",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "老師",
+   "example_en": "He's a dedicated teacher.",
+   "example_zh": "他是一位盡責的教師。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 11,
+   "form": "brother",
+   "word": "brother",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "兄弟",
+   "example_en": "My brother is studying in college.",
+   "example_zh": "我的兄弟正在大學就讀。",
+   "n": 8
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 14,
+   "form": "cousin",
+   "word": "cousin",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "表(堂)兄弟姊妹",
+   "example_en": "My cousin lives in Australia.",
+   "example_zh": "我的表兄弟/表姊妹住在澳洲。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 22,
+   "form": "aunt",
+   "word": "aunt",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "阿姨;伯(叔、舅)母",
+   "example_en": "My aunt lives in Canada.",
+   "example_zh": "我的阿姨住在加拿大。",
+   "n": 4
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 2,
+   "form": "baby",
+   "word": "baby",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "嬰孩",
+   "example_en": "The baby is sleeping soundly.",
+   "example_zh": "嬰兒正在安睡。",
+   "n": 5
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 12,
+   "form": "adult",
+   "word": "adult",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "成人",
+   "example_en": "The movie is only suitable for adults.",
+   "example_zh": "這部電影只適合成人觀看。",
+   "n": 1
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 18,
+   "form": "elder",
+   "word": "elder",
+   "pos": "adj.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "年長的",
+   "example_en": "She is the elder sister in the family.",
+   "example_zh": "她是家裡的年長姐姐。",
+   "n": 16
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 22,
+   "form": "housewife",
+   "word": "housewife",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "家庭主婦",
+   "example_en": "She's a dedicated housewife.",
+   "example_zh": "她是一位盡責的家庭主婦。",
+   "n": 19
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 31,
+   "form": "worker",
+   "word": "worker",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "工人",
+   "example_en": "He's a hardworking worker.",
+   "example_zh": "他是一位勤奮的工人。",
+   "n": 19
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 1,
+   "form": "elder",
+   "word": "elder",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "長輩",
+   "example_en": "The village elder is respected by all.",
+   "example_zh": "村裡的長者受到大家的尊敬。",
+   "n": 17
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 6,
+   "form": "guide",
+   "word": "guide",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "嚮導",
+   "example_en": "She's a knowledgeable guide.",
+   "example_zh": "她是一位知識豐富的導遊。",
+   "n": 16
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 9,
+   "form": "model",
+   "word": "model",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "模範;模特兒",
+   "example_en": "She's a famous model.",
+   "example_zh": "她是一位著名的模特。",
+   "n": 23
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 12,
+   "form": "problems",
+   "word": "problem",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "問題",
+   "example_en": "He solved the problem quickly.",
+   "example_zh": "他迅速解決了問題。",
+   "n": 11
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 2,
+   "form": "member",
+   "word": "member",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "成員",
+   "example_en": "She's a valuable member.",
+   "example_zh": "她是一位寶貴的成員。",
+   "n": 20
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 3,
+   "form": "shopkeeper",
+   "word": "shopkeeper",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "店主",
+   "example_en": "He's the shopkeeper of this store.",
+   "example_zh": "他是這家店的店主。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 5,
+   "form": "salesman",
+   "word": "salesman",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "推銷員",
+   "example_en": "He's a persuasive salesman.",
+   "example_zh": "他是一位口才流利的業務員。",
+   "n": 2
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 9,
+   "form": "waiter",
+   "word": "waiter",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "服務生",
+   "example_en": "He works as a waiter.",
+   "example_zh": "他是一位服務生。",
+   "n": 16
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 3,
+   "form": "customer",
+   "word": "customer",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "顧客",
+   "example_en": "The store treats every customer with respect.",
+   "example_zh": "這家商店對每位顧客都非常尊重。",
+   "n": 13
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 11,
+   "form": "waitress",
+   "word": "waitress",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "女服務生",
+   "example_en": "She's a friendly waitress.",
+   "example_zh": "她是一位友善的女服務生。",
+   "n": 17
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 5,
+   "form": "vendor",
+   "word": "vendor",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "小販",
+   "example_en": "He's a street vendor.",
+   "example_zh": "他是一位街頭攤販。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 9,
+   "form": "singer",
+   "word": "singer",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "歌手",
+   "example_en": "She's a talented singer.",
+   "example_zh": "她是一位才華橫溢的歌手。",
+   "n": 7
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 13,
+   "form": "crowd",
+   "word": "crowd",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "民眾",
+   "example_en": "There was a large crowd at the concert.",
+   "example_zh": "音樂會上有很多人群。",
+   "n": 12
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 16,
+   "form": "magician",
+   "word": "magician",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "魔術師",
+   "example_en": "He is a famous magician who can perform astonishing tricks.",
+   "example_zh": "他是一位著名的魔術師，可以表演令人驚奇的戲法。",
+   "n": 13
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 1,
+   "form": "driver",
+   "word": "driver",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "司機",
+   "example_en": "He's a taxi driver.",
+   "example_zh": "他是一位計程車司機。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 3,
+   "form": "sailor",
+   "word": "sailor",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "水手",
+   "example_en": "He's a seasoned sailor.",
+   "example_zh": "他是一位經驗豐富的水手。",
+   "n": 1
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 6,
+   "form": "soldier",
+   "word": "soldier",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "士兵",
+   "example_en": "He's a brave soldier.",
+   "example_zh": "他是一位勇敢的士兵。",
+   "n": 9
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 15,
+   "form": "police",
+   "word": "police",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "警察",
+   "example_en": "He works as a police officer.",
+   "example_zh": "他是一位警察。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "token_index": 18,
+   "form": "officer",
+   "word": "officer",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "軍官;官員",
+   "example_en": "He's a police officer.",
+   "example_zh": "他是一位警察官員。",
+   "n": 3
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 4,
+   "form": "principal",
+   "word": "principal",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "(國中小)校長",
+   "example_en": "She's the principal of the school.",
+   "example_zh": "她是學校的校長。",
+   "n": 9
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 1,
+   "form": "nurse",
+   "word": "nurse",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "護士",
+   "example_en": "She's a compassionate nurse.",
+   "example_zh": "她是一位富有同情心的護士。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 4,
+   "form": "dentist",
+   "word": "dentist",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "牙醫",
+   "example_en": "She's a skilled dentist.",
+   "example_zh": "她是一位技術嫻熟的牙醫。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 1,
+   "form": "lawyer",
+   "word": "lawyer",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "律師",
+   "example_en": "She's a successful lawyer.",
+   "example_zh": "她是一位成功的律師。",
+   "n": 9
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 7,
+   "form": "judge",
+   "word": "judge",
+   "pos": "v./n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "判斷;審判;法官",
+   "example_en": "He's a fair judge.",
+   "example_zh": "他是一位公正的法官。",
+   "n": 7
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 1,
+   "form": "priest",
+   "word": "priest",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "牧師;神父",
+   "example_en": "He's a kind-hearted priest.",
+   "example_zh": "他是一位心地善良的牧師。",
+   "n": 8
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 1,
+   "form": "vote",
+   "word": "vote",
+   "pos": "v./n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "投票;選票",
+   "example_en": "It's time to vote.",
+   "example_zh": "是時候投票了。",
+   "n": 15
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 4,
+   "form": "president",
+   "word": "president",
+   "pos": "n.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "總統;總裁",
+   "example_en": "He's the president of the company.",
+   "example_zh": "他是公司的總裁。",
+   "n": 7
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 7,
+   "form": "government",
+   "word": "government",
+   "pos": "n.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "政府",
+   "example_en": "He works for the government.",
+   "example_zh": "他在政府工作。",
+   "n": 15
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 3,
+   "form": "quit",
+   "word": "quit",
+   "pos": "v.",
+   "unit_id": "IV-U18",
+   "gloss_zh": "放棄;離職",
+   "example_en": "She decided to quit her job.",
+   "example_zh": "她決定辭職。",
+   "n": 14
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 6,
+   "form": "work",
+   "word": "work",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "工作",
+   "example_en": "She enjoys her work.",
+   "example_zh": "她喜歡她的工作。",
+   "n": 18
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 8,
+   "form": "American",
+   "word": "American",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "美國人",
+   "example_en": "He is an American who grew up in New York.",
+   "example_zh": "他是一個在紐約長大的美國人。",
+   "n": 2
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 11,
+   "form": "foreigner",
+   "word": "foreigner",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "外國人",
+   "example_en": "He is a foreigner who speaks fluent Chinese.",
+   "example_zh": "他是一個會說流利中文的外國人。",
+   "n": 23
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 18,
+   "form": "female",
+   "word": "female",
+   "pos": "adj.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "女性的",
+   "example_en": "The female character is very brave.",
+   "example_zh": "這個女性角色非常勇敢。",
+   "n": 21
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 8,
+   "form": "character",
+   "word": "character",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "角色;性格",
+   "example_en": "The novel has many interesting characters.",
+   "example_zh": "這部小說有許多有趣的人物。",
+   "n": 9
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 9,
+   "form": "angel",
+   "word": "angel",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "天使",
+   "example_en": "According to the Bible, angels can fly.",
+   "example_zh": "根據聖經，天使可以飛翔。",
+   "n": 3
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 11,
+   "form": "dragon",
+   "word": "dragon",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "龍",
+   "example_en": "Dragons are mythical creatures in Chinese culture.",
+   "example_zh": "龍在中國文化中是神話生物。",
+   "n": 15
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 13,
+   "form": "beauty",
+   "word": "beauty",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "美貌;美人",
+   "example_en": "The beauty of nature is breathtaking.",
+   "example_zh": "大自然的美麗令人驚歎。",
+   "n": 6
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 16,
+   "form": "fool",
+   "word": "fool",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "傻瓜;笨蛋",
+   "example_en": "Don't be a fool and listen to him.",
+   "example_zh": "別做傻事，聽他的話。",
+   "n": 22
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 22,
+   "form": "enemy",
+   "word": "enemy",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "敵人",
+   "example_en": "The superhero fought against his enemy.",
+   "example_zh": "超級英雄與他的敵人搏鬥。",
+   "n": 18
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 26,
+   "form": "friend",
+   "word": "friend",
+   "pos": "n.",
+   "unit_id": "IV-U20",
+   "gloss_zh": "朋友",
+   "example_en": "She is my best friend.",
+   "example_zh": "她是我最好的朋友。",
+   "n": 24
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "token_index": 16,
+   "form": "skills",
+   "word": "skill",
+   "pos": "n.",
+   "unit_id": "IV-U19",
+   "gloss_zh": "技能",
+   "example_en": "He has excellent skills.",
+   "example_zh": "他擁有優秀的技能。",
+   "n": 8
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 5,
+   "form": "dial",
+   "word": "dial",
+   "pos": "v.",
+   "unit_id": "IV-U16",
+   "gloss_zh": "撥號(電話)",
+   "example_en": "Please dial this number.",
+   "example_zh": "請撥打這個號碼。",
+   "n": 3
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "token_index": 11,
+   "form": "message",
+   "word": "message",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "口信;訊息",
+   "example_en": "He left a message for you.",
+   "example_zh": "他給你留了一條訊息。",
+   "n": 21
+  },
+  {
+   "para": 10,
+   "sent": 5,
+   "token_index": 3,
+   "form": "mail carrier",
+   "word": "mail carrier",
+   "pos": "n.",
+   "unit_id": "IV-U17",
+   "gloss_zh": "郵差=mailman",
+   "example_en": "The mail carrier delivered the mail.",
+   "example_zh": "郵差送遞了郵件。",
+   "n": 15
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "IV-U16",
+   "n": 1,
+   "word": "dentist",
+   "pos": "n.",
+   "gloss_zh": "牙醫",
+   "example_en": "She's a skilled dentist.",
+   "example_zh": "她是一位技術嫻熟的牙醫。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 2,
+   "word": "department",
+   "pos": "n.",
+   "gloss_zh": "部門",
+   "example_en": "He works in the HR department.",
+   "example_zh": "他在人力資源部門工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 3,
+   "word": "dial",
+   "pos": "v.",
+   "gloss_zh": "撥號(電話)",
+   "example_en": "Please dial this number.",
+   "example_zh": "請撥打這個號碼。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 4,
+   "word": "diplomat",
+   "pos": "n.",
+   "gloss_zh": "外交官",
+   "example_en": "He's a diplomat from France.",
+   "example_zh": "他是法國的一位外交官。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 5,
+   "word": "doctor",
+   "pos": "n.",
+   "gloss_zh": "醫生",
+   "example_en": "She's a kind doctor.",
+   "example_zh": "她是一位和善的醫生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 6,
+   "word": "driver",
+   "pos": "n.",
+   "gloss_zh": "司機",
+   "example_en": "He's a taxi driver.",
+   "example_zh": "他是一位計程車司機。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 7,
+   "word": "e-mail",
+   "pos": "n.",
+   "gloss_zh": "電子郵件",
+   "example_en": "I'll send you an e-mail.",
+   "example_zh": "我會發送一封電子郵件給你。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 8,
+   "word": "elect",
+   "pos": "v.",
+   "gloss_zh": "選舉; 選擇",
+   "example_en": "They will elect a new president.",
+   "example_zh": "他們將選舉一位新總統。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 9,
+   "word": "employ",
+   "pos": "v.",
+   "gloss_zh": "僱用",
+   "example_en": "They plan to employ new staff.",
+   "example_zh": "他們計畫僱用新的員工。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 10,
+   "word": "engineer",
+   "pos": "n.",
+   "gloss_zh": "工程師",
+   "example_en": "He's an experienced engineer.",
+   "example_zh": "他是一位經驗豐富的工程師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 11,
+   "word": "farmer",
+   "pos": "n.",
+   "gloss_zh": "農夫",
+   "example_en": "He's a hardworking farmer.",
+   "example_zh": "他是一位勤勞的農夫。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 12,
+   "word": "file",
+   "pos": "n.",
+   "gloss_zh": "資料夾",
+   "example_en": "She put the papers in a blue file.",
+   "example_zh": "她把文件放進一個藍色資料夾裡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 13,
+   "word": "fisherman",
+   "pos": "n.",
+   "gloss_zh": "漁夫",
+   "example_en": "He's a skilled fisherman.",
+   "example_zh": "他是一位技術嫻熟的漁夫。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 14,
+   "word": "form",
+   "pos": "v./n.",
+   "gloss_zh": "形成;表格",
+   "example_en": "Please fill out this form.",
+   "example_zh": "請填寫這份表格。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 15,
+   "word": "government",
+   "pos": "n.",
+   "gloss_zh": "政府",
+   "example_en": "He works for the government.",
+   "example_zh": "他在政府工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 16,
+   "word": "guide",
+   "pos": "n.",
+   "gloss_zh": "嚮導",
+   "example_en": "She's a knowledgeable guide.",
+   "example_zh": "她是一位知識豐富的導遊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 17,
+   "word": "hairdresser",
+   "pos": "n.",
+   "gloss_zh": "美髮師",
+   "example_en": "She's a professional hairdresser.",
+   "example_zh": "她是一位專業的美髮師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 18,
+   "word": "hire",
+   "pos": "v.",
+   "gloss_zh": "僱用",
+   "example_en": "They decided to hire him.",
+   "example_zh": "他們決定聘請他。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U16",
+   "n": 19,
+   "word": "housewife",
+   "pos": "n.",
+   "gloss_zh": "家庭主婦",
+   "example_en": "She's a dedicated housewife.",
+   "example_zh": "她是一位盡責的家庭主婦。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 1,
+   "word": "information",
+   "pos": "n.",
+   "gloss_zh": "資訊",
+   "example_en": "He's searching for information.",
+   "example_zh": "他正在尋找資訊。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 2,
+   "word": "Internet",
+   "pos": "n.",
+   "gloss_zh": "網路",
+   "example_en": "He spends a lot of time on the Internet.",
+   "example_zh": "他在網際網路上花了很多時間。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 3,
+   "word": "interrupt",
+   "pos": "v.",
+   "gloss_zh": "打斷(談話和工作等)",
+   "example_en": "Please don't interrupt.",
+   "example_zh": "請不要打斷。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 4,
+   "word": "interview",
+   "pos": "n.",
+   "gloss_zh": "面試;採訪",
+   "example_en": "He has an interview tomorrow.",
+   "example_zh": "他明天有一次面試。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 5,
+   "word": "job",
+   "pos": "n.",
+   "gloss_zh": "職業;工作",
+   "example_en": "She found a new job.",
+   "example_zh": "她找到了一份新工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 6,
+   "word": "journalist",
+   "pos": "n.",
+   "gloss_zh": "新聞記者",
+   "example_en": "She works as a journalist.",
+   "example_zh": "她是一位新聞記者。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 7,
+   "word": "judge",
+   "pos": "v./n.",
+   "gloss_zh": "判斷;審判;法官",
+   "example_en": "He's a fair judge.",
+   "example_zh": "他是一位公正的法官。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 8,
+   "word": "knowledge",
+   "pos": "n.",
+   "gloss_zh": "知識",
+   "example_en": "He has vast knowledge.",
+   "example_zh": "他擁有豐富的知識。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 9,
+   "word": "lawyer",
+   "pos": "n.",
+   "gloss_zh": "律師",
+   "example_en": "She's a successful lawyer.",
+   "example_zh": "她是一位成功的律師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 10,
+   "word": "letter",
+   "pos": "n.",
+   "gloss_zh": "信件",
+   "example_en": "He received a letter from her.",
+   "example_zh": "他收到了她的一封信。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 11,
+   "word": "link",
+   "pos": "n.",
+   "gloss_zh": "(網路上的)連結",
+   "example_en": "Click on the link to learn more.",
+   "example_zh": "點擊連結以了解更多。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 12,
+   "word": "list",
+   "pos": "v./n.",
+   "gloss_zh": "列出來;清單;名冊",
+   "example_en": "She made a list of groceries.",
+   "example_zh": "她列了一個雜貨清單。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 13,
+   "word": "magician",
+   "pos": "n.",
+   "gloss_zh": "魔術師",
+   "example_en": "He is a famous magician who can perform astonishing tricks.",
+   "example_zh": "他是一位著名的魔術師，可以表演令人驚奇的戲法。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 14,
+   "word": "mail",
+   "pos": "n.",
+   "gloss_zh": "郵件",
+   "example_en": "I'll send you the mail tomorrow.",
+   "example_zh": "我明天會把郵件寄給你。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 15,
+   "word": "mail carrier",
+   "pos": "n.",
+   "gloss_zh": "郵差=mailman",
+   "example_en": "The mail carrier delivered the mail.",
+   "example_zh": "郵差送遞了郵件。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 16,
+   "word": "manager",
+   "pos": "n.",
+   "gloss_zh": "經理",
+   "example_en": "She's the manager of this store.",
+   "example_zh": "她是這家店的經理。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 17,
+   "word": "matter",
+   "pos": "n.",
+   "gloss_zh": "事情;問題",
+   "example_en": "It's a serious matter.",
+   "example_zh": "這是一個嚴重的問題。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 18,
+   "word": "mechanic",
+   "pos": "n.",
+   "gloss_zh": "技工",
+   "example_en": "He's a skilled mechanic.",
+   "example_zh": "他是一位技藝高超的技工。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 19,
+   "word": "meeting",
+   "pos": "n.",
+   "gloss_zh": "會議;集會",
+   "example_en": "He's in a meeting right now.",
+   "example_zh": "他現在正在開會。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 20,
+   "word": "member",
+   "pos": "n.",
+   "gloss_zh": "成員",
+   "example_en": "She's a valuable member.",
+   "example_zh": "她是一位寶貴的成員。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 21,
+   "word": "message",
+   "pos": "n.",
+   "gloss_zh": "口信;訊息",
+   "example_en": "He left a message for you.",
+   "example_zh": "他給你留了一條訊息。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 22,
+   "word": "method",
+   "pos": "n.",
+   "gloss_zh": "方法",
+   "example_en": "She uses a unique method.",
+   "example_zh": "她使用了一種獨特的方法。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 23,
+   "word": "model",
+   "pos": "n.",
+   "gloss_zh": "模範;模特兒",
+   "example_en": "She's a famous model.",
+   "example_zh": "她是一位著名的模特。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U17",
+   "n": 24,
+   "word": "musician",
+   "pos": "n.",
+   "gloss_zh": "音樂家",
+   "example_en": "He's a talented musician.",
+   "example_zh": "他是一位才華橫溢的音樂家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 1,
+   "word": "nurse",
+   "pos": "n.",
+   "gloss_zh": "護士",
+   "example_en": "She's a compassionate nurse.",
+   "example_zh": "她是一位富有同情心的護士。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 2,
+   "word": "office",
+   "pos": "n.",
+   "gloss_zh": "辦公室",
+   "example_en": "She works in an office.",
+   "example_zh": "她在一個辦公室工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 3,
+   "word": "officer",
+   "pos": "n.",
+   "gloss_zh": "軍官;官員",
+   "example_en": "He's a police officer.",
+   "example_zh": "他是一位警察官員。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 4,
+   "word": "painter",
+   "pos": "n.",
+   "gloss_zh": "油漆工;油畫家",
+   "example_en": "He's a talented painter.",
+   "example_zh": "他是一位才華橫溢的畫家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 5,
+   "word": "plan",
+   "pos": "n.",
+   "gloss_zh": "計畫;方案",
+   "example_en": "Let's discuss the plan.",
+   "example_zh": "讓我們討論一下這個計畫。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 6,
+   "word": "police",
+   "pos": "n.",
+   "gloss_zh": "警察",
+   "example_en": "He works as a police officer.",
+   "example_zh": "他是一位警察。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 7,
+   "word": "president",
+   "pos": "n.",
+   "gloss_zh": "總統;總裁",
+   "example_en": "He's the president of the company.",
+   "example_zh": "他是公司的總裁。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 8,
+   "word": "priest",
+   "pos": "n.",
+   "gloss_zh": "牧師;神父",
+   "example_en": "He's a kind-hearted priest.",
+   "example_zh": "他是一位心地善良的牧師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 9,
+   "word": "principal",
+   "pos": "n.",
+   "gloss_zh": "(國中小)校長",
+   "example_en": "She's the principal of the school.",
+   "example_zh": "她是學校的校長。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 10,
+   "word": "printer",
+   "pos": "n.",
+   "gloss_zh": "印表機;印刷業者",
+   "example_en": "The printer is out of ink.",
+   "example_zh": "這個印表機沒墨水了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 11,
+   "word": "problem",
+   "pos": "n.",
+   "gloss_zh": "問題",
+   "example_en": "He solved the problem quickly.",
+   "example_zh": "他迅速解決了問題。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 12,
+   "word": "professor",
+   "pos": "n.",
+   "gloss_zh": "教授",
+   "example_en": "He's a renowned professor.",
+   "example_zh": "他是一位著名的教授。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 13,
+   "word": "project",
+   "pos": "n.",
+   "gloss_zh": "專案;企劃案",
+   "example_en": "We're working on a new project.",
+   "example_zh": "我們正在進行一個新專案。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 14,
+   "word": "quit",
+   "pos": "v.",
+   "gloss_zh": "放棄;離職",
+   "example_en": "She decided to quit her job.",
+   "example_zh": "她決定辭職。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 15,
+   "word": "report",
+   "pos": "n.",
+   "gloss_zh": "報告",
+   "example_en": "He's writing a report.",
+   "example_zh": "他正在撰寫一份報告。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U18",
+   "n": 16,
+   "word": "reporter",
+   "pos": "n.",
+   "gloss_zh": "記者",
+   "example_en": "She works as a reporter.",
+   "example_zh": "她是一位記者。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 1,
+   "word": "sailor",
+   "pos": "n.",
+   "gloss_zh": "水手",
+   "example_en": "He's a seasoned sailor.",
+   "example_zh": "他是一位經驗豐富的水手。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 2,
+   "word": "salesman",
+   "pos": "n.",
+   "gloss_zh": "推銷員",
+   "example_en": "He's a persuasive salesman.",
+   "example_zh": "他是一位口才流利的業務員。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 3,
+   "word": "scientist",
+   "pos": "n.",
+   "gloss_zh": "科學家",
+   "example_en": "He's a brilliant scientist.",
+   "example_zh": "他是一位傑出的科學家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 4,
+   "word": "screen",
+   "pos": "n.",
+   "gloss_zh": "螢幕",
+   "example_en": "The screen is broken.",
+   "example_zh": "這個螢幕壞了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 5,
+   "word": "secretary",
+   "pos": "n.",
+   "gloss_zh": "秘書",
+   "example_en": "She works as a secretary.",
+   "example_zh": "她是一位秘書。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 6,
+   "word": "shopkeeper",
+   "pos": "n.",
+   "gloss_zh": "店主",
+   "example_en": "He's the shopkeeper of this store.",
+   "example_zh": "他是這家店的店主。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 7,
+   "word": "singer",
+   "pos": "n.",
+   "gloss_zh": "歌手",
+   "example_en": "She's a talented singer.",
+   "example_zh": "她是一位才華橫溢的歌手。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 8,
+   "word": "skill",
+   "pos": "n.",
+   "gloss_zh": "技能",
+   "example_en": "He has excellent skills.",
+   "example_zh": "他擁有優秀的技能。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 9,
+   "word": "soldier",
+   "pos": "n.",
+   "gloss_zh": "士兵",
+   "example_en": "He's a brave soldier.",
+   "example_zh": "他是一位勇敢的士兵。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 10,
+   "word": "student",
+   "pos": "n.",
+   "gloss_zh": "學生",
+   "example_en": "She's a diligent student.",
+   "example_zh": "她是一位用功的學生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 11,
+   "word": "teacher",
+   "pos": "n.",
+   "gloss_zh": "老師",
+   "example_en": "He's a dedicated teacher.",
+   "example_zh": "他是一位盡責的教師。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 12,
+   "word": "team",
+   "pos": "n.",
+   "gloss_zh": "團隊",
+   "example_en": "They're part of the same team.",
+   "example_zh": "他們是同一個團隊的一部分。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 13,
+   "word": "trade",
+   "pos": "n.",
+   "gloss_zh": "交易;買賣",
+   "example_en": "He works in the import/export trade.",
+   "example_zh": "他在進出口貿易工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 14,
+   "word": "vendor",
+   "pos": "n.",
+   "gloss_zh": "小販",
+   "example_en": "He's a street vendor.",
+   "example_zh": "他是一位街頭攤販。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 15,
+   "word": "vote",
+   "pos": "v./n.",
+   "gloss_zh": "投票;選票",
+   "example_en": "It's time to vote.",
+   "example_zh": "是時候投票了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 16,
+   "word": "waiter",
+   "pos": "n.",
+   "gloss_zh": "服務生",
+   "example_en": "He works as a waiter.",
+   "example_zh": "他是一位服務生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 17,
+   "word": "waitress",
+   "pos": "n.",
+   "gloss_zh": "女服務生",
+   "example_en": "She's a friendly waitress.",
+   "example_zh": "她是一位友善的女服務生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 18,
+   "word": "work",
+   "pos": "n.",
+   "gloss_zh": "工作",
+   "example_en": "She enjoys her work.",
+   "example_zh": "她喜歡她的工作。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 19,
+   "word": "worker",
+   "pos": "n.",
+   "gloss_zh": "工人",
+   "example_en": "He's a hardworking worker.",
+   "example_zh": "他是一位勤奮的工人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U19",
+   "n": 20,
+   "word": "writer",
+   "pos": "n.",
+   "gloss_zh": "作家",
+   "example_en": "She's a talented writer.",
+   "example_zh": "她是一位才華橫溢的作家。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 1,
+   "word": "adult",
+   "pos": "n.",
+   "gloss_zh": "成人",
+   "example_en": "The movie is only suitable for adults.",
+   "example_zh": "這部電影只適合成人觀看。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 2,
+   "word": "American",
+   "pos": "n.",
+   "gloss_zh": "美國人",
+   "example_en": "He is an American who grew up in New York.",
+   "example_zh": "他是一個在紐約長大的美國人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 3,
+   "word": "angel",
+   "pos": "n.",
+   "gloss_zh": "天使",
+   "example_en": "According to the Bible, angels can fly.",
+   "example_zh": "根據聖經，天使可以飛翔。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 4,
+   "word": "aunt",
+   "pos": "n.",
+   "gloss_zh": "阿姨;伯(叔、舅)母",
+   "example_en": "My aunt lives in Canada.",
+   "example_zh": "我的阿姨住在加拿大。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 5,
+   "word": "baby",
+   "pos": "n.",
+   "gloss_zh": "嬰孩",
+   "example_en": "The baby is sleeping soundly.",
+   "example_zh": "嬰兒正在安睡。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 6,
+   "word": "beauty",
+   "pos": "n.",
+   "gloss_zh": "美貌;美人",
+   "example_en": "The beauty of nature is breathtaking.",
+   "example_zh": "大自然的美麗令人驚歎。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 7,
+   "word": "boy",
+   "pos": "n.",
+   "gloss_zh": "男孩",
+   "example_en": "The boy is playing with his toy car.",
+   "example_zh": "男孩正在玩他的玩具車。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 8,
+   "word": "brother",
+   "pos": "n.",
+   "gloss_zh": "兄弟",
+   "example_en": "My brother is studying in college.",
+   "example_zh": "我的兄弟正在大學就讀。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 9,
+   "word": "character",
+   "pos": "n.",
+   "gloss_zh": "角色;性格",
+   "example_en": "The novel has many interesting characters.",
+   "example_zh": "這部小說有許多有趣的人物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 10,
+   "word": "child",
+   "pos": "n.",
+   "gloss_zh": "小孩子",
+   "example_en": "She is very good with children.",
+   "example_zh": "她對孩子很有耐心。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 11,
+   "word": "cousin",
+   "pos": "n.",
+   "gloss_zh": "表(堂)兄弟姊妹",
+   "example_en": "My cousin lives in Australia.",
+   "example_zh": "我的表兄弟/表姊妹住在澳洲。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 12,
+   "word": "crowd",
+   "pos": "n.",
+   "gloss_zh": "民眾",
+   "example_en": "There was a large crowd at the concert.",
+   "example_zh": "音樂會上有很多人群。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 13,
+   "word": "customer",
+   "pos": "n.",
+   "gloss_zh": "顧客",
+   "example_en": "The store treats every customer with respect.",
+   "example_zh": "這家商店對每位顧客都非常尊重。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 14,
+   "word": "daughter",
+   "pos": "n.",
+   "gloss_zh": "女兒",
+   "example_en": "His daughter is getting married next month.",
+   "example_zh": "他的女兒下個月就要結婚了。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 15,
+   "word": "dragon",
+   "pos": "n.",
+   "gloss_zh": "龍",
+   "example_en": "Dragons are mythical creatures in Chinese culture.",
+   "example_zh": "龍在中國文化中是神話生物。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 16,
+   "word": "elder",
+   "pos": "adj.",
+   "gloss_zh": "年長的",
+   "example_en": "She is the elder sister in the family.",
+   "example_zh": "她是家裡的年長姐姐。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 17,
+   "word": "elder",
+   "pos": "n.",
+   "gloss_zh": "長輩",
+   "example_en": "The village elder is respected by all.",
+   "example_zh": "村裡的長者受到大家的尊敬。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 18,
+   "word": "enemy",
+   "pos": "n.",
+   "gloss_zh": "敵人",
+   "example_en": "The superhero fought against his enemy.",
+   "example_zh": "超級英雄與他的敵人搏鬥。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 19,
+   "word": "family",
+   "pos": "n.",
+   "gloss_zh": "家庭",
+   "example_en": "Family is important to him.",
+   "example_zh": "家庭對他很重要。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 20,
+   "word": "father",
+   "pos": "n.",
+   "gloss_zh": "爸爸",
+   "example_en": "His father works as a doctor.",
+   "example_zh": "他的父親是一名醫生。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 21,
+   "word": "female",
+   "pos": "adj.",
+   "gloss_zh": "女性的",
+   "example_en": "The female character is very brave.",
+   "example_zh": "這個女性角色非常勇敢。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 22,
+   "word": "fool",
+   "pos": "n.",
+   "gloss_zh": "傻瓜;笨蛋",
+   "example_en": "Don't be a fool and listen to him.",
+   "example_zh": "別做傻事，聽他的話。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 23,
+   "word": "foreigner",
+   "pos": "n.",
+   "gloss_zh": "外國人",
+   "example_en": "He is a foreigner who speaks fluent Chinese.",
+   "example_zh": "他是一個會說流利中文的外國人。",
+   "used": true
+  },
+  {
+   "unit_id": "IV-U20",
+   "n": 24,
+   "word": "friend",
+   "pos": "n.",
+   "gloss_zh": "朋友",
+   "example_en": "She is my best friend.",
+   "example_zh": "她是我最好的朋友。",
+   "used": true
+  }
+ ]
+}

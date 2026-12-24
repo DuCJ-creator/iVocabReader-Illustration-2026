@@ -1,0 +1,2466 @@
+{
+ "id": "III-R5",
+ "book": "III",
+ "units": "U21-25",
+ "unit_ids": [
+  "III-U21",
+  "III-U22",
+  "III-U23",
+  "III-U24",
+  "III-U25"
+ ],
+ "title_en": "The Marvelous World of Gold in Nature",
+ "title_zh": "自然界中黃金的奇妙世界",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Gold is a precious and rare metal that has fascinated people for centuries.",
+     "zh": "黃金是一種珍貴而稀有的金屬，幾個世紀以來一直吸引著人們。"
+    },
+    {
+     "en": "Its bright color and great weight make it valuable, even in very small amounts.",
+     "zh": "它明亮的顏色和沉重的重量使它很有價值，即使數量很少也是如此。"
+    },
+    {
+     "en": "In nature, gold is often found in narrow lines inside hard rock, deep under the ground.",
+     "zh": "在自然界，黃金常出現在地下深處堅硬岩石中的狹窄紋路裡。"
+    },
+    {
+     "en": "A single piece may be tiny, but it can still be worth a lot of money.",
+     "zh": "單獨一小塊可能很小，但仍然可能值很多錢。"
+    },
+    {
+     "en": "Finding it is slow and difficult work, yet many people are sure the reward is worth the effort.",
+     "zh": "尋找黃金是緩慢而困難的工作，但許多人確信這份回報值得付出努力。"
+    },
+    {
+     "en": "For them, gold seems almost magic, although its power is real and can be explained by science.",
+     "zh": "對他們來說，黃金幾乎像有魔力一樣，儘管它的力量是真實的，而且可以用科學解釋。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Gold is unique because it does not easily react with air or water.",
+     "zh": "黃金很獨特，因為它不容易與空氣或水發生反應。"
+    },
+    {
+     "en": "It stays bright for a long time and does not rust like ordinary iron.",
+     "zh": "它能長時間保持明亮，不會像普通的鐵一樣生鏽。"
+    },
+    {
+     "en": "This makes it perfect for jewelry, coins, and special objects that people want to keep.",
+     "zh": "這使它非常適合製作珠寶、硬幣，以及人們想保存的特別物品。"
+    },
+    {
+     "en": "A plain gold ring and a popular gold necklace may look different, but both are made of the same metal.",
+     "zh": "一枚樸素的金戒指和一條受歡迎的金項鍊看起來可能不同，但兩者都是由同一種金屬製成的。"
+    },
+    {
+     "en": "Large bars are kept in banks, while medium and small pieces are used in watches and phones.",
+     "zh": "大型金條存放在銀行裡，中型和小型金塊則用於手錶和手機。"
+    },
+    {
+     "en": "The maximum amount in a single phone is very little, but millions of phones together contain a lot of gold.",
+     "zh": "單支手機中黃金的最大含量非常少，但數百萬支手機加起來含有大量黃金。"
+    },
+    {
+     "en": "Mass production of phones is one reason why recycling old devices is now necessary.",
+     "zh": "手機的大量生產，是現在回收舊設備變得必要的原因之一。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Mining gold can have serious and negative effects on the land.",
+     "zh": "開採黃金可能對土地造成嚴重而負面的影響。"
+    },
+    {
+     "en": "Large machines are loud and noisy, and they can make the air thick with dust.",
+     "zh": "大型機器聲音大又吵鬧，還會讓空氣中充滿濃厚的灰塵。"
+    },
+    {
+     "en": "When the machines are off at night, the valley is quiet again.",
+     "zh": "夜晚機器關閉時，山谷又恢復安靜。"
+    },
+    {
+     "en": "In the near future, dirty water from the mine may flow into a river and harm fish and other animals.",
+     "zh": "在不久的將來，礦場的髒水可能流入河流，傷害魚類和其他動物。"
+    },
+    {
+     "en": "For poor communities near a mine, the damage can be terrible.",
+     "zh": "對礦場附近的貧困社區來說，這種損害可能非常糟糕。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "People may feel scared when a sudden flood or accident happens.",
+     "zh": "當突如其來的洪水或意外發生時，人們可能會感到害怕。"
+    },
+    {
+     "en": "Some workers are patient and careful, but even careful work can be dangerous.",
+     "zh": "有些工人有耐心又謹慎，但即使謹慎工作也可能有危險。"
+    },
+    {
+     "en": "It is wrong to take gold in a way that destroys a whole valley.",
+     "zh": "以摧毀整個山谷的方式取得黃金是錯誤的。"
+    },
+    {
+     "en": "A safe and regular system of checks can protect both workers and nature.",
+     "zh": "安全而定期的檢查制度，能同時保護工人和自然。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Despite the problems, many people still feel lucky when they find even a little gold.",
+     "zh": "儘管有這些問題，許多人找到哪怕一點點黃金時，仍然覺得很幸運。"
+    },
+    {
+     "en": "A quick look at a river may show a bright piece among wet stones.",
+     "zh": "快速看一眼河流，可能會在潮濕的石頭間發現一塊明亮的黃金。"
+    },
+    {
+     "en": "It is possible to shape gold into small coins, large bars, or fine jewelry.",
+     "zh": "黃金可以被製成小硬幣、大金條或精美的珠寶。"
+    },
+    {
+     "en": "The latest technology can find and clean gold in a more careful way.",
+     "zh": "最新的技術能以更謹慎的方式尋找和提煉黃金。"
+    },
+    {
+     "en": "New machines make less noise than old ones, and they use less water.",
+     "zh": "新機器比舊機器噪音更小，用水也更少。"
+    },
+    {
+     "en": "The next step is to make recycled gold a welcome material in more products.",
+     "zh": "下一步是讓回收黃金成為更多產品中受歡迎的材料。"
+    },
+    {
+     "en": "This is a positive change, because it reduces the need for new mines.",
+     "zh": "這是一個正面的改變，因為它減少了對新礦場的需求。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "The main reason engineers choose gold is that it does not rust and carries signals very well.",
+     "zh": "工程師選擇黃金的主要原因是它不會生鏽，而且傳導訊號的效果很好。"
+    },
+    {
+     "en": "In a phone, a tiny amount sits in the upper part of a chip or the middle part of a circuit board.",
+     "zh": "在手機裡，微量的黃金位於晶片的上部，或電路板的中間部分。"
+    },
+    {
+     "en": "A super-thin layer of gold can protect parts inside a satellite.",
+     "zh": "一層超薄的黃金可以保護衛星內部的零件。"
+    },
+    {
+     "en": "Gold also has a major role in some medical treatments.",
+     "zh": "黃金在某些醫療治療中也扮演重要的角色。"
+    },
+    {
+     "en": "Its useful properties can help doctors treat certain diseases, for example arthritis.",
+     "zh": "它有用的特性可以幫助醫生治療某些疾病，例如關節炎。"
+    },
+    {
+     "en": "This is only a minor use compared with jewelry, but it is still important.",
+     "zh": "與珠寶相比，這只是一個次要的用途，但仍然重要。"
+    },
+    {
+     "en": "A personal story from a patient may sound marvelous, yet doctors must test every treatment carefully.",
+     "zh": "病人的個人故事聽起來可能很了不起，但醫生必須仔細測試每一種治療方法。"
+    },
+    {
+     "en": "The latter point is necessary: hope is not the same as proof.",
+     "zh": "後面這一點是必要的：希望並不等於證據。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Gold has played a special role in history for a long time.",
+     "zh": "黃金在歷史上長期扮演著特別的角色。"
+    },
+    {
+     "en": "Ancient kings kept it in private rooms and wore it to show that they were rich and powerful.",
+     "zh": "古代國王把黃金保存在私人房間裡，並佩戴它來顯示自己的富有和權力。"
+    },
+    {
+     "en": "For ordinary people, gold was a sign of a better life, even if they owned very little.",
+     "zh": "對普通人來說，黃金是更好生活的象徵，即使他們擁有的很少。"
+    },
+    {
+     "en": "Some believed gold had magic power and could keep them safe.",
+     "zh": "有些人相信黃金有魔力，能保護他們安全。"
+    },
+    {
+     "en": "Others made simple, tidy boxes to hold a single coin as a family treasure.",
+     "zh": "另一些人製作簡單整齊的盒子，把一枚硬幣當作傳家寶保存。"
+    },
+    {
+     "en": "A pale gold color in an old painting can still look pleasant and peaceful today.",
+     "zh": "古畫中黯淡的金色，至今看起來仍然令人愉悅而寧靜。"
+    },
+    {
+     "en": "Pop songs, movies, and stories still use gold as a symbol of success.",
+     "zh": "流行歌曲、電影和故事仍然把黃金當作成功的象徵。"
+    },
+    {
+     "en": "Such stories are popular because gold is both beautiful and rare.",
+     "zh": "這樣的故事很受歡迎，因為黃金既美麗又稀有。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In a museum, visitors can see a nice display of gold objects on the left side of a wide hall.",
+     "zh": "在博物館裡，參觀者可以在寬廣大廳的左側看到精美的黃金物品展示。"
+    },
+    {
+     "en": "The last room shows the primary uses of gold in modern life, from phones to medicine.",
+     "zh": "最後一個展覽廳展示黃金在現代生活中的主要用途，從手機到醫療都有。"
+    },
+    {
+     "en": "A secondary display explains how gold is recycled from old devices.",
+     "zh": "次要展區則說明黃金如何從舊設備中回收。"
+    },
+    {
+     "en": "The lights are low and the room is silent, so the gold looks soft and warm.",
+     "zh": "燈光昏暗，房間寂靜，因此黃金看起來柔和而溫暖。"
+    },
+    {
+     "en": "A copy of a gold coin, made for visitors to hold, is smooth and soft to the touch.",
+     "zh": "一枚供參觀者拿取的金幣複製品，摸起來光滑柔軟。"
+    },
+    {
+     "en": "A sharp tool and a straight line on a map show where miners once dug.",
+     "zh": "一把鋒利的工具和地圖上的一條直線，顯示礦工曾經挖掘的地方。"
+    },
+    {
+     "en": "It may seem strange that such a small metal can cause such large problems.",
+     "zh": "如此小的一種金屬竟然能造成如此大的問題，這可能看起來很奇怪。"
+    },
+    {
+     "en": "Similar problems appear with other metals, but gold is special because people want it so much.",
+     "zh": "其他金屬也會出現類似的問題，但黃金很特別，因為人們非常想要它。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Late visitors may miss the guide, who is ready to answer questions at the right time.",
+     "zh": "遲到的參觀者可能會錯過導覽員；導覽員隨時準備在適當的時間回答問題。"
+    },
+    {
+     "en": "The total amount of gold in the museum is not large, but its story is terrific and true.",
+     "zh": "博物館裡黃金的總量不大，但它的故事非常精彩而且真實。"
+    },
+    {
+     "en": "The least important object in the room may still teach a useful lesson.",
+     "zh": "房間裡最不重要的物品，仍然可能帶來有用的啟示。"
+    },
+    {
+     "en": "That is the usual lesson: valuable things must be used with care.",
+     "zh": "這就是常見的啟示：有價值的東西必須謹慎使用。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In conclusion, gold is wonderful to study because it connects nature, history, and technology.",
+     "zh": "總而言之，黃金非常值得研究，因為它連結了自然、歷史和科技。"
+    },
+    {
+     "en": "It is likely to remain valuable, but its true value depends on how we get it and use it.",
+     "zh": "它很可能仍然有價值，但它真正的價值取決於我們如何取得和使用它。"
+    },
+    {
+     "en": "If we recycle more and mine with care, gold can remain a precious metal without causing terrible harm.",
+     "zh": "如果我們多回收、謹慎開採，黃金就能繼續是珍貴的金屬，而不造成嚴重的傷害。"
+    },
+    {
+     "en": "Then its bright color will remind us not only of wealth, but also of our duty to protect the earth.",
+     "zh": "那時，它明亮的顏色提醒我們的不只是財富，還有保護地球的責任。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 3,
+   "form": "precious",
+   "word": "precious",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "珍貴的",
+   "example_en": "Time with family is precious.",
+   "example_zh": "與家人在一起的時間是珍貴的。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 5,
+   "form": "rare",
+   "word": "rare",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "稀有的",
+   "example_en": "It's rare to find such a unique item.",
+   "example_zh": "能找到這樣獨特的物品是罕見的。",
+   "n": 18
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 8,
+   "form": "valuable",
+   "word": "valuable",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "有價值的",
+   "example_en": "The necklace was very valuable.",
+   "example_zh": "這條項鍊非常有價值。",
+   "n": 12
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 12,
+   "form": "small",
+   "word": "small",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "小的",
+   "example_en": "She lives in a small apartment.",
+   "example_zh": "她住在一個小公寓裡。",
+   "n": 12
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 7,
+   "form": "narrow",
+   "word": "narrow",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "窄的",
+   "example_en": "The road became narrow as they entered the village.",
+   "example_zh": "他們進入村莊時，道路變窄了。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 1,
+   "form": "single",
+   "word": "single",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "單一的;獨身的",
+   "example_en": "She's a single mother.",
+   "example_zh": "她是一個單親母親。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 5,
+   "form": "tiny",
+   "word": "tiny",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "微小的",
+   "example_en": "The kitten was tiny when it was born.",
+   "example_zh": "小貓出生時非常小。",
+   "n": 5
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 3,
+   "form": "slow",
+   "word": "slow",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "慢慢的",
+   "example_en": "The traffic was slow moving.",
+   "example_zh": "交通很緩慢。",
+   "n": 11
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 11,
+   "form": "sure",
+   "word": "sure",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "有把握的",
+   "example_en": "Are you sure about your decision?",
+   "example_zh": "你對你的決定確定嗎？",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 5,
+   "form": "magic",
+   "word": "magic",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "有魔力的",
+   "example_en": "The magician performed magic tricks.",
+   "example_zh": "魔術師表演了魔術。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 10,
+   "form": "real",
+   "word": "real",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "真正的",
+   "example_en": "That's a real diamond necklace.",
+   "example_zh": "那是一條真正的鑽石項鍊。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 2,
+   "form": "unique",
+   "word": "unique",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "獨特的",
+   "example_en": "Each snowflake is unique.",
+   "example_zh": "每一片雪花都是獨一無二的。",
+   "n": 8
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 5,
+   "form": "long",
+   "word": "long",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "長的",
+   "example_en": "The movie was too long for me.",
+   "example_zh": "這部電影對我來說太長了。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 12,
+   "form": "ordinary",
+   "word": "ordinary",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "平常的",
+   "example_en": "It was just an ordinary day.",
+   "example_zh": "那只是一個普通的日子。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 3,
+   "form": "perfect",
+   "word": "perfect",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "完美的",
+   "example_en": "The weather was perfect for a picnic.",
+   "example_zh": "這種天氣非常適合野餐。",
+   "n": 4
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 8,
+   "form": "special",
+   "word": "special",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "特別的",
+   "example_en": "Today is a special day for us.",
+   "example_zh": "今天對我們來說是個特別的日子。",
+   "n": 13
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 1,
+   "form": "plain",
+   "word": "plain",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "樸素的;原味的",
+   "example_en": "She wore a plain white dress.",
+   "example_zh": "她穿了一條素白色的洋裝。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 6,
+   "form": "popular",
+   "word": "popular",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "受歡迎的",
+   "example_en": "The movie became very popular.",
+   "example_zh": "這部電影變得非常受歡迎。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 18,
+   "form": "same",
+   "word": "same",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "同樣的",
+   "example_en": "They wore the same outfit.",
+   "example_zh": "他們穿著相同的服裝。",
+   "n": 2
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 0,
+   "form": "Large",
+   "word": "large",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "巨大的;龐大的",
+   "example_en": "She bought a large pizza for the party.",
+   "example_zh": "她為派對買了一個大披薩。",
+   "n": 1
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 7,
+   "form": "medium",
+   "word": "medium",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "中等的;中間的",
+   "example_en": "She ordered a medium-sized pizza.",
+   "example_zh": "她點了一個中等大小的披薩。",
+   "n": 7
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 1,
+   "form": "maximum",
+   "word": "maximum",
+   "pos": "n./adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "最大限度(的)",
+   "example_en": "The maximum speed limit is 70 mph.",
+   "example_zh": "最高速度限制是70英哩/小時。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "token_index": 9,
+   "form": "little",
+   "word": "little",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "一點點",
+   "example_en": "She has very little free time.",
+   "example_zh": "她幾乎沒有空檔時間。",
+   "n": 9
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 0,
+   "form": "Mass",
+   "word": "mass",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "大量的",
+   "example_en": "The rock concert drew a mass audience.",
+   "example_zh": "搖滾音樂會吸引了大批觀眾。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 9,
+   "form": "old",
+   "word": "old",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "舊的（老的）",
+   "example_en": "The house is very old.",
+   "example_zh": "這房子非常老了。",
+   "n": 19
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "token_index": 13,
+   "form": "necessary",
+   "word": "necessary",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "必要的",
+   "example_en": "It's necessary to wear a seatbelt in the car.",
+   "example_zh": "在車上戴安全帶是必要的。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 4,
+   "form": "serious",
+   "word": "serious",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "嚴重的",
+   "example_en": "She had a serious expression on her face.",
+   "example_zh": "她的表情很嚴肅。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 6,
+   "form": "negative",
+   "word": "negative",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "否定的;負面的",
+   "example_en": "The test results came back negative.",
+   "example_zh": "測試結果是陰性的。",
+   "n": 13
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 3,
+   "form": "loud",
+   "word": "loud",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "大聲的",
+   "example_en": "The music was too loud at the party.",
+   "example_zh": "派對上的音樂聲太大了。",
+   "n": 11
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 5,
+   "form": "noisy",
+   "word": "noisy",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "喧鬧的",
+   "example_en": "The party was too noisy for her.",
+   "example_zh": "派對對她來說太吵了。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 12,
+   "form": "thick",
+   "word": "thick",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "厚的",
+   "example_en": "The fog was so thick they couldn't see.",
+   "example_zh": "霧太濃了，他們看不見。",
+   "n": 3
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 4,
+   "form": "off",
+   "word": "off",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "關著的",
+   "example_en": "His behavior was a bit off today.",
+   "example_zh": "他今天的行為有點奇怪。",
+   "n": 18
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 10,
+   "form": "quiet",
+   "word": "quiet",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "安靜的",
+   "example_en": "The library is usually quiet.",
+   "example_zh": "圖書館通常很安靜。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 2,
+   "form": "near",
+   "word": "near",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "近的",
+   "example_en": "Winter is near.",
+   "example_zh": "冬天快到了。",
+   "n": 11
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 18,
+   "form": "other",
+   "word": "other",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "其他的",
+   "example_en": "She has two other siblings.",
+   "example_zh": "她還有兩個兄弟姐妹。",
+   "n": 21
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 1,
+   "form": "poor",
+   "word": "poor",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "貧困的",
+   "example_en": "They lived in a poor neighborhood.",
+   "example_zh": "他們住在一個貧窮的社區。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 10,
+   "form": "terrible",
+   "word": "terrible",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "糟糕的",
+   "example_en": "The food at that restaurant was terrible.",
+   "example_zh": "那家餐廳的食物很糟糕。",
+   "n": 1
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 3,
+   "form": "scared",
+   "word": "scared",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "受到驚嚇的",
+   "example_en": "She was scared of the dark.",
+   "example_zh": "她害怕黑暗。",
+   "n": 3
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 6,
+   "form": "sudden",
+   "word": "sudden",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "突然的",
+   "example_en": "There was a sudden change in the weather.",
+   "example_zh": "天氣突然變化了。",
+   "n": 17
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 3,
+   "form": "patient",
+   "word": "patient",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "有耐心的",
+   "example_en": "She was very patient with her students.",
+   "example_zh": "她對她的學生非常耐心。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 2,
+   "form": "wrong",
+   "word": "wrong",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "錯誤的",
+   "example_en": "She realized she had made the wrong choice.",
+   "example_zh": "她意識到自己做出了錯誤的選擇。",
+   "n": 18
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 12,
+   "form": "whole",
+   "word": "whole",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "完整的",
+   "example_en": "She ate the whole pizza by herself.",
+   "example_zh": "她一個人吃掉了整個披薩。",
+   "n": 15
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 1,
+   "form": "safe",
+   "word": "safe",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "安全的",
+   "example_en": "The building is safe to enter.",
+   "example_zh": "這棟建築進入是安全的。",
+   "n": 1
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 3,
+   "form": "regular",
+   "word": "regular",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "定期的;一般的",
+   "example_en": "He's a regular customer at the cafe.",
+   "example_zh": "他是咖啡廳的常客。",
+   "n": 21
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 7,
+   "form": "lucky",
+   "word": "lucky",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "好運的",
+   "example_en": "She felt lucky to win the lottery.",
+   "example_zh": "她感到幸運贏得了彩券。",
+   "n": 13
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 1,
+   "form": "quick",
+   "word": "quick",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "迅速的",
+   "example_en": "She's very quick at solving puzzles.",
+   "example_zh": "她解謎非常快。",
+   "n": 16
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 12,
+   "form": "wet",
+   "word": "wet",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "潮濕的",
+   "example_en": "She got caught in the rain and got wet.",
+   "example_zh": "她被雨淋濕了。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 2,
+   "form": "possible",
+   "word": "possible",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "可能的",
+   "example_en": "Is it possible to finish this task today?",
+   "example_zh": "今天能完成這個任務嗎？",
+   "n": 12
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 1,
+   "form": "latest",
+   "word": "latest",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "最新的",
+   "example_en": "Have you heard the latest news?",
+   "example_zh": "你聽到最新消息了嗎？",
+   "n": 4
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "token_index": 0,
+   "form": "New",
+   "word": "new",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "新的",
+   "example_en": "She bought a new car last week.",
+   "example_zh": "上週她買了一輛新車。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 1,
+   "form": "next",
+   "word": "next",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "下一個;接著的",
+   "example_en": "The next train arrives at 3:00.",
+   "example_zh": "下一班火車在3點到達。",
+   "n": 15
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 9,
+   "form": "welcome",
+   "word": "welcome",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "受歡迎的",
+   "example_en": "You're always welcome here.",
+   "example_zh": "你隨時都歡迎來這裡。",
+   "n": 13
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 3,
+   "form": "positive",
+   "word": "positive",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "正面的;肯定的",
+   "example_en": "She has a positive outlook on life.",
+   "example_zh": "她對生活持有積極的態度。",
+   "n": 11
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 1,
+   "form": "main",
+   "word": "main",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "主要的",
+   "example_en": "The main entrance is at the front of the building.",
+   "example_zh": "正門在建築物的前面。",
+   "n": 2
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 9,
+   "form": "upper",
+   "word": "upper",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "較高的",
+   "example_en": "The upper floor is off-limits.",
+   "example_zh": "樓上是禁止進入的。",
+   "n": 9
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 16,
+   "form": "middle",
+   "word": "middle",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "中間的",
+   "example_en": "She sat in the middle row of seats.",
+   "example_zh": "她坐在中間的座位上。",
+   "n": 8
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 1,
+   "form": "super-thin",
+   "word": "super",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "超級的",
+   "example_en": "She is a super artist.",
+   "example_zh": "她是一位超級藝術家。",
+   "n": 18
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 4,
+   "form": "major",
+   "word": "major",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "大多數的",
+   "example_en": "The major part of the work is done.",
+   "example_zh": "這項工作的大部分已經完成了。",
+   "n": 3
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 1,
+   "form": "useful",
+   "word": "useful",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "有用的;有益的",
+   "example_en": "She found the information very useful.",
+   "example_zh": "她發現這些資訊非常有用。",
+   "n": 10
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "token_index": 4,
+   "form": "minor",
+   "word": "minor",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "次要的",
+   "example_en": "The issue was only of minor importance.",
+   "example_zh": "這個問題只是次要的。",
+   "n": 9
+  },
+  {
+   "para": 5,
+   "sent": 6,
+   "token_index": 1,
+   "form": "personal",
+   "word": "personal",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "私人的",
+   "example_en": "She kept her personal life private.",
+   "example_zh": "她把自己的私生活保持在私人領域。",
+   "n": 5
+  },
+  {
+   "para": 5,
+   "sent": 6,
+   "token_index": 8,
+   "form": "marvelous",
+   "word": "marvelous",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "了不起的",
+   "example_en": "The view from the top of the mountain was marvelous.",
+   "example_zh": "從山頂眺望的景色很奇妙。",
+   "n": 4
+  },
+  {
+   "para": 5,
+   "sent": 7,
+   "token_index": 1,
+   "form": "latter",
+   "word": "latter",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "後者的",
+   "example_en": "The latter part of the book was more interesting.",
+   "example_zh": "書的後半部分更有趣。",
+   "n": 5
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 5,
+   "form": "private",
+   "word": "private",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "私人的",
+   "example_en": "He kept his feelings private.",
+   "example_zh": "他把自己的感情保密。",
+   "n": 15
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 15,
+   "form": "rich",
+   "word": "rich",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "富有的",
+   "example_en": "She comes from a rich family.",
+   "example_zh": "她來自一個富裕的家庭。",
+   "n": 22
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 2,
+   "form": "simple",
+   "word": "simple",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "簡單的",
+   "example_en": "The recipe is simple to follow.",
+   "example_zh": "這個食譜很簡單。",
+   "n": 9
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 3,
+   "form": "tidy",
+   "word": "tidy",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "整齊的",
+   "example_en": "She keeps her room very tidy.",
+   "example_zh": "她的房間保持得非常整潔。",
+   "n": 4
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 1,
+   "form": "pale",
+   "word": "pale",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "蒼白的;黯淡的",
+   "example_en": "She looked pale after the illness.",
+   "example_zh": "她病後顯得蒼白。",
+   "n": 1
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 11,
+   "form": "pleasant",
+   "word": "pleasant",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "愉悅的",
+   "example_en": "The weather was pleasant for a walk.",
+   "example_zh": "天氣適合散步。",
+   "n": 7
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "token_index": 13,
+   "form": "peaceful",
+   "word": "peaceful",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "寧靜的;和平的",
+   "example_en": "The countryside is so peaceful.",
+   "example_zh": "郊區非常寧靜。",
+   "n": 3
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 0,
+   "form": "Pop",
+   "word": "pop",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "流行的",
+   "example_en": "She likes to listen to pop music.",
+   "example_zh": "她喜歡聽流行音樂。",
+   "n": 9
+  },
+  {
+   "para": 6,
+   "sent": 7,
+   "token_index": 0,
+   "form": "Such",
+   "word": "such",
+   "pos": "det.",
+   "unit_id": "III-U24",
+   "gloss_zh": "如此的",
+   "example_en": "She's never faced such a challenge before.",
+   "example_zh": "她以前從未遇到過這樣的挑戰。",
+   "n": 16
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 7,
+   "form": "nice",
+   "word": "nice",
+   "pos": "adj.",
+   "unit_id": "III-U22",
+   "gloss_zh": "不錯的(美好的)",
+   "example_en": "He's a very nice person.",
+   "example_zh": "他是一個非常好的人。",
+   "n": 16
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 14,
+   "form": "left",
+   "word": "left",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "左邊的",
+   "example_en": "Turn at the left corner.",
+   "example_zh": "在左邊的轉角處轉彎。",
+   "n": 7
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "token_index": 18,
+   "form": "wide",
+   "word": "wide",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "寬的",
+   "example_en": "The river is wide at this point.",
+   "example_zh": "這個地方的河流很寬。",
+   "n": 16
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 1,
+   "form": "last",
+   "word": "last",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "最後的",
+   "example_en": "This is the last piece of cake.",
+   "example_zh": "這是最後一塊蛋糕了。",
+   "n": 2
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 5,
+   "form": "primary",
+   "word": "primary",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "首要的;初級的",
+   "example_en": "The primary goal is to finish the project on time.",
+   "example_zh": "主要目標是按時完成項目。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 1,
+   "form": "secondary",
+   "word": "secondary",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "第二的;中等的",
+   "example_en": "This issue is of secondary importance.",
+   "example_zh": "這個問題是次要的。",
+   "n": 4
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 3,
+   "form": "low",
+   "word": "low",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "小聲的;低的",
+   "example_en": "The bridge was low, so the boat couldn't pass.",
+   "example_zh": "橋低，船通不過。",
+   "n": 12
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 8,
+   "form": "silent",
+   "word": "silent",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "寂靜的",
+   "example_en": "The room fell silent when she entered.",
+   "example_zh": "她進來時房間一片寂靜。",
+   "n": 7
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 1,
+   "form": "sharp",
+   "word": "sharp",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "鋒利的;尖的",
+   "example_en": "He has a sharp mind.",
+   "example_zh": "他頭腦敏銳。",
+   "n": 6
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "token_index": 5,
+   "form": "straight",
+   "word": "straight",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "直的",
+   "example_en": "This is a straight road.",
+   "example_zh": "這是一條筆直的路。",
+   "n": 14
+  },
+  {
+   "para": 7,
+   "sent": 6,
+   "token_index": 3,
+   "form": "strange",
+   "word": "strange",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "奇怪的",
+   "example_en": "His behavior was a bit strange yesterday.",
+   "example_zh": "他昨天的行為有點奇怪。",
+   "n": 15
+  },
+  {
+   "para": 7,
+   "sent": 7,
+   "token_index": 0,
+   "form": "Similar",
+   "word": "similar",
+   "pos": "adj.",
+   "unit_id": "III-U24",
+   "gloss_zh": "相似的",
+   "example_en": "The two paintings are very similar.",
+   "example_zh": "這兩幅畫非常相似。",
+   "n": 8
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 0,
+   "form": "late",
+   "word": "late",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "遲到的",
+   "example_en": "He was late for the meeting.",
+   "example_zh": "他開會遲到了。",
+   "n": 3
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 8,
+   "form": "ready",
+   "word": "ready",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "準備好的",
+   "example_en": "Are you ready to leave?",
+   "example_zh": "你準備好離開了嗎？",
+   "n": 19
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "token_index": 14,
+   "form": "right",
+   "word": "right",
+   "pos": "adj.",
+   "unit_id": "III-U23",
+   "gloss_zh": "右邊的;正確的",
+   "example_en": "You're standing in the right place.",
+   "example_zh": "你站在正確的位置。",
+   "n": 23
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 1,
+   "form": "total",
+   "word": "total",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "全部的;完全的",
+   "example_en": "The total cost of the project was $10,000.",
+   "example_zh": "項目的總成本是10,000美元。",
+   "n": 6
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 15,
+   "form": "terrific",
+   "word": "terrific",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "非常好的;可怕的",
+   "example_en": "The concert was terrific.",
+   "example_zh": "這場音樂會太棒了。",
+   "n": 2
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 17,
+   "form": "true",
+   "word": "true",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "真的;真實的",
+   "example_en": "His words rang true in her ears.",
+   "example_zh": "他的話在她耳邊回響。",
+   "n": 7
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 1,
+   "form": "least",
+   "word": "least",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "最小的",
+   "example_en": "He has the least experience in the group.",
+   "example_zh": "他在這個團隊中經驗最少。",
+   "n": 6
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 3,
+   "form": "usual",
+   "word": "usual",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "通常的",
+   "example_en": "He arrived at his usual time.",
+   "example_zh": "他按照他通常的時間到達。",
+   "n": 11
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "token_index": 4,
+   "form": "wonderful",
+   "word": "wonderful",
+   "pos": "adj.",
+   "unit_id": "III-U25",
+   "gloss_zh": "極好的",
+   "example_en": "The weather was wonderful on their wedding day.",
+   "example_zh": "婚禮當天的天氣非常好。",
+   "n": 17
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 2,
+   "form": "likely",
+   "word": "likely",
+   "pos": "adj.",
+   "unit_id": "III-U21",
+   "gloss_zh": "有可能的",
+   "example_en": "It's likely to rain later today.",
+   "example_zh": "今天稍晚可能會下雨。",
+   "n": 8
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "III-U21",
+   "n": 1,
+   "word": "large",
+   "pos": "adj.",
+   "gloss_zh": "巨大的;龐大的",
+   "example_en": "She bought a large pizza for the party.",
+   "example_zh": "她為派對買了一個大披薩。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 2,
+   "word": "last",
+   "pos": "adj.",
+   "gloss_zh": "最後的",
+   "example_en": "This is the last piece of cake.",
+   "example_zh": "這是最後一塊蛋糕了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 3,
+   "word": "late",
+   "pos": "adj.",
+   "gloss_zh": "遲到的",
+   "example_en": "He was late for the meeting.",
+   "example_zh": "他開會遲到了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 4,
+   "word": "latest",
+   "pos": "adj.",
+   "gloss_zh": "最新的",
+   "example_en": "Have you heard the latest news?",
+   "example_zh": "你聽到最新消息了嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 5,
+   "word": "latter",
+   "pos": "adj.",
+   "gloss_zh": "後者的",
+   "example_en": "The latter part of the book was more interesting.",
+   "example_zh": "書的後半部分更有趣。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 6,
+   "word": "least",
+   "pos": "adj.",
+   "gloss_zh": "最小的",
+   "example_en": "He has the least experience in the group.",
+   "example_zh": "他在這個團隊中經驗最少。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 7,
+   "word": "left",
+   "pos": "adj.",
+   "gloss_zh": "左邊的",
+   "example_en": "Turn at the left corner.",
+   "example_zh": "在左邊的轉角處轉彎。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 8,
+   "word": "likely",
+   "pos": "adj.",
+   "gloss_zh": "有可能的",
+   "example_en": "It's likely to rain later today.",
+   "example_zh": "今天稍晚可能會下雨。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 9,
+   "word": "little",
+   "pos": "adj.",
+   "gloss_zh": "一點點",
+   "example_en": "She has very little free time.",
+   "example_zh": "她幾乎沒有空檔時間。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 10,
+   "word": "long",
+   "pos": "adj.",
+   "gloss_zh": "長的",
+   "example_en": "The movie was too long for me.",
+   "example_zh": "這部電影對我來說太長了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 11,
+   "word": "loud",
+   "pos": "adj.",
+   "gloss_zh": "大聲的",
+   "example_en": "The music was too loud at the party.",
+   "example_zh": "派對上的音樂聲太大了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 12,
+   "word": "low",
+   "pos": "adj.",
+   "gloss_zh": "小聲的;低的",
+   "example_en": "The bridge was low, so the boat couldn't pass.",
+   "example_zh": "橋低，船通不過。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U21",
+   "n": 13,
+   "word": "lucky",
+   "pos": "adj.",
+   "gloss_zh": "好運的",
+   "example_en": "She felt lucky to win the lottery.",
+   "example_zh": "她感到幸運贏得了彩券。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 1,
+   "word": "magic",
+   "pos": "adj.",
+   "gloss_zh": "有魔力的",
+   "example_en": "The magician performed magic tricks.",
+   "example_zh": "魔術師表演了魔術。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 2,
+   "word": "main",
+   "pos": "adj.",
+   "gloss_zh": "主要的",
+   "example_en": "The main entrance is at the front of the building.",
+   "example_zh": "正門在建築物的前面。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 3,
+   "word": "major",
+   "pos": "adj.",
+   "gloss_zh": "大多數的",
+   "example_en": "The major part of the work is done.",
+   "example_zh": "這項工作的大部分已經完成了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 4,
+   "word": "marvelous",
+   "pos": "adj.",
+   "gloss_zh": "了不起的",
+   "example_en": "The view from the top of the mountain was marvelous.",
+   "example_zh": "從山頂眺望的景色很奇妙。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 5,
+   "word": "mass",
+   "pos": "adj.",
+   "gloss_zh": "大量的",
+   "example_en": "The rock concert drew a mass audience.",
+   "example_zh": "搖滾音樂會吸引了大批觀眾。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 6,
+   "word": "maximum",
+   "pos": "n./adj.",
+   "gloss_zh": "最大限度(的)",
+   "example_en": "The maximum speed limit is 70 mph.",
+   "example_zh": "最高速度限制是70英哩/小時。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 7,
+   "word": "medium",
+   "pos": "adj.",
+   "gloss_zh": "中等的;中間的",
+   "example_en": "She ordered a medium-sized pizza.",
+   "example_zh": "她點了一個中等大小的披薩。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 8,
+   "word": "middle",
+   "pos": "adj.",
+   "gloss_zh": "中間的",
+   "example_en": "She sat in the middle row of seats.",
+   "example_zh": "她坐在中間的座位上。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 9,
+   "word": "minor",
+   "pos": "adj.",
+   "gloss_zh": "次要的",
+   "example_en": "The issue was only of minor importance.",
+   "example_zh": "這個問題只是次要的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 10,
+   "word": "narrow",
+   "pos": "adj.",
+   "gloss_zh": "窄的",
+   "example_en": "The road became narrow as they entered the village.",
+   "example_zh": "他們進入村莊時，道路變窄了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 11,
+   "word": "near",
+   "pos": "adj.",
+   "gloss_zh": "近的",
+   "example_en": "Winter is near.",
+   "example_zh": "冬天快到了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 12,
+   "word": "necessary",
+   "pos": "adj.",
+   "gloss_zh": "必要的",
+   "example_en": "It's necessary to wear a seatbelt in the car.",
+   "example_zh": "在車上戴安全帶是必要的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 13,
+   "word": "negative",
+   "pos": "adj.",
+   "gloss_zh": "否定的;負面的",
+   "example_en": "The test results came back negative.",
+   "example_zh": "測試結果是陰性的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 14,
+   "word": "new",
+   "pos": "adj.",
+   "gloss_zh": "新的",
+   "example_en": "She bought a new car last week.",
+   "example_zh": "上週她買了一輛新車。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 15,
+   "word": "next",
+   "pos": "adj.",
+   "gloss_zh": "下一個;接著的",
+   "example_en": "The next train arrives at 3:00.",
+   "example_zh": "下一班火車在3點到達。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 16,
+   "word": "nice",
+   "pos": "adj.",
+   "gloss_zh": "不錯的(美好的)",
+   "example_en": "He's a very nice person.",
+   "example_zh": "他是一個非常好的人。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 17,
+   "word": "noisy",
+   "pos": "adj.",
+   "gloss_zh": "喧鬧的",
+   "example_en": "The party was too noisy for her.",
+   "example_zh": "派對對她來說太吵了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 18,
+   "word": "off",
+   "pos": "adj.",
+   "gloss_zh": "關著的",
+   "example_en": "His behavior was a bit off today.",
+   "example_zh": "他今天的行為有點奇怪。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 19,
+   "word": "old",
+   "pos": "adj.",
+   "gloss_zh": "舊的（老的）",
+   "example_en": "The house is very old.",
+   "example_zh": "這房子非常老了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 20,
+   "word": "ordinary",
+   "pos": "adj.",
+   "gloss_zh": "平常的",
+   "example_en": "It was just an ordinary day.",
+   "example_zh": "那只是一個普通的日子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U22",
+   "n": 21,
+   "word": "other",
+   "pos": "adj.",
+   "gloss_zh": "其他的",
+   "example_en": "She has two other siblings.",
+   "example_zh": "她還有兩個兄弟姐妹。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 1,
+   "word": "pale",
+   "pos": "adj.",
+   "gloss_zh": "蒼白的;黯淡的",
+   "example_en": "She looked pale after the illness.",
+   "example_zh": "她病後顯得蒼白。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 2,
+   "word": "patient",
+   "pos": "adj.",
+   "gloss_zh": "有耐心的",
+   "example_en": "She was very patient with her students.",
+   "example_zh": "她對她的學生非常耐心。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 3,
+   "word": "peaceful",
+   "pos": "adj.",
+   "gloss_zh": "寧靜的;和平的",
+   "example_en": "The countryside is so peaceful.",
+   "example_zh": "郊區非常寧靜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 4,
+   "word": "perfect",
+   "pos": "adj.",
+   "gloss_zh": "完美的",
+   "example_en": "The weather was perfect for a picnic.",
+   "example_zh": "這種天氣非常適合野餐。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 5,
+   "word": "personal",
+   "pos": "adj.",
+   "gloss_zh": "私人的",
+   "example_en": "She kept her personal life private.",
+   "example_zh": "她把自己的私生活保持在私人領域。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 6,
+   "word": "plain",
+   "pos": "adj.",
+   "gloss_zh": "樸素的;原味的",
+   "example_en": "She wore a plain white dress.",
+   "example_zh": "她穿了一條素白色的洋裝。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 7,
+   "word": "pleasant",
+   "pos": "adj.",
+   "gloss_zh": "愉悅的",
+   "example_en": "The weather was pleasant for a walk.",
+   "example_zh": "天氣適合散步。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 8,
+   "word": "poor",
+   "pos": "adj.",
+   "gloss_zh": "貧困的",
+   "example_en": "They lived in a poor neighborhood.",
+   "example_zh": "他們住在一個貧窮的社區。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 9,
+   "word": "pop",
+   "pos": "adj.",
+   "gloss_zh": "流行的",
+   "example_en": "She likes to listen to pop music.",
+   "example_zh": "她喜歡聽流行音樂。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 10,
+   "word": "popular",
+   "pos": "adj.",
+   "gloss_zh": "受歡迎的",
+   "example_en": "The movie became very popular.",
+   "example_zh": "這部電影變得非常受歡迎。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 11,
+   "word": "positive",
+   "pos": "adj.",
+   "gloss_zh": "正面的;肯定的",
+   "example_en": "She has a positive outlook on life.",
+   "example_zh": "她對生活持有積極的態度。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 12,
+   "word": "possible",
+   "pos": "adj.",
+   "gloss_zh": "可能的",
+   "example_en": "Is it possible to finish this task today?",
+   "example_zh": "今天能完成這個任務嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 13,
+   "word": "precious",
+   "pos": "adj.",
+   "gloss_zh": "珍貴的",
+   "example_en": "Time with family is precious.",
+   "example_zh": "與家人在一起的時間是珍貴的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 14,
+   "word": "primary",
+   "pos": "adj.",
+   "gloss_zh": "首要的;初級的",
+   "example_en": "The primary goal is to finish the project on time.",
+   "example_zh": "主要目標是按時完成項目。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 15,
+   "word": "private",
+   "pos": "adj.",
+   "gloss_zh": "私人的",
+   "example_en": "He kept his feelings private.",
+   "example_zh": "他把自己的感情保密。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 16,
+   "word": "quick",
+   "pos": "adj.",
+   "gloss_zh": "迅速的",
+   "example_en": "She's very quick at solving puzzles.",
+   "example_zh": "她解謎非常快。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 17,
+   "word": "quiet",
+   "pos": "adj.",
+   "gloss_zh": "安靜的",
+   "example_en": "The library is usually quiet.",
+   "example_zh": "圖書館通常很安靜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 18,
+   "word": "rare",
+   "pos": "adj.",
+   "gloss_zh": "稀有的",
+   "example_en": "It's rare to find such a unique item.",
+   "example_zh": "能找到這樣獨特的物品是罕見的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 19,
+   "word": "ready",
+   "pos": "adj.",
+   "gloss_zh": "準備好的",
+   "example_en": "Are you ready to leave?",
+   "example_zh": "你準備好離開了嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 20,
+   "word": "real",
+   "pos": "adj.",
+   "gloss_zh": "真正的",
+   "example_en": "That's a real diamond necklace.",
+   "example_zh": "那是一條真正的鑽石項鍊。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 21,
+   "word": "regular",
+   "pos": "adj.",
+   "gloss_zh": "定期的;一般的",
+   "example_en": "He's a regular customer at the cafe.",
+   "example_zh": "他是咖啡廳的常客。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 22,
+   "word": "rich",
+   "pos": "adj.",
+   "gloss_zh": "富有的",
+   "example_en": "She comes from a rich family.",
+   "example_zh": "她來自一個富裕的家庭。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U23",
+   "n": 23,
+   "word": "right",
+   "pos": "adj.",
+   "gloss_zh": "右邊的;正確的",
+   "example_en": "You're standing in the right place.",
+   "example_zh": "你站在正確的位置。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 1,
+   "word": "safe",
+   "pos": "adj.",
+   "gloss_zh": "安全的",
+   "example_en": "The building is safe to enter.",
+   "example_zh": "這棟建築進入是安全的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 2,
+   "word": "same",
+   "pos": "adj.",
+   "gloss_zh": "同樣的",
+   "example_en": "They wore the same outfit.",
+   "example_zh": "他們穿著相同的服裝。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 3,
+   "word": "scared",
+   "pos": "adj.",
+   "gloss_zh": "受到驚嚇的",
+   "example_en": "She was scared of the dark.",
+   "example_zh": "她害怕黑暗。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 4,
+   "word": "secondary",
+   "pos": "adj.",
+   "gloss_zh": "第二的;中等的",
+   "example_en": "This issue is of secondary importance.",
+   "example_zh": "這個問題是次要的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 5,
+   "word": "serious",
+   "pos": "adj.",
+   "gloss_zh": "嚴重的",
+   "example_en": "She had a serious expression on her face.",
+   "example_zh": "她的表情很嚴肅。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 6,
+   "word": "sharp",
+   "pos": "adj.",
+   "gloss_zh": "鋒利的;尖的",
+   "example_en": "He has a sharp mind.",
+   "example_zh": "他頭腦敏銳。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 7,
+   "word": "silent",
+   "pos": "adj.",
+   "gloss_zh": "寂靜的",
+   "example_en": "The room fell silent when she entered.",
+   "example_zh": "她進來時房間一片寂靜。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 8,
+   "word": "similar",
+   "pos": "adj.",
+   "gloss_zh": "相似的",
+   "example_en": "The two paintings are very similar.",
+   "example_zh": "這兩幅畫非常相似。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 9,
+   "word": "simple",
+   "pos": "adj.",
+   "gloss_zh": "簡單的",
+   "example_en": "The recipe is simple to follow.",
+   "example_zh": "這個食譜很簡單。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 10,
+   "word": "single",
+   "pos": "adj.",
+   "gloss_zh": "單一的;獨身的",
+   "example_en": "She's a single mother.",
+   "example_zh": "她是一個單親母親。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 11,
+   "word": "slow",
+   "pos": "adj.",
+   "gloss_zh": "慢慢的",
+   "example_en": "The traffic was slow moving.",
+   "example_zh": "交通很緩慢。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 12,
+   "word": "small",
+   "pos": "adj.",
+   "gloss_zh": "小的",
+   "example_en": "She lives in a small apartment.",
+   "example_zh": "她住在一個小公寓裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 13,
+   "word": "special",
+   "pos": "adj.",
+   "gloss_zh": "特別的",
+   "example_en": "Today is a special day for us.",
+   "example_zh": "今天對我們來說是個特別的日子。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 14,
+   "word": "straight",
+   "pos": "adj.",
+   "gloss_zh": "直的",
+   "example_en": "This is a straight road.",
+   "example_zh": "這是一條筆直的路。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 15,
+   "word": "strange",
+   "pos": "adj.",
+   "gloss_zh": "奇怪的",
+   "example_en": "His behavior was a bit strange yesterday.",
+   "example_zh": "他昨天的行為有點奇怪。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 16,
+   "word": "such",
+   "pos": "det.",
+   "gloss_zh": "如此的",
+   "example_en": "She's never faced such a challenge before.",
+   "example_zh": "她以前從未遇到過這樣的挑戰。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 17,
+   "word": "sudden",
+   "pos": "adj.",
+   "gloss_zh": "突然的",
+   "example_en": "There was a sudden change in the weather.",
+   "example_zh": "天氣突然變化了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 18,
+   "word": "super",
+   "pos": "adj.",
+   "gloss_zh": "超級的",
+   "example_en": "She is a super artist.",
+   "example_zh": "她是一位超級藝術家。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U24",
+   "n": 19,
+   "word": "sure",
+   "pos": "adj.",
+   "gloss_zh": "有把握的",
+   "example_en": "Are you sure about your decision?",
+   "example_zh": "你對你的決定確定嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 1,
+   "word": "terrible",
+   "pos": "adj.",
+   "gloss_zh": "糟糕的",
+   "example_en": "The food at that restaurant was terrible.",
+   "example_zh": "那家餐廳的食物很糟糕。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 2,
+   "word": "terrific",
+   "pos": "adj.",
+   "gloss_zh": "非常好的;可怕的",
+   "example_en": "The concert was terrific.",
+   "example_zh": "這場音樂會太棒了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 3,
+   "word": "thick",
+   "pos": "adj.",
+   "gloss_zh": "厚的",
+   "example_en": "The fog was so thick they couldn't see.",
+   "example_zh": "霧太濃了，他們看不見。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 4,
+   "word": "tidy",
+   "pos": "adj.",
+   "gloss_zh": "整齊的",
+   "example_en": "She keeps her room very tidy.",
+   "example_zh": "她的房間保持得非常整潔。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 5,
+   "word": "tiny",
+   "pos": "adj.",
+   "gloss_zh": "微小的",
+   "example_en": "The kitten was tiny when it was born.",
+   "example_zh": "小貓出生時非常小。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 6,
+   "word": "total",
+   "pos": "adj.",
+   "gloss_zh": "全部的;完全的",
+   "example_en": "The total cost of the project was $10,000.",
+   "example_zh": "項目的總成本是10,000美元。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 7,
+   "word": "true",
+   "pos": "adj.",
+   "gloss_zh": "真的;真實的",
+   "example_en": "His words rang true in her ears.",
+   "example_zh": "他的話在她耳邊回響。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 8,
+   "word": "unique",
+   "pos": "adj.",
+   "gloss_zh": "獨特的",
+   "example_en": "Each snowflake is unique.",
+   "example_zh": "每一片雪花都是獨一無二的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 9,
+   "word": "upper",
+   "pos": "adj.",
+   "gloss_zh": "較高的",
+   "example_en": "The upper floor is off-limits.",
+   "example_zh": "樓上是禁止進入的。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 10,
+   "word": "useful",
+   "pos": "adj.",
+   "gloss_zh": "有用的;有益的",
+   "example_en": "She found the information very useful.",
+   "example_zh": "她發現這些資訊非常有用。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 11,
+   "word": "usual",
+   "pos": "adj.",
+   "gloss_zh": "通常的",
+   "example_en": "He arrived at his usual time.",
+   "example_zh": "他按照他通常的時間到達。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 12,
+   "word": "valuable",
+   "pos": "adj.",
+   "gloss_zh": "有價值的",
+   "example_en": "The necklace was very valuable.",
+   "example_zh": "這條項鍊非常有價值。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 13,
+   "word": "welcome",
+   "pos": "adj.",
+   "gloss_zh": "受歡迎的",
+   "example_en": "You're always welcome here.",
+   "example_zh": "你隨時都歡迎來這裡。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 14,
+   "word": "wet",
+   "pos": "adj.",
+   "gloss_zh": "潮濕的",
+   "example_en": "She got caught in the rain and got wet.",
+   "example_zh": "她被雨淋濕了。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 15,
+   "word": "whole",
+   "pos": "adj.",
+   "gloss_zh": "完整的",
+   "example_en": "She ate the whole pizza by herself.",
+   "example_zh": "她一個人吃掉了整個披薩。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 16,
+   "word": "wide",
+   "pos": "adj.",
+   "gloss_zh": "寬的",
+   "example_en": "The river is wide at this point.",
+   "example_zh": "這個地方的河流很寬。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 17,
+   "word": "wonderful",
+   "pos": "adj.",
+   "gloss_zh": "極好的",
+   "example_en": "The weather was wonderful on their wedding day.",
+   "example_zh": "婚禮當天的天氣非常好。",
+   "used": true
+  },
+  {
+   "unit_id": "III-U25",
+   "n": 18,
+   "word": "wrong",
+   "pos": "adj.",
+   "gloss_zh": "錯誤的",
+   "example_en": "She realized she had made the wrong choice.",
+   "example_zh": "她意識到自己做出了錯誤的選擇。",
+   "used": true
+  }
+ ]
+}
