@@ -1,0 +1,61 @@
+/* Page-flip sheet: a snapshot of the page rotating around its left edge
+   (the book spine) with a moving paper shade. Pointer events are off so
+   text underneath stays tappable the moment the new page is in. */
+.flip-sheet {
+  position: fixed;
+  z-index: 60;
+  overflow: hidden;
+  pointer-events: none;
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 4px 10px 10px 4px;
+  box-shadow: 18px 0 42px rgba(40, 30, 15, 0.28);
+  will-change: transform;
+}
+.flip-sheet-inner { pointer-events: none; }
+.flip-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to right,
+    rgba(60, 45, 20, 0.34) 0%,
+    rgba(60, 45, 20, 0.05) 22%,
+    rgba(255, 255, 255, 0.16) 55%,
+    rgba(60, 45, 20, 0.22) 100%);
+  opacity: 0;
+}
+/* Next page: current sheet turns left around the spine. */
+.flip-next { animation: flip-next 0.62s cubic-bezier(0.32, 0.66, 0.3, 1) both; }
+.flip-next .flip-shade { animation: flip-shade 0.62s ease both; }
+@keyframes flip-next {
+  0%   { transform: perspective(1600px) rotateY(0deg); }
+  55%  { transform: perspective(1600px) rotateY(-88deg) skewY(-1.2deg); }
+  100% { transform: perspective(1600px) rotateY(-180deg); }
+}
+/* Previous page: the returning sheet swings in from the left. */
+.flip-prev { animation: flip-prev 0.62s cubic-bezier(0.32, 0.66, 0.3, 1) both; }
+.flip-prev .flip-shade { animation: flip-shade 0.62s ease both; }
+@keyframes flip-prev {
+  0%   { transform: perspective(1600px) rotateY(-180deg); }
+  45%  { transform: perspective(1600px) rotateY(-92deg) skewY(1.2deg); }
+  100% { transform: perspective(1600px) rotateY(0deg); }
+}
+@keyframes flip-shade {
+  0% { opacity: 0; }
+  45% { opacity: 1; }
+  100% { opacity: 0.25; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip-sheet { display: none; }
+}
+
+/* Hardcover board opening/closing: slower, weightier turn. */
+.flip-sheet.flip-cover {
+  border-radius: 5px 12px 12px 5px;
+  box-shadow: 26px 10px 52px rgba(35, 22, 8, 0.45);
+}
+.flip-sheet.flip-cover.flip-next,
+.flip-sheet.flip-cover.flip-prev { animation-duration: 0.95s; }
+.flip-sheet.flip-cover .flip-shade { animation-duration: 0.95s; }

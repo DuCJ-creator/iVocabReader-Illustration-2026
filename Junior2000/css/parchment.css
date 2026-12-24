@@ -1,0 +1,345 @@
+/* Classic parchment book page for the three iVocab picture-book readers
+   (L1, L2, Junior 2000). Texture is generated in CSS: layered gradients
+   for the warm aged tint, edge vignette and spine shadow, plus an inline
+   SVG feTurbulence noise tile for paper fibre/speckle — no image files.
+   The reading sheet (#reader-main) is parchment in both light and dark
+   system themes (a real book page does not invert), so text colours are
+   pinned to dark sepia ink; each site keeps its theme accent for titles,
+   buttons and vocabulary marks via html[data-site]. Shelf/catalog pages
+   keep their original background. */
+
+:root[data-site="l1"] { --parch-accent: #123b31; --parch-warm: #a03d24; }
+:root[data-site="l2"] { --parch-accent: #9c452c; --parch-warm: #8c3b24; }
+:root[data-site="junior2000"] { --parch-accent: #2f7a73; --parch-warm: #25665f; }
+:root[data-site="l3"] { --parch-accent: #232a5e; --parch-warm: #8a6414; }
+
+/* Warm desk behind the book while reading. */
+body:has(#reader-main) {
+  background:
+    radial-gradient(1200px 700px at 50% -10%, rgba(255, 246, 220, .55), transparent 60%),
+    linear-gradient(180deg, #e9d6ab, #dfc48f);
+}
+
+/* The parchment sheet itself. */
+#reader-main {
+  --bg: #f3e3bd;
+  --surface: #fbf0d2;
+  --card: #fbf0d2;
+  --surface-alt: #e9d3a3;
+  --soft: #e9d3a3;
+  --text: #332619;
+  --ink: #332619;
+  --dim: #6f5a3e;
+  --muted: #6f5a3e;
+  --border: #c8a96f;
+  --line: #c8a96f;
+  --highlight: #f7dc9a;
+  --accent: var(--parch-accent);
+  --accent-dark: var(--parch-accent);
+  --accent-warm: var(--parch-warm);
+  --on-accent: #fff8e7;
+  --on-warm: #fff8e7;
+
+  color: #332619;
+  width: calc(100% - 1rem);
+  margin: .8rem auto 1.1rem;
+  padding: 1.3rem clamp(1rem, 4vw, 2.2rem) 1.8rem;
+  border: 1px solid rgba(122, 84, 40, .5);
+  border-radius: 6px 14px 14px 6px;
+  background-color: #f1dfba;
+  background-image:
+    /* aged edge vignette */
+    radial-gradient(ellipse 120% 105% at 50% 45%, transparent 58%, rgba(122, 84, 40, .30) 100%),
+    /* spine shadow on the left, fore-edge shade on the right */
+    linear-gradient(to right,
+      rgba(101, 67, 33, .38) 0, rgba(101, 67, 33, .14) 3.5%,
+      rgba(255, 250, 230, .25) 6%, transparent 10%,
+      transparent 93%, rgba(101, 67, 33, .20) 100%),
+    /* uneven age stains / light pools */
+    radial-gradient(620px 320px at 18% 8%, rgba(255, 248, 220, .55), transparent 62%),
+    radial-gradient(540px 300px at 86% 92%, rgba(160, 110, 55, .20), transparent 62%),
+    radial-gradient(300px 200px at 78% 22%, rgba(150, 102, 48, .12), transparent 65%),
+    /* paper fibre + speckle (SVG turbulence noise) */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.45 0 0 0 0 0.32 0 0 0 0 0.15 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.012 0.14' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.52 0 0 0 0 0.38 0 0 0 0 0.18 0 0 0 0.10 0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23f)'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, #f6e7c8, #eed9ae);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 250, 230, .35),
+    inset 18px 0 28px -18px rgba(101, 67, 33, .55),
+    inset -14px 0 24px -16px rgba(101, 67, 33, .45),
+    inset 0 18px 24px -20px rgba(101, 67, 33, .5),
+    inset 0 -18px 24px -20px rgba(101, 67, 33, .5),
+    0 12px 32px rgba(60, 40, 15, .30);
+}
+
+/* Illustrations sit on the page like pasted plates. */
+#reader-main img {
+  border: 6px solid rgba(255, 250, 235, .7);
+  outline: 1px solid rgba(122, 84, 40, .45);
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(80, 55, 20, .30);
+  filter: sepia(.12) saturate(.96);
+}
+
+/* Vocabulary marks stay clear on parchment. */
+#reader-main .vocab-word,
+#reader-main b.vocab {
+  color: #2e1f10;
+  background: rgba(247, 220, 154, .65);
+  text-decoration-color: var(--parch-warm);
+  border-bottom-color: var(--parch-warm);
+}
+#reader-main .vocab-n { color: var(--parch-warm); }
+#reader-main .sentence.speaking,
+#reader-main .sent.speaking { background: rgba(247, 220, 154, .75); }
+#reader-main a { color: var(--parch-accent); }
+#reader-main .endbox,
+#reader-main .vocab-list,
+#reader-main .done-box {
+  background: rgba(251, 240, 210, .72);
+  border-color: rgba(122, 84, 40, .4);
+}
+
+/* Control bars echo the parchment so the chrome matches the page. */
+body:has(#reader-main) .topbar,
+body:has(#reader-main) .pagenav {
+  --bg: #f3e3bd;
+  --text: #332619;
+  --ink: #332619;
+  --dim: #6f5a3e;
+  --muted: #6f5a3e;
+  --surface: #fbf0d2;
+  --card: #fbf0d2;
+  --surface-alt: #e9d3a3;
+  --soft: #e9d3a3;
+  --border: #c8a96f;
+  --line: #c8a96f;
+  --accent: var(--parch-accent);
+  --accent-dark: var(--parch-accent);
+  --accent-warm: var(--parch-warm);
+  --on-accent: #fff8e7;
+  --on-warm: #fff8e7;
+  background: rgba(243, 227, 189, .96);
+  border-color: rgba(122, 84, 40, .45);
+  color: #332619;
+}
+body:has(#reader-main) .topbar .btn,
+body:has(#reader-main) .pagenav .btn {
+  background: #fbf0d2;
+  border-color: #c8a96f;
+  color: #332619;
+}
+body:has(#reader-main) .topbar .btn.primary,
+body:has(#reader-main) .topbar .btn[aria-pressed="true"] {
+  background: var(--parch-accent);
+  border-color: var(--parch-accent);
+  color: #fff8e7;
+}
+body:has(#reader-main) footer.site { color: #6f5a3e; }
+
+/* ---------- physical spine / scroll rod on the left ---------- */
+/* The sheet is a real book page bound to a leather spine rod: dark
+   leather with stitched seams, wooden axis heads (軸頭) top and bottom,
+   and its shadow falling into the parchment. The page-flip animation
+   pivots on this same left edge. Narrow screens get a slimmer rod. */
+#reader-main {
+  position: relative;
+  --spine-w: clamp(13px, 3.6vw, 30px);
+  padding-left: calc(var(--spine-w) + clamp(.9rem, 3.5vw, 2rem));
+}
+#reader-main::before,
+.flip-sheet::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: var(--spine-w, 24px);
+  z-index: 3;
+  border-radius: 6px 3px 3px 6px;
+  background:
+    /* stitched seams: two dashed thread lines */
+    repeating-linear-gradient(180deg,
+      rgba(255, 240, 200, .85) 0 7px, transparent 7px 13px)
+      left 22% top 0 / 2px 100% no-repeat,
+    repeating-linear-gradient(180deg,
+      rgba(255, 240, 200, .85) 0 7px, transparent 7px 13px)
+      right 22% top 0 / 2px 100% no-repeat,
+    /* raised bands across the spine */
+    repeating-linear-gradient(180deg,
+      transparent 0 118px, rgba(0, 0, 0, .35) 118px 124px,
+      rgba(255, 255, 255, .16) 124px 128px, transparent 128px 240px),
+    /* cylindrical leather shading */
+    linear-gradient(to right,
+      rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .18) 26%,
+      rgba(255, 255, 255, .22) 47%, rgba(255, 255, 255, .04) 62%,
+      rgba(0, 0, 0, .55) 100%),
+    linear-gradient(180deg, var(--parch-accent), var(--parch-accent));
+  box-shadow:
+    inset -3px 0 6px rgba(0, 0, 0, .45),
+    10px 0 22px -6px rgba(80, 52, 18, .55);
+  pointer-events: none;
+}
+/* Wooden axis heads (軸頭) capping the rod, top and bottom. */
+#reader-main::after,
+.flip-sheet::after {
+  content: "";
+  position: absolute;
+  left: -4px; top: -7px; bottom: -7px;
+  width: calc(var(--spine-w, 24px) + 8px);
+  z-index: 4;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 46% at 50% 50%,
+        rgba(255, 235, 195, .95), rgba(166, 116, 62, .95) 55%,
+        rgba(96, 60, 26, .98) 100%)
+      center top / 100% 30px no-repeat,
+    radial-gradient(ellipse 70% 46% at 50% 50%,
+        rgba(255, 235, 195, .95), rgba(166, 116, 62, .95) 55%,
+        rgba(96, 60, 26, .98) 100%)
+      center bottom / 100% 30px no-repeat;
+  filter: drop-shadow(2px 3px 4px rgba(60, 40, 15, .45));
+}
+.flip-sheet { --spine-w: clamp(13px, 3.6vw, 30px); }
+@media (max-width: 560px) {
+  #reader-main { --spine-w: 12px; border-radius: 4px 10px 10px 4px; }
+  #reader-main::after { width: 18px; left: -3px; }
+}
+
+/* ---------- hardcover (精裝) story cover ---------- */
+/* The cover slide is a cloth/leather hardcover board, not a parchment
+   page: deep site-coloured cloth with woven grain, a hinge groove next
+   to the spine rod, gilt frame and title, the illustration mounted as a
+   gilt-edged plate, page-block (fore-edge) layers on the right/bottom
+   and a desk shadow. Opening it flips this board around the spine
+   (flip.js marks the sheet .flip-cover and slows the turn). */
+:root[data-site="l1"] { --cover-deep: #0d2b21; --cover-mid: #17402f; }
+:root[data-site="l2"] { --cover-deep: #6e2f1a; --cover-mid: #8f4125; }
+:root[data-site="junior2000"] { --cover-deep: #173f3a; --cover-mid: #21554e; }
+:root[data-site="l3"] { --cover-deep: #141b3d; --cover-mid: #232a5e; }
+:root { --gilt: #d8b36a; --gilt-dim: rgba(216, 179, 106, .55); }
+
+#reader-main:has(.cover-slide),
+.flip-sheet.flip-cover {
+  color: #f5e9c9;
+  background-color: var(--cover-deep);
+  background-image:
+    /* hinge groove just right of the spine rod */
+    linear-gradient(to right,
+      transparent calc(var(--spine-w, 24px) + 9px),
+      rgba(0, 0, 0, .65) calc(var(--spine-w, 24px) + 12px),
+      rgba(255, 240, 200, .20) calc(var(--spine-w, 24px) + 15px),
+      transparent calc(var(--spine-w, 24px) + 22px)),
+    /* rounded board light: sheen from top-left, shade to edges */
+    radial-gradient(ellipse 130% 110% at 32% 18%,
+      rgba(255, 244, 210, .20), transparent 55%),
+    radial-gradient(ellipse 120% 105% at 50% 45%,
+      transparent 55%, rgba(0, 0, 0, .45) 100%),
+    /* cloth weave */
+    repeating-linear-gradient(0deg,
+      rgba(255, 255, 255, .035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg,
+      rgba(0, 0, 0, .10) 0 1px, transparent 1px 3px),
+    /* leather grain speckle */
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"),
+    linear-gradient(160deg, var(--cover-mid), var(--cover-deep) 70%);
+}
+#reader-main:has(.cover-slide) {
+  width: calc(100% - 2.4rem); /* room for the page-block edge */
+  border: 1px solid rgba(0, 0, 0, .65);
+  border-radius: 5px 12px 12px 5px;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 240, 200, .14),
+    inset 22px 0 30px -20px rgba(0, 0, 0, .75),
+    inset -16px 0 26px -18px rgba(0, 0, 0, .65),
+    inset 0 20px 26px -22px rgba(0, 0, 0, .7),
+    inset 0 -20px 26px -22px rgba(0, 0, 0, .7),
+    /* fore-edge page layers + bottom page block */
+    3px 1px 0 #e9dab2, 6px 2px 0 #dbc48f, 9px 3px 0 #c8ab6e,
+    2px 4px 0 #e2d0a2, 4px 7px 0 #cdb27c,
+    /* desk shadow */
+    16px 22px 38px rgba(45, 28, 8, .48);
+}
+/* Gilt double frame stamped into the board. */
+.cover-slide { position: relative; padding: clamp(.9rem, 3vw, 1.6rem) clamp(.4rem, 2vw, 1rem); }
+.cover-slide::before {
+  content: "";
+  position: absolute; inset: 2px;
+  border: 2px solid var(--gilt-dim);
+  outline: 1px solid rgba(216, 179, 106, .35);
+  outline-offset: 5px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+/* Illustration as a gilt-edged plate mounted on the cover. */
+.cover-slide img {
+  box-sizing: border-box;
+  padding: 7px;
+  background: linear-gradient(180deg, #f7ecc9, #ecd9a8);
+  border: 3px solid #b98f45;
+  outline: 1px solid rgba(60, 40, 10, .7);
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 250, 230, .8),
+    0 10px 26px rgba(0, 0, 0, .55);
+  filter: sepia(.10) saturate(.98);
+}
+.cover-slide .kicker,
+.cover-slide .range {
+  color: var(--gilt);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+/* Solid gilt title (no metallic gradient lettering — DU 2026-12-18:
+   gradient metal text on a metal ground is unreadable). Solid #f0dfb4
+   on the deep cloth covers is 5.4:1 or better on every site. */
+.cover-slide h1, .cover-slide h2 {
+  color: #f0dfb4;
+  -webkit-text-fill-color: #f0dfb4;
+}
+.cover-slide .zh, .cover-slide .title-zh { color: #f0dfb4; }
+.cover-slide .facts { color: rgba(245, 233, 201, .82); }
+.cover-slide .quiz-link a, .cover-slide .course-link a {
+  color: var(--gilt);
+  text-decoration-color: var(--gilt-dim);
+}
+.cover-slide .btn-start,
+.cover-slide .start-row .btn.primary {
+  background: linear-gradient(180deg, #ecd08c, #c49a4a);
+  color: #2e1f08;
+  border: 1px solid rgba(60, 40, 10, .65);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .45),
+    inset 0 1px 0 rgba(255, 250, 230, .85);
+  font-weight: 700;
+}
+
+/* Shelf cards read as hardcover books standing on the shelf: spine
+   strip on the left, gilt frame, page-edge thickness and shadow. */
+.card {
+  position: relative;
+  box-shadow:
+    3px 1px 0 #e9dab2, 5px 2px 0 #d3ba82,
+    8px 12px 22px rgba(60, 40, 15, .28);
+}
+.card::before {
+  content: "";
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 11px; z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(to right,
+      rgba(0, 0, 0, .55), rgba(255, 255, 255, .18) 45%,
+      rgba(0, 0, 0, .5) 82%, rgba(0, 0, 0, .15)),
+    linear-gradient(180deg, var(--cover-mid), var(--cover-deep));
+  box-shadow: 5px 0 10px -4px rgba(0, 0, 0, .5);
+}
+.card::after {
+  content: "";
+  position: absolute; inset: 5px 5px 5px 16px; z-index: 2;
+  border: 1px solid rgba(185, 143, 69, .45);
+  border-radius: 4px;
+  pointer-events: none;
+}
+@media (max-width: 560px) {
+  #reader-main:has(.cover-slide) { width: calc(100% - 1.6rem); }
+  .card::before { width: 8px; }
+  .card::after { inset: 4px 4px 4px 12px; }
+}
