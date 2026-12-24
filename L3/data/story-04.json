@@ -1,0 +1,584 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U4",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a quiet village nestled among rolling hills, there stood a mighty cabin enveloped by a lush, green forest.",
+      "zh": "在一個坐落於起伏丘陵之間、寧靜的村莊裡，矗立著一間雄偉的小屋，被茂盛的綠色森林環繞。"
+     },
+     {
+      "en": "This was no ordinary cabin; it was violet in color, and it seemed to capture the very essence of the surrounding wildflowers.",
+      "zh": "這不是一間普通的小屋；它是紫羅蘭色的，似乎捕捉到了周圍野花的精髓。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "With excellence in nearly every aspect, the cabin had become a popular spot for travelers seeking a break from fast-paced city life.",
+      "zh": "這間小屋幾乎在各方面都很出色，已成為旅客尋求擺脫快節奏城市生活的熱門地點。"
+     },
+     {
+      "en": "Inside, the atmosphere was cozy, and the air was scented with freshly laundered linen, which had been carefully hung to dry after being washed in the nearby river.",
+      "zh": "屋內氣氛溫馨，空氣中飄著剛洗好的亞麻布的香氣，那些亞麻布在附近的河裡洗過後，被仔細晾乾。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, a group of friends decided to ditch their busy city lives and travel to this cabin for a weekend getaway.",
+      "zh": "有一天，一群朋友決定拋下忙碌的城市生活，前往這間小屋度過週末假期。"
+     },
+     {
+      "en": "“Let's at least fake it till we make it,” one of the friends said, and the others all agreed.",
+      "zh": "「我們至少先假裝做到，直到真的做到為止，」其中一位朋友說，其他人也都同意。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Upon arrival, they were surprised to see the bright violet cabin in the middle of the dark green trees and vibrant wildflowers.",
+      "zh": "抵達時，他們驚訝地看到鮮豔的紫羅蘭色小屋，坐落在深綠色的樹木與充滿活力的野花之間。"
+     },
+     {
+      "en": "The sight alone reminded them of how important it was to take a break and enjoy life's simple pleasures.",
+      "zh": "光是這景象就提醒他們，休息並享受生活中簡單的樂趣是多麼重要。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "During the day, they enjoyed themselves by riding ponies in the backyard, playing with the sheep herded by a shepherd, and secretly racing lifeboats down the river.",
+      "zh": "白天，他們在後院騎小馬、和牧羊人放牧的羊群玩耍，還偷偷在河裡賽救生艇，玩得很開心。"
+     },
+     {
+      "en": "All the physical activities made them sweat, and some even got injured.",
+      "zh": "所有體力活動都讓他們汗流浹背，有些人甚至受了傷。"
+     },
+     {
+      "en": "One person's ankle swelled up from a sprain, but they still had a good time.",
+      "zh": "有個人的腳踝因扭傷而腫了起來，但他們仍然玩得很開心。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As day turned into night, they all came back to their headquarters: the cabin.",
+      "zh": "當白天轉為夜晚，他們全都回到總部：小屋。"
+     },
+     {
+      "en": "To pass the time before bed, they decided to play some games.",
+      "zh": "為了打發睡前的時間，他們決定玩些遊戲。"
+     },
+     {
+      "en": "First, they played a game of bingo, which was fun but too simple.",
+      "zh": "首先，他們玩了賓果遊戲，雖然有趣但太簡單了。"
+     },
+     {
+      "en": "Then someone discovered an old scale covered in rust in his room.",
+      "zh": "接著，有人在房間裡發現一台生鏽的舊磅秤。"
+     },
+     {
+      "en": "In a playful spirit, he came up with a fun game of guessing the weights of various objects.",
+      "zh": "他以玩鬧的精神，想出一個猜測各種物品重量的有趣遊戲。"
+     },
+     {
+      "en": "He weighed several objects of different sizes and wrote the weight of each one on a receipt.",
+      "zh": "他稱了幾件不同大小的物品，並把每件的重量寫在收據上。"
+     },
+     {
+      "en": "The player who, at one glance, could give an answer closest to the actual weight of the object would get a small parcel full of chocolate.",
+      "zh": "一眼就能給出最接近物品實際重量答案的玩家，會得到一小包巧克力。"
+     },
+     {
+      "en": "Everyone enjoyed the game.",
+      "zh": "每個人都玩得很開心。"
+     },
+     {
+      "en": "In the end, a bottle of champagne popped, all the friends cheered happily, and they went to sleep.",
+      "zh": "最後，一瓶香檳砰地打開，所有朋友都開心地歡呼，然後上床睡覺。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Upon waking the next morning, they were greeted by the scent of fresh flowers in the backyard.",
+      "zh": "隔天早上醒來時，迎接他們的是後院鮮花的香氣。"
+     },
+     {
+      "en": "It was time to return to their bustling city lives as ordinary beings, but with cherished memories that would last a lifetime.",
+      "zh": "是時候以平凡人的身分回到繁忙的城市生活了，但他們帶著會珍藏一生的回憶。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Getaway to the Mighty Violet Cabin",
+  "title_zh": "前往雄偉紫羅蘭小屋的度假之旅",
+  "unit": 4,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "mighty",
+    "pos": "adj.",
+    "zh": "強大的；強有力的",
+    "example_en": "He was a mighty warrior, feared by his enemies.",
+    "example_zh": "他是一個強大的戰士，令他的敵人畏懼。",
+    "marks": [
+     {
+      "form": "mighty",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "violet",
+    "pos": "adj.",
+    "zh": "藍紫色的；紫羅蘭色的",
+    "example_en": "She has got beautiful violet eyes.",
+    "example_zh": "她有一雙美麗的藍紫色眼睛。",
+    "marks": [
+     {
+      "form": "violet",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "capture",
+    "pos": "v.",
+    "zh": "捕獲；俘虜",
+    "example_en": "The photographer tried to capture the perfect moment.",
+    "example_zh": "攝影師試圖捕捉完美的瞬間。",
+    "marks": [
+     {
+      "form": "capture",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "ditch",
+    "pos": "v.",
+    "zh": "掘溝；拋棄",
+    "example_en": "The driver had to ditch the car on the side of the road when it broke down.",
+    "example_zh": "車子拋錨時，司機不得不把車棄置在路邊。",
+    "marks": [
+     {
+      "form": "ditch",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "fake",
+    "pos": "v.",
+    "zh": "偽造；捏造；假裝",
+    "example_en": "The artist used his skills to fake the appearance of an old master painting.",
+    "example_zh": "這位藝術家用他的技巧偽造了一幅古代大師畫作的樣子。",
+    "marks": [
+     {
+      "form": "fake",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "pop",
+    "pos": "v.",
+    "zh": "發出砰（或啪）的響聲",
+    "example_en": "The balloon popped with a loud sound.",
+    "example_zh": "氣球爆裂了，發出一聲巨響。",
+    "marks": [
+     {
+      "form": "popped",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 8,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "remind",
+    "pos": "v.",
+    "zh": "提醒",
+    "example_en": "She set an alarm to remind herself of an important meeting.",
+    "example_zh": "她設了一個鬧鐘，提醒自己有一個重要的會議。",
+    "marks": [
+     {
+      "form": "reminded",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "sweat",
+    "pos": "v.",
+    "zh": "出汗",
+    "example_en": "After a long workout, he sweated a lot.",
+    "example_zh": "經過長時間的鍛鍊，他渾身是汗。",
+    "marks": [
+     {
+      "form": "sweat",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "swell",
+    "pos": "v.",
+    "zh": "腫起；腫脹",
+    "example_en": "His ankle began to swell after twisting it during the game.",
+    "example_zh": "他的腳踝在比賽中扭傷後開始腫脹。",
+    "marks": [
+     {
+      "form": "swelled",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "being",
+    "pos": "n.",
+    "zh": "存在；生存；生命；本質",
+    "example_en": "The existence of extraterrestrial beings has been a topic of debate.",
+    "example_zh": "外星生物是否存在，一直是人們爭論的話題。",
+    "marks": [
+     {
+      "form": "beings",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "bingo",
+    "pos": "n.",
+    "zh": "賓果遊戲",
+    "example_en": "They played bingo at the community center.",
+    "example_zh": "他們在社群中心玩賓果遊戲。",
+    "marks": [
+     {
+      "form": "bingo",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "cabin",
+    "pos": "n.",
+    "zh": "客艙；小屋",
+    "example_en": "They stayed in a cozy cabin in the woods.",
+    "example_zh": "他們住在樹林裡一間舒適的小屋裡。",
+    "marks": [
+     {
+      "form": "cabin",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "excellence",
+    "pos": "n.",
+    "zh": "優秀；傑出；卓越",
+    "example_en": "She strived for excellence in everything she did.",
+    "example_zh": "她所做的每一件事都追求卓越。",
+    "marks": [
+     {
+      "form": "excellence",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "glance",
+    "pos": "n.",
+    "zh": "一瞥；掃視",
+    "example_en": "He took a quick glance at the document before signing it.",
+    "example_zh": "簽署前，他快速瞥了文件一眼。",
+    "marks": [
+     {
+      "form": "glance",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 6,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "headquarters",
+    "pos": "n.",
+    "zh": "總部；總公司；總局",
+    "example_en": "The company's headquarters were located in the city center.",
+    "example_zh": "公司總部位於市中心。",
+    "marks": [
+     {
+      "form": "headquarters",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "lifeboat",
+    "pos": "n.",
+    "zh": "救生艇",
+    "example_en": "The lifeboat was launched to rescue the stranded sailors.",
+    "example_zh": "救生艇下水營救被困船員。",
+    "marks": [
+     {
+      "form": "lifeboats",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "linen",
+    "pos": "n.",
+    "zh": "亞麻布製品（如床單、桌巾、內衣等）",
+    "example_en": "The bed was made with crisp linen sheets.",
+    "example_zh": "床是用乾淨的亞麻床單鋪成的。",
+    "marks": [
+     {
+      "form": "linen",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "parcel",
+    "pos": "n.",
+    "zh": "小包；包裹",
+    "example_en": "She sent the gift in a colorful parcel.",
+    "example_zh": "她把禮物裝在色彩鮮豔的包裹裡寄出。",
+    "marks": [
+     {
+      "form": "parcel",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 6,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "pony",
+    "pos": "n.",
+    "zh": "矮種馬；小馬",
+    "example_en": "The children enjoyed riding the pony at the petting zoo.",
+    "example_zh": "孩子們喜歡在寵物動物園騎小馬。",
+    "marks": [
+     {
+      "form": "ponies",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "receipt",
+    "pos": "n.",
+    "zh": "收據；收條",
+    "example_en": "He kept the receipt as proof of purchase.",
+    "example_zh": "他保留了收據作為購買憑證。",
+    "marks": [
+     {
+      "form": "receipt",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 5,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "rust",
+    "pos": "n.",
+    "zh": "鏽；鐵鏽",
+    "example_en": "The old bicycle is covered with rust.",
+    "example_zh": "那輛舊腳踏車生鏽了。",
+    "marks": [
+     {
+      "form": "rust",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "scale",
+    "pos": "n.",
+    "zh": "秤；尺度；等級",
+    "example_en": "The kitchen scale showed that the flour weighed 500 grams.",
+    "example_zh": "廚房的秤顯示麵粉重五百公克。",
+    "marks": [
+     {
+      "form": "scale",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "shepherd",
+    "pos": "n.",
+    "zh": "牧羊人",
+    "example_en": "The shepherd guided his flock of sheep to the pasture.",
+    "example_zh": "牧羊人領著他的羊群來到牧場。",
+    "marks": [
+     {
+      "form": "shepherd",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 19
+     }
+    ]
+   }
+  ]
+ }
+}

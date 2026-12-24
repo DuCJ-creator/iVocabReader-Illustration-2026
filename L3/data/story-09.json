@@ -1,0 +1,626 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U9",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "It was a warm summer day, and the beach looked incredibly attractive with its golden sand and clear blue water.",
+      "zh": "那是一個溫暖的夏日，海灘有著金色的沙與清澈的藍色海水，看起來格外迷人。"
+     },
+     {
+      "en": "Its peace and beauty shared some similarities with heaven.",
+      "zh": "它的寧靜與美麗與天堂有些相似之處。"
+     },
+     {
+      "en": "My friend Tony and I decided to spend the day there.",
+      "zh": "我和朋友東尼決定在那裡度過一天。"
+     },
+     {
+      "en": "I, a stock trader, had had a very busy week, and Tony, a police officer, had chased down five criminals in just one week.",
+      "zh": "我是股票交易員，剛度過非常忙碌的一週；東尼是警察，短短一週就追捕了五名罪犯。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "We were eager to relax and enjoy the sun, and confident that it would be a great, relaxing day.",
+      "zh": "我們渴望放鬆並享受陽光，也相信這會是美好而放鬆的一天。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Upon arrival, we sought the perfect spot to set up our things.",
+      "zh": "抵達後，我們尋找最適合安頓物品的地點。"
+     },
+     {
+      "en": "We laid out a large, colorful rug and emptied a big case to unpack our collection of beach games: a flying disc, a volleyball, and surfboards.",
+      "zh": "我們鋪開一張色彩繽紛的大地毯，打開一個大箱子，取出我們的海灘遊戲收藏：飛盤、排球和衝浪板。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The beach was bustling with activity.",
+      "zh": "海灘上熱鬧非凡。"
+     },
+     {
+      "en": "Nearby, some children were playing with seaweed cast up by the waves, and some were building sandcastles with scoops, their laughter adding to the cheerful atmosphere.",
+      "zh": "附近，有些孩子玩著被海浪沖上岸的海藻，有些用小鏟子堆沙堡，他們的笑聲為歡樂的氣氛增添了色彩。"
+     },
+     {
+      "en": "A lifeguard sat on his high chair beside an old microphone that was rusting, keeping a watchful eye on the swimmers.",
+      "zh": "一名救生員坐在高椅上，旁邊是一支生鏽的舊麥克風，他警覺地注視著游泳的人。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "We played some beach sports for fun and some friendly competition.",
+      "zh": "我們玩了一些海灘運動，享受樂趣與友善的競賽。"
+     },
+     {
+      "en": "Tony even made a quick dodge to avoid a volleyball that came flying at him.",
+      "zh": "東尼甚至迅速閃身，躲開一顆朝他飛來的排球。"
+     },
+     {
+      "en": "After that, we were sweating, and the outer layer of our skin was tanned.",
+      "zh": "之後，我們汗流浹背，皮膚表層也曬黑了。"
+     },
+     {
+      "en": "The water looked so inviting that we could not resist taking a dip.",
+      "zh": "海水看起來太誘人了，我們忍不住下水游泳。"
+     },
+     {
+      "en": "As we swam, the cool water felt magical, almost as if it could melt away all our worries.",
+      "zh": "游泳時，清涼的海水感覺如魔法一般，彷彿能融化我們所有的煩惱。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Suddenly, a voice came from the direction of the lifeguard: “Watch out!",
+      "zh": "突然，救生員的方向傳來一個聲音：「小心！"
+     },
+     {
+      "en": "The waves are getting strong, and dangerous rip currents are expected soon!",
+      "zh": "海浪正在變強，危險的離岸流即將出現！"
+     },
+     {
+      "en": "Leave the water immediately!”",
+      "zh": "立刻離開水面！」"
+     },
+     {
+      "en": "Hearing this, we thought it was a pity to leave, but we knew we had to swim back quickly.",
+      "zh": "聽到這話，我們覺得離開很可惜，但知道必須趕快游回去。"
+     },
+     {
+      "en": "The swim back was tricky in the strong waves, and in my hurry I twisted my ankle and felt a sharp pain.",
+      "zh": "在強浪中游回去很棘手，我匆忙間扭傷了腳踝，感到一陣劇痛。"
+     },
+     {
+      "en": "Luckily, the twist was not very serious, and with Tony's help, we got back to shore safely.",
+      "zh": "幸好扭傷不算嚴重，在東尼的幫助下，我們安全回到了岸邊。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "We quickly packed up our things and headed back to the parking lot.",
+      "zh": "我們迅速收拾好東西，前往停車場。"
+     },
+     {
+      "en": "On our way back, we realized that even amid peace and beauty, unexpected events could creep up.",
+      "zh": "回程途中，我們意識到，即使在寧靜與美麗之中，意外也可能悄悄逼近。"
+     },
+     {
+      "en": "The ocean, while beautiful, could also be dangerous if not respected.",
+      "zh": "海洋雖然美麗，但若不受到尊重，也可能很危險。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Day at the Beach",
+  "title_zh": "海灘的一天",
+  "unit": 9,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "attractive",
+    "pos": "adj.",
+    "zh": "有吸引力的；引人注目的",
+    "example_en": "She had an attractive smile that captivated everyone around her.",
+    "example_zh": "她有著迷人的笑容，吸引著周圍的每一個人。",
+    "marks": [
+     {
+      "form": "attractive",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "confident",
+    "pos": "adj.",
+    "zh": "有信心的",
+    "example_en": "He walked into the room with a confident stride, exuding self-assurance.",
+    "example_zh": "他邁著自信的步伐走進房間，散發著自信的氣息。",
+    "marks": [
+     {
+      "form": "confident",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "magical",
+    "pos": "adj.",
+    "zh": "魔術的；魔法的",
+    "example_en": "The magician performed a series of magical tricks that left the audience in awe.",
+    "example_zh": "魔術師表演了一系列魔術，讓觀眾驚嘆不已。",
+    "marks": [
+     {
+      "form": "magical",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "outer",
+    "pos": "adj.",
+    "zh": "外面的；外表的",
+    "example_en": "The outer layer of the fruit was tough and needed to be peeled.",
+    "example_zh": "水果的外層很硬，需要去皮。",
+    "marks": [
+     {
+      "form": "outer",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "tricky",
+    "pos": "adj.",
+    "zh": "棘手的；狡猾的；機警的",
+    "example_en": "Solving the puzzle was tricky, but he eventually figured it out.",
+    "example_zh": "解決這個難題很棘手，但他最終想通了。",
+    "marks": [
+     {
+      "form": "tricky",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "cast",
+    "pos": "v.",
+    "zh": "投；擲；選派...扮演角色",
+    "example_en": "The play cast talented actors who brought the characters to life.",
+    "example_zh": "該劇選派了才華洋溢的演員，把角色演得栩栩如生。",
+    "marks": [
+     {
+      "form": "cast",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "creep",
+    "pos": "v.",
+    "zh": "躡手躡足地走",
+    "example_en": "The spider began to creep slowly across the floor.",
+    "example_zh": "蜘蛛開始慢慢地爬過地板。",
+    "marks": [
+     {
+      "form": "creep",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "empty",
+    "pos": "v.",
+    "zh": "倒空；流空",
+    "example_en": "He carefully emptied the contents of the box onto the table.",
+    "example_zh": "他小心翼翼地將盒子裡的東西倒在桌子上。",
+    "marks": [
+     {
+      "form": "emptied",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "melt",
+    "pos": "v.",
+    "zh": "融化；熔化",
+    "example_en": "The ice cream started to melt under the hot sun.",
+    "example_zh": "冰淇淋在烈日下開始融化。",
+    "marks": [
+     {
+      "form": "melt",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "rust",
+    "pos": "v.",
+    "zh": "生鏽",
+    "example_en": "The metal surface had rusted over time.",
+    "example_zh": "隨著時間的推移，金屬表面生鏽了。",
+    "marks": [
+     {
+      "form": "rusting",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "seek",
+    "pos": "v.",
+    "zh": "尋覓",
+    "example_en": "He sought adventure and new experiences wherever he went.",
+    "example_zh": "無論走到哪裡，他都在尋求冒險和新體驗。",
+    "marks": [
+     {
+      "form": "sought",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "twist",
+    "pos": "v.",
+    "zh": "扭轉；扭彎",
+    "example_en": "She decided to twist the lid off the jar to open it.",
+    "example_zh": "她決定擰開罐子的蓋子開啟它。",
+    "marks": [
+     {
+      "form": "twisted",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "collection",
+    "pos": "n.",
+    "zh": "收集",
+    "example_en": "She had an extensive collection of stamps from around the world.",
+    "example_zh": "她收藏了大量來自世界各地的郵票。",
+    "marks": [
+     {
+      "form": "collection",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "criminal",
+    "pos": "n.",
+    "zh": "罪犯",
+    "example_en": "The criminal was apprehended by the police and taken into custody.",
+    "example_zh": "罪犯被警方逮捕並拘留。",
+    "marks": [
+     {
+      "form": "criminals",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "current",
+    "pos": "n.",
+    "zh": "水流；電流",
+    "example_en": "The river had a strong current, making swimming challenging.",
+    "example_zh": "河水湍急，游泳很有挑戰性。",
+    "marks": [
+     {
+      "form": "currents",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "dodge",
+    "pos": "n.",
+    "zh": "躲閃；花招；託詞",
+    "example_en": "When it comes to getting off work, he knows all the dodges.",
+    "example_zh": "說到翹班，他什麼花招都想得出來。",
+    "marks": [
+     {
+      "form": "dodge",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "heaven",
+    "pos": "n.",
+    "zh": "天堂；天國",
+    "example_en": "Green Island is truly a heaven on earth.",
+    "example_zh": "綠島真是人間天堂。",
+    "marks": [
+     {
+      "form": "heaven",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "lifeguard",
+    "pos": "n.",
+    "zh": "救生員",
+    "example_en": "The lifeguard kept a watchful eye on swimmers at the beach.",
+    "example_zh": "救生員密切注視著海灘上的游泳者。",
+    "marks": [
+     {
+      "form": "lifeguard",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "microphone",
+    "pos": "n.",
+    "zh": "麥克風",
+    "example_en": "The singer held the microphone and belted out a powerful performance.",
+    "example_zh": "這位歌手拿著麥克風，帶來了一場震撼人心的表演。",
+    "marks": [
+     {
+      "form": "microphone",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "pity",
+    "pos": "n.",
+    "zh": "憐憫；同情；憾事",
+    "example_en": "He felt a sense of pity for the homeless person on the street.",
+    "example_zh": "他對街上無家可歸的人感到同情。",
+    "marks": [
+     {
+      "form": "pity",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "rug",
+    "pos": "n.",
+    "zh": "小地毯；毛皮地毯",
+    "example_en": "The soft rug felt comfortable underfoot.",
+    "example_zh": "柔軟的地毯踩在腳下感覺很舒服。",
+    "marks": [
+     {
+      "form": "rug",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "scoop",
+    "pos": "n.",
+    "zh": "湯匙；冰淇淋挖勺",
+    "example_en": "She used a scoop to serve ice cream into the bowls.",
+    "example_zh": "她用湯匙把冰淇淋盛到碗裡。",
+    "marks": [
+     {
+      "form": "scoops",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "similarity",
+    "pos": "n.",
+    "zh": "類似；相似之處",
+    "example_en": "There was a similarity between their tastes in music.",
+    "example_zh": "他們對音樂的品味有相似之處。",
+    "marks": [
+     {
+      "form": "similarities",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "trader",
+    "pos": "n.",
+    "zh": "商人；交易人",
+    "example_en": "The trader bought and sold stocks on the stock market.",
+    "example_zh": "交易員在股票市場買賣股票。",
+    "marks": [
+     {
+      "form": "trader",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "twist",
+    "pos": "n.",
+    "zh": "扭傷；曲解；轉折",
+    "example_en": "The movie had an unexpected twist at the end.",
+    "example_zh": "電影最後出現了意想不到的轉折。",
+    "marks": [
+     {
+      "form": "twist",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 5,
+      "token": 2
+     }
+    ]
+   }
+  ]
+ }
+}

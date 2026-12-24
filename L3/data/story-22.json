@@ -1,0 +1,784 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U22",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Once upon a time, in a small kingdom, there lived a knight named Sir Geoffrey. ",
+      "zh": "從前，在一個小王國裡，住著一位名叫傑佛瑞爵士的騎士。"
+     },
+     {
+      "en": "He was no average knight.",
+      "zh": "他可不是一位普通的騎士。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "He was known for his moral values and solid character. ",
+      "zh": "他以道德價值觀與堅實的品格聞名。"
+     },
+     {
+      "en": "Every morning, Sir Geoffrey would wake up before the sun, style his hair, and wash his pale face. ",
+      "zh": "每天早晨，傑佛瑞爵士會在太陽升起前起床，整理髮型，洗他蒼白的臉。"
+     },
+     {
+      "en": "It was always a great introduction to the day’s activities.",
+      "zh": "這總是為一天的活動帶來美好的開端。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Sir Geoffrey’s background was humble. ",
+      "zh": "傑佛瑞爵士的出身很卑微。"
+     },
+     {
+      "en": "He grew up in a small village where his father was a cricket player and his mother was a tutor. ",
+      "zh": "他在一個小村莊長大，父親是板球選手，母親是家庭教師。"
+     },
+     {
+      "en": "From a young age, he was taught the importance of faith and hard work. ",
+      "zh": "從小，他就被教導信仰與努力工作的重要性。"
+     },
+     {
+      "en": "These teachings shaped him into the knight he was now, admired by many in the kingdom.",
+      "zh": "這些教誨塑造了他成為如今的騎士，受到王國許多人的敬仰。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One day, an emergency occurred. ",
+      "zh": "有一天，發生了緊急狀況。"
+     },
+     {
+      "en": "With a big “bang”, a fierce bull escaped from its pen and was threatening the village. ",
+      "zh": "隨著一聲巨響「砰」，一頭兇猛的公牛逃出圍欄，威脅著村莊。"
+     },
+     {
+      "en": "Sir Geoffrey knew he had to act quickly. ",
+      "zh": "傑佛瑞爵士知道他必須迅速行動。"
+     },
+     {
+      "en": "With his strategy clear in his mind, he asked some villagers to ready his horse, and then armed himself and rode out to face the bull. ",
+      "zh": "他心中已有清楚的策略，請一些村民備好他的馬，然後武裝自己，騎馬出去面對公牛。"
+     },
+     {
+      "en": "The villagers watched in awe as he skillfully managed to calm the bull, which weighed a million grams, without harming it, impressing everyone with his bravery and compassion.",
+      "zh": "村民敬畏地看著他熟練地安撫那頭重達一百萬公克的公牛，沒有傷害它，他的勇敢與慈悲令所有人印象深刻。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "After dealing with the bull, Sir Geoffrey returned to his castle, where he often authored letters to his friends and family.",
+      "zh": "處理完公牛後，傑佛瑞爵士回到他的城堡，在那裡他常寫信給朋友和家人。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Writing was his way of staying connected with his loved ones. ",
+      "zh": "寫作是他與摯愛保持聯絡的方式。"
+     },
+     {
+      "en": "He would also junk unnecessary items from his room, keeping his living space tidy and organized.",
+      "zh": "他也會丟棄房間裡不必要的物品，讓生活空間保持整潔有序。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the evenings, Sir Geoffrey loved to listen to the sweet music played on his old recorder, which he had made by hollowing out a bamboo branch. ",
+      "zh": "晚上，傑佛瑞爵士喜歡聆聽他那支舊直笛吹出的甜美音樂，那是他把竹枝挖空做成的。"
+     },
+     {
+      "en": "The music reminded him of paradise and fairies, which always helped him relax. ",
+      "zh": "音樂讓他想起天堂與仙女，總能幫助他放鬆。"
+     },
+     {
+      "en": "Sometimes, he would tighten the lace of his boots and go for a walk in the castle gardens, and he felt that God had truly blessed him.",
+      "zh": "有時，他會繫緊靴子的鞋帶，到城堡花園散步，他覺得上帝真的賜福給他。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Sir Geoffrey believed in leading by example. ",
+      "zh": "傑佛瑞爵士相信以身作則。"
+     },
+     {
+      "en": "He never sinned and always aimed to inspire others. ",
+      "zh": "他從不犯罪，總是努力激勵他人。"
+     },
+     {
+      "en": "He was known to tickle the funny bones of his friends with his witty jokes, making everyone laugh and feel at ease. ",
+      "zh": "他以機智的笑話逗得朋友哈哈大笑而聞名，讓每個人都笑開懷、感到自在。"
+     },
+     {
+      "en": "His noble deeds were always genuine and heartfelt.",
+      "zh": "他高貴的行為總是真誠而發自內心。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "One day, he suspected that his life would change. ",
+      "zh": "有一天，他預感自己的生活將會改變。"
+     },
+     {
+      "en": "He had set up a fund for a new project that aimed to improve the lives of the villagers. ",
+      "zh": "他設立了一筆基金，用於一個旨在改善村民生活的新計畫。"
+     },
+     {
+      "en": "Sir Geoffrey knew that this was his chance to make a real difference. ",
+      "zh": "傑佛瑞爵士知道，這是他真正帶來改變的機會。"
+     },
+     {
+      "en": "With a mixture of excitement and determination, he started the project.",
+      "zh": "懷著興奮與決心交織的心情，他開始了這個計畫。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "Through all his adventures, Sir Geoffrey remained a true knight, a shining example of what it meant to live a life of honor and integrity. ",
+      "zh": "經歷了所有冒險，傑佛瑞爵士依然是一位真正的騎士，是榮譽與正直生活意義的光輝榜樣。"
+     },
+     {
+      "en": "His story was a web of courage, faith, and kindness, inspiring generations to come.",
+      "zh": "他的故事是由勇氣、信仰與善良交織成的網，激勵著世世代代。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Day in the Life of a Knight",
+  "title_zh": "騎士的一天",
+  "unit": 22,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "average",
+    "pos": "adj.",
+    "zh": "平均的；普通的；正常的",
+    "example_en": "The average score on the test was 75%.",
+    "example_zh": "測試的平均分數為75%。",
+    "marks": [
+     {
+      "form": "average",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "moral",
+    "pos": "adj.",
+    "zh": "道德（上）的",
+    "example_en": "The story had a moral lesson about honesty and integrity.",
+    "example_zh": "這個故事有關於誠實和正直的道德教訓。",
+    "marks": [
+     {
+      "form": "moral",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "pale",
+    "pos": "adj.",
+    "zh": "蒼白的；黯淡的",
+    "example_en": "She looked pale after the long illness.",
+    "example_zh": "長期患病後，她的臉色蒼白。",
+    "marks": [
+     {
+      "form": "pale",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "solid",
+    "pos": "adj.",
+    "zh": "結實的；堅固的",
+    "example_en": "The table is made of solid wood and is very sturdy.",
+    "example_zh": "桌子是實木做的，非常結實。",
+    "marks": [
+     {
+      "form": "solid",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "author",
+    "pos": "v.",
+    "zh": "開創；發起；著作；編寫",
+    "example_en": "She spent years researching and writing to author her first novel.",
+    "example_zh": "她花了數年時間研究和寫作，以創作她的第一部小說。",
+    "marks": [
+     {
+      "form": "authored",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "bless",
+    "pos": "v.",
+    "zh": "祝福；保佑",
+    "example_en": "May God bless you with happiness and success.",
+    "example_zh": "願上帝保佑你幸福和成功。",
+    "marks": [
+     {
+      "form": "blessed",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 25
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "hollow",
+    "pos": "v.",
+    "zh": "挖空；凹陷",
+    "example_en": "He hollowed out the pumpkin to make a jack-o'-lantern for Halloween.",
+    "example_zh": "他把南瓜挖空做了萬聖節南瓜燈。",
+    "marks": [
+     {
+      "form": "hollowing",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "impress",
+    "pos": "v.",
+    "zh": "給…極深的印象",
+    "example_en": "Her performance in the play impressed the audience.",
+    "example_zh": "她在劇中的表現給觀眾留下了深刻印象。",
+    "marks": [
+     {
+      "form": "impressing",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "junk",
+    "pos": "v.",
+    "zh": "把…當廢物丟棄；拋棄",
+    "example_en": "She decided to junk all the old and broken items in her garage.",
+    "example_zh": "她決定把車庫裡所有舊的和壞掉的東西都丟掉。",
+    "marks": [
+     {
+      "form": "junk",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "sin",
+    "pos": "v.",
+    "zh": "犯（罪）",
+    "example_en": "He vowed not to sin again and sought redemption for his past actions.",
+    "example_zh": "他發誓不再犯罪並為他過去的行為尋求救贖。",
+    "marks": [
+     {
+      "form": "sinned",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "style",
+    "pos": "v.",
+    "zh": "稱呼；命名；設計；整理（髮型）",
+    "example_en": "She carefully styled her hair for the special occasion.",
+    "example_zh": "她為這個特殊場合精心整理髮型。",
+    "marks": [
+     {
+      "form": "style",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "suspect",
+    "pos": "v.",
+    "zh": "疑有；察覺",
+    "example_en": "I suspect that he is not telling the truth.",
+    "example_zh": "我懷疑他說的不是實話。",
+    "marks": [
+     {
+      "form": "suspected",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "threaten",
+    "pos": "v.",
+    "zh": "威脅；恐嚇",
+    "example_en": "He threatened to take legal action if his demands were not met.",
+    "example_zh": "他威脅說，如果他的要求得不到滿足，他將採取法律行動。",
+    "marks": [
+     {
+      "form": "threatening",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "tickle",
+    "pos": "v.",
+    "zh": "使發癢；逗…笑",
+    "example_en": "The feather tickled her neck, making her laugh.",
+    "example_zh": "羽毛搔著她的脖子，逗得她哈哈大笑。",
+    "marks": [
+     {
+      "form": "tickle",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "background",
+    "pos": "n.",
+    "zh": "背景",
+    "example_en": "His background in finance helped him secure a job in banking.",
+    "example_zh": "他在金融方面的背景幫助他獲得了一份銀行業的工作。",
+    "marks": [
+     {
+      "form": "background",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "bang",
+    "pos": "n.",
+    "zh": "猛擊；猛撞；砰一聲",
+    "example_en": "The loud bang startled everyone in the room.",
+    "example_zh": "一聲巨響，把房間裡的所有人都嚇了一跳。",
+    "marks": [
+     {
+      "form": "bang",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "bull",
+    "pos": "n.",
+    "zh": "公牛",
+    "example_en": "The bull ran through the streets during the festival.",
+    "example_zh": "公牛在節日期間穿過街道。",
+    "marks": [
+     {
+      "form": "bull",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "cricket",
+    "pos": "n.",
+    "zh": "蟋蟀；板球",
+    "example_en": "They played cricket in the park on a sunny day.",
+    "example_zh": "他們在陽光明媚的日子裡在公園裡打板球。",
+    "marks": [
+     {
+      "form": "cricket",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "emergency",
+    "pos": "n.",
+    "zh": "緊急情況",
+    "example_en": "In case of an emergency, call the police or an ambulance.",
+    "example_zh": "如遇緊急情況，請報警或叫救護車。",
+    "marks": [
+     {
+      "form": "emergency",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "fairy",
+    "pos": "n.",
+    "zh": "小妖精；仙女",
+    "example_en": "She believed in fairies and imagined a magical world.",
+    "example_zh": "她相信仙女，想像著一個神奇的世界。",
+    "marks": [
+     {
+      "form": "fairies",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "faith",
+    "pos": "n.",
+    "zh": "信念；信任；完全信賴",
+    "example_en": "Their faith in each other kept them strong during difficult times.",
+    "example_zh": "他們對彼此的信任使他們在困難時期保持堅強。",
+    "marks": [
+     {
+      "form": "faith",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "fund",
+    "pos": "n.",
+    "zh": "資金；基金",
+    "example_en": "The project has been cancelled because of lack of funds.",
+    "example_zh": "由於缺乏資金，該專案已被取消。",
+    "marks": [
+     {
+      "form": "fund",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "gram",
+    "pos": "n.",
+    "zh": "公克",
+    "example_en": "The package weighed 500 grams.",
+    "example_zh": "這個包裹重 500 公克。",
+    "marks": [
+     {
+      "form": "grams",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "introduction",
+    "pos": "n.",
+    "zh": "介紹；正式引見；引進",
+    "example_en": "Let me make a brief introduction before we begin.",
+    "example_zh": "開始之前，讓我先簡短介紹一下。",
+    "marks": [
+     {
+      "form": "introduction",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "knight",
+    "pos": "n.",
+    "zh": "騎士；武士；護衛者",
+    "example_en": "The knight in shining armor rescued the princess from the tower.",
+    "example_zh": "身穿閃亮盔甲的騎士從塔中救出了公主。",
+    "marks": [
+     {
+      "form": "knight",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "lace",
+    "pos": "n.",
+    "zh": "鞋帶；帶子；花邊",
+    "example_en": "The delicate lace added elegance to her wedding dress.",
+    "example_zh": "精緻的蕾絲為她的婚紗增添了優雅。",
+    "marks": [
+     {
+      "form": "lace",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "mixture",
+    "pos": "n.",
+    "zh": "混合；混和",
+    "example_en": "The recipe called for a mixture of spices and herbs.",
+    "example_zh": "該食譜要求混合香料和香草。",
+    "marks": [
+     {
+      "form": "mixture",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 3,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "paradise",
+    "pos": "n.",
+    "zh": "樂園；天堂",
+    "example_en": "The tropical island was like a paradise with its white sandy beaches.",
+    "example_zh": "這個熱帶島嶼有著潔白的沙灘，宛如世外桃源。",
+    "marks": [
+     {
+      "form": "paradise",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "recorder",
+    "pos": "n.",
+    "zh": "錄音機；錄影機；直笛",
+    "example_en": "He played a tune on the recorder during music class.",
+    "example_zh": "音樂課上，他用直笛演奏了一首曲子。",
+    "marks": [
+     {
+      "form": "recorder",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "strategy",
+    "pos": "n.",
+    "zh": "策略；計謀",
+    "example_en": "They devised a strategy to increase sales and attract more customers.",
+    "example_zh": "他們制定了增加銷售額和吸引更多顧客的策略。",
+    "marks": [
+     {
+      "form": "strategy",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "tutor",
+    "pos": "n.",
+    "zh": "家庭教師",
+    "example_en": "She hired a tutor to help her improve her math skills.",
+    "example_zh": "她聘請了一位家教來幫助她提高數學技能。",
+    "marks": [
+     {
+      "form": "tutor",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "web",
+    "pos": "n.",
+    "zh": "蜘蛛網；網狀物",
+    "example_en": "The spider spun a web to catch its prey.",
+    "example_zh": "蜘蛛織網捕捉獵物。",
+    "marks": [
+     {
+      "form": "web",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U11",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last weekend, I went on an adventure to the harbor with my friends.",
+      "zh": "上個週末，我和朋友們一起到港邊展開一場冒險。"
+     },
+     {
+      "en": "The weather was perfect—slightly moist, which made the cool breeze feel refreshing.",
+      "zh": "天氣完美極了——空氣微微濕潤，讓涼爽的微風感覺格外清新。"
+     },
+     {
+      "en": "We were all looking forward to a day filled with fun activities.",
+      "zh": "我們都很期待這充滿有趣活動的一天。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Our first stop was the lighthouse, a beacon that had guided ships safely for decades.",
+      "zh": "我們的第一站是燈塔，那是一座數十年來指引船隻安全航行的燈塔。"
+     },
+     {
+      "en": "The climb to the top was tiring, but the view was worth it.",
+      "zh": "爬到頂端很累，但眼前的景色值得這番辛苦。"
+     },
+     {
+      "en": "From there, we could see the entire harbor and the surrounding area, including a column of seagulls flying in formation.",
+      "zh": "從那裡，我們能看見整個港口和周邊地區，包括一列排成隊形飛行的海鷗。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Our next adventure was to put on our skates and roll down along the road.",
+      "zh": "我們的下一場冒險是穿上溜冰鞋，沿著道路滑下去。"
+     },
+     {
+      "en": "We all made it safely, but the heavy wind blowing all along the way made us a mess, just as if we had been through a robbery.",
+      "zh": "我們全都安全抵達，但一路上強風吹拂，把我們弄得一團亂，好像剛經歷了一場搶劫似的。"
+     },
+     {
+      "en": "Seeing this, we all burst into laughter.",
+      "zh": "看到這副模樣，我們全都爆笑出聲。"
+     },
+     {
+      "en": "We then took a moment to tidy up and relax beside the pavement, enjoying the sounds of the waves and the view of the harbor.",
+      "zh": "接著，我們花了一點時間整理儀容，在人行道旁放鬆，享受海浪聲與港口的景色。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Next, we decided to rent a small boat.",
+      "zh": "接下來，我們決定租一艘小船。"
+     },
+     {
+      "en": "One of my friends dared me to pilot it.",
+      "zh": "我的一位朋友激我來駕駛它。"
+     },
+     {
+      "en": "Even though I had never done it before, the spirit of adventure in my personality made courage flame in my heart.",
+      "zh": "即使我從來沒有駕駛過，我性格中的冒險精神讓勇氣在我心中燃起。"
+     },
+     {
+      "en": "At first, it was a bit scary, but after a pause, I climbed through the hatch and quickly got the hang of it.",
+      "zh": "起初有點可怕，但停頓一下後，我爬過艙口，很快就上手了。"
+     },
+     {
+      "en": "Soon we were cruising around the harbor in an efficient little boat.",
+      "zh": "不久，我們便駕著這艘效率高的小船在港口裡巡遊。"
+     },
+     {
+      "en": "The feeling was satisfactory, and I enjoyed the sense of liberty.",
+      "zh": "那種感覺令人滿意，我也享受著自由的感受。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "During our boat ride, we spotted a fishing spot and decided to try our luck.",
+      "zh": "搭船途中，我們發現了一個釣魚地點，決定試試運氣。"
+     },
+     {
+      "en": "We baited our hooks and cast our lines, hoping for a catch.",
+      "zh": "我們在魚鉤上裝好餌，拋出釣線，希望能釣到魚。"
+     },
+     {
+      "en": "While we were enjoying the peacefulness of the water, suddenly, there was a snap—one of the fishing lines had caught something!",
+      "zh": "正當我們享受水面的寧靜時，突然傳來「啪」的一聲——其中一條釣線釣到東西了！"
+     },
+     {
+      "en": "“I got one!” yelled my friend Jimmy.",
+      "zh": "「我釣到了！」我的朋友吉米大喊。"
+     },
+     {
+      "en": "It was a thrilling moment as we saw Jimmy reel in his catch.",
+      "zh": "看著吉米把獵物收回來，那一刻真是刺激。"
+     },
+     {
+      "en": "We felt excited, but our earlier doubt shamed us a little.",
+      "zh": "我們感到興奮，但先前的懷疑也讓我們有點羞愧。"
+     },
+     {
+      "en": "“I can be your advisor now,” said Jimmy proudly.",
+      "zh": "「現在我可以當你們的顧問了。」吉米得意地說。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As the day came to an end, we returned the boat and walked back along the harbor.",
+      "zh": "一天即將結束時，我們歸還了船，沿著港口走回去。"
+     },
+     {
+      "en": "Our final stop was a cozy café near the harbor, where we enjoyed a hearty meal—my favorite chicken liver and the fish we had freshly caught.",
+      "zh": "我們的最後一站是港邊一間舒適的咖啡廳，我們在那裡享用了一頓豐盛的餐點——我最愛的雞肝，以及我們剛釣到的魚。"
+     },
+     {
+      "en": "My stomach was full, and my heart was happy.",
+      "zh": "我的肚子飽了，心裡也很開心。"
+     },
+     {
+      "en": "Sometimes, it is necessary to break free from routine and enjoy life's simple pleasures.",
+      "zh": "有時候，人需要跳脫日常慣例，享受生活中簡單的樂趣。"
+     }
+    ]
+   }
+  ],
+  "title_en": "An Adventure by the Harbor",
+  "title_zh": "港邊的冒險",
+  "unit": 11,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "efficient",
+    "pos": "adj.",
+    "zh": "效率高的；有能力的",
+    "example_en": "The new manufacturing process was more efficient and reduced production time.",
+    "example_zh": "新的製造流程更加高效並縮短了生產時間。",
+    "marks": [
+     {
+      "form": "efficient",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "moist",
+    "pos": "adj.",
+    "zh": "潮濕的；微濕的",
+    "example_en": "The moist soil was perfect for planting the flowers.",
+    "example_zh": "潮濕的土壤非常適合種花。",
+    "marks": [
+     {
+      "form": "moist",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "satisfactory",
+    "pos": "adj.",
+    "zh": "令人滿意的",
+    "example_en": "The service provided by the company was satisfactory, meeting the customer's expectations.",
+    "example_zh": "公司提供的服務令人滿意，滿足了顧客的期望。",
+    "marks": [
+     {
+      "form": "satisfactory",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 5,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "scary",
+    "pos": "adj.",
+    "zh": "可怕的；令人害怕的",
+    "example_en": "The horror movie was scary and kept the audience on the edge of their seats.",
+    "example_zh": "恐怖電影很可怕，讓觀眾緊張得坐立不安。",
+    "marks": [
+     {
+      "form": "scary",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "bait",
+    "pos": "v.",
+    "zh": "置餌於",
+    "example_en": "They baited their hooks to attract the fish and catch them.",
+    "example_zh": "他們用魚餌吸引魚兒，然後把它們釣上來。",
+    "marks": [
+     {
+      "form": "baited",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "dare",
+    "pos": "v.",
+    "zh": "敢；膽敢；激某人做某事",
+    "example_en": "I dare you to jump off the diving board into the pool.",
+    "example_zh": "你敢從跳水板上跳進游泳池嗎？",
+    "marks": [
+     {
+      "form": "dared",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "flame",
+    "pos": "v.",
+    "zh": "發火焰；燃燒",
+    "example_en": "Hope flamed in her again.",
+    "example_zh": "她又燃起了希望之火。",
+    "marks": [
+     {
+      "form": "flame",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "pilot",
+    "pos": "v.",
+    "zh": "駕駛（飛機等）；帶領；引導；試點",
+    "example_en": "The captain skillfully piloted the boat into the dock.",
+    "example_zh": "船長熟練地把船駛入港口。",
+    "marks": [
+     {
+      "form": "pilot",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "relax",
+    "pos": "v.",
+    "zh": "使鬆弛；使鬆懈；放鬆",
+    "example_en": "After a long day, it's important to take some time to relax and unwind.",
+    "example_zh": "經過漫長的一天，花點時間放鬆一下很重要。",
+    "marks": [
+     {
+      "form": "relax",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "shame",
+    "pos": "v.",
+    "zh": "使感到羞恥",
+    "example_en": "You have shamed your family.",
+    "example_zh": "你使你的家人蒙羞。",
+    "marks": [
+     {
+      "form": "shamed",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 5,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "activity",
+    "pos": "n.",
+    "zh": "活動",
+    "example_en": "The activity engaged the participants and kept them entertained.",
+    "example_zh": "該活動吸引了參與者並使他們感到愉快。",
+    "marks": [
+     {
+      "form": "activities",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "advisor",
+    "pos": "n.",
+    "zh": "（or adviser）顧問；導師；提供意見者",
+    "example_en": "The advisor provided guidance and advice to the students.",
+    "example_zh": "導師為學生們提供了指導和建議。",
+    "marks": [
+     {
+      "form": "advisor",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 6,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "column",
+    "pos": "n.",
+    "zh": "（報紙的）欄；段；行；列",
+    "example_en": "His column in the newspaper provided insightful commentary on current events.",
+    "example_zh": "他在報紙上的專欄對時事發表了富有洞察力的評論。",
+    "marks": [
+     {
+      "form": "column",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "harbor",
+    "pos": "n.",
+    "zh": "港灣；海港（美式拼字）",
+    "example_en": "The harbor was filled with boats and ships from around the world.",
+    "example_zh": "港口停滿了來自世界各地的船隻。",
+    "marks": [
+     {
+      "form": "harbor",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "hatch",
+    "pos": "n.",
+    "zh": "（船的）艙口",
+    "example_en": "You have to know where the escape hatch is.",
+    "example_zh": "你需要知道逃生艙門在哪裡。",
+    "marks": [
+     {
+      "form": "hatch",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "laughter",
+    "pos": "n.",
+    "zh": "笑；笑聲",
+    "example_en": "The comedian's jokes elicited laughter from the audience.",
+    "example_zh": "喜劇演員的笑話引起了觀眾的笑聲。",
+    "marks": [
+     {
+      "form": "laughter",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "liberty",
+    "pos": "n.",
+    "zh": "自由；自由權",
+    "example_en": "The statue symbolized freedom and liberty.",
+    "example_zh": "這座雕像象徵著自由和解放。",
+    "marks": [
+     {
+      "form": "liberty",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 5,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "lighthouse",
+    "pos": "n.",
+    "zh": "燈塔",
+    "example_en": "The lighthouse guided ships safely to shore during the night.",
+    "example_zh": "燈塔在夜間引導船隻安全靠岸。",
+    "marks": [
+     {
+      "form": "lighthouse",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "liver",
+    "pos": "n.",
+    "zh": "肝臟",
+    "example_en": "He experienced pain in his liver and sought medical attention.",
+    "example_zh": "他感到肝臟疼痛並尋求醫療救助。",
+    "marks": [
+     {
+      "form": "liver",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "pause",
+    "pos": "n.",
+    "zh": "暫停；間歇；躊躇；猶豫",
+    "example_en": "She took a pause to catch her breath before continuing the presentation.",
+    "example_zh": "在繼續介紹之前，她停下來喘口氣。",
+    "marks": [
+     {
+      "form": "pause",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "pavement",
+    "pos": "n.",
+    "zh": "鋪築過的地面；人行道",
+    "example_en": "The children played on the pavement with their toys.",
+    "example_zh": "孩子們在人行道上玩著他們的玩具。",
+    "marks": [
+     {
+      "form": "pavement",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "personality",
+    "pos": "n.",
+    "zh": "人格；品格",
+    "example_en": "His outgoing personality made him popular among his peers.",
+    "example_zh": "他外向的性格使他在同齡人中很受歡迎。",
+    "marks": [
+     {
+      "form": "personality",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "robbery",
+    "pos": "n.",
+    "zh": "搶劫；盜取；搶劫案",
+    "example_en": "The jewelry store was the target of a robbery.",
+    "example_zh": "珠寶店是搶劫的目標。",
+    "marks": [
+     {
+      "form": "robbery",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 26
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "skate",
+    "pos": "n.",
+    "zh": "冰鞋",
+    "example_en": "She put on her skates and went to the ice rink with her friends.",
+    "example_zh": "她穿上冰鞋，和朋友們一起去溜冰場。",
+    "marks": [
+     {
+      "form": "skates",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "snap",
+    "pos": "n.",
+    "zh": "猛咬；突然折斷；劈啪聲；快照；活力",
+    "example_en": "He heard a snap and realized he had broken the pencil.",
+    "example_zh": "他聽到啪的一聲，意識到自己弄斷了鉛筆。",
+    "marks": [
+     {
+      "form": "snap",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "stomach",
+    "pos": "n.",
+    "zh": "胃",
+    "example_en": "She felt a rumble in her stomach and realized she was hungry.",
+    "example_zh": "她感到肚子裡咕咕叫，意識到自己餓了。",
+    "marks": [
+     {
+      "form": "stomach",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   }
+  ]
+ }
+}

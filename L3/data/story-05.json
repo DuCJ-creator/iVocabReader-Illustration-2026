@@ -1,0 +1,525 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U5",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "On a crisp autumn afternoon, Sarah found herself standing in front of a classical, old-fashioned building.",
+      "zh": "在一個清爽的秋日午後，莎拉發現自己站在一棟古典、老式的建築前。"
+     },
+     {
+      "en": "The front of the building was very detailed, and it was obvious even from a distance that it had taken a long time to build.",
+      "zh": "建築的正面非常精緻，即使從遠處看，也能明顯看出建造它花了很長的時間。"
+     },
+     {
+      "en": "It was a perfect setting for the engagement party that was about to take place.",
+      "zh": "這是即將舉行的訂婚派對的完美場地。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Sarah was so excited to wear her big, fashionable dress.",
+      "zh": "莎拉非常興奮能穿上她那件華麗、時髦的禮服。"
+     },
+     {
+      "en": "She had secretly planned this engagement party for months, even before her fiancé proposed.",
+      "zh": "她幾個月來一直秘密策劃這場訂婚派對，甚至早在未婚夫求婚之前就開始了。"
+     },
+     {
+      "en": "From the moment the guests arrived until the final farewell, she had thought of everything.",
+      "zh": "從客人抵達的那一刻到最後的道別，她把一切都想好了。"
+     },
+     {
+      "en": "She could not have done it alone, though.",
+      "zh": "不過，她不可能獨自完成。"
+     },
+     {
+      "en": "Her sister, who was known for doing good deeds, helped her program all the details of the party.",
+      "zh": "她的姊妹以行善聞名，幫助她安排了派對的所有細節。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As the guests began to arrive, Sarah could not help but wink at her fiancé, Alex.",
+      "zh": "當客人開始抵達時，莎拉忍不住對未婚夫亞歷克斯眨了眨眼。"
+     },
+     {
+      "en": "Her love for him had started to bud at first sight.",
+      "zh": "她對他的愛從一見鍾情時便開始萌芽。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Somehow, she knew that moment was the beginning of a beautiful journey together.",
+      "zh": "不知為何，她知道那一刻是他們美好旅程的開始。"
+     },
+     {
+      "en": "She could not wait to share her crush on him with all her best friends, and when she mentioned that Alex had brown skin, she was simply describing the man she loved, not making a racial judgment.",
+      "zh": "她迫不及待想和所有最好的朋友分享她對他的迷戀，當她提到亞歷克斯有著棕色皮膚時，她只是在描述她所愛的男人，而不是做出種族判斷。"
+     },
+     {
+      "en": "Alex loved her as well.",
+      "zh": "亞歷克斯也愛她。"
+     },
+     {
+      "en": "The two of them were close to the average in many ways, but their love and commitment to each other were extraordinary.",
+      "zh": "他們兩人在許多方面都接近平均水準，但他們對彼此的愛與承諾卻非同尋常。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "The engagement party was filled with laughter and joy as friends and family gathered to celebrate this special moment.",
+      "zh": "訂婚派對充滿了歡笑與喜悅，朋友和家人齊聚一堂，慶祝這個特別的時刻。"
+     },
+     {
+      "en": "The room was decorated with brightly colored centerpieces, and the air was filled with the sweet scent of honey from candles shaped like a hive.",
+      "zh": "房間裡裝飾著色彩鮮豔的桌飾，空氣中瀰漫著蜂巢形狀蠟燭散發的甜蜜蜂蜜香氣。"
+     },
+     {
+      "en": "The food was so delicious that it was all eaten, down to every last grain of rice.",
+      "zh": "食物非常美味，全都被吃光了，連最後一粒米都不剩。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "During the evening, Sarah's best friend, Lisa, gave a heartfelt speech in honor of the couple.",
+      "zh": "晚間，莎拉最好的朋友莉莎為這對佳偶發表了一場感人的演講，向他們致敬。"
+     },
+     {
+      "en": "Her eyes were filled with moisture as she shared the story of Sarah and Alex's love, highlighting the mystery and magic that had brought them together.",
+      "zh": "當她分享莎拉與亞歷克斯的愛情故事，凸顯將他們帶到一起的神秘與魔力時，她的眼中充滿了淚水。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "As the night drew to a close, a feeling of relief washed over Sarah.",
+      "zh": "當夜幕逐漸落下，一股如釋重負的感覺湧上莎拉心頭。"
+     },
+     {
+      "en": "The engagement party had been a success, and she knew that the support of their loved ones would be a source of strength as she and Alex prepared for their future together.",
+      "zh": "訂婚派對非常成功，她知道，當她和亞歷克斯為共同的未來做準備時，親人的支持將成為力量的來源。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "At the end of the party, Sarah cut a slice of cake, a symbol of the sweet moments they had shared and the even sweeter moments yet to come.",
+      "zh": "派對結束時，莎拉切了一片蛋糕，象徵他們曾分享的甜蜜時刻，以及未來更甜蜜的時刻。"
+     },
+     {
+      "en": "This classical engagement was a beautiful beginning to a life of love and happiness.",
+      "zh": "這場古典的訂婚派對，是充滿愛與幸福的人生美好開端。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Classical Engagement",
+  "title_zh": "古典的訂婚派對",
+  "unit": 5,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "classical",
+    "pos": "adj.",
+    "zh": "古典的",
+    "example_en": "Classical music is known for its timeless beauty and complexity.",
+    "example_zh": "古典音樂以其永恆的美麗和複雜性而聞名。",
+    "marks": [
+     {
+      "form": "classical",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "crisp",
+    "pos": "adj.",
+    "zh": "脆的；酥脆的；嶄新筆挺的（紙張或布料）",
+    "example_en": "She wore a crisp white shirt.",
+    "example_zh": "她穿著一件嶄新筆挺的白襯衫。",
+    "marks": [
+     {
+      "form": "crisp",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "fashionable",
+    "pos": "adj.",
+    "zh": "時尚的",
+    "example_en": "She always dressed in fashionable attire, keeping up with the latest trends.",
+    "example_zh": "她總是穿著時髦的衣服，緊跟最新潮流。",
+    "marks": [
+     {
+      "form": "fashionable",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "obvious",
+    "pos": "adj.",
+    "zh": "明顯的；顯著的",
+    "example_en": "The answer to the riddle was so obvious; everyone immediately knew it.",
+    "example_zh": "謎語的答案是顯而易見的；每個人都立即知道了。",
+    "marks": [
+     {
+      "form": "obvious",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "racial",
+    "pos": "adj.",
+    "zh": "種族的；種族之間的",
+    "example_en": "Racial discrimination is a serious issue that needs to be addressed.",
+    "example_zh": "種族歧視是一個需要解決的嚴重問題。",
+    "marks": [
+     {
+      "form": "racial",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 35
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "bud",
+    "pos": "v.",
+    "zh": "使發芽",
+    "example_en": "The flowers in the garden began to bud, signaling the arrival of spring.",
+    "example_zh": "花園裡的花朵開始發芽，預示著春天的到來。",
+    "marks": [
+     {
+      "form": "bud",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "program",
+    "pos": "v.",
+    "zh": "為……安排節目；設計電腦程式",
+    "example_en": "She programmed the lights to turn on at seven.",
+    "example_zh": "她設定燈光在七點自動打開。",
+    "marks": [
+     {
+      "form": "program",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "wink",
+    "pos": "v.",
+    "zh": "眨（眼）；閃爍",
+    "example_en": "We could see the lights of the ship winking in the distance.",
+    "example_zh": "我們可以看到遠處船上閃爍的燈光。",
+    "marks": [
+     {
+      "form": "wink",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "somehow",
+    "pos": "adv.",
+    "zh": "不知怎麼；不管怎麼著",
+    "example_en": "Somehow, they managed to find their way back home in the dark.",
+    "example_zh": "不管怎樣，他們還是設法在黑暗中找到了回家的路。",
+    "marks": [
+     {
+      "form": "Somehow",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "average",
+    "pos": "n.",
+    "zh": "平均；平均數",
+    "example_en": "The average of the test scores was 75.",
+    "example_zh": "考試平均成績為75分。",
+    "marks": [
+     {
+      "form": "average",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "deed",
+    "pos": "n.",
+    "zh": "行為；善行；契據",
+    "example_en": "Helping the elderly was a kind deed.",
+    "example_zh": "幫助老人是一件善行。",
+    "marks": [
+     {
+      "form": "deeds",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "engagement",
+    "pos": "n.",
+    "zh": "訂婚；諾言；僱用；交戰",
+    "example_en": "They announced their engagement at a family gathering.",
+    "example_zh": "他們在一次家庭聚會上宣布訂婚。",
+    "marks": [
+     {
+      "form": "engagement",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "grain",
+    "pos": "n.",
+    "zh": "穀物；顆粒（砂、鹽等）",
+    "example_en": "The farmer harvested the ripe grain from the field.",
+    "example_zh": "農夫從地裡收割成熟的穀物。",
+    "marks": [
+     {
+      "form": "grain",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "hive",
+    "pos": "n.",
+    "zh": "蜂房；蜂巢；熱鬧的場所",
+    "example_en": "The bees buzzed around the hive, collecting nectar and making honey.",
+    "example_zh": "蜜蜂在蜂巢周圍嗡嗡作響，採集花蜜並釀造蜂蜜。",
+    "marks": [
+     {
+      "form": "hive",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "honor",
+    "pos": "n.",
+    "zh": "榮譽；名譽",
+    "example_en": "He was awarded an honor for his outstanding achievements.",
+    "example_zh": "他因傑出的成就而被授予榮譽。",
+    "marks": [
+     {
+      "form": "honor",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "moisture",
+    "pos": "n.",
+    "zh": "濕氣",
+    "example_en": "The rain provided much-needed moisture for the dry soil.",
+    "example_zh": "雨水為乾燥的土壤提供了急需的水分。",
+    "marks": [
+     {
+      "form": "moisture",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "mystery",
+    "pos": "n.",
+    "zh": "神秘；秘密",
+    "example_en": "The detective tried to solve the mystery surrounding the crime.",
+    "example_zh": "偵探試圖解開圍繞犯罪的謎團。",
+    "marks": [
+     {
+      "form": "mystery",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "relief",
+    "pos": "n.",
+    "zh": "緩和；減輕；解除",
+    "example_en": "The news of their success brought them great relief.",
+    "example_zh": "他們成功的訊息使他們如釋重負。",
+    "marks": [
+     {
+      "form": "relief",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "slice",
+    "pos": "n.",
+    "zh": "薄片",
+    "example_en": "She cut a slice of cake to share with her friends.",
+    "example_zh": "她切了一塊蛋糕和她的朋友們分享。",
+    "marks": [
+     {
+      "form": "slice",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   }
+  ]
+ }
+}

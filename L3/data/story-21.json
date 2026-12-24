@@ -1,0 +1,753 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U21",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last weekend, I attended a science fair in a nearby town. ",
+      "zh": "上個週末，我參加了鄰近小鎮的一場科學展覽會。"
+     },
+     {
+      "en": "It was a meaningful event aimed at celebrating advancements in science and technology. ",
+      "zh": "這是一場有意義的活動，旨在慶祝科學與科技的進步。"
+     },
+     {
+      "en": "For me, it was also a temporary escape from my routine life. ",
+      "zh": "對我來說，這也是暫時逃離日常生活的機會。"
+     },
+     {
+      "en": "The fair, in the form of a flea market, was set up outdoors. ",
+      "zh": "這場展覽以跳蚤市場的形式在戶外舉辦。"
+     },
+     {
+      "en": "It had just rained, so the ground was a bit slippery, but the rain, together with a cool breeze, helped reduce the heat. ",
+      "zh": "剛下過雨，地面有點滑，但雨水加上涼爽的微風，幫助降低了暑氣。"
+     },
+     {
+      "en": "My glasses began to fog up, so I used a bit of spit to clean them off.",
+      "zh": "我的眼鏡開始起霧，所以我用一點口水把它擦乾淨。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "As I walked around, I noticed a demonstration of an electric carriage that had been restored for display. ",
+      "zh": "我四處走動時，注意到一輛為展示而修復的電動馬車正在示範。"
+     },
+     {
+      "en": "The attention to detail was remarkable, and it attracted a lot of visitors. ",
+      "zh": "對細節的講究令人驚嘆，吸引了許多訪客。"
+     },
+     {
+      "en": "Nearby, an engineer demonstrated how to fix electronic devices. ",
+      "zh": "附近，一位工程師示範如何修理電子裝置。"
+     },
+     {
+      "en": "The devices were all in need of repair, but in a matter of minutes, they were all working again. ",
+      "zh": "那些裝置全都需要修理，但幾分鐘之內，它們就全都恢復運作了。"
+     },
+     {
+      "en": "A native of the town told me the carriage had been built there long ago.",
+      "zh": "一位小鎮本地人告訴我，那輛馬車是很久以前在當地製造的。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One of the most meaningful activities at the fair was a series of hands-on experiments for children.",
+      "zh": "展覽會最有意義的活動之一，是一系列為兒童設計的動手實驗。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "They were drawn to the robotics booth, where they could program small robots to perform simple tasks. ",
+      "zh": "他們被機器人攤位吸引，在那裡可以編寫程式，讓小機器人執行簡單任務。"
+     },
+     {
+      "en": "The booth explained that this medium of education was crucial for teaching the next generation about automation and programming. ",
+      "zh": "攤位說明，這種教育媒介對於教導下一代認識自動化與程式設計至關重要。"
+     },
+     {
+      "en": "Many people will be robbed of their jobs by robots and thus might receive lower earnings, so they need to be prepared. ",
+      "zh": "許多人將被機器人奪走工作，因而可能領到較低的收入，所以他們需要做好準備。"
+     },
+     {
+      "en": "For example, a lumberjack who used to axe trees for a living will surely have his job replaced by a machine.",
+      "zh": "例如，一位過去靠用斧頭砍樹維生的伐木工人，他的工作必定會被機器取代。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In another corner of the fair, an electrician demonstrated how electricity is used in everyday appliances. ",
+      "zh": "在展覽會的另一個角落，一位電工示範電力如何用於日常家電。"
+     },
+     {
+      "en": "His presentation included a vintage motor and a fax machine, which sparked the curiosity of many young attendees. ",
+      "zh": "他的展示包括一台復古馬達和一台傳真機，激起了許多年輕參加者的好奇心。"
+     },
+     {
+      "en": "The excitement in their eyes reminded me of how our understanding of technology has rocketed over the past few decades.",
+      "zh": "他們眼中的興奮讓我想起，過去幾十年來我們對科技的理解是如何飛速提升的。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As I continued to stroll, I stumbled upon a group of students performing a chemistry experiment. ",
+      "zh": "我繼續漫步時，偶然遇到一群正在做化學實驗的學生。"
+     },
+     {
+      "en": "The students were dressed in lab coats and helmets for safety. ",
+      "zh": "學生們為了安全穿著實驗衣、戴著安全帽。"
+     },
+     {
+      "en": "Jars of colored liquid stood on their table. ",
+      "zh": "裝著彩色液體的罐子放在他們的桌上。"
+     },
+     {
+      "en": "Their performance included many colorful explosions, which took a lot of nerve. ",
+      "zh": "他們的表演包括許多色彩繽紛的爆炸，這需要很大的膽量。"
+     },
+     {
+      "en": "Every time a liquid changed color, or an explosion went off, a roar of excitement echoed from the crowd.",
+      "zh": "每當液體變色或爆炸發生，民眾中就會爆出興奮的歡呼聲。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Throughout the day, various presentations and performances kept the crowd engaged. ",
+      "zh": "整天，各種演講與表演讓民眾全神貫注。"
+     },
+     {
+      "en": "A scientist outlined the history of space exploration, sharing tales that stirred the imagination of everyone. ",
+      "zh": "一位科學家概述了太空探索的歷史，分享激起每個人想像力的故事。"
+     },
+     {
+      "en": "His delivery was so vivid that it felt like we were transported across the galaxy.",
+      "zh": "他的講述如此生動，感覺就像我們被帶著穿越了整個銀河。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "To prevent the event from being too chaotic, the organizers had set up clear signs and paths. ",
+      "zh": "為了防止活動變得太混亂，主辦單位設置了清楚的標誌與動線。"
+     },
+     {
+      "en": "This helped maintain order and allowed everyone to enjoy the fair without feeling overwhelmed.",
+      "zh": "這有助於維持秩序，讓每個人都能享受展覽，不會感到不知所措。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "Furthermore, there was an area with volunteers. ",
+      "zh": "此外，還有一個志工區。"
+     },
+     {
+      "en": "Some of them were holding rags and helped with cleaning whenever needed. ",
+      "zh": "有些志工拿著抹布，在需要時幫忙清理。"
+     },
+     {
+      "en": "Others worked as nannies and looked after the little kids, including the babies sucking on their pacifiers, so that their parents could explore the fair without worry.",
+      "zh": "其他人擔任保母，照顧小小孩，包括含著奶嘴的嬰兒，讓他們的父母能安心探索展覽會。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Day at the Science Fair",
+  "title_zh": "科學展覽會的一天",
+  "unit": 21,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "meaningful",
+    "pos": "adj.",
+    "zh": "意味深長的；有意義的",
+    "example_en": "The book had a meaningful message that resonated with readers.",
+    "example_zh": "這本書傳達了有意義的訊息，引起讀者的共鳴。",
+    "marks": [
+     {
+      "form": "meaningful",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "slippery",
+    "pos": "adj.",
+    "zh": "容易滑的；不明確的",
+    "example_en": "Be careful, the floor is slippery after it rains.",
+    "example_zh": "小心，下雨後地板很滑。",
+    "marks": [
+     {
+      "form": "slippery",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "attract",
+    "pos": "v.",
+    "zh": "吸引",
+    "example_en": "The beautiful artwork can attract a lot of attention.",
+    "example_zh": "美麗的藝術品可以吸引很多注意力。",
+    "marks": [
+     {
+      "form": "attracted",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "axe",
+    "pos": "v.",
+    "zh": "用斧頭劈；裁撤；解雇",
+    "example_en": "The company decided to axe several unprofitable projects.",
+    "example_zh": "公司決定砍掉幾個虧損的專案。",
+    "marks": [
+     {
+      "form": "axe",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "outline",
+    "pos": "v.",
+    "zh": "概述；略述",
+    "example_en": "She outlined her ideas in a document before writing.",
+    "example_zh": "寫作之前，她先在一份文件中概述了自己的想法。",
+    "marks": [
+     {
+      "form": "outlined",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "prevent",
+    "pos": "v.",
+    "zh": "防止；預防",
+    "example_en": "Regular exercise and a healthy diet can help prevent certain diseases.",
+    "example_zh": "定期運動和健康飲食有助於預防某些疾病。",
+    "marks": [
+     {
+      "form": "prevent",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "rob",
+    "pos": "v.",
+    "zh": "搶劫",
+    "example_en": "The thieves attempted to rob the bank but were caught by the police.",
+    "example_zh": "竊賊企圖搶劫銀行，但被警察抓獲。",
+    "marks": [
+     {
+      "form": "robbed",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "rocket",
+    "pos": "v.",
+    "zh": "用火箭運載；飛快行進",
+    "example_en": "The car accelerated down the straight road, rocketing towards the finish line.",
+    "example_zh": "汽車在筆直的道路上加速行駛，向著終點線疾馳而去。",
+    "marks": [
+     {
+      "form": "rocketed",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "stir",
+    "pos": "v.",
+    "zh": "攪拌；攪動",
+    "example_en": "She used a spoon to stir the ingredients in the pot.",
+    "example_zh": "她用湯匙攪拌鍋裡的食材。",
+    "marks": [
+     {
+      "form": "stirred",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "suck",
+    "pos": "v.",
+    "zh": "吸；吮；啜",
+    "example_en": "The baby sucked on her pacifier for comfort.",
+    "example_zh": "嬰兒吸著奶嘴安撫自己。",
+    "marks": [
+     {
+      "form": "sucking",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "breeze",
+    "pos": "n.",
+    "zh": "微風",
+    "example_en": "A gentle breeze blew through the open window.",
+    "example_zh": "微風從敞開的窗戶吹進來。",
+    "marks": [
+     {
+      "form": "breeze",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "carriage",
+    "pos": "n.",
+    "zh": "運輸；運費；客車廂；四輪馬車",
+    "example_en": "They rode in a horse-drawn carriage for a romantic evening.",
+    "example_zh": "他們乘坐馬車度過了一個浪漫的夜晚。",
+    "marks": [
+     {
+      "form": "carriage",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "decade",
+    "pos": "n.",
+    "zh": "十；十年",
+    "example_en": "Over the past decade, technology has advanced at a rapid pace.",
+    "example_zh": "在過去的十年中，技術發展迅速。",
+    "marks": [
+     {
+      "form": "decades",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "delivery",
+    "pos": "n.",
+    "zh": "投遞；傳送",
+    "example_en": "The courier made a prompt delivery of the package.",
+    "example_zh": "快遞員及時將包裹送達。",
+    "marks": [
+     {
+      "form": "delivery",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "earnings",
+    "pos": "n.",
+    "zh": "收入；所得",
+    "example_en": "His hard work paid off, and he saw an increase in his earnings.",
+    "example_zh": "他的辛勤工作得到了回報，他的收入增加了。",
+    "marks": [
+     {
+      "form": "earnings",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "electricity",
+    "pos": "n.",
+    "zh": "電；電流",
+    "example_en": "The power outage caused a disruption in electricity supply.",
+    "example_zh": "停電導致電力供應中斷。",
+    "marks": [
+     {
+      "form": "electricity",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "escape",
+    "pos": "n.",
+    "zh": "逃跑；逃脫；逃避現實",
+    "example_en": "That was a narrow escape for him.",
+    "example_zh": "他死裡逃生。",
+    "marks": [
+     {
+      "form": "escape",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "fax",
+    "pos": "n.",
+    "zh": "傳真通訊",
+    "example_en": "She sent the document via fax for quick delivery.",
+    "example_zh": "為了快速交付，她透過傳真傳送了文件。",
+    "marks": [
+     {
+      "form": "fax",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "flea",
+    "pos": "n.",
+    "zh": "跳蚤",
+    "example_en": "The dog had a flea infestation and needed treatment.",
+    "example_zh": "這隻狗感染了跳蚤，需要治療。",
+    "marks": [
+     {
+      "form": "flea",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "helmet",
+    "pos": "n.",
+    "zh": "頭盔；安全帽",
+    "example_en": "He wore a helmet for safety while riding his bike.",
+    "example_zh": "為了安全起見，他騎腳踏車時戴著頭盔。",
+    "marks": [
+     {
+      "form": "helmets",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "jar",
+    "pos": "n.",
+    "zh": "罐；罈",
+    "example_en": "She stored homemade jam in a glass jar.",
+    "example_zh": "她把自製的果醬儲存在一個玻璃罐裡。",
+    "marks": [
+     {
+      "form": "Jars",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "medium",
+    "pos": "n.",
+    "zh": "中間；媒體；傳播媒介；工具",
+    "example_en": "Painting is her chosen medium for self-expression.",
+    "example_zh": "繪畫是她選擇的自我表達媒介。",
+    "marks": [
+     {
+      "form": "medium",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "motor",
+    "pos": "n.",
+    "zh": "馬達；引擎",
+    "example_en": "The motor of the car started making strange noises.",
+    "example_zh": "汽車的馬達開始發出奇怪的聲音。",
+    "marks": [
+     {
+      "form": "motor",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "nanny",
+    "pos": "n.",
+    "zh": "保母",
+    "example_en": "The nanny took care of the children while their parents were at work.",
+    "example_zh": "父母外出工作時，保母負責照顧孩子。",
+    "marks": [
+     {
+      "form": "nannies",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "native",
+    "pos": "n.",
+    "zh": "本地人；原住民",
+    "example_en": "The indigenous tribe has a deep connection to the land as they are natives of this region.",
+    "example_zh": "原住民族群與這片土地有著深厚的聯絡，因為他們是這個地區的原住民。",
+    "marks": [
+     {
+      "form": "native",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "nerve",
+    "pos": "n.",
+    "zh": "神經；勇氣",
+    "example_en": "The public speaking event made her nervous and tested her nerve.",
+    "example_zh": "公開演講活動使她緊張並考驗她的勇氣。",
+    "marks": [
+     {
+      "form": "nerve",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "rag",
+    "pos": "n.",
+    "zh": "破布；抹布；破爛衣衫",
+    "example_en": "She used an old rag to clean the dusty furniture.",
+    "example_zh": "她用一塊舊抹布擦拭布滿灰塵的家具。",
+    "marks": [
+     {
+      "form": "rags",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "repair",
+    "pos": "n.",
+    "zh": "修理",
+    "example_en": "The car is in need of repair.",
+    "example_zh": "這輛車需要修理了。",
+    "marks": [
+     {
+      "form": "repair",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "roar",
+    "pos": "n.",
+    "zh": "吼；嘯；怒號；喧鬧聲",
+    "example_en": "The lion let out a mighty roar in the wild.",
+    "example_zh": "獅子在野外發出了威猛的吼聲。",
+    "marks": [
+     {
+      "form": "roar",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "spit",
+    "pos": "n.",
+    "zh": "唾液；口水；岬",
+    "example_en": "She used a little spit on a tissue to wipe the mirror clean.",
+    "example_zh": "她用面紙沾了點口水，把鏡子擦乾淨。",
+    "marks": [
+     {
+      "form": "spit",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 5,
+      "token": 12
+     }
+    ]
+   }
+  ]
+ }
+}

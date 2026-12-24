@@ -1,0 +1,780 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U14",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Our small town, located among steep cliffs and known for its tight-knit community, recently tested a unique experiment to improve local life.",
+      "zh": "我們的小鎮位於陡峭的懸崖之間，以緊密團結的社區聞名，最近試行了一項獨特的實驗，以改善在地生活。"
+     },
+     {
+      "en": "The primary goal was to test new methods for reducing harmful environmental impacts and protecting the very existence of the clean air and water we depended on.",
+      "zh": "主要目標是測試新方法，減少有害的環境影響，並保護我們所依賴的清淨空氣和水源的存在。"
+     },
+     {
+      "en": "Though previous experiments had failed, they were hopeful that this time the outcome would be different.",
+      "zh": "儘管先前的實驗曾失敗，他們仍希望這次結果會有所不同。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The majority of the town's residents were enthusiastic about the experiment, seeing it as a necessity for ensuring a better future.",
+      "zh": "鎮上大多數居民都對這項實驗充滿熱忱，認為這是確保更美好未來的必要之舉。"
+     },
+     {
+      "en": "The town's primary consideration was to find ways to minimize gasoline usage.",
+      "zh": "小鎮首要考量的是找到減少汽油用量的方法。"
+     },
+     {
+      "en": "To achieve this, we tried to promote the use of bicycles and establish more pedestrian zones.",
+      "zh": "為了達成這個目標，我們試著推廣騎腳踏車，並設立更多行人專用區。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "A humorous aspect of the experiment involved a competition among residents to see who could come up with the most creative and environmentally friendly transportation method.",
+      "zh": "這項實驗有趣的一面，是居民之間的一場比賽，看誰能想出最有創意且環保的交通方式。"
+     },
+     {
+      "en": "Some ideas were actual possibilities, while others didn't make sense.",
+      "zh": "有些想法確實可行，有些則毫無道理。"
+     },
+     {
+      "en": "One inventor, a caring stepfather of four kids, even designed a vehicle powered by a combination of solar energy and physical strength, which received much attention and laughter.",
+      "zh": "一位發明家是四個孩子充滿關愛的繼父，他甚至設計了一輛結合太陽能和體力驅動的車輛，吸引了許多關注和笑聲。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One of the major activities was the “Green Parcel Challenge,” where families were encouraged to reduce their waste by recycling and composting.",
+      "zh": "其中一項主要活動是「綠色包裹挑戰」，鼓勵家庭透過回收和堆肥來減少廢棄物。"
+     },
+     {
+      "en": "The results varied widely among participants, but the overall reaction was positive.",
+      "zh": "參與者的成果差異很大，但整體反應是正面的。"
+     },
+     {
+      "en": "People found inventive ways to parcel up their organic waste—what would otherwise become rot—and turn it into compost for their gardens.",
+      "zh": "人們找到創新的方法，把有機廢棄物——也就是原本會腐爛的東西——打包起來，轉化成花園的堆肥。"
+     },
+     {
+      "en": "The town provided guidance on effective composting techniques, and soon, many gardens flourished.",
+      "zh": "小鎮提供了有效堆肥技巧的指導，不久許多花園都繁茂起來。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "During the experiment, the town hall's chimney became a symbol of the project.",
+      "zh": "實驗期間，鎮公所的煙囪成為這項計畫的象徵。"
+     },
+     {
+      "en": "Once known for its steady release of smoke from burning waste, it was now a symbol of change, as we shifted to more sustainable practices.",
+      "zh": "它過去以燃燒廢棄物時穩定排放煙霧而聞名，如今隨著我們轉向更永續的做法，它成為改變的象徵。"
+     },
+     {
+      "en": "The previous method of waste disposal was now considered a part of our history, with a new focus on maintaining clean air.",
+      "zh": "過去的廢棄物處理方式如今被視為我們歷史的一部分，我們新的重點是維護清淨的空氣。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Our town meetings, staffed by dedicated volunteers, became lively forums for discussing progress and ideas.",
+      "zh": "我們由熱心志工負責的鎮民會議，成為討論進展和想法的熱烈論壇。"
+     },
+     {
+      "en": "One important portion of each meeting was always reserved for open discussions, where any resident could voice their thoughts, from growing native plants to reusing household items (plates, cups, kettles, etc.).",
+      "zh": "每場會議都有一個重要部分專門保留給公開討論，任何居民都可以表達想法，從種植原生植物到重複使用家居用品（盤子、杯子、水壺等）。"
+     },
+     {
+      "en": "Also, those liars who failed to keep their word would be warned in the meeting.",
+      "zh": "此外，那些不守承諾的說謊者也會在會議中受到警告。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Something interesting was the use of technology to inform and engage residents.",
+      "zh": "有趣的是科技的運用，用來通知居民並讓他們參與。"
+     },
+     {
+      "en": "Older residents were provided with discs containing essential information.",
+      "zh": "年長居民獲發含有重要資訊的光碟。"
+     },
+     {
+      "en": "The receivers of the discs used their own computers at home to access the information and then returned the discs.",
+      "zh": "光碟的接收者在家中使用自己的電腦存取資訊，然後再歸還光碟。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Then, public keyboards were installed around town where people could input suggestions and receive real-time feedback.",
+      "zh": "接著，鎮上各處安裝了公共鍵盤，人們可以在那裡輸入建議，並即時收到回饋。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "This interactive system quickly appealed to younger residents, who enjoyed the convenience of instant communication.",
+      "zh": "這套互動系統很快吸引了年輕居民，他們喜歡即時溝通的便利。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "As the experiment progressed, it was clear that our community was not just reducing its carbon footprint but also weaving stronger social bonds.",
+      "zh": "隨著實驗推進，很明顯我們的社區不只在減少碳足跡，也在編織更緊密的社會連結。"
+     },
+     {
+      "en": "In the latter stages of the experiment, we evaluated our progress.",
+      "zh": "在後期階段，我們評估了進展。"
+     },
+     {
+      "en": "The results were satisfactory, with a noticeable reduction in waste and gasoline consumption.",
+      "zh": "結果令人滿意，廢棄物和汽油消耗都有明顯減少。"
+     },
+     {
+      "en": "More importantly, the experiment had fostered a spirit of cooperation and creativity that we hadn't seen before.",
+      "zh": "更重要的是，這項實驗培養了我們以往未曾見過的合作與創意精神。"
+     },
+     {
+      "en": "Our town had indeed transformed, becoming a model of sustainability and community resilience.",
+      "zh": "我們的小鎮確實轉變了，成為永續發展與社區韌性的典範。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Community Experiment",
+  "title_zh": "一場社區實驗",
+  "unit": 14,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "actual",
+    "pos": "adj.",
+    "zh": "實際的；事實上的",
+    "example_en": "The actual cost of the item was higher than expected.",
+    "example_zh": "該物品的實際成本高於預期。",
+    "marks": [
+     {
+      "form": "actual",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "harmful",
+    "pos": "adj.",
+    "zh": "有害的",
+    "example_en": "The harmful chemicals in the product posed a danger to the environment.",
+    "example_zh": "產品中的有害化學物質對環境造成了危害。",
+    "marks": [
+     {
+      "form": "harmful",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "humorous",
+    "pos": "adj.",
+    "zh": "幽默的（美式拼字）",
+    "example_en": "He told a humorous joke that made everyone laugh.",
+    "example_zh": "他講了一個幽默的笑話，逗得大家哈哈大笑。",
+    "marks": [
+     {
+      "form": "humorous",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "latter",
+    "pos": "adj. n.",
+    "zh": "後面的；後者",
+    "example_en": "In the latter part of the book, the plot took an unexpected twist.",
+    "example_zh": "在本書的後半部分，情節發生了意想不到的轉折。",
+    "marks": [
+     {
+      "form": "latter",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "native",
+    "pos": "adj.",
+    "zh": "本土的；本國的",
+    "example_en": "She was proud of her native language and culture.",
+    "example_zh": "她為自己的母語和文化感到自豪。",
+    "marks": [
+     {
+      "form": "native",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "previous",
+    "pos": "adj.",
+    "zh": "先前的；以前的",
+    "example_en": "In the previous chapter, the author discussed the historical context.",
+    "example_zh": "在上一章中，作者討論了歷史背景。",
+    "marks": [
+     {
+      "form": "previous",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "primary",
+    "pos": "adj.",
+    "zh": "主要的；初級的",
+    "example_en": "Education is a primary focus for the government.",
+    "example_zh": "教育是政府的首要關注點。",
+    "marks": [
+     {
+      "form": "primary",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "steady",
+    "pos": "adj.",
+    "zh": "穩固的；平穩的",
+    "example_en": "He maintained a steady pace throughout the race.",
+    "example_zh": "他在整個比賽中保持穩定的步伐。",
+    "marks": [
+     {
+      "form": "steady",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "steep",
+    "pos": "adj.",
+    "zh": "陡峭的",
+    "example_en": "The mountain had a steep incline, making the hike challenging.",
+    "example_zh": "這座山的坡度很陡，給徒步帶來了挑戰。",
+    "marks": [
+     {
+      "form": "steep",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "appeal",
+    "pos": "v.",
+    "zh": "呼籲；懇求；申訴；上訴；吸引",
+    "example_en": "The lawyer will appeal the court's decision, seeking a reversal or a new trial.",
+    "example_zh": "律師將對法院的決定提出上訴，尋求推翻或重新審判。",
+    "marks": [
+     {
+      "form": "appealed",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "inform",
+    "pos": "v.",
+    "zh": "通知；告知",
+    "example_en": "He informed me about the changes in the schedule.",
+    "example_zh": "他告訴我時間表的變化。",
+    "marks": [
+     {
+      "form": "inform",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "parcel",
+    "pos": "v.",
+    "zh": "打包；分；分配",
+    "example_en": "She carefully parceled up the gifts and wrapped them with colorful paper and ribbons.",
+    "example_zh": "她小心翼翼地把禮物打包好，並用彩紙和彩帶包裝起來。",
+    "marks": [
+     {
+      "form": "parcel",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "staff",
+    "pos": "v.",
+    "zh": "給...配備職員",
+    "example_en": "The company plans to staff the new department with experienced professionals.",
+    "example_zh": "公司計畫為新部門配備經驗豐富的專業人員。",
+    "marks": [
+     {
+      "form": "staffed",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "vary",
+    "pos": "v.",
+    "zh": "使不同；變更；呈多樣化",
+    "example_en": "The prices vary depending on the size and quality of the product.",
+    "example_zh": "價格會因產品的大小和品質而有所不同。",
+    "marks": [
+     {
+      "form": "varied",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "weave",
+    "pos": "v.",
+    "zh": "織；編",
+    "example_en": "She used a loom to weave the fabric for her new dress.",
+    "example_zh": "她用織布機為她的新裙子織布料。",
+    "marks": [
+     {
+      "form": "weaving",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 0,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "chimney",
+    "pos": "n.",
+    "zh": "煙囪",
+    "example_en": "The chimney released smoke from the fireplace.",
+    "example_zh": "煙囪從壁爐裡冒出煙來。",
+    "marks": [
+     {
+      "form": "chimney",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "consideration",
+    "pos": "n.",
+    "zh": "考慮",
+    "example_en": "The decision requires careful consideration of all factors involved.",
+    "example_zh": "該決定需要仔細考慮所涉及的所有因素。",
+    "marks": [
+     {
+      "form": "consideration",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "disc",
+    "pos": "n.",
+    "zh": "圓盤；盤狀物；鐵餅；磁碟（disk）",
+    "example_en": "He cleaned the disc before inserting it into the DVD player.",
+    "example_zh": "在將光碟插入DVD播放器之前，他清洗了光碟。",
+    "marks": [
+     {
+      "form": "discs",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "existence",
+    "pos": "n.",
+    "zh": "存在；實在",
+    "example_en": "The existence of extraterrestrial life is still a subject of scientific exploration.",
+    "example_zh": "地外生命是否存在仍是科學探索的課題。",
+    "marks": [
+     {
+      "form": "existence",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "experiment",
+    "pos": "n.",
+    "zh": "實驗；試驗",
+    "example_en": "The scientist conducted an experiment to test his hypothesis.",
+    "example_zh": "這位科學家進行了一項實驗來驗證他的假設。",
+    "marks": [
+     {
+      "form": "experiment",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "gasoline",
+    "pos": "n.",
+    "zh": "汽油（＝gas）",
+    "example_en": "The car runs on gasoline as its primary fuel source.",
+    "example_zh": "這輛車以汽油為主要燃料來源。",
+    "marks": [
+     {
+      "form": "gasoline",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "guidance",
+    "pos": "n.",
+    "zh": "指導；引導；領導",
+    "example_en": "The teacher provided guidance and support to the students.",
+    "example_zh": "老師為學生們提供了指導和支援。",
+    "marks": [
+     {
+      "form": "guidance",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "kettle",
+    "pos": "n.",
+    "zh": "水壺",
+    "example_en": "She boiled water in the kettle to make tea.",
+    "example_zh": "她在水壺裡燒開水泡茶。",
+    "marks": [
+     {
+      "form": "kettles",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 29
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "keyboard",
+    "pos": "n.",
+    "zh": "鍵盤",
+    "example_en": "He typed on the keyboard to write an email.",
+    "example_zh": "他在鍵盤上打字寫一封電子郵件。",
+    "marks": [
+     {
+      "form": "keyboards",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "liar",
+    "pos": "n.",
+    "zh": "說謊的人",
+    "example_en": "He was known to be a compulsive liar, always fabricating stories.",
+    "example_zh": "眾所周知，他是一個強迫性的說謊者，總是編造故事。",
+    "marks": [
+     {
+      "form": "liars",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "majority",
+    "pos": "n.",
+    "zh": "過半數；大多數",
+    "example_en": "The majority of people agreed with the decision.",
+    "example_zh": "大多數人同意這個決定。",
+    "marks": [
+     {
+      "form": "majority",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "necessity",
+    "pos": "n.",
+    "zh": "必需品",
+    "example_en": "Access to clean water is a necessity for human survival.",
+    "example_zh": "獲得乾淨的水是人類生存的必要條件。",
+    "marks": [
+     {
+      "form": "necessity",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "portion",
+    "pos": "n.",
+    "zh": "（一）部分",
+    "example_en": "He only ate a small portion of the meal.",
+    "example_zh": "他只吃了一小部分飯。",
+    "marks": [
+     {
+      "form": "portion",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "reaction",
+    "pos": "n.",
+    "zh": "反應；感應",
+    "example_en": "Her reaction to the surprise was one of shock and disbelief.",
+    "example_zh": "她對驚喜的反應是震驚和難以置信。",
+    "marks": [
+     {
+      "form": "reaction",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "receiver",
+    "pos": "n.",
+    "zh": "受領人；收件人；收款人；電話聽筒",
+    "example_en": "He is more of a giver than a receiver.",
+    "example_zh": "他更樂於給予，而非接受。",
+    "marks": [
+     {
+      "form": "receivers",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "rot",
+    "pos": "n.",
+    "zh": "腐爛；腐壞；腐敗；墮落",
+    "example_en": "The rot set in last year when they reorganized the department.",
+    "example_zh": "從去年他們重組這個部門的時候，衰敗就開始了。",
+    "marks": [
+     {
+      "form": "rot",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "stepfather",
+    "pos": "n.",
+    "zh": "繼父（＝stepdad）",
+    "example_en": "His stepfather played a significant role in his upbringing.",
+    "example_zh": "他的繼父在他的成長過程中發揮了重要作用。",
+    "marks": [
+     {
+      "form": "stepfather",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   }
+  ]
+ }
+}

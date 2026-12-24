@@ -1,0 +1,663 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U13",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "It was a bright Saturday morning, and the wind was breezing gently as I walked towards the town square.",
+      "zh": "那是一個晴朗的週六早晨，我走向鎮上廣場時，微風輕輕吹拂。"
+     },
+     {
+      "en": "The lawn was lush and green, tended carefully by the diligent groundskeepers.",
+      "zh": "草坪茂盛翠綠，由勤奮的園丁仔細照料。"
+     },
+     {
+      "en": "A group of children were playing near the fountain, their innocent laughter filling the air, apparently with nothing to sorrow over.",
+      "zh": "一群孩子在噴泉旁玩耍，天真的笑聲充滿空氣，顯然沒有任何煩惱。"
+     },
+     {
+      "en": "It was a heartwarming sight that added to the day's charm.",
+      "zh": "那是一幅溫暖人心的景象，為這一天增添了魅力。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Today was special because there was an announcement about an upcoming parade to celebrate the town's history, and I didn't want to miss it.",
+      "zh": "今天很特別，因為有一則關於即將舉行的遊行公告，遊行是為了慶祝小鎮的歷史，而我不想錯過。"
+     },
+     {
+      "en": "As I arrived, I saw the town decorated with vibrant banners and flags, creating an electric atmosphere that made the day feel even more exciting.",
+      "zh": "我抵達時，看見小鎮裝飾著鮮豔的布條和旗幟，營造出熱烈的氛圍，讓這一天感覺更加令人興奮。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The mayor was already on stage, preparing to make the announcement.",
+      "zh": "市長已經在台上，準備發表公告。"
+     },
+     {
+      "en": "I glanced around and noticed many familiar faces in the crowd, all eagerly waiting.",
+      "zh": "我環顧四周，看到人群中有許多熟悉的面孔，大家都熱切地等待著。"
+     },
+     {
+      "en": "The mayor sipped from his cup, cleared his throat, and started to speak.",
+      "zh": "市長啜了一口杯中的飲料，清了清喉嚨，開始說話。"
+     },
+     {
+      "en": "His voice was clear and confident as he communicated the details of the parade.",
+      "zh": "他的聲音清晰而自信，傳達了遊行的細節。"
+     },
+     {
+      "en": "He encouraged everyone to participate.",
+      "zh": "他鼓勵每個人都參與。"
+     },
+     {
+      "en": "The proposal for the parade was a huge success, inferior to none, and suitable for the local community groups, schools, and businesses.",
+      "zh": "遊行的提案大獲成功，無可比擬，也適合在地社區團體、學校和商家。"
+     },
+     {
+      "en": "Seeing the mayor seal the proposal with his stamp, and knowing its official release would come on parade day, I could feel a deep connection to my town, and could not help but think about what I could do for my community.",
+      "zh": "看著市長用印章封定提案，並知道它將在遊行當天正式發布，我感受到與小鎮的深厚連結，也不禁思考自己能為社區做些什麼。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Suddenly, my phone buzzed with a new message.",
+      "zh": "突然，我的手機因新訊息而震動。"
+     },
+     {
+      "en": "It was an announcement from the community center about a new mathematics tutoring program they were launching.",
+      "zh": "那是社區中心發布的公告，關於他們正在推出的新數學輔導計畫。"
+     },
+     {
+      "en": "They were seeking volunteers to help students struggling with the new topics.",
+      "zh": "他們正在招募志工，幫助在新主題上遇到困難的學生。"
+     },
+     {
+      "en": "I thought about it and realized that it was a perfect opportunity to give back.",
+      "zh": "我想了想，意識到這是一個回饋社會的絕佳機會。"
+     },
+     {
+      "en": "Mathematics had always been my favorite subject, and I loved the idea of helping young minds understand its concepts.",
+      "zh": "數學一直是我最喜歡的科目，我也很喜歡幫助年輕心靈理解其概念的想法。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Later, I walked past the town's garage, where a mechanic was busy repairing an old automobile.",
+      "zh": "後來，我走過鎮上的修車廠，一位修車師傅正忙著修理一輛舊汽車。"
+     },
+     {
+      "en": "It reminded me of the importance of taking good care of things.",
+      "zh": "這提醒我好好照顧事物的重要性。"
+     },
+     {
+      "en": "I then thought of the fact that my room and my personal hygiene needed to be taken care of as well, so I bought a broom and a bottle of shampoo on my way back.",
+      "zh": "接著我想到，我的房間和個人衛生也需要照顧，所以我在回家的路上買了一把掃帚和一瓶洗髮精。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As I approached my house, I saw my neighbor struggling with her laundry.",
+      "zh": "當我走近家門時，我看見鄰居正費力地處理她的待洗衣物。"
+     },
+     {
+      "en": "She was an elderly woman, and the heavy basket looked too much for her.",
+      "zh": "她是一位年長婦人，那個沉重的籃子對她來說似乎太重了。"
+     },
+     {
+      "en": "I offered to help, and she gratefully accepted.",
+      "zh": "我主動提出幫忙，她感激地接受了。"
+     },
+     {
+      "en": "We chatted as we hung the clothes.",
+      "zh": "我們一邊晾衣服一邊聊天。"
+     },
+     {
+      "en": "At the end, she gave me a ripe peach as a gift, and I accepted happily.",
+      "zh": "最後，她送給我一顆熟透的桃子當禮物，我開心地接受了。"
+     },
+     {
+      "en": "I realized how simple acts of kindness could create a chain of positive reactions.",
+      "zh": "我意識到，簡單的善舉能引發一連串正向的反應。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "At the end of the day, I felt a sense of accomplishment.",
+      "zh": "一天結束時，我感到一股成就感。"
+     },
+     {
+      "en": "Indeed, the day had been filled with meaningful activities and interactions that reinforced the importance of community and the power of neighbors helping one another through a simple new system of volunteering.",
+      "zh": "的確，這一天充滿了有意義的活動和互動，強化了社區的重要性，以及鄰居透過簡單的新志工制度互相幫助的力量。"
+     }
+    ]
+   }
+  ],
+  "title_en": "An Announcement",
+  "title_zh": "一則公告",
+  "unit": 13,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "electric",
+    "pos": "adj.",
+    "zh": "電的",
+    "example_en": "The electric car is becoming increasingly popular as a more sustainable transportation option.",
+    "example_zh": "作為一種更可持續的交通選擇，電動汽車正變得越來越受歡迎。",
+    "marks": [
+     {
+      "form": "electric",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "inferior",
+    "pos": "adj.",
+    "zh": "低等的；下級的；較差的",
+    "example_en": "The product was of inferior quality compared to its competitors.",
+    "example_zh": "與競爭對手相比，該產品品質較差。",
+    "marks": [
+     {
+      "form": "inferior",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 5,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "innocent",
+    "pos": "adj.",
+    "zh": "無罪的；清白的；天真的",
+    "example_en": "He was found innocent of the crime after a thorough investigation.",
+    "example_zh": "經過徹底調查後，他被判無罪。",
+    "marks": [
+     {
+      "form": "innocent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "ripe",
+    "pos": "adj.",
+    "zh": "成熟的",
+    "example_en": "The fruit was ripe and ready to be eaten.",
+    "example_zh": "果子熟透了，可以吃了。",
+    "marks": [
+     {
+      "form": "ripe",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "suitable",
+    "pos": "adj.",
+    "zh": "適當的；合適的；適宜的",
+    "example_en": "The dress was suitable for the formal occasion.",
+    "example_zh": "這件衣服很適合正式場合。",
+    "marks": [
+     {
+      "form": "suitable",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 5,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "breeze",
+    "pos": "v.",
+    "zh": "吹著微風",
+    "example_en": "The wind gently breezed through the open windows, bringing in a refreshing coolness.",
+    "example_zh": "微風從敞開的窗戶吹進來，帶來清新的涼意。",
+    "marks": [
+     {
+      "form": "breezing",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "communicate",
+    "pos": "v.",
+    "zh": "傳達；傳遞；溝通",
+    "example_en": "We used a phone to communicate with each other.",
+    "example_zh": "我們用電話互相聯絡。",
+    "marks": [
+     {
+      "form": "communicated",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "glance",
+    "pos": "v.",
+    "zh": "看一下；一瞥；掃視",
+    "example_en": "I glanced at her quickly as she walked by.",
+    "example_zh": "當她走過時，我迅速瞥了她一眼。",
+    "marks": [
+     {
+      "form": "glanced",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "repair",
+    "pos": "v.",
+    "zh": "修理",
+    "example_en": "He called a professional to repair the broken appliance.",
+    "example_zh": "他請了專業人士來修理損壞的電器。",
+    "marks": [
+     {
+      "form": "repairing",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "seal",
+    "pos": "v.",
+    "zh": "封；密封；蓋章",
+    "example_en": "After packing the box, she used tape to seal it shut.",
+    "example_zh": "包裝完盒子後，她用膠帶將其密封。",
+    "marks": [
+     {
+      "form": "seal",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 6,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "sip",
+    "pos": "v.",
+    "zh": "啜飲",
+    "example_en": "She sat by the window and slowly sipped her hot tea, enjoying its warmth and flavor.",
+    "example_zh": "她坐在窗邊，慢慢地喝著熱茶，享受著它的溫暖和味道。",
+    "marks": [
+     {
+      "form": "sipped",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "sorrow",
+    "pos": "v.",
+    "zh": "感到悲傷；懊悔；遺憾",
+    "example_en": "He sorrowed over the loss of his beloved pet, feeling a deep sense of sadness and grief.",
+    "example_zh": "他為失去心愛的寵物而悲痛不已，感到深深的悲傷和悲痛。",
+    "marks": [
+     {
+      "form": "sorrow",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "tend",
+    "pos": "v.",
+    "zh": "走向；趨向；照料",
+    "example_en": "She tended to the plants in her garden, ensuring they received enough water and sunlight.",
+    "example_zh": "她照料花園裡的植物，確保它們得到足夠的水和陽光。",
+    "marks": [
+     {
+      "form": "tended",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "indeed",
+    "pos": "adv.",
+    "zh": "確實；實在",
+    "example_en": "Indeed, the concert was a memorable experience.",
+    "example_zh": "確實，音樂會是一次難忘的經歷。",
+    "marks": [
+     {
+      "form": "Indeed",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "announcement",
+    "pos": "n.",
+    "zh": "公告；宣布",
+    "example_en": "The announcement was made over the loudspeaker for everyone to hear.",
+    "example_zh": "公告是透過擴音器發布的，每個人都可以聽到。",
+    "marks": [
+     {
+      "form": "announcement",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "automobile",
+    "pos": "n.",
+    "zh": "汽車（＝auto）",
+    "example_en": "The automobile industry has seen significant advancements in technology.",
+    "example_zh": "汽車行業在技術方面取得了重大進步。",
+    "marks": [
+     {
+      "form": "automobile",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "broom",
+    "pos": "n.",
+    "zh": "掃帚",
+    "example_en": "She grabbed a broom to sweep the floor.",
+    "example_zh": "她抓起掃帚掃地。",
+    "marks": [
+     {
+      "form": "broom",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 25
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "chain",
+    "pos": "n.",
+    "zh": "鏈條；項圈",
+    "example_en": "The chain was used to secure the gate.",
+    "example_zh": "鏈條用於固定門。",
+    "marks": [
+     {
+      "form": "chain",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 5,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "laundry",
+    "pos": "n.",
+    "zh": "洗衣店；送洗的衣服；待洗的衣服",
+    "example_en": "She did a load of laundry and hung it out to dry.",
+    "example_zh": "她洗了一大堆衣服，掛在外面晾乾。",
+    "marks": [
+     {
+      "form": "laundry",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "lawn",
+    "pos": "n.",
+    "zh": "草坪；草地",
+    "example_en": "He mowed the lawn to keep it neat and tidy.",
+    "example_zh": "他修剪草坪以保持整潔。",
+    "marks": [
+     {
+      "form": "lawn",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "mathematics",
+    "pos": "n.",
+    "zh": "數學（＝math or maths）",
+    "example_en": "Mathematics is a subject that requires logical thinking and problem-solving skills.",
+    "example_zh": "數學是一門需要邏輯思維和解決問題能力的學科。",
+    "marks": [
+     {
+      "form": "mathematics",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "parade",
+    "pos": "n.",
+    "zh": "行列；遊行",
+    "example_en": "The parade marched through the streets with colorful floats and music.",
+    "example_zh": "遊行隊伍在五顏六色的花車和音樂中穿過街道。",
+    "marks": [
+     {
+      "form": "parade",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "proposal",
+    "pos": "n.",
+    "zh": "提議；計畫；提案；求婚",
+    "example_en": "He made a marriage proposal to his long-time girlfriend.",
+    "example_zh": "他向交往多年的女友求婚。",
+    "marks": [
+     {
+      "form": "proposal",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 5,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "release",
+    "pos": "n.",
+    "zh": "發行；發表；釋放；解放",
+    "example_en": "The movie release was highly anticipated by fans.",
+    "example_zh": "這部電影的發行備受影迷期待。",
+    "marks": [
+     {
+      "form": "release",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 6,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "shampoo",
+    "pos": "n.",
+    "zh": "洗髮精",
+    "example_en": "She used a special shampoo for her specific hair type.",
+    "example_zh": "她針對自己的髮質使用了一種特殊的洗髮精。",
+    "marks": [
+     {
+      "form": "shampoo",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 30
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "system",
+    "pos": "n.",
+    "zh": "系統",
+    "example_en": "The system was designed to streamline processes and improve efficiency.",
+    "example_zh": "該系統旨在簡化流程並提高效率。",
+    "marks": [
+     {
+      "form": "system",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 29
+     }
+    ]
+   }
+  ]
+ }
+}

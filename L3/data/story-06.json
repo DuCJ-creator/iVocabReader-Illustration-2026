@@ -1,0 +1,825 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U6",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small, civil town, there lived a countable number of families.",
+      "zh": "在一個文明有禮的小鎮上，住著數量可數的幾戶人家。"
+     },
+     {
+      "en": "The domestic atmosphere was warm and welcoming, except during the winter months, when the temperature dropped and the streets became icy.",
+      "zh": "這裡的家庭氛圍溫暖而好客，只是在冬季，氣溫下降，街道結冰。"
+     },
+     {
+      "en": "However, staying warm was secondary to worship in the little town.",
+      "zh": "然而，在這個小鎮上，保暖比禮拜還次要。"
+     },
+     {
+      "en": "Despite the chilly weather, the religious community gathered regularly for their routine prayers at the local church.",
+      "zh": "儘管天氣寒冷，虔誠的居民仍定期聚集在當地教堂，進行例行禱告。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "This small town relied on the export of handicrafts to pay the workers' wages, making the cooperation and unity of all the residents vital.",
+      "zh": "這個小鎮靠出口手工藝品來支付工人的薪水，因此所有居民的合作與團結至關重要。"
+     },
+     {
+      "en": "However, there was one suspect individual who was accused of showing no concern for others.",
+      "zh": "然而，有一個可疑的人被指責對他人漠不關心。"
+     },
+     {
+      "en": "His name was John, and he had a reputation for baring his teeth when he was in a bad mood.",
+      "zh": "他名叫約翰，心情不好時總會齜牙咧嘴，因此出了名。"
+     },
+     {
+      "en": "Since he was often in a bad mood, many people were afraid of him.",
+      "zh": "由於他經常心情不好，許多人都怕他。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "It did not help that he never went out of his way to cheer others up or help out.",
+      "zh": "他從不主動讓別人開心或伸出援手，這一點也毫無幫助。"
+     },
+     {
+      "en": "Instead, he seemed to always chill others with the coldness of his own heart.",
+      "zh": "相反地，他似乎總是用自己內心的冷漠讓別人感到寒意。"
+     },
+     {
+      "en": "When he walked down the streets, everyone would run inside, shut the doors, and take a peep at him through their windows.",
+      "zh": "當他走在街上時，每個人都會跑進屋裡、關上門，從窗戶偷看他。"
+     },
+     {
+      "en": "His dark eyes were as sharp as a tack.",
+      "zh": "他深邃的眼睛銳利得像圖釘一樣。"
+     },
+     {
+      "en": "One glance from him sent a prick of fear straight to the heart.",
+      "zh": "他只要瞥一眼，就會讓人心中直竄起一陣恐懼。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One winter evening, heavy snow was dumping down from the sky, with snowflakes floating in the air.",
+      "zh": "一個冬夜，大雪從天空傾瀉而下，雪花在空中飄浮。"
+     },
+     {
+      "en": "At the local gas station, a handful of residents met John, who, as always, ignored them and left after refueling his car.",
+      "zh": "在當地的加油站，少數居民遇見了約翰；他一如往常不理他們，加完油就離開了。"
+     },
+     {
+      "en": "Seeing this, they felt that his icy behavior was no longer tolerable and decided to file a complaint against him with the local authorities, for the sake of the whole town's unity.",
+      "zh": "看到這一幕，他們覺得他冰冷的行為再也無法忍受，決定為了整個小鎮的團結，向當地政府提出申訴。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "The town's mayor, Mr. Thompson, a real gentleman with a sincere heart, decided to gamble on the chance of helping John recover his kindness.",
+      "zh": "小鎮的市長湯普森先生是位真正的紳士，心地誠懇，他決定賭一把，試著幫助約翰找回善良。"
+     },
+     {
+      "en": "The plan was simple: they would weed out the negativity by inviting John to a peaceful seaside gathering at the bay, where a bunch of colorful flowers would be waiting for him.",
+      "zh": "計畫很簡單：他們要清除負面情緒，邀請約翰到海灣參加一場寧靜的海邊聚會，那裡會有一束束色彩繽紛的花等著他。"
+     },
+     {
+      "en": "They hoped that this gesture would soften his heart and remind him of the beauty that exists in unity.",
+      "zh": "他們希望這個舉動能軟化他的心，提醒他團結之中蘊藏的美好。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "On the day of the event, the townspeople gathered at the bay, each holding flowers for John.",
+      "zh": "活動當天，鎮民聚集在海灣，每個人都拿著要送給約翰的花。"
+     },
+     {
+      "en": "Even old Billy, who could not walk without a cane, came too.",
+      "zh": "就連沒有手杖就無法走路的老比利也來了。"
+     },
+     {
+      "en": "As John arrived, he was taken aback by the sight of everyone holding these beautiful flowers.",
+      "zh": "約翰抵達時，看到每個人都拿著這些美麗的花，頓時愣住了。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "With tears in his eyes, as if he were remembering a lesson he had learned as a baby in the cradle, John realized the error of his ways.",
+      "zh": "約翰眼中含淚，彷彿想起了自己還是搖籃裡的嬰兒時學到的一課，他意識到自己的錯誤。"
+     },
+     {
+      "en": "He had let the coldness within him overshadow the warmth of his hometown.",
+      "zh": "他讓內心的冷漠掩蓋了故鄉的溫暖。"
+     },
+     {
+      "en": "From that moment on, he made a solemn promise to himself to change for the better.",
+      "zh": "從那一刻起，他鄭重地向自己承諾要變得更好。"
+     },
+     {
+      "en": "He threw all his coldness into a pit and buried it forever.",
+      "zh": "他把所有的冷漠都丟進一個坑裡，永遠埋葬了它。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "In summary, this event became a turning point for John and the entire town.",
+      "zh": "總而言之，這件事成了約翰和整個小鎮的轉捩點。"
+     },
+     {
+      "en": "The mayor's effort to recover John's kindness had worked.",
+      "zh": "市長努力讓約翰找回善良，果然奏效了。"
+     },
+     {
+      "en": "John became an active participant in the community, giving back in any way he could, such as signing up to be a kidney donor.",
+      "zh": "約翰成為社區中積極參與的一員，盡力回饋社會，例如登記成為腎臟捐贈者。"
+     },
+     {
+      "en": "His credit as a changed man grew as well.",
+      "zh": "他身為一個改過自新者的聲望也隨之提升。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Frozen Hearts Melt",
+  "title_zh": "融化的冰凍之心",
+  "unit": 6,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "civil",
+    "pos": "adj.",
+    "zh": "市民的；國民的；文明有禮的",
+    "example_en": "Civil disputes are often resolved through legal means.",
+    "example_zh": "民事糾紛往往透過法律途徑解決。",
+    "marks": [
+     {
+      "form": "civil",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "countable",
+    "pos": "adj.",
+    "zh": "可計算的；可數的",
+    "example_en": "There are three countable nouns in this sentence.",
+    "example_zh": "這個句子裡有三個可數名詞。",
+    "marks": [
+     {
+      "form": "countable",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "domestic",
+    "pos": "adj.",
+    "zh": "國內的；家用的；家庭的",
+    "example_en": "Domestic chores such as cleaning and cooking are part of everyday life.",
+    "example_zh": "清潔和做飯等家事是日常生活的一部分。",
+    "marks": [
+     {
+      "form": "domestic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "icy",
+    "pos": "adj.",
+    "zh": "冰冷的",
+    "example_en": "The roads became icy after the snowstorm.",
+    "example_zh": "暴風雪過後，道路結冰了。",
+    "marks": [
+     {
+      "form": "icy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "religious",
+    "pos": "adj.",
+    "zh": "宗教的；虔誠的",
+    "example_en": "Religious practices vary across different cultures and beliefs.",
+    "example_zh": "宗教習俗因不同的文化和信仰而異。",
+    "marks": [
+     {
+      "form": "religious",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "routine",
+    "pos": "adj.",
+    "zh": "日常的；例行的；常規的",
+    "example_en": "The fault was discovered during a routine check.",
+    "example_zh": "這個錯誤是在一次常規檢查中發現的。",
+    "marks": [
+     {
+      "form": "routine",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "secondary",
+    "pos": "adj.",
+    "zh": "第二的；次要的",
+    "example_en": "Secondary education is typically the level of schooling after primary education.",
+    "example_zh": "中等教育通常是小學教育之後的教育階段。",
+    "marks": [
+     {
+      "form": "secondary",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "sincere",
+    "pos": "adj.",
+    "zh": "誠懇的",
+    "example_en": "She gave a sincere apology for her mistake.",
+    "example_zh": "她為自己的錯誤真誠地道歉。",
+    "marks": [
+     {
+      "form": "sincere",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "suspect",
+    "pos": "adj.",
+    "zh": "可疑的；不可信的",
+    "example_en": "He received a suspect package and did not dare to open it.",
+    "example_zh": "他收到一個可疑的包裹，不敢打開。",
+    "marks": [
+     {
+      "form": "suspect",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "bare",
+    "pos": "v.",
+    "zh": "露出",
+    "example_en": "She decided to bare her soul and share her deepest thoughts with her closest friends.",
+    "example_zh": "她決定敞開心扉，與最親密的朋友分享她最深的想法。",
+    "marks": [
+     {
+      "form": "baring",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "cheer",
+    "pos": "v.",
+    "zh": "向...歡呼",
+    "example_en": "The crowd cheered when their team scored a goal.",
+    "example_zh": "當他們的球隊進球時，人群爆發出歡呼聲。",
+    "marks": [
+     {
+      "form": "cheer",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "chill",
+    "pos": "v.",
+    "zh": "使變冷；使打寒顫；放鬆",
+    "example_en": "After a long day, he liked to chill on the couch and watch his favorite TV show.",
+    "example_zh": "漫長的一天過後，他喜歡躺在沙發上放鬆一下，看他最喜歡的電視節目。",
+    "marks": [
+     {
+      "form": "chill",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "dump",
+    "pos": "v.",
+    "zh": "傾倒；拋棄",
+    "example_en": "They decided to dump the old furniture and buy new ones.",
+    "example_zh": "他們決定扔掉舊家具，買新的。",
+    "marks": [
+     {
+      "form": "dumping",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "file",
+    "pos": "v.",
+    "zh": "把……歸檔",
+    "example_en": "She needed to file the important documents in the appropriate folders for easy access.",
+    "example_zh": "她需要將重要檔案歸檔在適當的資料夾中，以便查閱。",
+    "marks": [
+     {
+      "form": "file",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "float",
+    "pos": "v.",
+    "zh": "浮動；飄動；漂浮",
+    "example_en": "The boat floated gently on the calm water.",
+    "example_zh": "小船輕輕地漂浮在平靜的水面上。",
+    "marks": [
+     {
+      "form": "floating",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "gamble",
+    "pos": "v.",
+    "zh": "賭博；打賭",
+    "example_en": "He liked to gamble occasionally, hoping for a stroke of luck.",
+    "example_zh": "他偶爾喜歡賭博，希望能碰上好運氣。",
+    "marks": [
+     {
+      "form": "gamble",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "recover",
+    "pos": "v.",
+    "zh": "尋回；恢復",
+    "example_en": "It took her some time to recover from the illness.",
+    "example_zh": "她花了一些時間才從疾病中恢復過來。",
+    "marks": [
+     {
+      "form": "recover",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "weed",
+    "pos": "v.",
+    "zh": "除雜草",
+    "example_en": "They spent the afternoon weeding the garden to remove unwanted plants.",
+    "example_zh": "他們整個下午都在花園裡除草，去除不需要的植物。",
+    "marks": [
+     {
+      "form": "weed",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "bay",
+    "pos": "n.",
+    "zh": "海灣",
+    "example_en": "The boat sailed into the peaceful bay.",
+    "example_zh": "船駛進了寧靜的海灣。",
+    "marks": [
+     {
+      "form": "bay",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "bunch",
+    "pos": "n.",
+    "zh": "串；束",
+    "example_en": "She picked a bunch of flowers from the garden.",
+    "example_zh": "她從花園裡摘了一束花。",
+    "marks": [
+     {
+      "form": "bunch",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "cane",
+    "pos": "n.",
+    "zh": "藤條；手杖",
+    "example_en": "He walked with the help of a cane due to his injury.",
+    "example_zh": "由於受傷，他拄著拐杖走路。",
+    "marks": [
+     {
+      "form": "cane",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "cradle",
+    "pos": "n.",
+    "zh": "搖籃；發源地；發祥地",
+    "example_en": "The baby slept peacefully in the cradle.",
+    "example_zh": "嬰兒在搖籃裡安詳地睡著了。",
+    "marks": [
+     {
+      "form": "cradle",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "credit",
+    "pos": "n.",
+    "zh": "信用；學分；聲望；讚譽；貸方",
+    "example_en": "He received credit for his hard work and dedication.",
+    "example_zh": "他因辛勤工作和奉獻精神而受到讚譽。",
+    "marks": [
+     {
+      "form": "credit",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 3,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "export",
+    "pos": "n.",
+    "zh": "出口",
+    "example_en": "The country relies heavily on the export of natural resources.",
+    "example_zh": "該國嚴重依賴自然資源的出口。",
+    "marks": [
+     {
+      "form": "export",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "gas",
+    "pos": "n.",
+    "zh": "瓦斯；汽油",
+    "example_en": "The car ran out of gas, so they had to call for assistance.",
+    "example_zh": "汽車沒油了，所以他們不得不打電話求助。",
+    "marks": [
+     {
+      "form": "gas",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "handful",
+    "pos": "n.",
+    "zh": "一把；少量；少數",
+    "example_en": "She took a handful of nuts from the bowl.",
+    "example_zh": "她從碗裡拿出一把堅果。",
+    "marks": [
+     {
+      "form": "handful",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "hometown",
+    "pos": "n.",
+    "zh": "故鄉；家鄉",
+    "example_en": "Her hometown held a special place in her heart.",
+    "example_zh": "她的家鄉在她心中佔有特殊的位置。",
+    "marks": [
+     {
+      "form": "hometown",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "kidney",
+    "pos": "n.",
+    "zh": "腎臟",
+    "example_en": "The patient underwent a kidney transplant surgery.",
+    "example_zh": "患者接受了腎移植手術。",
+    "marks": [
+     {
+      "form": "kidney",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "peep",
+    "pos": "n.",
+    "zh": "窺視；偷看；一瞥",
+    "example_en": "He took a quick peep through the keyhole.",
+    "example_zh": "他從鑰匙孔裡快速地瞥了一眼。",
+    "marks": [
+     {
+      "form": "peep",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "pit",
+    "pos": "n.",
+    "zh": "窪坑；凹處；地窖",
+    "example_en": "The miners worked in the deep pit to extract valuable minerals.",
+    "example_zh": "礦工們在深坑中工作以提取有價值的礦物。",
+    "marks": [
+     {
+      "form": "pit",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "sake",
+    "pos": "n.",
+    "zh": "理由；緣故；利益",
+    "example_en": "They did it for the sake of their friendship.",
+    "example_zh": "他們這樣做是為了他們的友誼。",
+    "marks": [
+     {
+      "form": "sake",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 26
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "summary",
+    "pos": "n.",
+    "zh": "總結；摘要",
+    "example_en": "In the summary, she highlighted the main points of the report.",
+    "example_zh": "在總結中，她強調了報告的要點。",
+    "marks": [
+     {
+      "form": "summary",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "word": "tack",
+    "pos": "n.",
+    "zh": "大頭釘；圖釘",
+    "example_en": "He used a tack to hang the picture on the wall.",
+    "example_zh": "他用大頭釘把畫掛在牆上。",
+    "marks": [
+     {
+      "form": "tack",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "word": "unity",
+    "pos": "n.",
+    "zh": "團結；整體；一貫性",
+    "example_en": "Unity among team members is crucial for success.",
+    "example_zh": "團隊成員之間的團結是成功的關鍵。",
+    "marks": [
+     {
+      "form": "unity",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "word": "wage",
+    "pos": "n.",
+    "zh": "薪水；代價；報償",
+    "example_en": "He worked hard and earned a fair wage for his efforts.",
+    "example_zh": "他努力工作，並為他的努力贏得了公平的薪水。",
+    "marks": [
+     {
+      "form": "wages",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,747 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U2",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "There was an outdoor badminton tournament taking place.",
+      "zh": "一場戶外羽球錦標賽正在舉行。"
+     },
+     {
+      "en": "The atmosphere was dramatic as players competed amid the buzz of excitement.",
+      "zh": "選手們在興奮的喧鬧聲中競逐，氣氛十分戲劇化。"
+     },
+     {
+      "en": "Among the competitors was Sarah, a skillful and sensible young woman who loved the game.",
+      "zh": "參賽者當中有莎拉，一位技術高超、明智理性的年輕女子，她熱愛這項運動。"
+     },
+     {
+      "en": "Wearing the special hand-sewn necktie from her grandmother, Sarah was ready for her game.",
+      "zh": "莎拉戴著祖母手工縫製的特別領巾，準備好迎接她的比賽。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "For years, Sarah had been frequenting the badminton court, an old facility already showing signs of rotting.",
+      "zh": "多年來，莎拉一直常去那座羽球場，那是一座已經出現腐朽跡象的舊設施。"
+     },
+     {
+      "en": "As a player, Sarah always believed in playing with reasonable and proper tactics.",
+      "zh": "身為選手，莎拉始終相信要以合理、適當的戰術比賽。"
+     },
+     {
+      "en": "She also respected all her opponents, especially those who might be weaker at the sport than she was.",
+      "zh": "她也尊重所有對手，尤其是那些球技可能不如她的人。"
+     },
+     {
+      "en": "She knew that many people might feel harmed mentally during and after a game, so she considered it a sin not to respect others' feelings.",
+      "zh": "她知道，許多人在比賽期間與賽後可能會感到心理受傷，所以她認為不尊重他人的感受是一種罪過。"
+     },
+     {
+      "en": "Although she could sometimes find little trace of respect from her opponents, which gave her a complex, she continued to play fair and sensibly.",
+      "zh": "雖然她有時幾乎感受不到對手的尊重，這讓她產生了自卑感，但她仍繼續公平而明智地比賽。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "During a particularly intense match, Sarah's opponent, Mark, attempted to sting her, like a pest, by making unreasonable calls.",
+      "zh": "在一場特別激烈的比賽中，莎拉的對手馬克試圖像害蟲一樣刺傷她，做出不合理的判決。"
+     },
+     {
+      "en": "However, Sarah still played by the proper rules and never gave in.",
+      "zh": "然而，莎拉仍遵守適當的規則，永不退讓。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "There was no trace of bitterness on her face because of her opponent's rude conduct.",
+      "zh": "她的臉上看不到一絲苦澀，儘管對手的行為粗魯無禮。"
+     },
+     {
+      "en": "Her sportsmanship was evident to everyone.",
+      "zh": "她的運動家精神每個人都看得出來。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In the performance of their final game, the skills Sarah had gained from years of practice, like a very experienced carpenter, came into play.",
+      "zh": "在最後一場比賽的表現中，莎拉多年練習所累積的技巧，就像一位經驗非常豐富的木匠一樣，派上了用場。"
+     },
+     {
+      "en": "She displayed complex shots that left her opponent shocked.",
+      "zh": "她展現了複雜的球路，讓對手震驚不已。"
+     },
+     {
+      "en": "With sweat dripping from her face and loud cheers from the crowd, Sarah managed to tow Mark, point by point, to the edge of defeat, and she won the match.",
+      "zh": "汗水從她臉上滴落，民眾大聲歡呼，莎拉一步步將馬克拖向敗北的邊緣，贏得了比賽。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "At that moment, she could feel her excitement like an electrical current running through her body.",
+      "zh": "在那一刻，她感覺興奮就像電流穿過全身。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Later that day, her friends threw a party at a discotheque to celebrate her success.",
+      "zh": "當天稍晚，她的朋友們在迪斯可舞廳辦了一場派對，慶祝她的成功。"
+     },
+     {
+      "en": "Sarah was very excited and drank nearly a pint of beer.",
+      "zh": "莎拉非常興奮，喝了將近一品脫的啤酒。"
+     },
+     {
+      "en": "She was so drunk that, on her way home, she was nearly knocked down by a vehicle and almost fell onto the rough beside the road.",
+      "zh": "她醉得很厲害，回家的路上差點被一輛車撞倒，幾乎摔在路邊粗糙的地面上。"
+     },
+     {
+      "en": "Then she could not even climb up the slope in front of her house.",
+      "zh": "接著，她甚至爬不上家門前的斜坡。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Sometime the next morning, when Sarah woke up, she realized that even in the excitement of success, she should still remain sensible, just as she did during a match.",
+      "zh": "隔天早上某個時候，莎拉醒來時意識到，即使在成功的興奮中，她仍應保持明智，就像她在比賽中一樣。"
+     },
+     {
+      "en": "After all, life was a match itself—a bigger one that required more sensibility.",
+      "zh": "畢竟，人生本身就是一場比賽——一場更大的比賽，需要更多的理性。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "Later, after her professional career ended, Sarah started to tutor young aspiring badminton players.",
+      "zh": "後來，在職業生涯結束後，莎拉開始指導有志成為羽球選手的年輕人。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "“Play fair and be sensible, and then just enjoy the game” is what she usually quoted when teaching those youngsters.",
+      "zh": "「公平比賽、保持明智，然後盡情享受比賽」是她教導那些年輕人時常引用的話。"
+     }
+    ]
+   }
+  ],
+  "title_en": "Sarah's Sensible Success",
+  "title_zh": "莎拉明智的成功",
+  "unit": 2,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "dramatic",
+    "pos": "adj.",
+    "zh": "戲劇性的；引人注目的",
+    "example_en": "The play had a dramatic ending that left the audience in awe.",
+    "example_zh": "戲劇性的結局讓觀眾驚嘆不已。",
+    "marks": [
+     {
+      "form": "dramatic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "electrical",
+    "pos": "adj.",
+    "zh": "電的",
+    "example_en": "He studied electrical engineering in college.",
+    "example_zh": "他在大學學習電氣工程。",
+    "marks": [
+     {
+      "form": "electrical",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "outdoor",
+    "pos": "adj.",
+    "zh": "戶外的；露天的；野外的",
+    "example_en": "They both love outdoor pursuits.",
+    "example_zh": "他們都熱愛戶外活動。",
+    "marks": [
+     {
+      "form": "outdoor",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "proper",
+    "pos": "adj.",
+    "zh": "適合的；適當的",
+    "example_en": "It is important to follow proper etiquette in social situations.",
+    "example_zh": "在社交場合遵守適當的禮儀很重要。",
+    "marks": [
+     {
+      "form": "proper",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "reasonable",
+    "pos": "adj.",
+    "zh": "合理的；正當的",
+    "example_en": "The price seems reasonable for the quality of the product.",
+    "example_zh": "就產品品質而言，價格似乎是合理的。",
+    "marks": [
+     {
+      "form": "reasonable",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "sensible",
+    "pos": "adj.",
+    "zh": "明智的；合理的；懂事的",
+    "example_en": "She always approached problems in a sensible and logical manner.",
+    "example_zh": "她總是以明智和合乎邏輯的方式處理問題。",
+    "marks": [
+     {
+      "form": "sensible",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "buzz",
+    "pos": "n./v.",
+    "zh": "嗡嗡聲；嗡嗡叫",
+    "example_en": "The sound of the bees created a continuous buzz in the garden.",
+    "example_zh": "蜜蜂的聲音在花園裡引起了持續不斷的嗡嗡聲。",
+    "marks": [
+     {
+      "form": "buzz",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "drip",
+    "pos": "v.",
+    "zh": "滴下",
+    "example_en": "The faucet in the kitchen started to drip, so I called a plumber to fix it.",
+    "example_zh": "廚房的水龍頭開始滴水了，所以我找了水電工來修。",
+    "marks": [
+     {
+      "form": "dripping",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "frequent",
+    "pos": "v.",
+    "zh": "常到；常去",
+    "example_en": "She decided to frequent the local coffee shop because she loved their freshly brewed coffee.",
+    "example_zh": "她決定經常光顧當地的咖啡店，因為她喜歡那裡現煮的咖啡。",
+    "marks": [
+     {
+      "form": "frequenting",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "harm",
+    "pos": "v.",
+    "zh": "損害；傷害；危害",
+    "example_en": "Smoking can harm your health.",
+    "example_zh": "吸菸會對您的健康造成危害。",
+    "marks": [
+     {
+      "form": "harmed",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "quote",
+    "pos": "v.",
+    "zh": "引用；引述",
+    "example_en": "She liked to quote her favorite authors to add depth to her arguments.",
+    "example_zh": "她喜歡引用她最喜歡的作家的話來增加她論點的深度。",
+    "marks": [
+     {
+      "form": "quoted",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "rot",
+    "pos": "v.",
+    "zh": "腐爛；腐壞；腐朽；破損",
+    "example_en": "The fruit had started to rot and needed to be discarded.",
+    "example_zh": "水果已經開始腐爛，需要丟棄。",
+    "marks": [
+     {
+      "form": "rotting",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "sew",
+    "pos": "v.",
+    "zh": "縫製；縫補",
+    "example_en": "She learned how to sew and made her own clothes.",
+    "example_zh": "她學會了縫紉，並自己製作衣服。",
+    "marks": [
+     {
+      "form": "hand-sewn",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "sting",
+    "pos": "v.",
+    "zh": "刺；螫；叮",
+    "example_en": "The bee stung me on the arm when I accidentally brushed against its nest.",
+    "example_zh": "我不小心碰到蜂巢時，蜜蜂螫了我的手臂。",
+    "marks": [
+     {
+      "form": "sting",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "tow",
+    "pos": "v.",
+    "zh": "拖；拉；牽引",
+    "example_en": "The tow truck arrived to tow away the broken-down car from the side of the road.",
+    "example_zh": "拖車趕到，將拋錨的汽車從路邊拖走。",
+    "marks": [
+     {
+      "form": "tow",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "tutor",
+    "pos": "v.",
+    "zh": "當家庭教師；單獨輔導",
+    "example_en": "She decided to tutor her classmates in math to help them improve their understanding of the subject.",
+    "example_zh": "她決定輔導她的同學數學，以幫助他們提高對這門學科的理解。",
+    "marks": [
+     {
+      "form": "tutor",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "sometime",
+    "pos": "adv.",
+    "zh": "某一時候；日後；改天",
+    "example_en": "We should meet up sometime and catch up.",
+    "example_zh": "我們應該找個時間見面，好好聊聊近況。",
+    "marks": [
+     {
+      "form": "Sometime",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "badminton",
+    "pos": "n.",
+    "zh": "羽球",
+    "example_en": "They enjoyed playing badminton in the park.",
+    "example_zh": "他們喜歡在公園裡打羽球。",
+    "marks": [
+     {
+      "form": "badminton",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "carpenter",
+    "pos": "n.",
+    "zh": "木工；木匠",
+    "example_en": "He worked as a carpenter, crafting beautiful furniture.",
+    "example_zh": "他是木匠，製作精美的家具。",
+    "marks": [
+     {
+      "form": "carpenter",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "cheer",
+    "pos": "n.",
+    "zh": "歡呼；喝采",
+    "example_en": "A great cheer went up from the crowd after the team scored a goal.",
+    "example_zh": "球隊進球後，人群大聲歡呼。",
+    "marks": [
+     {
+      "form": "cheers",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "complex",
+    "pos": "n.",
+    "zh": "複合物；建築群；情結",
+    "example_en": "I think he's got a complex about being bald.",
+    "example_zh": "我認為他對禿頂有一種情結。",
+    "marks": [
+     {
+      "form": "complex",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "discotheque",
+    "pos": "n.",
+    "zh": "迪斯可舞廳；小舞廳",
+    "example_en": "They danced all night at the discotheque.",
+    "example_zh": "他們在迪斯可舞廳跳了一整夜的舞。",
+    "marks": [
+     {
+      "form": "discotheque",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "necktie",
+    "pos": "n.",
+    "zh": "領帶",
+    "example_en": "He wore a stylish necktie to the formal event.",
+    "example_zh": "他在正式活動中係了一條時髦的領帶。",
+    "marks": [
+     {
+      "form": "necktie",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "performance",
+    "pos": "n.",
+    "zh": "演出；演奏；表演",
+    "example_en": "The actor gave a remarkable performance in the play.",
+    "example_zh": "演員在劇中表現出色。",
+    "marks": [
+     {
+      "form": "performance",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "pest",
+    "pos": "n.",
+    "zh": "害蟲；有害的植物",
+    "example_en": "They had to deal with pests in their garden.",
+    "example_zh": "他們不得不對付花園裡的害蟲。",
+    "marks": [
+     {
+      "form": "pest",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "pint",
+    "pos": "n.",
+    "zh": "品脫（英美容量單位）",
+    "example_en": "She ordered a pint of beer at the pub.",
+    "example_zh": "她在酒吧點了一品脫啤酒。",
+    "marks": [
+     {
+      "form": "pint",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "rough",
+    "pos": "n.",
+    "zh": "高低不平的地面；草圖；梗概",
+    "example_en": "He showed me a few roughs of the new building.",
+    "example_zh": "他給我看了新大樓的一些草圖。",
+    "marks": [
+     {
+      "form": "rough",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "sin",
+    "pos": "n.",
+    "zh": "罪孽；罪惡",
+    "example_en": "He felt guilty for committing a sin and sought forgiveness.",
+    "example_zh": "他因犯了罪而感到內疚並尋求寬恕。",
+    "marks": [
+     {
+      "form": "sin",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "slope",
+    "pos": "n.",
+    "zh": "傾斜；坡度",
+    "example_en": "The road had a steep slope, making it difficult to climb.",
+    "example_zh": "這條路坡度很陡，很難爬上去。",
+    "marks": [
+     {
+      "form": "slope",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "trace",
+    "pos": "n.",
+    "zh": "蹤跡",
+    "example_en": "All traces of the damage had vanished.",
+    "example_zh": "所有損壞的痕跡都消失了。",
+    "marks": [
+     {
+      "form": "trace",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "vehicle",
+    "pos": "n.",
+    "zh": "車輛；飛行器；傳播媒介；工具",
+    "example_en": "They rented a vehicle for their road trip.",
+    "example_zh": "他們為公路旅行租了一輛車。",
+    "marks": [
+     {
+      "form": "vehicle",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 16
+     }
+    ]
+   }
+  ]
+ }
+}

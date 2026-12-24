@@ -1,0 +1,764 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U18",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Living in the bustling city, where life moves at the speed of a rocket, and working as an office manager, Lisa often finds herself frustrated by the never-ending stream of emails and meetings that pad her schedule.",
+      "zh": "住在繁忙的城市裡，生活節奏快得像火箭，又身為辦公室經理，麗莎常因塞滿她行程、源源不絕的電子郵件和會議而感到挫折。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Lisa's day starts early.",
+      "zh": "麗莎的一天很早就開始。"
+     },
+     {
+      "en": "Shortly after waking up, she takes a deep breath to fill her lungs with fresh air, trying to muster sufficient energy for the day ahead.",
+      "zh": "醒來不久後，她深呼吸，讓肺裡充滿新鮮空氣，試著為接下來的一天鼓足精力。"
+     },
+     {
+      "en": "She seldom has time for breakfast, but she makes sure to grab a cup of coffee to keep her from yawning during the morning meetings.",
+      "zh": "她很少有時間吃早餐，但一定會拿一杯咖啡，以免在早上的會議中打呵欠。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Lisa schedules her tasks with precision.",
+      "zh": "麗莎精確地安排自己的工作。"
+     },
+     {
+      "en": "At the office, she is known for her expressive presentations.",
+      "zh": "在辦公室，她以富有表現力的簡報聞名。"
+     },
+     {
+      "en": "She uses various techniques to engage her audience, making sure every product detail is clearly explained.",
+      "zh": "她運用各種技巧吸引聽眾，確保每個產品細節都解釋清楚。"
+     },
+     {
+      "en": "However, the constant demands of her job often leave her feeling drained.",
+      "zh": "然而，工作不斷的要求常讓她感到精疲力竭。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "She observes that despite her best attempts, there are always more tasks waiting to be done.",
+      "zh": "她注意到，儘管自己盡了最大努力，總還是有更多工作等著完成。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "One day, an urgent meeting was called for.",
+      "zh": "有一天，公司召開了一場緊急會議。"
+     },
+     {
+      "en": "The company's representative from overseas was visiting to discuss the import of a new product.",
+      "zh": "公司派駐海外的代表來訪，要討論一項新產品的進口事宜。"
+     },
+     {
+      "en": "The meeting was intense, and Lisa felt the pressure mounting.",
+      "zh": "會議氣氛緊張，麗莎感到壓力不斷升高。"
+     },
+     {
+      "en": "Her frustration grew when the project faced another postponement, which delayed their progress.",
+      "zh": "當專案再次延期、進度因此延誤時，她的挫折感也隨之加深。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "During a break, Lisa found herself in the restroom and gave her hands a good scrub so as to calm down the screams in her head.",
+      "zh": "休息時，麗莎發現自己站在洗手間裡，用力刷洗雙手，想平息腦中尖叫般的雜念。"
+     },
+     {
+      "en": "She stared at her reflection, her thoughts dimmed by exhaustion.",
+      "zh": "她盯著鏡中的倒影，思緒因疲憊而變得黯淡。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "She knew she couldn't afford to suffer like this every day.",
+      "zh": "她知道自己不能每天都這樣受苦。"
+     },
+     {
+      "en": "She didn't want to take sleeping pills every night, either.",
+      "zh": "她也不想每晚都吃安眠藥。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "She needed a change, an exit, and some time to herself.",
+      "zh": "她需要改變、需要一個出口，也需要一些屬於自己的時間。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "Lisa decided to take control of her time.",
+      "zh": "麗莎決定掌控自己的時間。"
+     },
+     {
+      "en": "She began to schedule short breaks throughout her day, allowing herself to exit the office environment briefly and recharge.",
+      "zh": "她開始在一天中安排短暫休息，讓自己短暫離開辦公環境、重新充電。"
+     },
+     {
+      "en": "She also started keeping an account of her tasks, prioritizing them to ensure that she focused on the most important ones first.",
+      "zh": "她也開始記錄自己的工作並排定優先順序，確保先專注於最重要的事。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "Her new approach soon paid off.",
+      "zh": "她的新做法很快就有了回報。"
+     },
+     {
+      "en": "Lisa received an award for her improved productivity and positive attitude.",
+      "zh": "麗莎因工作效率提升和態度積極而獲得獎項。"
+     },
+     {
+      "en": "She accepted it with a broad grin on her face and a cheerful yell in her heart.",
+      "zh": "她臉上帶著燦爛的笑容、心中懷著愉悅的歡呼，接受了這個獎。"
+     },
+     {
+      "en": "Her colleagues noticed the change too, often remarking on how she seemed more relaxed and in control.",
+      "zh": "同事們也注意到她的改變，常說她看起來更放鬆、更能掌控一切。"
+     }
+    ]
+   },
+   {
+    "page": 11,
+    "sentences": [
+     {
+      "en": "One afternoon, as Lisa was arranging flowers in a vase on her desk, she realized how far she had come.",
+      "zh": "一天下午，麗莎在辦公桌上的花瓶裡插花時，意識到自己已經走了多遠。"
+     },
+     {
+      "en": "She no longer felt like an orphan, abandoned by time.",
+      "zh": "她不再覺得自己像個被時間遺棄的孤兒。"
+     },
+     {
+      "en": "Instead, she had become a magnet for positivity and efficiency, drawing in success by balancing her workload and personal well-being.",
+      "zh": "相反地，她成了正向與效率的磁鐵，透過平衡工作量與個人身心健康，吸引成功靠近。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Work-Life Balance",
+  "title_zh": "工作與生活的平衡",
+  "unit": 18,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "expressive",
+    "pos": "adj.",
+    "zh": "表達的；表情豐富的",
+    "example_en": "Her artwork was highly expressive, conveying a range of emotions.",
+    "example_zh": "她的作品極具表現力，傳達了一系列的情感。",
+    "marks": [
+     {
+      "form": "expressive",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "sufficient",
+    "pos": "adj.",
+    "zh": "足夠的；充分的",
+    "example_en": "They had sufficient time to complete the task.",
+    "example_zh": "他們有足夠的時間來完成任務。",
+    "marks": [
+     {
+      "form": "sufficient",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "dim",
+    "pos": "v.",
+    "zh": "變暗淡；變模糊",
+    "example_en": "She dimmed the lights in the room, creating a cozy atmosphere.",
+    "example_zh": "她把房間燈光調暗，營造出一種溫馨的氛圍。",
+    "marks": [
+     {
+      "form": "dimmed",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "frustrate",
+    "pos": "v.",
+    "zh": "挫敗；阻撓",
+    "example_en": "The constant setbacks frustrated him, but he didn't give up.",
+    "example_zh": "不斷的挫折讓他很沮喪，但他沒有放棄。",
+    "marks": [
+     {
+      "form": "frustrated",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "observe",
+    "pos": "v.",
+    "zh": "看到；觀察；慶祝",
+    "example_en": "She liked to observe people and learn about their behavior.",
+    "example_zh": "她喜歡觀察人並了解他們的行為。",
+    "marks": [
+     {
+      "form": "observes",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "pad",
+    "pos": "v.",
+    "zh": "填塞；襯填",
+    "example_en": "He decided to pad the fragile package with bubble wrap to protect it during shipping.",
+    "example_zh": "他決定用氣泡膜包裹易碎的包裹，以在運輸過程中保護它。",
+    "marks": [
+     {
+      "form": "pad",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 34
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "schedule",
+    "pos": "v.",
+    "zh": "安排；將……列入計畫表",
+    "example_en": "She will schedule a meeting for next Tuesday to discuss the project.",
+    "example_zh": "她將安排下週二開會討論該專案。",
+    "marks": [
+     {
+      "form": "schedules",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "suffer",
+    "pos": "v.",
+    "zh": "遭受；經歷；受苦；患病",
+    "example_en": "He suffered from a headache after staring at the computer screen for too long.",
+    "example_zh": "盯著電腦螢幕看太久後，他感到頭痛。",
+    "marks": [
+     {
+      "form": "suffer",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "yawn",
+    "pos": "v.",
+    "zh": "打呵欠",
+    "example_en": "After a long day, she couldn't help but yawn.",
+    "example_zh": "經過漫長的一天，她忍不住打了個呵欠。",
+    "marks": [
+     {
+      "form": "yawning",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "seldom",
+    "pos": "adv.",
+    "zh": "很少地",
+    "example_en": "He seldom went out at night and preferred staying in.",
+    "example_zh": "他晚上很少出門，寧願待在家裡。",
+    "marks": [
+     {
+      "form": "seldom",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "shortly",
+    "pos": "adv.",
+    "zh": "立刻；馬上；簡短地；扼要地",
+    "example_en": "The meeting will start shortly, so please be prepared.",
+    "example_zh": "會議即將開始，請做好準備。",
+    "marks": [
+     {
+      "form": "Shortly",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "account",
+    "pos": "n.",
+    "zh": "帳目；描述",
+    "example_en": "They managed their finances through a joint bank account.",
+    "example_zh": "他們透過聯合銀行帳戶管理財務。",
+    "marks": [
+     {
+      "form": "account",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "attempt",
+    "pos": "n.",
+    "zh": "企圖；嘗試",
+    "example_en": "He made an attempt to solve the puzzle but couldn't figure it out.",
+    "example_zh": "他試圖解開這個謎題，但想不通。",
+    "marks": [
+     {
+      "form": "attempts",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "award",
+    "pos": "n.",
+    "zh": "獎；獎品",
+    "example_en": "She received an award for her outstanding performance.",
+    "example_zh": "她因出色的表現而獲獎。",
+    "marks": [
+     {
+      "form": "award",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "exit",
+    "pos": "n.",
+    "zh": "出口",
+    "example_en": "There is a fire exit on each floor of the building.",
+    "example_zh": "建築物的每一層都有一個消防通道。",
+    "marks": [
+     {
+      "form": "exit",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "grin",
+    "pos": "n.",
+    "zh": "露齒的笑",
+    "example_en": "His grin revealed his excitement and happiness.",
+    "example_zh": "他的笑容透露出他的興奮和幸福。",
+    "marks": [
+     {
+      "form": "grin",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "import",
+    "pos": "n.",
+    "zh": "進口商品",
+    "example_en": "The report calls for a ban on the import of hazardous waste.",
+    "example_zh": "報告呼籲禁止進口危險廢棄物。",
+    "marks": [
+     {
+      "form": "import",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "lung",
+    "pos": "n.",
+    "zh": "肺；肺臟",
+    "example_en": "Smoking can damage the lungs and lead to health problems.",
+    "example_zh": "吸菸會損害肺部並導致健康問題。",
+    "marks": [
+     {
+      "form": "lungs",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "magnet",
+    "pos": "n.",
+    "zh": "磁鐵；磁石",
+    "example_en": "The magnet attracted metal objects towards it.",
+    "example_zh": "磁鐵將金屬物體吸引向它。",
+    "marks": [
+     {
+      "form": "magnet",
+      "occurrence": 1,
+      "page": 11,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "manager",
+    "pos": "n.",
+    "zh": "經理",
+    "example_en": "She worked as a manager and oversaw the daily operations.",
+    "example_zh": "她擔任經理並監督日常營運。",
+    "marks": [
+     {
+      "form": "manager",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "orphan",
+    "pos": "n.",
+    "zh": "孤兒",
+    "example_en": "The orphan was taken in by a loving family.",
+    "example_zh": "孤兒被一個充滿愛心的家庭收留。",
+    "marks": [
+     {
+      "form": "orphan",
+      "occurrence": 1,
+      "page": 11,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "pill",
+    "pos": "n.",
+    "zh": "藥丸；藥片",
+    "example_en": "He took a pill to alleviate his headache.",
+    "example_zh": "他吃了一顆藥丸來減輕頭痛。",
+    "marks": [
+     {
+      "form": "pills",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "postponement",
+    "pos": "n.",
+    "zh": "延期；延緩",
+    "example_en": "The event's postponement disappointed many people.",
+    "example_zh": "活動的推遲讓很多人感到失望。",
+    "marks": [
+     {
+      "form": "postponement",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "product",
+    "pos": "n.",
+    "zh": "產品",
+    "example_en": "They developed a new product to meet customer demands.",
+    "example_zh": "他們開發了一種新產品來滿足顧客的需求。",
+    "marks": [
+     {
+      "form": "product",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "representative",
+    "pos": "n.",
+    "zh": "代表；代理人",
+    "example_en": "The representative spoke on behalf of the company at the conference.",
+    "example_zh": "該代表在會上代表公司發言。",
+    "marks": [
+     {
+      "form": "representative",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "rocket",
+    "pos": "n.",
+    "zh": "飛彈；火箭",
+    "example_en": "The rocket soared into the sky, leaving a trail of smoke behind.",
+    "example_zh": "火箭沖天而起，留下一道煙霧。",
+    "marks": [
+     {
+      "form": "rocket",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "scream",
+    "pos": "n.",
+    "zh": "尖叫；尖銳刺耳的聲音",
+    "example_en": "She let out a scream of joy when she heard the good news.",
+    "example_zh": "聽到這個好消息，她高興得尖叫起來。",
+    "marks": [
+     {
+      "form": "screams",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "scrub",
+    "pos": "n.",
+    "zh": "擦洗；擦淨；矮樹叢",
+    "example_en": "The bird disappeared into the scrub.",
+    "example_zh": "鳥消失在矮樹叢裡。",
+    "marks": [
+     {
+      "form": "scrub",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "technique",
+    "pos": "n.",
+    "zh": "技巧；技術",
+    "example_en": "The artist used a unique technique to create the painting.",
+    "example_zh": "這位藝術家使用了一種獨特的技術來創作這幅畫。",
+    "marks": [
+     {
+      "form": "techniques",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "vase",
+    "pos": "n.",
+    "zh": "花瓶",
+    "example_en": "The flowers were arranged beautifully in a delicate vase.",
+    "example_zh": "鮮花精美地插在精緻的花瓶裡。",
+    "marks": [
+     {
+      "form": "vase",
+      "occurrence": 1,
+      "page": 11,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "yell",
+    "pos": "n.",
+    "zh": "叫喊；吼叫；歡呼",
+    "example_en": "He let out a yell of delight.",
+    "example_zh": "他發出一聲歡呼。",
+    "marks": [
+     {
+      "form": "yell",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   }
+  ]
+ }
+}

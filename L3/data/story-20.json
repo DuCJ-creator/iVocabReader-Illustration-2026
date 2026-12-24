@@ -1,0 +1,806 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U20",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last summer, I visited a historical village known for its complex history and beautiful scenery.",
+      "zh": "去年夏天，我拜訪了一座以複雜歷史和美麗風景聞名的歷史村落。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Nestled in a shady grove, the village was both educational and picturesque.",
+      "zh": "村落座落在陰涼的樹林中，既富有教育意義，又風景如畫。"
+     },
+     {
+      "en": "As I walked down the empty streets, I could almost breathe in the past, feeling the warmth of stories long forgotten.",
+      "zh": "當我走在空無一人的街道上，幾乎能呼吸到過去的氣息，感受到早已被遺忘的故事所帶來的溫暖。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The village was a desirable destination for history enthusiasts like myself.",
+      "zh": "對像我這樣的歷史愛好者來說，這座村落是令人嚮往的目的地。"
+     },
+     {
+      "en": "Each building, though seemingly empty, held tales of the past.",
+      "zh": "每棟建築看似空無一人，卻都藏著過去的故事。"
+     },
+     {
+      "en": "I found a trail that led me to an old pub, its wooden sign blowing in the breeze.",
+      "zh": "我找到一條小徑，通往一間老酒吧，木製招牌在微風中搖晃。"
+     },
+     {
+      "en": "Inside, I could imagine the conversations that once filled the air, the room now silent and reserved only for memories.",
+      "zh": "在裡面，我能想像曾經充滿空氣的交談聲，如今房間一片寂靜，只為回憶保留。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "My visit took an unexpected turn when I discovered a group of local kids who ganged together and nicknamed themselves the “Restorers.”",
+      "zh": "當我發現一群當地孩子結夥自稱「修復者」時，我的旅程出現了意想不到的轉折。"
+     },
+     {
+      "en": "They were part of an educational channel aimed at bringing the village's past to life for visitors.",
+      "zh": "他們參與一個教育頻道，目的是讓村落的過去在遊客眼前重現。"
+     },
+     {
+      "en": "They performed small skits and shared fascinating stories.",
+      "zh": "他們表演小短劇，也分享引人入勝的故事。"
+     },
+     {
+      "en": "Their enthusiasm challenged me to see history through their eyes.",
+      "zh": "他們的熱情激勵我透過他們的眼睛看待歷史。"
+     },
+     {
+      "en": "Not wanting to interrupt them, I left and continued my exploration.",
+      "zh": "我不想打斷他們，便離開並繼續探索。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As I continued, I stumbled upon an old barn that once held cattle.",
+      "zh": "我繼續前行時，偶然發現一間曾經飼養牛隻的老穀倉。"
+     },
+     {
+      "en": "Now, it served as a mini-museum displaying tools and posters from different eras.",
+      "zh": "如今，它成了小型博物館，展示不同時代的工具和海報。"
+     },
+     {
+      "en": "The barn was a reminder of how employment cycles had evolved over the years, from agriculture to modern industries.",
+      "zh": "這間穀倉提醒人們，就業循環如何隨著歲月演變，從農業發展到現代產業。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "I took a moment to sit on a shady bench and opened my visitor's kit.",
+      "zh": "我花點時間坐在陰涼的長椅上，打開遊客工具包。"
+     },
+     {
+      "en": "Inside, there was a map and a small book about the village's history.",
+      "zh": "裡面有一張地圖和一本介紹村落歷史的小書。"
+     },
+     {
+      "en": "I smiled, appreciating the effort put into making the visit both fun and informative.",
+      "zh": "我微笑著，感謝他們用心讓這趟旅程既有趣又富有資訊。"
+     },
+     {
+      "en": "Just thinking about the past sent a tickle down my spine.",
+      "zh": "光是想到過去，就讓我脊背一陣發癢。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "The village's past wasn't without its darker moments.",
+      "zh": "村落的過去並非沒有黑暗時刻。"
+     },
+     {
+      "en": "A poster in the barn signaled a warning and highlighted the threats and violence that once plagued the area.",
+      "zh": "穀倉裡的一張海報發出警告，凸顯曾經困擾這一帶的威脅與暴力。"
+     },
+     {
+      "en": "It was a reminder of the protection and peace the village now enjoyed.",
+      "zh": "這提醒人們，村落如今享有的保護與和平多麼珍貴。"
+     },
+     {
+      "en": "The cycle of history brought about significant changes, reducing conflicts in the community.",
+      "zh": "歷史的循環帶來重大改變，減少了社區中的衝突。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "As the day drew to a close, I followed a trail that led to a picturesque hill overlooking the village.",
+      "zh": "一天接近尾聲時，我沿著小徑來到一座風景如畫的小山丘，俯瞰整座村落。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "The view was breathtaking, and I took a moment to breathe deeply, as the cool air comforted me.",
+      "zh": "景色令人屏息，我花點時間深呼吸，涼爽的空氣安慰了我。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "As I sat there, I ate a lamb chop—even though I'm on a strict diet—to recharge.",
+      "zh": "我坐在那裡，吃了一塊羊排——儘管我正在嚴格控制飲食——好補充體力。"
+     }
+    ]
+   },
+   {
+    "page": 11,
+    "sentences": [
+     {
+      "en": "On my way down from the hill, I tumbled down the steps and landed hard on my heel.",
+      "zh": "下山途中，我在階梯上跌了一跤，腳跟重重落地。"
+     },
+     {
+      "en": "Luckily, it was not serious.",
+      "zh": "幸好傷勢並不嚴重。"
+     },
+     {
+      "en": "As I boarded the bus to leave, I couldn't help but feel grateful for the opportunity to explore such a fascinating place.",
+      "zh": "當我登上離開的公車時，不禁感謝自己有機會探索如此迷人的地方。"
+     },
+     {
+      "en": "The warmth of the village and its people would stay with me, a reminder that history is not just about the past, but also about the connections we make in the present.",
+      "zh": "村落與村民的溫暖將留在我心中，提醒我歷史不只是關於過去，也關於我們在當下建立的連結。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Journey Through the Historical Village",
+  "title_zh": "穿越歷史村落之旅",
+  "unit": 20,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "complex",
+    "pos": "adj.",
+    "zh": "複雜的",
+    "example_en": "The complex issue required careful analysis and consideration.",
+    "example_zh": "這個複雜的問題需要仔細分析和考慮。",
+    "marks": [
+     {
+      "form": "complex",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "desirable",
+    "pos": "adj.",
+    "zh": "值得嚮往的；富有魅力的",
+    "example_en": "Owning a waterfront property is highly desirable for many people.",
+    "example_zh": "許多人都非常希望擁有一處海濱房產。",
+    "marks": [
+     {
+      "form": "desirable",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "educational",
+    "pos": "adj.",
+    "zh": "教育的",
+    "example_en": "The museum offers educational programs for students of all ages.",
+    "example_zh": "博物館為所有年齡層的學生提供教育專案。",
+    "marks": [
+     {
+      "form": "educational",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "empty",
+    "pos": "adj.",
+    "zh": "空的",
+    "example_en": "The empty room echoed with every step.",
+    "example_zh": "空蕩蕩的房間隨著腳步聲迴盪。",
+    "marks": [
+     {
+      "form": "empty",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "historical",
+    "pos": "adj.",
+    "zh": "歷史的；史學的",
+    "example_en": "The town is known for its historical landmarks and sites.",
+    "example_zh": "該鎮以其歷史地標和遺址而聞名。",
+    "marks": [
+     {
+      "form": "historical",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "shady",
+    "pos": "adj.",
+    "zh": "陰涼的；可疑的；名聲不好的",
+    "example_en": "They sought refuge under the shady tree to escape the scorching sun.",
+    "example_zh": "他們躲在陰涼的樹下躲避烈日。",
+    "marks": [
+     {
+      "form": "shady",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "breathe",
+    "pos": "v.",
+    "zh": "呼吸",
+    "example_en": "Breathe deeply, and relax.",
+    "example_zh": "深呼吸，放鬆。",
+    "marks": [
+     {
+      "form": "breathe",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "challenge",
+    "pos": "v.",
+    "zh": "對……提出異議；挑戰",
+    "example_en": "He decided to challenge himself by taking on a difficult project.",
+    "example_zh": "他決定透過一項艱鉅的專案來挑戰自己。",
+    "marks": [
+     {
+      "form": "challenged",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "comfort",
+    "pos": "v.",
+    "zh": "安慰；慰問",
+    "example_en": "She tried to comfort her friend by offering a listening ear and words of support.",
+    "example_zh": "她試圖透過傾聽和支援的話語來安慰她的朋友。",
+    "marks": [
+     {
+      "form": "comforted",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "gang",
+    "pos": "v.",
+    "zh": "成群結隊；結夥",
+    "example_en": "The group of friends decided to gang together to solve the problem.",
+    "example_zh": "這群朋友決定聯合起來解決這個問題。",
+    "marks": [
+     {
+      "form": "ganged",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "interrupt",
+    "pos": "v.",
+    "zh": "打斷（談話和工作等）",
+    "example_en": "Please do not interrupt me while I'm speaking.",
+    "example_zh": "我說話時請不要打斷我。",
+    "marks": [
+     {
+      "form": "interrupt",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "nickname",
+    "pos": "v.",
+    "zh": "給...起綽號",
+    "example_en": "He was nicknamed “the Water Prince.”",
+    "example_zh": "他的綽號是「水上王子」。",
+    "marks": [
+     {
+      "form": "nicknamed",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "perform",
+    "pos": "v.",
+    "zh": "履行；執行；表演；演奏",
+    "example_en": "The talented dancers performed a stunning routine on stage.",
+    "example_zh": "才華橫溢的舞者在舞台上表演了令人驚嘆的舞蹈動作。",
+    "marks": [
+     {
+      "form": "performed",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "reduce",
+    "pos": "v.",
+    "zh": "減少；縮小；降低",
+    "example_en": "She implemented a plan to reduce waste and promote recycling.",
+    "example_zh": "她實施了一項減少廢棄物和促進回收再利用的計畫。",
+    "marks": [
+     {
+      "form": "reducing",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "reserve",
+    "pos": "v.",
+    "zh": "儲備；儲存；保留",
+    "example_en": "I would like to reserve a table for two at your restaurant for tonight.",
+    "example_zh": "我想在你們餐廳預訂今晚的兩人桌。",
+    "marks": [
+     {
+      "form": "reserved",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "signal",
+    "pos": "v.",
+    "zh": "發訊號；打訊號",
+    "example_en": "The traffic light turned red, signaling the cars to stop.",
+    "example_zh": "紅綠燈變成了紅色，示意車輛停下來。",
+    "marks": [
+     {
+      "form": "signaled",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "tumble",
+    "pos": "v.",
+    "zh": "跌倒；滾下",
+    "example_en": "The child accidentally tripped and began to tumble down the hill.",
+    "example_zh": "孩子不小心絆倒了，開始從山上滾下來。",
+    "marks": [
+     {
+      "form": "tumbled",
+      "occurrence": 1,
+      "page": 11,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "cattle",
+    "pos": "n.",
+    "zh": "牛；牲口；家畜",
+    "example_en": "The rancher herded the cattle into the pen.",
+    "example_zh": "牧場主把牛群趕進了柵欄。",
+    "marks": [
+     {
+      "form": "cattle",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "channel",
+    "pos": "n.",
+    "zh": "管道；頻道； 航道； 海峽",
+    "example_en": "They changed the TV channel to watch their favorite show.",
+    "example_zh": "他們轉到電視頻道看自己喜歡的節目。",
+    "marks": [
+     {
+      "form": "channel",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "chop",
+    "pos": "n.",
+    "zh": "肋排",
+    "example_en": "The shop has lamb chops on sale.",
+    "example_zh": "這家店有特價羊排。",
+    "marks": [
+     {
+      "form": "chop",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "cycle",
+    "pos": "n.",
+    "zh": "週期；循環；腳踏車／機車",
+    "example_en": "The cycle of the seasons brings changes in the weather.",
+    "example_zh": "季節的循環帶來天氣的變化。",
+    "marks": [
+     {
+      "form": "cycles",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "diet",
+    "pos": "n.",
+    "zh": "飲食；特種飲食",
+    "example_en": "He started a new diet to improve his health.",
+    "example_zh": "他開始了一種新的飲食以改善他的健康。",
+    "marks": [
+     {
+      "form": "diet",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "employment",
+    "pos": "n.",
+    "zh": "僱用；受僱",
+    "example_en": "He found employment at a local company.",
+    "example_zh": "他在當地一家公司找到了工作。",
+    "marks": [
+     {
+      "form": "employment",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "heel",
+    "pos": "n.",
+    "zh": "腳後跟；踵",
+    "example_en": "She wore high heels to the party.",
+    "example_zh": "她穿著高跟鞋參加聚會。",
+    "marks": [
+     {
+      "form": "heel",
+      "occurrence": 1,
+      "page": 11,
+      "sentence": 0,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "kit",
+    "pos": "n.",
+    "zh": "成套工具；配件",
+    "example_en": "The survival kit contained essential items for emergencies.",
+    "example_zh": "生存工具包包含緊急情況下的必需品。",
+    "marks": [
+     {
+      "form": "kit",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "poster",
+    "pos": "n.",
+    "zh": "海報；海報；廣告（畫）",
+    "example_en": "The poster advertised the upcoming concert.",
+    "example_zh": "海報宣傳即將舉行的音樂會。",
+    "marks": [
+     {
+      "form": "posters",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "protection",
+    "pos": "n.",
+    "zh": "保護",
+    "example_en": "They installed a security system for better protection.",
+    "example_zh": "他們安裝了安全系統以提供更好的保護。",
+    "marks": [
+     {
+      "form": "protection",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "pub",
+    "pos": "n.",
+    "zh": "酒吧",
+    "example_en": "They met at the pub for a drink and some conversation.",
+    "example_zh": "他們在酒吧見面，喝了一杯，聊了聊。",
+    "marks": [
+     {
+      "form": "pub",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "threat",
+    "pos": "n.",
+    "zh": "威脅；恐嚇",
+    "example_en": "The threat of a storm prompted them to seek shelter.",
+    "example_zh": "風暴的威脅促使他們尋求庇護。",
+    "marks": [
+     {
+      "form": "threats",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "tickle",
+    "pos": "n.",
+    "zh": "搔癢；癢感；使人癢的東西",
+    "example_en": "I have a tickle in my throat.",
+    "example_zh": "我喉嚨有點發癢。",
+    "marks": [
+     {
+      "form": "tickle",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "trail",
+    "pos": "n.",
+    "zh": "拖曳物；尾部；蹤跡；小徑",
+    "example_en": "They went for a hike along the nature trail.",
+    "example_zh": "他們沿著自然小徑遠足。",
+    "marks": [
+     {
+      "form": "trail",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "violence",
+    "pos": "n.",
+    "zh": "暴力行為",
+    "example_en": "The movie depicted scenes of violence and action.",
+    "example_zh": "這部電影描繪了暴力和行動的場面。",
+    "marks": [
+     {
+      "form": "violence",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "word": "warmth",
+    "pos": "n.",
+    "zh": "溫暖；親切；熱情",
+    "example_en": "The fireplace provided warmth on cold winter evenings.",
+    "example_zh": "壁爐在寒冷的冬夜提供了溫暖。",
+    "marks": [
+     {
+      "form": "warmth",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 16
+     }
+    ]
+   }
+  ]
+ }
+}

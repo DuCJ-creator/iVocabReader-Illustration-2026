@@ -1,0 +1,621 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U12",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last Saturday, feeling fed up with my boring life, I made a hasty decision to visit the indoor market not far from my house.",
+      "zh": "上週六，我厭倦了無聊的生活，倉促決定去參觀離家不遠的室內市場。"
+     },
+     {
+      "en": "The market was well-known for its wide appeal, attracting locals and tourists alike, but I had never visited it.",
+      "zh": "這座市場以廣泛的吸引力聞名，吸引了在地人與觀光客，但我從來沒有去過。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "As I wandered through the market, I came across a section dedicated to handmade goods.",
+      "zh": "我在市場裡漫步時，來到了一個專賣手工藝品的區域。"
+     },
+     {
+      "en": "One stall, in particular, caught my eye with its beautiful ceramics.",
+      "zh": "其中一個攤位特別吸引我的目光，因為那裡有美麗的陶瓷作品。"
+     },
+     {
+      "en": "The merchant there was an elderly man with a friendly smile.",
+      "zh": "攤位上的商人是一位笑容親切的年長男子。"
+     },
+     {
+      "en": "He proudly displayed his works, explaining that each piece was unique and made with care.",
+      "zh": "他自豪地展示自己的作品，說明每一件都獨一無二，而且製作得很用心。"
+     },
+     {
+      "en": "His enthusiasm for his craft was infectious, and I felt a deep respect for his stubborn dedication to maintaining such high quality.",
+      "zh": "他對工藝的熱忱具有感染力，我對他堅持維持高品質的執著深感敬佩。"
+     },
+     {
+      "en": "When I learned that he was actually suffering from a terminal disease, I further felt a bit of shame for not living my life to the fullest as a young, healthy person.",
+      "zh": "當我得知他其實罹患了絕症時，身為年輕健康的人卻沒有活出最充實的人生，讓我更感到有些羞愧。"
+     },
+     {
+      "en": "I told myself that I had to make a change.",
+      "zh": "我告訴自己，我必須做出改變。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Moving on, I found myself in a cozy corner where an elderly woman was teaching people how to knit.",
+      "zh": "繼續往前走，我來到一個舒適的角落，一位年長婦人正在那裡教大家編織。"
+     },
+     {
+      "en": "She patiently showed a group of tourists how to channel their creativity into making scarves and hats.",
+      "zh": "她耐心地向一群觀光客示範，如何把創意發揮在製作圍巾和帽子上。"
+     },
+     {
+      "en": "I joined in, enjoying the rhythmic movement of the needles and the calming effect it had on me.",
+      "zh": "我也加入其中，享受著織針有節奏的律動，以及它帶給我的平靜感。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In another part of the market, a group of street performers was putting on a musical.",
+      "zh": "在市場的另一處，一群街頭藝人正在表演音樂劇。"
+     },
+     {
+      "en": "Their performance had a magnetic appeal, and a large crowd had gathered to watch.",
+      "zh": "他們的表演有著磁鐵般的吸引力，一大群人聚集起來觀看。"
+     },
+     {
+      "en": "Suddenly, I felt someone tug on my wrist; it turned out to be a friend of mine, Jenny.",
+      "zh": "突然，我感覺有人拉了拉我的手腕；原來是我的朋友珍妮。"
+     },
+     {
+      "en": "I had not expected her to be there.",
+      "zh": "我沒想到她會在那裡。"
+     },
+     {
+      "en": "Then we got closer to the stage and also danced along with the music.",
+      "zh": "接著，我們走近舞台，也跟著音樂一起跳舞。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As we explored further, the delicious aroma of food caught our attention.",
+      "zh": "當我們繼續探索時，食物的美味香氣吸引了我們的注意。"
+     },
+     {
+      "en": "We followed the scent to a food stall.",
+      "zh": "我們循著香氣來到一個食物攤位。"
+     },
+     {
+      "en": "The cook whipped the cream, ground the garlic, and chopped the tomato, and soon made several dishes.",
+      "zh": "廚師打發奶油、磨碎大蒜、切好番茄，很快就做出了好幾道菜。"
+     },
+     {
+      "en": "We didn't want to regret missing anything, so we decided to portion out our money wisely to sample as many dishes as possible.",
+      "zh": "我們不想遺憾錯過任何東西，所以決定明智地分配金錢，盡可能品嚐更多菜餚。"
+     },
+     {
+      "en": "Each bite was more delicious than the last, and we left the stall feeling full and great.",
+      "zh": "每一口都比上一口更美味，我們離開攤位時覺得吃得很飽，也很開心。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Our next stop was a secondhand book stall, where many mystery novels were for sale, all at low prices.",
+      "zh": "我們的下一站是二手書攤，那裡有許多懸疑小說出售，價格都很低。"
+     },
+     {
+      "en": "I had always been a fan of crime stories involving gangs.",
+      "zh": "我一直是涉及幫派的犯罪故事的愛好者。"
+     },
+     {
+      "en": "A book titled “Who Murdered the Inventor” drew my attention and I decided to buy it.",
+      "zh": "一本名為《誰謀殺了發明家》的書吸引了我的注意，我決定把它買下來。"
+     },
+     {
+      "en": "The merchant kindly offered to wrap it for me.",
+      "zh": "商人親切地主動提出要幫我包裝。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Reflecting on the day, I couldn't help but feel a mix of emotions.",
+      "zh": "回顧這一天，我不禁感到百感交集。"
+     },
+     {
+      "en": "There was a bit of regret because of my hasty decision to visit the market without proper planning.",
+      "zh": "因為我倉促決定在沒有妥善規劃的情況下參觀市場，心裡有一點遺憾。"
+     },
+     {
+      "en": "Yet the interactions with different merchants, the arrival of my friend, and the incredible atmosphere were all well worth the visit.",
+      "zh": "然而，與不同商人的互動、朋友的到來，以及那令人驚嘆的氛圍，都讓這趟參觀非常值得。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "The experience reminded me of the simple pleasures in life and the importance of taking the time to explore and appreciate the world around us.",
+      "zh": "這次經歷提醒我生活中簡單的樂趣，以及花時間探索和欣賞周遭世界的重要性。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Visit to the Indoor Market",
+  "title_zh": "參觀室內市場",
+  "unit": 12,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "hasty",
+    "pos": "adj.",
+    "zh": "倉促的；輕率的",
+    "example_en": "He made a hasty decision without considering the consequences.",
+    "example_zh": "他沒有考慮後果就草率做出了決定。",
+    "marks": [
+     {
+      "form": "hasty",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "indoor",
+    "pos": "adj.",
+    "zh": "室內的；戶內的",
+    "example_en": "There is an indoor swimming pool in his house.",
+    "example_zh": "他家有一個室內游泳館。",
+    "marks": [
+     {
+      "form": "indoor",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "stubborn",
+    "pos": "adj.",
+    "zh": "倔強的；頑固的",
+    "example_en": "Despite everyone's efforts to convince him otherwise, he remained stubborn and refused to change his mind.",
+    "example_zh": "儘管每個人都努力說服他，但他仍然固執己見，拒絕改變主意。",
+    "marks": [
+     {
+      "form": "stubborn",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "channel",
+    "pos": "v.",
+    "zh": "在……開水道；傳送；引導",
+    "example_en": "She tried to channel her anger into productive activities, such as going for a run or painting.",
+    "example_zh": "她試圖將憤怒轉化為富有成效的活動，例如跑步或畫畫。",
+    "marks": [
+     {
+      "form": "channel",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "knit",
+    "pos": "v.",
+    "zh": "編織",
+    "example_en": "She learned how to knit and made a cozy scarf.",
+    "example_zh": "她學會了如何編織，並做了一條舒適的圍巾。",
+    "marks": [
+     {
+      "form": "knit",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "murder",
+    "pos": "v.",
+    "zh": "謀殺；兇殺",
+    "example_en": "He was arrested and accused of murdering his wife.",
+    "example_zh": "他被逮捕，並被控謀殺了他的妻子。",
+    "marks": [
+     {
+      "form": "Murdered",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "portion",
+    "pos": "v.",
+    "zh": "分配",
+    "example_en": "She carefully portioned the cake into equal slices for all the guests at the party.",
+    "example_zh": "她小心翼翼地將蛋糕分成等份，分給參加聚會的所有客人。",
+    "marks": [
+     {
+      "form": "portion",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "regret",
+    "pos": "v.",
+    "zh": "懊悔",
+    "example_en": "I regret not studying harder for the exam; I could have done much better.",
+    "example_zh": "我後悔沒有為考試更努力學習；我本可以做得更好。",
+    "marks": [
+     {
+      "form": "regret",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "tug",
+    "pos": "v.",
+    "zh": "用力拉",
+    "example_en": "He tugged on the rope to pull the heavy object closer.",
+    "example_zh": "他拉了拉繩子，把重物拉近了。",
+    "marks": [
+     {
+      "form": "tug",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "whip",
+    "pos": "v.",
+    "zh": "鞭笞；抽打",
+    "example_en": "The chef whipped the cream until it formed stiff peaks.",
+    "example_zh": "廚師攪打奶油，直到它形成堅硬的尖峰。",
+    "marks": [
+     {
+      "form": "whipped",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "wrap",
+    "pos": "v.",
+    "zh": "包；裹",
+    "example_en": "She carefully wrapped the gift in colorful wrapping paper.",
+    "example_zh": "她用五顏六色的包裝紙小心翼翼地把禮物包好。",
+    "marks": [
+     {
+      "form": "wrap",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "appeal",
+    "pos": "n.",
+    "zh": "呼籲；懇求",
+    "example_en": "The lawyer made a compelling appeal to the jury during the trial.",
+    "example_zh": "律師在審判期間向陪審團提出了有說服力的訴求。",
+    "marks": [
+     {
+      "form": "appeal",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "arrival",
+    "pos": "n.",
+    "zh": "到達",
+    "example_en": "The arrival of the guests was eagerly anticipated.",
+    "example_zh": "客人們的到來令人熱切期待。",
+    "marks": [
+     {
+      "form": "arrival",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "ceramics",
+    "pos": "n.",
+    "zh": "（當單數用）製陶業；陶藝",
+    "example_en": "She took a ceramics class to learn pottery-making techniques.",
+    "example_zh": "她參加了陶藝課，學習陶藝製作技術。",
+    "marks": [
+     {
+      "form": "ceramics",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "disease",
+    "pos": "n.",
+    "zh": "病；疾病",
+    "example_en": "He suffered from a rare disease that required ongoing treatment.",
+    "example_zh": "他患有一種罕見的疾病，需要持續治療。",
+    "marks": [
+     {
+      "form": "disease",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 5,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "gang",
+    "pos": "n.",
+    "zh": "一幫；一群；幫派",
+    "example_en": "The gang was involved in illegal activities and caused trouble in the neighborhood.",
+    "example_zh": "該幫派參與非法活動，並在附近地區引起麻煩。",
+    "marks": [
+     {
+      "form": "gangs",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "garlic",
+    "pos": "n.",
+    "zh": "大蒜；蒜頭",
+    "example_en": "The recipe called for a clove of garlic to add flavor.",
+    "example_zh": "這道食譜需要一瓣大蒜來增加風味。",
+    "marks": [
+     {
+      "form": "garlic",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "inventor",
+    "pos": "n.",
+    "zh": "發明家",
+    "example_en": "The inventor was known for his groundbreaking inventions.",
+    "example_zh": "這位發明家以其開創性的發明而聞名。",
+    "marks": [
+     {
+      "form": "Inventor",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "merchant",
+    "pos": "n.",
+    "zh": "商人",
+    "example_en": "The merchant sold a variety of goods at the market.",
+    "example_zh": "商人在市場上出售各種商品。",
+    "marks": [
+     {
+      "form": "merchant",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "musical",
+    "pos": "n.",
+    "zh": "歌舞劇；音樂劇",
+    "example_en": "The Sound of Music is a classic musical.",
+    "example_zh": "《真善美》是一齣經典的音樂劇。",
+    "marks": [
+     {
+      "form": "musical",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "shame",
+    "pos": "n.",
+    "zh": "羞恥（心）；羞愧（感）",
+    "example_en": "He felt a deep sense of shame for his past actions.",
+    "example_zh": "他為自己過去的所作所為感到深深的恥辱。",
+    "marks": [
+     {
+      "form": "shame",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 5,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "tourist",
+    "pos": "n.",
+    "zh": "旅遊者；觀光者",
+    "example_en": "The city attracts many tourists with its historical landmarks and attractions.",
+    "example_zh": "這座城市以其歷史地標和景點吸引了許多遊客。",
+    "marks": [
+     {
+      "form": "tourists",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "wrist",
+    "pos": "n.",
+    "zh": "手腕",
+    "example_en": "She wore a bracelet on her wrist.",
+    "example_zh": "她手腕上戴著一條手鍊。",
+    "marks": [
+     {
+      "form": "wrist",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,749 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U10",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small, democratic village, everyone was busy preparing for the annual cultural exhibition.",
+      "zh": "在一個小小的民主村莊裡，每個人都忙著準備年度文化展覽。"
+     },
+     {
+      "en": "It was a typical day, filled with excitement and anticipation.",
+      "zh": "那是平凡的一天，充滿興奮與期待。"
+     },
+     {
+      "en": "This event was familiar to everyone, as it celebrated the village's diverse heritage and brought everyone together.",
+      "zh": "這項活動對每個人來說都很熟悉，因為它慶祝村莊多元的文化遺產，並把大家凝聚在一起。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The village's budget for the exhibition was tight, but the vice-president of the organizing committee was determined to hold on tight and make it a success.",
+      "zh": "村莊為展覽編列的預算很吃緊，但籌備委員會的副主席決心堅持到底，讓活動成功。"
+     },
+     {
+      "en": "She was a practical leader who knew how to manage resources wisely.",
+      "zh": "她是一位務實的領導者，知道如何明智地管理資源。"
+     },
+     {
+      "en": "With the help of volunteers, she set up various stalls, with a program listing traditional crafts, foods, and performances.",
+      "zh": "在志工的協助下，她設立了各種攤位，並安排了傳統工藝、美食與表演的節目表。"
+     },
+     {
+      "en": "The venue was right beside the local jungle, with the intention of teaching the local community the importance of not destroying the natural environment.",
+      "zh": "場地就在當地叢林旁邊，目的是教導當地社區不要破壞自然環境的重要性。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As the day began, villagers started to have a wander around, exploring the different attractions.",
+      "zh": "一天開始時，村民開始四處逛逛，探索不同的景點。"
+     },
+     {
+      "en": "The entry to the exhibition was marked by a beautiful ribbon, which the village's ambassador cut to officially open the event.",
+      "zh": "展覽入口以一條美麗的緞帶標示，村莊的大使剪下緞帶，正式為活動揭幕。"
+     },
+     {
+      "en": "The first performance was by a local dance group.",
+      "zh": "第一場表演由當地舞蹈團演出。"
+     },
+     {
+      "en": "All the dancers were dressed up beautifully.",
+      "zh": "所有舞者都打扮得很漂亮。"
+     },
+     {
+      "en": "Suddenly, a sprinkle of rain fell, and raindrops streamed down the dancers' foreheads and cheeks, but no one wanted to be a coward, and nothing could stop them from moving gracefully to the rhythm of the traditional music.",
+      "zh": "突然下起一陣小雨，雨滴順著舞者的額頭與臉頰流下，但沒有人想當膽小鬼，什麼也無法阻止他們隨著傳統音樂的節奏優雅舞動。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The day soon cleared up.",
+      "zh": "天氣很快就放晴了。"
+     },
+     {
+      "en": "A health booth was set up, where a nurse was demonstrating how to bandage wounds and provide first aid.",
+      "zh": "現場設立了一個健康攤位，一名護理師正在示範如何包紮傷口並提供急救。"
+     },
+     {
+      "en": "She explained that knowing how to heal minor injuries was a very practical skill, especially in a village where medical facilities were not always readily available, so there was no need to panic.",
+      "zh": "她解釋，知道如何治療輕傷是一項非常實用的技能，尤其在醫療設施不總是容易取得的村莊，因此不必驚慌。"
+     },
+     {
+      "en": "At the same time, another nurse was explaining why cigarettes were taxed heavily and how harmful they could be to one's health.",
+      "zh": "同時，另一名護理師正在說明香菸為何被課以重稅，以及它對健康可能造成的危害。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As the day progressed, an operator from the village's radio station conducted live interviews and scooped up interesting stories from participants, including members of the dance cast, sharing them with listeners who could not attend the exhibition.",
+      "zh": "隨著一天進行，村莊廣播電台的一名播音員進行現場訪談，蒐集參與者的有趣故事，包括舞蹈演員在內，並與無法參加展覽的聽眾分享。"
+     },
+     {
+      "en": "One interview was with an elderly nun who had spent her life teaching children in the village.",
+      "zh": "其中一次訪談的對象是一位年長的修女，她一生都在村裡教導孩子。"
+     },
+     {
+      "en": "Her stories were filled with wisdom and experience, inspiring many young listeners.",
+      "zh": "她的故事充滿智慧與經驗，激勵了許多年輕聽眾。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "After the excitement, people gathered at the main stage to listen to a speech by the village's ambassador.",
+      "zh": "熱鬧過後，人們聚集在主舞台，聆聽村莊大使的演講。"
+     },
+     {
+      "en": "He spoke about the importance of unity and how, like the jungle, the village was a complex ecosystem where everyone played a vital role.",
+      "zh": "他談到團結的重要性，以及村莊如何像叢林一樣，是一個複雜的生態系統，每個人都扮演著重要角色。"
+     },
+     {
+      "en": "His words brought comfort and a sense of pride to the villagers.",
+      "zh": "他的話為村民帶來安慰與自豪感。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "As the sun set, the exhibition came to a close.",
+      "zh": "夕陽西下時，展覽落幕了。"
+     },
+     {
+      "en": "The villagers, tired but happy, continued to behave decently and helped clean up the area, making sure to trash any waste.",
+      "zh": "村民雖然疲憊卻很快樂，仍保持得體的行為，幫忙清理場地，確保把所有廢棄物都丟掉。"
+     },
+     {
+      "en": "The day had been a success, showcasing the village's talents and fostering a deeper sense of community, with no efforts going down the drain.",
+      "zh": "這一天很成功，展現了村莊的才華，也培養了更深厚的社區意識，沒有任何努力白費。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Democratic Exhibition",
+  "title_zh": "民主的展覽會",
+  "unit": 10,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "democratic",
+    "pos": "adj.",
+    "zh": "有民主精神的",
+    "example_en": "The country adopted a democratic system of government.",
+    "example_zh": "該國實行民主政體。",
+    "marks": [
+     {
+      "form": "democratic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "familiar",
+    "pos": "adj.",
+    "zh": "熟悉的；常見的",
+    "example_en": "The house had a familiar smell that reminded me of my childhood.",
+    "example_zh": "房子裡有一股熟悉的氣味，讓我想起了我的童年。",
+    "marks": [
+     {
+      "form": "familiar",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "practical",
+    "pos": "adj.",
+    "zh": "實用的",
+    "example_en": "She was known for her practical approach to problem-solving.",
+    "example_zh": "她以解決問題的實用方法而聞名。",
+    "marks": [
+     {
+      "form": "practical",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "typical",
+    "pos": "adj.",
+    "zh": "典型的；有代表性的",
+    "example_en": "The behavior of the children was typical for their age.",
+    "example_zh": "孩子們的行為對於他們的年齡來說是典型的。",
+    "marks": [
+     {
+      "form": "typical",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "bandage",
+    "pos": "v.",
+    "zh": "用繃帶包紮",
+    "example_en": "The nurse gently bandaged the patient's wound to protect it from infection.",
+    "example_zh": "護士輕輕地包紮了病人的傷口，以免感染。",
+    "marks": [
+     {
+      "form": "bandage",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "behave",
+    "pos": "v.",
+    "zh": "舉動；守規矩",
+    "example_en": "It's important to behave responsibly in public.",
+    "example_zh": "在公共場合負責任地行事很重要。",
+    "marks": [
+     {
+      "form": "behave",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "destroy",
+    "pos": "v.",
+    "zh": "毀壞；破壞",
+    "example_en": "The earthquake destroyed many buildings in the city.",
+    "example_zh": "地震摧毀了城市中的許多建築物。",
+    "marks": [
+     {
+      "form": "destroying",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "heal",
+    "pos": "v.",
+    "zh": "癒合；痊癒",
+    "example_en": "The medicine helped heal the patient's illness.",
+    "example_zh": "這種藥幫助治癒了病人的病。",
+    "marks": [
+     {
+      "form": "heal",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "panic",
+    "pos": "v.",
+    "zh": "使恐慌",
+    "example_en": "She started to panic when she realized she had lost her phone.",
+    "example_zh": "當她意識到自己丟失了手機時，她開始恐慌。",
+    "marks": [
+     {
+      "form": "panic",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 32
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "scoop",
+    "pos": "v.",
+    "zh": "用湯匙舀；挖空；挖出",
+    "example_en": "She scooped some ice cream into the bowls.",
+    "example_zh": "她用湯匙把冰淇淋盛到碗裡。",
+    "marks": [
+     {
+      "form": "scooped",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "tax",
+    "pos": "v.",
+    "zh": "向...課稅",
+    "example_en": "The government plans to tax high-income earners at a higher rate to fund public services.",
+    "example_zh": "政府計畫以更高的稅率向高收入者徵稅，以支應公共服務。",
+    "marks": [
+     {
+      "form": "taxed",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "trash",
+    "pos": "v.",
+    "zh": "丟棄；修剪（樹等）的枯枝殘葉",
+    "example_en": "He decided to trash the old papers and documents that were no longer needed.",
+    "example_zh": "他決定丟棄不再需要的舊文件。",
+    "marks": [
+     {
+      "form": "trash",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "tight",
+    "pos": "adv.",
+    "zh": "牢牢地；緊緊地",
+    "example_en": "Good night, sleep tight.",
+    "example_zh": "晚安，好好睡覺！",
+    "marks": [
+     {
+      "form": "tight",
+      "occurrence": 2,
+      "page": 2,
+      "sentence": 0,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "ambassador",
+    "pos": "n.",
+    "zh": "大使",
+    "example_en": "The ambassador represented their country in foreign affairs.",
+    "example_zh": "大使在外交事務中代表他們的國家。",
+    "marks": [
+     {
+      "form": "ambassador",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "budget",
+    "pos": "n.",
+    "zh": "預算",
+    "example_en": "The family had to create a budget to manage their finances.",
+    "example_zh": "這個家庭不得不制定預算來管理他們的財務。",
+    "marks": [
+     {
+      "form": "budget",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "cast",
+    "pos": "n.",
+    "zh": "鑄型；模子；投；擲；拋；全體演員",
+    "example_en": "The play had a talented cast of actors.",
+    "example_zh": "該劇擁有才華橫溢的演員陣容。",
+    "marks": [
+     {
+      "form": "cast",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 26
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "cheek",
+    "pos": "n.",
+    "zh": "臉頰",
+    "example_en": "She blushed and felt her cheeks turn red.",
+    "example_zh": "她臉紅了，感覺自己的臉頰變紅了。",
+    "marks": [
+     {
+      "form": "cheeks",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "cigarette",
+    "pos": "n.",
+    "zh": "香菸；紙菸",
+    "example_en": "He took a puff from his cigarette and blew out the smoke.",
+    "example_zh": "他吸了一口香菸，吐出煙霧。",
+    "marks": [
+     {
+      "form": "cigarettes",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "comfort",
+    "pos": "n.",
+    "zh": "安逸；舒適",
+    "example_en": "The cozy blanket provided comfort on a cold evening.",
+    "example_zh": "舒適的毯子在寒冷的夜晚提供了舒適感。",
+    "marks": [
+     {
+      "form": "comfort",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "coward",
+    "pos": "n.",
+    "zh": "懦夫；膽怯者",
+    "example_en": "He was criticized for being a coward during the crisis.",
+    "example_zh": "他因危機期間的膽小懦弱而受到批評。",
+    "marks": [
+     {
+      "form": "coward",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "drain",
+    "pos": "n.",
+    "zh": "排水管",
+    "example_en": "The drain was clogged and needed to be cleared.",
+    "example_zh": "排水管堵塞，需要清理。",
+    "marks": [
+     {
+      "form": "drain",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "entry",
+    "pos": "n.",
+    "zh": "進入；入場；入口",
+    "example_en": "The children were surprised by the sudden entry of their teacher.",
+    "example_zh": "老師突然進來，孩子們嚇了一跳。",
+    "marks": [
+     {
+      "form": "entry",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "exhibition",
+    "pos": "n.",
+    "zh": "展覽；展覽會",
+    "example_en": "They purchased tickets for the art exhibition.",
+    "example_zh": "他們購買了藝術展的門票。",
+    "marks": [
+     {
+      "form": "exhibition",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "forehead",
+    "pos": "n.",
+    "zh": "額頭；前額",
+    "example_en": "She wiped the sweat off her forehead with a towel.",
+    "example_zh": "她用毛巾擦了擦額頭上的汗水。",
+    "marks": [
+     {
+      "form": "foreheads",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "jungle",
+    "pos": "n.",
+    "zh": "（熱帶）叢林；密林",
+    "example_en": "The explorers ventured deep into the jungle.",
+    "example_zh": "探險家們冒險深入叢林。",
+    "marks": [
+     {
+      "form": "jungle",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "nun",
+    "pos": "n.",
+    "zh": "修女；尼姑",
+    "example_en": "The nun dedicated her life to religious service.",
+    "example_zh": "修女一生致力於宗教服務。",
+    "marks": [
+     {
+      "form": "nun",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "operator",
+    "pos": "n.",
+    "zh": "接線生；運算子",
+    "example_en": "The operator answered the phone and directed the call to the appropriate department.",
+    "example_zh": "接線生接聽電話，將電話轉到適當的部門。",
+    "marks": [
+     {
+      "form": "operator",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "program",
+    "pos": "n.",
+    "zh": "節目；計畫；程式",
+    "example_en": "The program included a variety of activities for the participants.",
+    "example_zh": "該節目包含為參加者準備的各種活動。",
+    "marks": [
+     {
+      "form": "program",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "ribbon",
+    "pos": "n.",
+    "zh": "緞帶；絲帶",
+    "example_en": "She tied a ribbon around the gift box.",
+    "example_zh": "她在禮品盒上係了一條絲帶。",
+    "marks": [
+     {
+      "form": "ribbon",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "sprinkle",
+    "pos": "n.",
+    "zh": "稀疏小雨；撒下的一點",
+    "example_en": "The chef added a sprinkle of herbs on top of the dish for added flavor.",
+    "example_zh": "廚師在盤子上撒上香草以增加風味。",
+    "marks": [
+     {
+      "form": "sprinkle",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 4,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "vice-president",
+    "pos": "n.",
+    "zh": "副總統；副總裁",
+    "example_en": "The vice-president assisted the president in managing the organization.",
+    "example_zh": "副總裁協助總裁管理組織。",
+    "marks": [
+     {
+      "form": "vice-president",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "wander",
+    "pos": "n.",
+    "zh": "遊蕩；徘徊",
+    "example_en": "They decided to have a wander through the city and explore its hidden gems.",
+    "example_zh": "他們決定在城市中漫步，探索隱藏的瑰寶。",
+    "marks": [
+     {
+      "form": "wander",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   }
+  ]
+ }
+}

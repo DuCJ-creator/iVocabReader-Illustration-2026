@@ -1,0 +1,735 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U25",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "One sunny afternoon, my pal Jack and I decided to go on a small adventure. ",
+      "zh": "一個陽光明媚的下午，我的好友傑克和我決定去一場小冒險。"
+     },
+     {
+      "en": "We wanted to explore an old abandoned house on the outskirts of our town. ",
+      "zh": "我們想探索小鎮邊緣一棟廢棄的老房子。"
+     },
+     {
+      "en": "It was said to be haunted, and that added a sense of horror to our plan. ",
+      "zh": "據說那裡鬧鬼，這為我們的計畫增添了恐怖感。"
+     },
+     {
+      "en": "Jack liked to push every adventure to the extreme.",
+      "zh": "傑克喜歡把每場冒險推向極致。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "As we reached the house, we saw that it was in disrepair, a signal that it had been deserted long ago. ",
+      "zh": "我們抵達房子時，看到它破敗不堪，這是它早已被遺棄的跡象。"
+     },
+     {
+      "en": "The windows were broken, and there was dirt everywhere. ",
+      "zh": "窗戶破了，到處都是灰塵。"
+     },
+     {
+      "en": "Together with bumps on the floor and broken plugs hanging out of the walls, I was scared enough to want to leave. ",
+      "zh": "加上地板上的凸起和牆上掛著的破插頭，我害怕得想離開。"
+     },
+     {
+      "en": "However, Jack, the brave one whom no one could tame, took the lead.",
+      "zh": "然而，勇敢的傑克無人能馴服，他帶頭往前走。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Inside, the atmosphere was odd. ",
+      "zh": "屋內氣氛怪異。"
+     },
+     {
+      "en": "Shadows danced on the walls, making us tremble slightly. ",
+      "zh": "影子在牆上舞動，讓我們微微顫抖。"
+     },
+     {
+      "en": "Jack found an old robe hanging on a door. ",
+      "zh": "傑克發現一件舊長袍掛在門上。"
+     },
+     {
+      "en": "“Maybe it belonged to the last owner,” he said. ",
+      "zh": "「也許它屬於最後一位屋主，」他說。"
+     },
+     {
+      "en": "We both felt a sense of excitement mixed with fear.",
+      "zh": "我們都感到興奮與恐懼交織。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Suddenly, we heard a click behind us. ",
+      "zh": "突然，我們聽到身後傳來一聲喀噠。"
+     },
+     {
+      "en": "We turned around quickly, only to see that the door had closed by itself. ",
+      "zh": "我們迅速轉身，只見門自己關上了。"
+     },
+     {
+      "en": "Jack tried to brake our rising panic by making a joke, but I could see that even he was getting nervous. ",
+      "zh": "傑克試著用笑話煞住我們不斷上升的恐慌，但我看得出連他也開始緊張了。"
+     },
+     {
+      "en": "We ought to have stayed home, instead of being so wicked, I thought.",
+      "zh": "我們本該待在家裡，而不是這麼淘氣，我心想。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Despite the fear, we continued exploring. ",
+      "zh": "儘管害怕，我們仍繼續探索。"
+     },
+     {
+      "en": "In one room, we found a small box that was engraved in great detail. ",
+      "zh": "在一個房間裡，我們發現一個雕刻得非常精細的小盒子。"
+     },
+     {
+      "en": "It had a seal on it, and it looked very old. ",
+      "zh": "它上面有封印，看起來非常古老。"
+     },
+     {
+      "en": "We wondered what could be inside. ",
+      "zh": "我們好奇裡面可能有什麼。"
+     },
+     {
+      "en": "Jack carefully opened it, revealing some old photographs and a letter. ",
+      "zh": "傑克小心地打開它，露出一些舊照片和一封信。"
+     },
+     {
+      "en": "The letter was from a pilot who used to live there, writing to his stepmother before he went on a mission in the war.",
+      "zh": "那封信是一位曾住在那裡的飛行員寫的，在他執行戰爭任務前寫給他的繼母。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Reading the letter, we learned about the man’s life and adventures. ",
+      "zh": "讀著那封信，我們了解了那個男人的生活與冒險。"
+     },
+     {
+      "en": "It provided a truthful perspective on the past, giving us a grasp of history. ",
+      "zh": "它提供了對過去真實的觀點，讓我們理解歷史。"
+     },
+     {
+      "en": "It made us realize that every place has a story, sometimes filled with joy and sometimes with sadness.",
+      "zh": "它讓我們意識到每個地方都有故事，有時充滿喜悅，有時充滿悲傷。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "While leaving, we accidentally chipped a corner off a table. ",
+      "zh": "離開時，我們不小心把桌子的一角碰缺了。"
+     },
+     {
+      "en": "We carefully replaced the chipped piece to avoid any further damage. ",
+      "zh": "我們小心地把缺掉的那一塊放回去，以免造成更多損壞。"
+     },
+     {
+      "en": "We knew we had to shorten our visit since it was getting dark.",
+      "zh": "我們知道必須縮短參觀時間，因為天快黑了。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "As we stepped outside, the fresh air felt like a blessing. ",
+      "zh": "我們踏出屋外時，新鮮空氣感覺像是一種祝福。"
+     },
+     {
+      "en": "We both agreed that we had gained an advantage by learning something new. ",
+      "zh": "我們都同意，因為學到了新東西，我們獲得了優勢。"
+     },
+     {
+      "en": "Jack, always the practical one, said we should write a detailed account of our adventure and share it with our friends.",
+      "zh": "一向實際的傑克說，我們應該把冒險的詳細經過寫下來，與朋友分享。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "When I got home, I found my mom indoors, reading a book. ",
+      "zh": "我回到家時，發現媽媽在屋裡看書。"
+     },
+     {
+      "en": "I told her about our day, leaving out the more frightening parts to avoid worry. ",
+      "zh": "我告訴她我們這一天的經歷，省略了較嚇人的部分，以免她擔心。"
+     },
+     {
+      "en": "Later that night, as I said my prayer, I gave thanks for the safety and the lessons learned. ",
+      "zh": "那天晚上，我祈禱時，感謝這份安全與學到的功課。"
+     },
+     {
+      "en": "The adventure taught me to react calmly in scary situations and that sometimes, facing our fears can lead to unexpected discoveries.",
+      "zh": "這場冒險教會我在可怕的情況下冷靜反應，有時，面對恐懼能帶來意想不到的發現。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Day of Adventure and Lessons",
+  "title_zh": "冒險與學習的一天",
+  "unit": 25,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "truthful",
+    "pos": "adj.",
+    "zh": "誠實的",
+    "example_en": "Are you being completely truthful with me?",
+    "example_zh": "你跟我講的都是真話嗎？",
+    "marks": [
+     {
+      "form": "truthful",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "wicked",
+    "pos": "adj.",
+    "zh": "缺德的；淘氣的；過分的",
+    "example_en": "The wicked witch cast a spell on the village.",
+    "example_zh": "邪惡的女巫對村莊施了咒語。",
+    "marks": [
+     {
+      "form": "wicked",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "brake",
+    "pos": "v.",
+    "zh": "煞車；制動",
+    "example_en": "He braked the car at the red light.",
+    "example_zh": "等紅燈時，他踩煞車停下車。",
+    "marks": [
+     {
+      "form": "brake",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "chip",
+    "pos": "v.",
+    "zh": "削；鑿；鏟",
+    "example_en": "He accidentally chipped the edge of the glass while washing the dishes.",
+    "example_zh": "他在洗碗時不小心磕缺了玻璃杯的邊緣。",
+    "marks": [
+     {
+      "form": "chipped",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "react",
+    "pos": "v.",
+    "zh": "作出反應",
+    "example_en": "When he heard the news, he reacted with surprise.",
+    "example_zh": "當他聽到這個訊息時，他的反應是驚訝。",
+    "marks": [
+     {
+      "form": "react",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 3,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "replace",
+    "pos": "v.",
+    "zh": "取代；以…代替",
+    "example_en": "They decided to replace the old furniture with new pieces.",
+    "example_zh": "他們決定用新家具換掉舊家具。",
+    "marks": [
+     {
+      "form": "replaced",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "shorten",
+    "pos": "v.",
+    "zh": "使變短；縮短",
+    "example_en": "He decided to shorten his vacation and return home early.",
+    "example_zh": "他決定縮短假期，早點回家。",
+    "marks": [
+     {
+      "form": "shorten",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "tame",
+    "pos": "v.",
+    "zh": "馴化；使軟化",
+    "example_en": "They were able to tame the wild horse and ride it.",
+    "example_zh": "他們能夠馴服野馬並騎乘它。",
+    "marks": [
+     {
+      "form": "tame",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "tremble",
+    "pos": "v.",
+    "zh": "發抖；震顫",
+    "example_en": "She trembled with fear when she heard a loud noise.",
+    "example_zh": "聽到一聲巨響，她嚇得渾身發抖。",
+    "marks": [
+     {
+      "form": "tremble",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "ought",
+    "pos": "v.",
+    "zh": "應當；應該",
+    "example_en": "You ought to apologize for what you said.",
+    "example_zh": "你應該為你說的話道歉。",
+    "marks": [
+     {
+      "form": "ought",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "indoors",
+    "pos": "adv.",
+    "zh": "在室內；在屋裡",
+    "example_en": "They decided to stay indoors due to the bad weather.",
+    "example_zh": "由於天氣惡劣，他們決定留在室內。",
+    "marks": [
+     {
+      "form": "indoors",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "advantage",
+    "pos": "n.",
+    "zh": "優點；優勢；利益",
+    "example_en": "Taking breaks during work can have advantages for productivity.",
+    "example_zh": "在工作期間休息可以提高工作效率。",
+    "marks": [
+     {
+      "form": "advantage",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "bump",
+    "pos": "n.",
+    "zh": "重擊；猛撞；減速丘",
+    "example_en": "The car hit a bump on the road, causing a jolt.",
+    "example_zh": "汽車撞到路上的減速丘，引起顛簸。",
+    "marks": [
+     {
+      "form": "bumps",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "click",
+    "pos": "n.",
+    "zh": "卡嗒聲",
+    "example_en": "He heard a click when he pressed the button.",
+    "example_zh": "當他按下按鈕時，他聽到喀噠一聲。",
+    "marks": [
+     {
+      "form": "click",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "detail",
+    "pos": "n.",
+    "zh": "細節；詳情",
+    "example_en": "She paid attention to every detail in the report.",
+    "example_zh": "她關注報告中的每一個細節。",
+    "marks": [
+     {
+      "form": "detail",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "dirt",
+    "pos": "n.",
+    "zh": "污垢；爛泥；灰塵",
+    "example_en": "The floor was covered in dirt and needed to be cleaned.",
+    "example_zh": "地板上滿是灰塵，需要清潔。",
+    "marks": [
+     {
+      "form": "dirt",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "extreme",
+    "pos": "n.",
+    "zh": "極端；末端",
+    "example_en": "He used to be very shy, but now he's gone to the opposite extreme.",
+    "example_zh": "他以前很害羞，現在卻走向了相反的極端。",
+    "marks": [
+     {
+      "form": "extreme",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "grasp",
+    "pos": "n.",
+    "zh": "抓；緊握；抱",
+    "example_en": "Don't let the situation escape from your grasp.",
+    "example_zh": "不要讓情勢脫離你的掌控。",
+    "marks": [
+     {
+      "form": "grasp",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "horror",
+    "pos": "n.",
+    "zh": "恐怖；震驚；毛骨悚然",
+    "example_en": "The horror movie gave her chills and made her scream.",
+    "example_zh": "恐怖片讓她不寒而慄，尖叫不止。",
+    "marks": [
+     {
+      "form": "horror",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "pal",
+    "pos": "n.",
+    "zh": "夥伴；好友",
+    "example_en": "He considered his friend as his pal and always relied on him.",
+    "example_zh": "他把這位朋友視為知己，總是依靠他。",
+    "marks": [
+     {
+      "form": "pal",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "pilot",
+    "pos": "n.",
+    "zh": "（飛機等的）駕駛員",
+    "example_en": "The pilot flew the plane safely to its destination.",
+    "example_zh": "飛行員駕駛飛機安全到達目的地。",
+    "marks": [
+     {
+      "form": "pilot",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 5,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "plug",
+    "pos": "n.",
+    "zh": "插頭；塞子；栓；堵塞物",
+    "example_en": "The plug on my charger is broken.",
+    "example_zh": "我充電器的插頭壞了。",
+    "marks": [
+     {
+      "form": "plugs",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "prayer",
+    "pos": "n.",
+    "zh": "祈禱；禱告",
+    "example_en": "She said a silent prayer before the exam.",
+    "example_zh": "她在考試前默默祈禱。",
+    "marks": [
+     {
+      "form": "prayer",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "robe",
+    "pos": "n.",
+    "zh": "長袍；浴衣；睡袍；學士服",
+    "example_en": "She wore a beautiful robe for the special occasion.",
+    "example_zh": "她為這個特殊的場合穿了一件漂亮的長袍。",
+    "marks": [
+     {
+      "form": "robe",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "seal",
+    "pos": "n.",
+    "zh": "圖章；印信；封印；海豹",
+    "example_en": "The project has been given the government's seal of approval.",
+    "example_zh": "這項計畫已獲得政府正式核准。",
+    "marks": [
+     {
+      "form": "seal",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "shadow",
+    "pos": "n.",
+    "zh": "蔭；陰暗處；影子",
+    "example_en": "The tree cast a shadow on the ground.",
+    "example_zh": "樹在地上投下了陰影。",
+    "marks": [
+     {
+      "form": "Shadows",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "signal",
+    "pos": "n.",
+    "zh": "訊號；暗號；紅綠燈",
+    "example_en": "He gave a hand signal to indicate that he was turning.",
+    "example_zh": "他打了個手勢，表示他要轉彎了。",
+    "marks": [
+     {
+      "form": "signal",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "stepmother",
+    "pos": "n.",
+    "zh": "繼母；後母",
+    "example_en": "His stepmother treated him with kindness and love.",
+    "example_zh": "他的繼母以仁慈和愛待他。",
+    "marks": [
+     {
+      "form": "stepmother",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 5,
+      "token": 14
+     }
+    ]
+   }
+  ]
+ }
+}

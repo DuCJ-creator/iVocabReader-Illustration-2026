@@ -1,0 +1,516 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U7",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a normal town, there was a wealthy businessman named Mr. Johnson.",
+      "zh": "在一個平凡的小鎮上，有一位富有的商人，名叫詹森先生。"
+     },
+     {
+      "en": "He was known for being loose with his money and generous by nature, always making himself available to those in need.",
+      "zh": "他出手大方、天性慷慨，總是隨時幫助有需要的人，因此廣為人知。"
+     },
+     {
+      "en": "One day, he received a letter written on a typewriter from a young man named Tim, who had been orphaned as a small child and admitted that he was struggling to make ends meet, even though he had already tried to dodge extra expenses, chop down his spending, and build up his savings.",
+      "zh": "有一天，他收到一封用打字機打的信，寄信人是名叫提姆的年輕人；提姆小時候就成了孤兒，他坦承自己難以維持生計，儘管他已經試著避開額外開銷、削減支出，並累積儲蓄。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Mr. Johnson was deeply moved by Tim's plea for help and decided to take action.",
+      "zh": "詹森先生被提姆的求助深深打動，決定採取行動。"
+     },
+     {
+      "en": "He first asked his team to conduct a survey of the hardships faced by orphans in the town.",
+      "zh": "他先請團隊調查鎮上孤兒所面臨的困境。"
+     },
+     {
+      "en": "The results of the survey showed that orphans were more likely to have less money, less emotional support, and less education.",
+      "zh": "調查結果顯示，孤兒比較可能缺乏金錢、情感支持和教育。"
+     },
+     {
+      "en": "Mr. Johnson knew it was time to bring about change.",
+      "zh": "詹森先生知道，是時候帶來改變了。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Realizing that he could not do much by himself, Mr. Johnson decided to organize all the residents to parade through the town.",
+      "zh": "詹森先生意識到自己一個人做不了多少事，於是決定號召所有居民在鎮上遊行。"
+     },
+     {
+      "en": "The purpose of the parade was to raise awareness of the difficulties faced by orphans like Tim, so that they would not become victims.",
+      "zh": "這場遊行的目的是讓大家注意到像提姆這樣的孤兒所面臨的困難，以免他們成為受害者。"
+     },
+     {
+      "en": "In the next couple of days, the whole town was buzzing with excitement as people prepared for the event.",
+      "zh": "接下來的幾天，整個小鎮都因人們為活動做準備而充滿興奮的氣氛。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "On the day of the parade, Mr. Johnson stood at the front.",
+      "zh": "遊行當天，詹森先生站在隊伍最前面。"
+     },
+     {
+      "en": "He could feel the energy and happiness in the air.",
+      "zh": "他能感受到空氣中的活力與喜悅。"
+     },
+     {
+      "en": "People cheered and clapped as they marched through the town, holding signs that called for action to support orphans in need.",
+      "zh": "人們一邊在鎮上行進，一邊歡呼鼓掌，手中舉著呼籲大家採取行動、支持有需要的孤兒的標語。"
+     },
+     {
+      "en": "During the parade, Mr. Johnson made an announcement.",
+      "zh": "遊行期間，詹森先生發表了一項宣布。"
+     },
+     {
+      "en": "He revealed that he had set up a special fund for the education and welfare of orphans.",
+      "zh": "他透露自己已設立一筆專門用於孤兒教育與福利的基金。"
+     },
+     {
+      "en": "He asked the community to come forward and donate their resources to tighten the safety net around these vulnerable children.",
+      "zh": "他請求社區挺身而出，捐出資源，讓保護這些弱勢孩子的安全網更加牢固。"
+     },
+     {
+      "en": "The response from the crowd was overwhelming.",
+      "zh": "民眾的反應十分熱烈。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As the parade came to an end, Mr. Johnson felt a sense of accomplishment.",
+      "zh": "遊行結束時，詹森先生感到很有成就感。"
+     },
+     {
+      "en": "He had successfully brought the issue of orphan welfare to people's minds.",
+      "zh": "他成功地讓孤兒福利議題進入人們心中。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Through his efforts, he hoped to create a society where no child would have to suffer for lack of resources or support.",
+      "zh": "他希望透過自己的努力，創造一個沒有孩子會因缺乏資源或支持而受苦的社會。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "The local newspaper published a special edition about Mr. Johnson, and his story spread far and wide, inspiring others to take similar actions in their own communities.",
+      "zh": "當地報紙刊出了關於詹森先生的特刊，他的故事廣為流傳，激勵其他人在自己的社區採取類似行動。"
+     },
+     {
+      "en": "Not only Mr. Johnson but also the whole town became a symbol of unity and compassion, all because of one man's determination to make a difference.",
+      "zh": "不只是詹森先生，整個小鎮也成了團結與同情心的象徵，這一切都源於一個人立志要帶來改變的決心。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "In the following years, Mr. Johnson continued his mission to help orphans find a better future.",
+      "zh": "在接下來的幾年裡，詹森先生持續他的使命，幫助孤兒找到更美好的未來。"
+     },
+     {
+      "en": "His dedication and passion became an example for his followers.",
+      "zh": "他的奉獻與熱情成為追隨者的榜樣。"
+     },
+     {
+      "en": "The town flourished, not only in wealth but also in the way its residents cared for one another.",
+      "zh": "這個小鎮不僅在財富上繁榮起來，居民彼此關懷的方式也更加深厚。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Parade of Hope",
+  "title_zh": "希望遊行",
+  "unit": 7,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "available",
+    "pos": "adj.",
+    "zh": "可用的；可得到的；有空的",
+    "example_en": "The product is currently available for purchase.",
+    "example_zh": "該產品目前可供購買。",
+    "marks": [
+     {
+      "form": "available",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "loose",
+    "pos": "adj.",
+    "zh": "鬆的；寬鬆的",
+    "example_en": "Her dress felt loose and needed some alterations.",
+    "example_zh": "她的裙子感覺很寬鬆，需要修改一下。",
+    "marks": [
+     {
+      "form": "loose",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "normal",
+    "pos": "adj.",
+    "zh": "正常的；正規的",
+    "example_en": "It's normal for people to have different preferences and opinions.",
+    "example_zh": "人們有不同的喜好和意見是正常的。",
+    "marks": [
+     {
+      "form": "normal",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "wealthy",
+    "pos": "adj.",
+    "zh": "富裕的；豐富的",
+    "example_en": "He became wealthy after his successful business venture.",
+    "example_zh": "創業成功後，他變得富有。",
+    "marks": [
+     {
+      "form": "wealthy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "admit",
+    "pos": "v.",
+    "zh": "承認；準許進入；可容納",
+    "example_en": "She had to admit her mistake and apologize.",
+    "example_zh": "她不得不承認錯誤並道歉。",
+    "marks": [
+     {
+      "form": "admitted",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 25
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "chop",
+    "pos": "v.",
+    "zh": "砍；劈；斬",
+    "example_en": "He used a sharp knife to chop the vegetables.",
+    "example_zh": "他用一把鋒利的刀切蔬菜。",
+    "marks": [
+     {
+      "form": "chop",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 44
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "dodge",
+    "pos": "v.",
+    "zh": "閃開；迴避",
+    "example_en": "He managed to dodge the oncoming car just in time.",
+    "example_zh": "他及時躲開了迎面而來的汽車。",
+    "marks": [
+     {
+      "form": "dodge",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 41
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "orphan",
+    "pos": "v.",
+    "zh": "使成孤兒",
+    "example_en": "The devastating earthquake orphaned many children, leaving them without parents or guardians.",
+    "example_zh": "毀滅性的地震使許多兒童成為孤兒，使他們失去了父母或監護人。",
+    "marks": [
+     {
+      "form": "orphaned",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "parade",
+    "pos": "v.",
+    "zh": "在...遊行",
+    "example_en": "The marching band will parade through the streets, spreading joy with their lively music.",
+    "example_zh": "行進樂團將在街道上遊行，用活潑的音樂傳播歡樂。",
+    "marks": [
+     {
+      "form": "parade",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "tighten",
+    "pos": "v.",
+    "zh": "變緊；繃緊",
+    "example_en": "She tightened the screws to secure the furniture.",
+    "example_zh": "她擰緊了固定家具的螺絲。",
+    "marks": [
+     {
+      "form": "tighten",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 5,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "edition",
+    "pos": "n.",
+    "zh": "版本",
+    "example_en": "The bookstore had a limited edition of the popular novel.",
+    "example_zh": "書店有一本流行小說的限量版。",
+    "marks": [
+     {
+      "form": "edition",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "follower",
+    "pos": "n.",
+    "zh": "追隨者；信徒",
+    "example_en": "He became a loyal follower of the religious leader.",
+    "example_zh": "他成為宗教領袖的忠實追隨者。",
+    "marks": [
+     {
+      "form": "followers",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "mission",
+    "pos": "n.",
+    "zh": "使命；任務；使節團",
+    "example_en": "Their mission was to provide aid and assistance to those in need.",
+    "example_zh": "他們的使命是為有需要的人提供援助。",
+    "marks": [
+     {
+      "form": "mission",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "saving",
+    "pos": "n.",
+    "zh": "儲蓄；節約；挽救",
+    "example_en": "His savings helped him pay for school.",
+    "example_zh": "他的儲蓄幫助他支付學費。",
+    "marks": [
+     {
+      "form": "savings",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 52
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "survey",
+    "pos": "n.",
+    "zh": "調查；調查報告",
+    "example_en": "They conducted a survey to gather feedback from customers.",
+    "example_zh": "他們進行了一項調查，以收集顧客的意見。",
+    "marks": [
+     {
+      "form": "survey",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "typewriter",
+    "pos": "n.",
+    "zh": "打字機",
+    "example_en": "He typed his manuscript on an old typewriter.",
+    "example_zh": "他用一台舊打字機打他的手稿。",
+    "marks": [
+     {
+      "form": "typewriter",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "victim",
+    "pos": "n.",
+    "zh": "受害者",
+    "example_en": "The victim of the crime was taken to the hospital for treatment.",
+    "example_zh": "犯罪受害人被送往醫院接受治療。",
+    "marks": [
+     {
+      "form": "victims",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "wealth",
+    "pos": "n.",
+    "zh": "財富；大量",
+    "example_en": "He achieved great wealth through his successful investments.",
+    "example_zh": "他透過成功的投資獲得了巨大的財富。",
+    "marks": [
+     {
+      "form": "wealth",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   }
+  ]
+ }
+}

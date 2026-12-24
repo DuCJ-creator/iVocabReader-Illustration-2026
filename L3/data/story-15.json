@@ -1,0 +1,674 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U15",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "As individuals age, they often face a variety of challenges.",
+      "zh": "隨著個人年齡增長，他們常常面臨各式各樣的挑戰。"
+     },
+     {
+      "en": "For elderly people, it's essential to have a set of handy tools and resources to navigate these changes effectively.",
+      "zh": "對年長者來說，擁有一套方便的工具和資源，以有效應對這些變化，是不可或缺的。"
+     },
+     {
+      "en": "One such resource is the considerable wisdom they accumulate over a lifetime.",
+      "zh": "其中一項資源，就是他們一生累積的豐富智慧。"
+     },
+     {
+      "en": "This wisdom will define how someone approaches the later years of life, and account for the choices they make along the way.",
+      "zh": "這份智慧將決定一個人如何面對晚年生活，也能解釋他們一路走來所做的選擇。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Something that becomes increasingly important with age is diet.",
+      "zh": "隨著年齡增長，飲食變得越來越重要。"
+     },
+     {
+      "en": "As bodies go through internal changes, it's crucial to give nutrition a close stare and maintain a balanced diet.",
+      "zh": "當身體經歷內在變化時，仔細關注營養並維持均衡飲食至關重要。"
+     },
+     {
+      "en": "Eating well can help reduce the effects of aging and the risk of certain diseases.",
+      "zh": "吃得健康有助於減緩老化的影響，並降低某些疾病的風險。"
+     },
+     {
+      "en": "It's wise to talk with a healthcare provider for advice on structuring the best dietary plan, like whether to diet, what vitamins to supplement, and what exercise to take up.",
+      "zh": "明智的做法是與醫療服務提供者討論，尋求如何規劃最佳飲食計畫的建議，例如是否要節食、該補充哪些維生素，以及該從事什麼運動。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Another consideration for the elderly is housing.",
+      "zh": "年長者另一個要考量的是居住問題。"
+     },
+     {
+      "en": "With scarce resources and limited mobility, finding suitable accommodation becomes a major concern.",
+      "zh": "在資源稀少、行動能力有限的情況下，找到合適的住處成為一大難題。"
+     },
+     {
+      "en": "Renting may offer more flexibility than owning a home, especially if maintenance becomes challenging.",
+      "zh": "如果維護房屋變得困難，租屋可能比擁有自己的房子提供更多彈性。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "However, the structure of the living space must meet certain requirements, such as accessibility and safety.",
+      "zh": "然而，居住空間的結構必須符合某些要求，例如無障礙與安全。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Financial matters also weigh heavily on the minds of many seniors.",
+      "zh": "財務問題也沉重地壓在許多年長者的心頭。"
+     },
+     {
+      "en": "With retirement looming, there's pressure to ensure financial stability for the future.",
+      "zh": "隨著退休逼近，他們面臨確保未來財務穩定的壓力。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Major expenses (healthcare, housing, one's own transport, etc.) must be taken into account when planning for retirement.",
+      "zh": "規劃退休時，必須把主要支出（醫療照護、住房、自己的交通等）納入考量。"
+     },
+     {
+      "en": "It's essential to sum up all sources of income (monthly pay, savings and interest, etc.) and consider the potential risks involved.",
+      "zh": "把所有收入來源（月薪、儲蓄和利息等）加總起來，並考量潛在風險，是不可或缺的。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Unfortunately, aging can also make individuals more vulnerable to scams and fraud.",
+      "zh": "不幸的是，老化也會讓個人更容易遭受詐騙。"
+     },
+     {
+      "en": "There's a risk of falling victim to a robber or even identity theft if proper precautions aren't taken.",
+      "zh": "如果沒有採取適當的預防措施，就有成為搶匪受害者、甚至身分遭竊的風險。"
+     },
+     {
+      "en": "It's crucial to be careful and not to fall for scams that promise quick fixes or easy money.",
+      "zh": "謹慎小心、不上當受騙於承諾快速解決或輕鬆賺錢的詐騙，至關重要。"
+     },
+     {
+      "en": "One should always pay attention to financial transactions and be wary of things they didn't ask for.",
+      "zh": "人應該隨時留意財務交易，並對自己沒有要求的事物保持警覺。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Amidst these challenges, the elderly can find solace in the wisdom of those who have walked the path before them.",
+      "zh": "在這些挑戰之中，年長者可以在走過這條路的前人智慧中找到慰藉。"
+     },
+     {
+      "en": "Advice from trusted sources, such as family members, friends, or healthcare professionals, can provide valuable guidance on navigating the difficulties of aging.",
+      "zh": "來自可信賴來源的建議，例如家人、朋友或醫療專業人員，能為如何應對老化的困難提供寶貴指導。"
+     },
+     {
+      "en": "This advice serves as a guiding light, helping seniors overcome life's tides with dignity.",
+      "zh": "這些建議如同一盞指引的明燈，幫助年長者有尊嚴地渡過人生風浪。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "Another practical way of coping with aging is to keep learning, which can help one gain new knowledge in any major or at least prevent old knowledge from being wiped out as one ages.",
+      "zh": "應對老化的另一個實際方法是不斷學習，這能幫助人獲得任何主修領域的新知識，或至少防止舊知識隨著年齡增長而被抹去。"
+     },
+     {
+      "en": "Although continuous learning might not make one an expert in agriculture or fashion, or turn one into a creator, it can give you the chance to be close to nature, to wear fashionable dresses and stockings, and to create a beautiful life.",
+      "zh": "雖然持續學習可能不會讓人成為農業或時尚專家，也不會把人變成創作者，但它能讓人有機會親近大自然、穿上時髦的洋裝和長襪，並創造美好的生活。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "In conclusion, aging comes with its share of challenges, but with the right tools and support, the elderly can maintain a high quality of life.",
+      "zh": "總結來說，老化伴隨著它的挑戰，但有了適當的工具和支持，年長者仍能維持高品質的生活。"
+     },
+     {
+      "en": "It's essential to define boundaries, pay attention to health and financial matters, seek advice when needed, and keep learning.",
+      "zh": "劃定界線、關注健康與財務、必要時尋求建議，並持續學習，都是不可或缺的。"
+     },
+     {
+      "en": "With careful planning, wisdom, and experience, aging can be a fulfilling journey of growth.",
+      "zh": "透過審慎規劃、智慧與經驗，老化可以成為一段充實的成長旅程。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Value of Advice in Aging Gracefully",
+  "title_zh": "建議的價值與優雅老去",
+  "unit": 15,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "considerable",
+    "pos": "adj.",
+    "zh": "相當大的；相當多的",
+    "example_en": "The project required a considerable amount of time and effort.",
+    "example_zh": "該專案需要大量的時間和精力。",
+    "marks": [
+     {
+      "form": "considerable",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "elderly",
+    "pos": "adj.",
+    "zh": "年長的；上了年紀的",
+    "example_en": "The elderly couple enjoyed their retirement years together.",
+    "example_zh": "這對老年夫婦一起享受退休生活。",
+    "marks": [
+     {
+      "form": "elderly",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "handy",
+    "pos": "adj.",
+    "zh": "便利的；靈活的；易於操作的",
+    "example_en": "The extra money came in very handy.",
+    "example_zh": "這筆額外的錢正好派上了用場。",
+    "marks": [
+     {
+      "form": "handy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "internal",
+    "pos": "adj.",
+    "zh": "內部的；內政的；國內的",
+    "example_en": "The internal workings of the machine were complex and required expertise to understand.",
+    "example_zh": "這臺機器的內部工作原理很複雜，需要專業知識才能理解。",
+    "marks": [
+     {
+      "form": "internal",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "scarce",
+    "pos": "adj.",
+    "zh": "缺乏的；不足的",
+    "example_en": "Water became scarce during the drought.",
+    "example_zh": "乾旱期間水變得稀缺。",
+    "marks": [
+     {
+      "form": "scarce",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "account",
+    "pos": "v.",
+    "zh": "把……視為；說明；解釋",
+    "example_en": "She needs to account for all the expenses before submitting the financial report.",
+    "example_zh": "在繳交財務報告之前，她需要核算所有費用。",
+    "marks": [
+     {
+      "form": "account",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "define",
+    "pos": "v.",
+    "zh": "解釋；給……下定義",
+    "example_en": "The dictionary defines the word “success” as the achievement of a desired outcome.",
+    "example_zh": "字典將「成功」一詞定義為實現預期結果。",
+    "marks": [
+     {
+      "form": "define",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "diet",
+    "pos": "v.",
+    "zh": "節食",
+    "example_en": "He decided to diet and cut back on unhealthy foods to improve his overall health.",
+    "example_zh": "他決定節食並減少不健康的食物，以改善他的整體健康狀況。",
+    "marks": [
+     {
+      "form": "diet",
+      "occurrence": 3,
+      "page": 2,
+      "sentence": 3,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "rent",
+    "pos": "v.",
+    "zh": "租",
+    "example_en": "They decided to rent a beach house for their summer vacation.",
+    "example_zh": "他們決定為暑假租一間海濱別墅。",
+    "marks": [
+     {
+      "form": "Renting",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "structure",
+    "pos": "v.",
+    "zh": "構造；組織；建造",
+    "example_en": "The architect will carefully structure the design to ensure stability and functionality.",
+    "example_zh": "建築師將仔細構建設計以確保穩定性和功能性。",
+    "marks": [
+     {
+      "form": "structuring",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "sum",
+    "pos": "v.",
+    "zh": "計算...的總和",
+    "example_en": "She will sum up the main points of her presentation in the concluding remarks.",
+    "example_zh": "她將在結束語中總結她演講的要點。",
+    "marks": [
+     {
+      "form": "sum",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "wipe",
+    "pos": "v.",
+    "zh": "擦；揩乾",
+    "example_en": "She used a tissue to wipe the spilled coffee off the table.",
+    "example_zh": "她用面紙擦掉灑在桌上的咖啡。",
+    "marks": [
+     {
+      "form": "wiped",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 29
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "advice",
+    "pos": "n.",
+    "zh": "忠告",
+    "example_en": "He sought advice from a professional before making a major decision.",
+    "example_zh": "在做出重大決定之前，他徵求了專業人士的意見。",
+    "marks": [
+     {
+      "form": "advice",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "agriculture",
+    "pos": "n.",
+    "zh": "農業",
+    "example_en": "Agriculture is an important industry in rural areas.",
+    "example_zh": "農業是農村的重要產業。",
+    "marks": [
+     {
+      "form": "agriculture",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "creator",
+    "pos": "n.",
+    "zh": "創造者；創作者",
+    "example_en": "The inventor was credited as the creator of the innovative device.",
+    "example_zh": "發明人被認為是創新裝置的創造者。",
+    "marks": [
+     {
+      "form": "creator",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "fashion",
+    "pos": "n.",
+    "zh": "流行式樣；時尚",
+    "example_en": "She followed the latest fashion trends and always dressed stylishly.",
+    "example_zh": "她緊跟最新的流行趨勢，總是穿著時髦。",
+    "marks": [
+     {
+      "form": "fashion",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "major",
+    "pos": "n.",
+    "zh": "主修",
+    "example_en": "His major in college was computer science.",
+    "example_zh": "他在大學主修電腦科學。",
+    "marks": [
+     {
+      "form": "major",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "pay",
+    "pos": "n.",
+    "zh": "薪俸；報酬；報償",
+    "example_en": "His job is hard work, but the pay is good.",
+    "example_zh": "他的工作很辛苦，但報酬還不錯。",
+    "marks": [
+     {
+      "form": "pay",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "pressure",
+    "pos": "n.",
+    "zh": "壓力",
+    "example_en": "The pressure was high to meet the project deadline.",
+    "example_zh": "趕在專案截止日期之前壓力很大。",
+    "marks": [
+     {
+      "form": "pressure",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "risk",
+    "pos": "n.",
+    "zh": "危險；風險",
+    "example_en": "Smoking can increase the risk of developing heart disease.",
+    "example_zh": "吸菸會增加患心臟病的風險。",
+    "marks": [
+     {
+      "form": "risk",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "robber",
+    "pos": "n.",
+    "zh": "搶劫者；強盜",
+    "example_en": "The bank was robbed by an armed robber.",
+    "example_zh": "銀行被武裝劫匪搶劫。",
+    "marks": [
+     {
+      "form": "robber",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "stare",
+    "pos": "n.",
+    "zh": "凝視；注視",
+    "example_en": "She felt uncomfortable under the intense stare of a stranger.",
+    "example_zh": "在一個陌生人的強烈注視下，她感到很不舒服。",
+    "marks": [
+     {
+      "form": "stare",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "stocking",
+    "pos": "n.",
+    "zh": "長襪",
+    "example_en": "She hung her stockings by the fireplace for Christmas.",
+    "example_zh": "聖誕節時，她把長襪掛在壁爐旁。",
+    "marks": [
+     {
+      "form": "stockings",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 35
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "tide",
+    "pos": "n.",
+    "zh": "潮汐；潮水",
+    "example_en": "The tide was low, revealing a wide stretch of sand on the beach.",
+    "example_zh": "潮水很低，沙灘上露出一大片沙子。",
+    "marks": [
+     {
+      "form": "tides",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "transport",
+    "pos": "n.",
+    "zh": "交通工具；運輸；運送",
+    "example_en": "The city has an efficient public transport system.",
+    "example_zh": "該市擁有高效的公共交通系統。",
+    "marks": [
+     {
+      "form": "transport",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "vitamin",
+    "pos": "n.",
+    "zh": "維他命",
+    "example_en": "She took vitamin supplements to boost her immune system.",
+    "example_zh": "她服用維他命補充劑來增強免疫系統。",
+    "marks": [
+     {
+      "form": "vitamins",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 21
+     }
+    ]
+   }
+  ]
+ }
+}

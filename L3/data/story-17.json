@@ -1,0 +1,665 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U17",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last summer, I visited my uncle's farm.",
+      "zh": "去年夏天，我去拜訪了叔叔的農場。"
+     },
+     {
+      "en": "My uncle is a diligent farmer who takes pride in his work.",
+      "zh": "我叔叔是位勤奮的農夫，並以自己的工作為榮。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "He explained to me the entire process of farming, from planting seeds and tending the seedlings to processing the grains and finally having the harvest.",
+      "zh": "他向我說明整個農作過程，從播種、照顧幼苗，到加工穀物，最後收成。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, while we were working, I was aware of the intense heat, and as the afternoon approached, I could feel my skin getting sticky with sweat.",
+      "zh": "有一天，我們工作時，我察覺到酷熱難耐；午後將近，我感覺皮膚因汗水而變得黏膩。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "I accidentally got a small injury on my hand.",
+      "zh": "我不小心讓手受了點小傷。"
+     },
+     {
+      "en": "It was just a cut, but it left a sore on my hand.",
+      "zh": "那只是一道割傷，卻在手上留下一個痛處。"
+     },
+     {
+      "en": "Later, a bee left its sting in my arm, and that hurt even more.",
+      "zh": "後來，一隻蜜蜂把螫針留在我的手臂裡，那更痛了。"
+     },
+     {
+      "en": "My uncle said it was nothing to worry about and gave me a cucumber he had pickled to distract me.",
+      "zh": "叔叔說不用擔心，給了我一根他醃製的小黃瓜，想轉移我的注意力。"
+     },
+     {
+      "en": "I laughed because I didn't see how a pickle could help, but it did make me feel better.",
+      "zh": "我笑了，因為我看不出醃小黃瓜能幫上什麼忙，但它真的讓我感覺好多了。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "During my stay, I learned about democracy on the farm.",
+      "zh": "在停留期間，我學到了農場上的民主。"
+     },
+     {
+      "en": "My uncle explained that everyone had a say in the work process and decisions were made together.",
+      "zh": "叔叔解釋說，每個人在工作過程中都有發言權，決定也是一起做出的。"
+     },
+     {
+      "en": "This way, no one could lay the blame on anyone else for mistakes, and it created a sense of fairness.",
+      "zh": "這樣一來，犯錯時沒有人能把責任推給別人，也營造出公平感。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "One morning, we discovered an irrigation pipe was leaking.",
+      "zh": "一天早上，我們發現一根灌溉水管正在漏水。"
+     },
+     {
+      "en": "In the rush to shut it off, there was an upset: a full bucket tipped over and soaked the path, and my uncle worried the leak could ruin the crops.",
+      "zh": "在急著關掉水管時發生了一陣混亂：一整桶水翻倒，弄濕了小路，叔叔也擔心漏水會毀了作物。"
+     },
+     {
+      "en": "We all worked together to fix it, and in the end, my uncle approved of our efforts.",
+      "zh": "我們一起努力修好它，最後叔叔肯定了我們的努力。"
+     },
+     {
+      "en": "This small achievement felt like winning a gold medal.",
+      "zh": "這項小小的成就，感覺就像贏得一面金牌。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the evenings, we would sit and relax, talking about various things.",
+      "zh": "晚上，我們會坐下來放鬆，聊聊各種事情。"
+     },
+     {
+      "en": "My uncle showed me an interesting angle of farming—the science behind it.",
+      "zh": "叔叔讓我看到農作一個有趣的角度——背後的科學。"
+     },
+     {
+      "en": "He had a file full of information about different crops and soil types, and another file with information about the annual income, costs, taxes, and so on.",
+      "zh": "他有一份檔案，裡面滿是關於不同作物和土壤類型的資訊；另一份檔案則記錄年收入、成本、稅金等等。"
+     },
+     {
+      "en": "It was fascinating to learn how much thought and effort went into managing a farm.",
+      "zh": "了解到經營一座農場需要多少思考與心力，實在令人著迷。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "When I first arrived at the farm, I would rather have been jailed than work there.",
+      "zh": "剛到農場時，我寧願被關進監獄，也不想在那裡工作。"
+     },
+     {
+      "en": "But by the end of my visit, I had a new respect for farmers and their hard work.",
+      "zh": "但在拜訪結束時，我對農夫和他們的辛勤工作有了新的敬意。"
+     },
+     {
+      "en": "My uncle's hard work and positive attitude inspired me.",
+      "zh": "叔叔的勤奮與積極態度激勵了我。"
+     },
+     {
+      "en": "I even stopped blaming the weather for our disappointments (once I fell to the ground in a faint while working in the sun) because I understood that nature is part of the farming process.",
+      "zh": "我甚至不再把我們的失望怪到天氣頭上（有一次我在太陽下工作時昏倒在地），因為我明白大自然是農作過程的一部分。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "As a parting gift, my uncle gave me a jar of honey from his farm.",
+      "zh": "作為告別禮物，叔叔給了我一罐他農場出產的蜂蜜。"
+     },
+     {
+      "en": "He said it was a small reserve for me to enjoy.",
+      "zh": "他說這是一小份儲備，讓我慢慢享用。"
+     },
+     {
+      "en": "I left the farm with a sore jaw from all the smiling and laughing, and a heart full of wonderful memories.",
+      "zh": "我帶著因不斷微笑大笑而痠痛的下顎，以及滿心美好的回憶，離開了農場。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Summer at the Farm",
+  "title_zh": "在農場的夏天",
+  "unit": 17,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "aware",
+    "pos": "adj.",
+    "zh": "知道的；察覺的",
+    "example_en": "He was aware of the situation and acted accordingly.",
+    "example_zh": "他知道情況並採取了相應的行動。",
+    "marks": [
+     {
+      "form": "aware",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "diligent",
+    "pos": "adj.",
+    "zh": "勤勉的",
+    "example_en": "She was diligent in her work and always met deadlines.",
+    "example_zh": "她工作勤奮，總是按時完成任務。",
+    "marks": [
+     {
+      "form": "diligent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "sticky",
+    "pos": "adj.",
+    "zh": "黏的；塗有黏膠物質的；泥濘的",
+    "example_en": "The candy was sticky and got stuck to his fingers.",
+    "example_zh": "糖果很黏，黏在了他的手指上。",
+    "marks": [
+     {
+      "form": "sticky",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "approve",
+    "pos": "v.",
+    "zh": "同意；贊許",
+    "example_en": "The committee will review the proposal and decide whether to approve it or not.",
+    "example_zh": "委員會將審查該提案並決定是否批准。",
+    "marks": [
+     {
+      "form": "approved",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "jail",
+    "pos": "v.",
+    "zh": "監禁；拘留",
+    "example_en": "The judge decided to jail the criminal for his involvement in the robbery.",
+    "example_zh": "法官決定將參與搶劫的罪犯監禁。",
+    "marks": [
+     {
+      "form": "jailed",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "leak",
+    "pos": "v.",
+    "zh": "洩漏（秘密等）",
+    "example_en": "The pipe in the kitchen started to leak, causing water to spread across the floor.",
+    "example_zh": "廚房的水管開始漏水，導致水流了一地。",
+    "marks": [
+     {
+      "form": "leaking",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "manage",
+    "pos": "v.",
+    "zh": "管理；經營；處理",
+    "example_en": "She knew how to manage her time effectively.",
+    "example_zh": "她知道如何有效地管理自己的時間。",
+    "marks": [
+     {
+      "form": "managing",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "pickle",
+    "pos": "v.",
+    "zh": "醃製；將……醃成醃菜",
+    "example_en": "She decided to pickle the cucumbers from her garden to preserve them for the winter.",
+    "example_zh": "她決定將花園裡的小黃瓜醃製起來以備過冬。",
+    "marks": [
+     {
+      "form": "pickled",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "process",
+    "pos": "v.",
+    "zh": "加工；沖洗（底片）；處理",
+    "example_en": "They need to process the raw materials before they can be used in manufacturing.",
+    "example_zh": "他們需要對原料進行加工，然後才能用於製造。",
+    "marks": [
+     {
+      "form": "processing",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "achievement",
+    "pos": "n.",
+    "zh": "成就",
+    "example_en": "Winning the competition was a great achievement for him.",
+    "example_zh": "贏得比賽對他來說是一項巨大的成就。",
+    "marks": [
+     {
+      "form": "achievement",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "angle",
+    "pos": "n.",
+    "zh": "角度",
+    "example_en": "He measured the angle of the triangle using a protractor.",
+    "example_zh": "他用量角器測量了三角形的角度。",
+    "marks": [
+     {
+      "form": "angle",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "blame",
+    "pos": "n.",
+    "zh": "責備；指責；責任",
+    "example_en": "He tried to shift the blame onto someone else.",
+    "example_zh": "他試圖將責任推到別人身上。",
+    "marks": [
+     {
+      "form": "blame",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "democracy",
+    "pos": "n.",
+    "zh": "民主",
+    "example_en": "They valued democracy and the principles it stood for.",
+    "example_zh": "他們重視民主及其所代表的原則。",
+    "marks": [
+     {
+      "form": "democracy",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "disappointment",
+    "pos": "n.",
+    "zh": "失望；掃興；沮喪",
+    "example_en": "His failure to meet expectations was a disappointment.",
+    "example_zh": "他未能達到預期令人失望。",
+    "marks": [
+     {
+      "form": "disappointments",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "faint",
+    "pos": "n.",
+    "zh": "昏厥",
+    "example_en": "She was in a faint after standing in the sun for too long.",
+    "example_zh": "在陽光下站了太久，她昏倒了。",
+    "marks": [
+     {
+      "form": "faint",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 3,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "file",
+    "pos": "n.",
+    "zh": "檔案；案卷",
+    "example_en": "He organized the paperwork and put all the files away.",
+    "example_zh": "他整理了文書工作並將所有的檔案放好。",
+    "marks": [
+     {
+      "form": "file",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "harvest",
+    "pos": "n.",
+    "zh": "收穫；收成",
+    "example_en": "Autumn is the harvest time.",
+    "example_zh": "秋天是收穫的季節。",
+    "marks": [
+     {
+      "form": "harvest",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "injury",
+    "pos": "n.",
+    "zh": "傷害",
+    "example_en": "She suffered an injury during the soccer game.",
+    "example_zh": "她在足球比賽中受傷了。",
+    "marks": [
+     {
+      "form": "injury",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "jaw",
+    "pos": "n.",
+    "zh": "頜；顎",
+    "example_en": "He clenched his jaw in frustration.",
+    "example_zh": "他沮喪地咬緊下巴。",
+    "marks": [
+     {
+      "form": "jaw",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "medal",
+    "pos": "n.",
+    "zh": "獎章；紀念章；勳章",
+    "example_en": "She received a medal for her outstanding performance.",
+    "example_zh": "她因出色的表現獲得了一枚獎章。",
+    "marks": [
+     {
+      "form": "medal",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "process",
+    "pos": "n.",
+    "zh": "過程；程序",
+    "example_en": "The manufacturing process required precision and attention to detail.",
+    "example_zh": "製造過程需要精確和對細節的關注。",
+    "marks": [
+     {
+      "form": "process",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "reserve",
+    "pos": "n.",
+    "zh": "儲備（物）；儲備金；保留（物）；儲藏量",
+    "example_en": "Large oil and gas reserves were found in the area.",
+    "example_zh": "這個地方發現了大量的石油和天然氣儲備。",
+    "marks": [
+     {
+      "form": "reserve",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "sore",
+    "pos": "n.",
+    "zh": "痛處；瘡；潰瘍；傷心事",
+    "example_en": "He had a sore on his foot that made walking painful.",
+    "example_zh": "他腳上有個瘡，走路時很痛。",
+    "marks": [
+     {
+      "form": "sore",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "sting",
+    "pos": "n.",
+    "zh": "螫針；刺；騙局；圈套",
+    "example_en": "The bee's sting caused a sharp pain.",
+    "example_zh": "蜜蜂的螫刺引起了劇烈的疼痛。",
+    "marks": [
+     {
+      "form": "sting",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "tax",
+    "pos": "n.",
+    "zh": "稅；稅金",
+    "example_en": "He had to pay his taxes by the end of the month.",
+    "example_zh": "他必須在月底之前繳納稅款。",
+    "marks": [
+     {
+      "form": "taxes",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "upset",
+    "pos": "n.",
+    "zh": "翻倒；傾覆",
+    "example_en": "The company has survived the recent upset in share prices.",
+    "example_zh": "該公司在最近股價的劇烈波動中倖存下來。",
+    "marks": [
+     {
+      "form": "upset",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   }
+  ]
+ }
+}

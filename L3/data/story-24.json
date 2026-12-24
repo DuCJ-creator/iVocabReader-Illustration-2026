@@ -1,0 +1,651 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U24",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last year, I had a memorable day that changed my life. ",
+      "zh": "去年，我度過了改變我人生的難忘一天。"
+     },
+     {
+      "en": "I was feeling very nervous because it marked the day I would graduate. ",
+      "zh": "我感到非常緊張，因為那天是我畢業的日子。"
+     },
+     {
+      "en": "The temperature was just right, neither too hot nor too cold. ",
+      "zh": "溫度恰到好處，不冷也不熱。"
+     },
+     {
+      "en": "I had to walk down the smooth marble avenue leading to the ceremony hall, which had been chosen in a poll of all the graduates.",
+      "zh": "我必須走過通往典禮會場的光滑大理石大道，會場是由所有畢業生投票選出的。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "As I reached the hall, I noticed the vacant seats filling up quickly with excited families and friends. ",
+      "zh": "我抵達會場時，注意到空位正迅速被興奮的家人和朋友坐滿。"
+     },
+     {
+      "en": "My twin brother, who had always been by my side, gave me a wink of encouragement. ",
+      "zh": "一直陪在我身邊的雙胞胎哥哥，對我眨眼打氣。"
+     },
+     {
+      "en": "He knew how much this day meant to me.",
+      "zh": "他知道這一天對我有多重要。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "During the ceremony, the principal talked about the importance of education and how it helps to overcome ignorance. ",
+      "zh": "典禮期間，校長談到教育的重要性，以及它如何幫助克服無知。"
+     },
+     {
+      "en": "He used a quote from the Bible, which made everyone reflect deeply. ",
+      "zh": "他引用了《聖經》中的一句話，讓每個人深深反思。"
+     },
+     {
+      "en": "When it was my turn to receive my diploma, I heard applause roaring in my ears. ",
+      "zh": "輪到我領取畢業證書時，我聽到掌聲在我耳邊轟鳴。"
+     },
+     {
+      "en": "It was a moment I will never forget.",
+      "zh": "那是我永遠不會忘記的時刻。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "After the ceremony, there was an exchange of congratulations and many photos were taken. ",
+      "zh": "典禮之後，大家互道恭喜，拍了許多照片。"
+     },
+     {
+      "en": "I was conscious that this was the beginning of a new chapter in my life. ",
+      "zh": "我意識到這是我人生新篇章的開始。"
+     },
+     {
+      "en": "My parents gave me a new touch pad as a gift, saying it would help me in my future studies.",
+      "zh": "父母送我一台新的觸控平板作為禮物，說它會幫助我未來的學習。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Later, we went to a nice restaurant to celebrate. ",
+      "zh": "後來，我們去一家不錯的餐廳慶祝。"
+     },
+     {
+      "en": "The trend of dining out after such ceremonies was very common, and we all needed a big meal badly after an exhausting morning. ",
+      "zh": "在這類典禮後外出用餐的趨勢非常普遍，而我們在筋疲力盡的上午之後，都非常需要一頓大餐。"
+     },
+     {
+      "en": "We ordered plenty of food and enjoyed a delicious meal. ",
+      "zh": "我們點了許多食物，享用了一頓美味的餐點。"
+     },
+     {
+      "en": "My father, who is a tailor by profession, spoke plenty about the hard work and dedication it took to reach this point.",
+      "zh": "我父親是一位裁縫師，他談了許多走到這一步所需的努力與奉獻。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "On our way back home, we had to ask for a tow because our car broke down. ",
+      "zh": "回家的路上，我們必須請求拖車，因為我們的車拋錨了。"
+     },
+     {
+      "en": "Despite this small setback, we couldn’t resist feeling overjoyed by the events of the day. ",
+      "zh": "儘管有這個小挫折，我們仍忍不住為這一天發生的事感到欣喜若狂。"
+     },
+     {
+      "en": "My mother said that sometimes life gives us challenges as bait to test our resilience.",
+      "zh": "母親說，有時生活會給我們挑戰作為誘餌，考驗我們的韌性。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the evening, as I sat with my family, I reflected on the day’s events. ",
+      "zh": "晚上，我和家人坐在一起，回想這一天發生的事。"
+     },
+     {
+      "en": "I felt a sense of security knowing that I had their support. ",
+      "zh": "知道有他們的支持，我感到安心。"
+     },
+     {
+      "en": "The image of my graduation will always remain fresh in my memory. ",
+      "zh": "畢業的畫面將永遠鮮明地留在我的記憶中。"
+     },
+     {
+      "en": "I promised myself to never let ignorance or fear hold me back in the future. ",
+      "zh": "我向自己承諾，未來永遠不讓無知或恐懼阻礙我。"
+     },
+     {
+      "en": "From that day on, I finally released all my worries and was sure that my life in the future would be full of happiness, challenges, and plenty of love.",
+      "zh": "從那天起，我終於放下了所有煩惱，確信我未來的生活將充滿幸福、挑戰與滿滿的愛。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Memorable Day",
+  "title_zh": "難忘的一天",
+  "unit": 24,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "conscious",
+    "pos": "adj.",
+    "zh": "神志清醒的；有知覺的",
+    "example_en": "After the accident, he was conscious but could not speak.",
+    "example_zh": "事故後，他神志清醒，但無法說話。",
+    "marks": [
+     {
+      "form": "conscious",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "nervous",
+    "pos": "adj.",
+    "zh": "緊張的",
+    "example_en": "He felt nervous before his presentation but managed to deliver it successfully.",
+    "example_zh": "他在演講前感到緊張，但成功地完成了演講。",
+    "marks": [
+     {
+      "form": "nervous",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "smooth",
+    "pos": "adj.",
+    "zh": "平滑的；光滑的；平坦的",
+    "example_en": "The surface of the lake was smooth and reflected the surrounding trees.",
+    "example_zh": "湖面光滑，倒映著周圍的樹木。",
+    "marks": [
+     {
+      "form": "smooth",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "vacant",
+    "pos": "adj.",
+    "zh": "空白的；（職位）空缺的",
+    "example_en": "The vacant house had been empty for years.",
+    "example_zh": "這棟空屋已經閒置多年。",
+    "marks": [
+     {
+      "form": "vacant",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "release",
+    "pos": "v.",
+    "zh": "釋放；解放；發行",
+    "example_en": "They decided to release the new album next month.",
+    "example_zh": "他們決定下個月發行新專輯。",
+    "marks": [
+     {
+      "form": "released",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 4,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "resist",
+    "pos": "v.",
+    "zh": "抵抗；反抗；抗拒",
+    "example_en": "Despite the temptation, he resisted the urge to eat the chocolate cake.",
+    "example_zh": "儘管有誘惑，他還是忍住了吃巧克力蛋糕的衝動。",
+    "marks": [
+     {
+      "form": "resist",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "roar",
+    "pos": "v.",
+    "zh": "吼叫；大聲叫喊；狂笑",
+    "example_en": "The lion roared loudly to assert its dominance in the wild.",
+    "example_zh": "獅子大聲咆哮，以表明它在野外的統治地位。",
+    "marks": [
+     {
+      "form": "roaring",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "badly",
+    "pos": "adv.",
+    "zh": "壞；拙劣地",
+    "example_en": "He performed badly in the exam and was disappointed with his results.",
+    "example_zh": "他考試成績很差，對自己的成績很失望。",
+    "marks": [
+     {
+      "form": "badly",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "plenty",
+    "pos": "adv.",
+    "zh": "足夠；充分地",
+    "example_en": "We talked plenty about the upcoming vacation.",
+    "example_zh": "我們談了很多關於即將到來的假期。",
+    "marks": [
+     {
+      "form": "plenty",
+      "occurrence": 2,
+      "page": 5,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "avenue",
+    "pos": "n.",
+    "zh": "大街；大道",
+    "example_en": "They walked down the avenue, lined with beautiful trees.",
+    "example_zh": "他們走在林蔭大道上，兩旁種滿了美麗的樹木。",
+    "marks": [
+     {
+      "form": "avenue",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "bait",
+    "pos": "n.",
+    "zh": "餌",
+    "example_en": "The fish took the bait and got caught on the hook.",
+    "example_zh": "魚咬住了魚餌，被鉤住了。",
+    "marks": [
+     {
+      "form": "bait",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "Bible",
+    "pos": "n.",
+    "zh": "聖經",
+    "example_en": "She found comfort and inspiration in reading the Bible.",
+    "example_zh": "她在閱讀聖經中找到了安慰和靈感。",
+    "marks": [
+     {
+      "form": "Bible",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "exchange",
+    "pos": "n.",
+    "zh": "交換；交流；交易所",
+    "example_en": "She will be in an exchange program soon.",
+    "example_zh": "她即將參加一項交換計畫。",
+    "marks": [
+     {
+      "form": "exchange",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "graduate",
+    "pos": "n.",
+    "zh": "畢業生",
+    "example_en": "He will soon be a high school graduate.",
+    "example_zh": "他很快就會成為高中畢業生。",
+    "marks": [
+     {
+      "form": "graduates",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "ignorance",
+    "pos": "n.",
+    "zh": "無知；不學無術；愚昧",
+    "example_en": "His ignorance of the subject was evident in his comments.",
+    "example_zh": "他對這個問題的無知在他的評論中顯而易見。",
+    "marks": [
+     {
+      "form": "ignorance",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "image",
+    "pos": "n.",
+    "zh": "肖像；影像",
+    "example_en": "The photographer captured an amazing image of the sunset.",
+    "example_zh": "攝影師拍下了一張令人驚嘆的日落照片。",
+    "marks": [
+     {
+      "form": "image",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "marble",
+    "pos": "n.",
+    "zh": "大理石",
+    "example_en": "The statue was carved out of white marble.",
+    "example_zh": "這座雕像是用白色大理石雕刻而成的。",
+    "marks": [
+     {
+      "form": "marble",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "pad",
+    "pos": "n.",
+    "zh": "墊；襯墊；便條紙",
+    "example_en": "She jotted down notes on the pad during the meeting.",
+    "example_zh": "會議期間，她在便條紙上草草記下了筆記。",
+    "marks": [
+     {
+      "form": "pad",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "poll",
+    "pos": "n.",
+    "zh": "民意測驗；投票；選舉",
+    "example_en": "The poll indicated a majority in favor of the new policy.",
+    "example_zh": "民意調查顯示，大多數人支持新政策。",
+    "marks": [
+     {
+      "form": "poll",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "security",
+    "pos": "n.",
+    "zh": "安全；保全；保障；證券",
+    "example_en": "The security guard kept a watchful eye on the entrance.",
+    "example_zh": "保全人員在入口處警惕地注視著。",
+    "marks": [
+     {
+      "form": "security",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "tailor",
+    "pos": "n.",
+    "zh": "裁縫師",
+    "example_en": "The tailor measured the customer for a custom-made suit.",
+    "example_zh": "裁縫為顧客量身訂做了一套西裝。",
+    "marks": [
+     {
+      "form": "tailor",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "temperature",
+    "pos": "n.",
+    "zh": "溫度",
+    "example_en": "The temperature outside was hot, reaching over 90 degrees Fahrenheit.",
+    "example_zh": "外面很熱，氣溫超過華氏九十度。",
+    "marks": [
+     {
+      "form": "temperature",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "tow",
+    "pos": "n.",
+    "zh": "拖；拉；牽引；拖輪；拖曳車",
+    "example_en": "The car broke down and we had to get somebody to give us a tow.",
+    "example_zh": "汽車拋錨了，我們不得不找人來拖車。",
+    "marks": [
+     {
+      "form": "tow",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "trend",
+    "pos": "n.",
+    "zh": "趨勢；傾向；時尚",
+    "example_en": "The latest fashion trend is wearing oversized clothing.",
+    "example_zh": "最新的流行趨勢是穿超大號的衣服。",
+    "marks": [
+     {
+      "form": "trend",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "twin",
+    "pos": "n.",
+    "zh": "雙胞胎之一",
+    "example_en": "She has a twin sister who looks just like her.",
+    "example_zh": "她有一個雙胞胎姊姊，長得和她一模一樣。",
+    "marks": [
+     {
+      "form": "twin",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "wink",
+    "pos": "n.",
+    "zh": "眨眼；瞬間",
+    "example_en": "He gave her a wink to let her know he was joking.",
+    "example_zh": "他向她眨了眨眼，讓她知道他在開玩笑。",
+    "marks": [
+     {
+      "form": "wink",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,620 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U3",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a cozy living room filled with furniture, there was an ivory sofa that sat proudly in the center.",
+      "zh": "在一間擺滿家具、溫馨舒適的客廳裡，有一張象牙色的沙發，驕傲地坐在正中央。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The sofa, with beautiful tulip bud designs and a zip sewn down the back, had been a favorite of the family for many years, but it was now getting old.",
+      "zh": "這張沙發有著美麗的鬱金香花苞圖案，背面縫著一條拉鍊，多年來一直是家人的最愛，但現在已經漸漸老舊了。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The family, especially Lily, the youngest member, whom her parents had spoiled, cherished the sofa very much.",
+      "zh": "家人，尤其是被父母寵壞的最小成員莉莉，非常珍惜這張沙發。"
+     },
+     {
+      "en": "One day, as Lily was writing in her journal, which she couched in a secret code so that no one could read what she wrote, she noticed an interesting tag attached to the bottom of the sofa.",
+      "zh": "有一天，莉莉正在寫日記，她用秘密密碼書寫，以免有人讀懂她寫的內容，這時她注意到沙發底部附著一個有趣的標籤。"
+     },
+     {
+      "en": "It bore a mysterious identity, and it read, “Property of the auto mechanic next door.”",
+      "zh": "標籤上帶著一個神秘的身分，寫著：「隔壁汽車修理工的財產。」"
+     },
+     {
+      "en": "This discovery sparked daydreams of secret missions and adventures in Lily's mind, her main sources of writing material.",
+      "zh": "這個發現激起了莉莉心中關於秘密任務與冒險的白日夢，那是她寫作素材的主要來源。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Lily decided to transport the sofa to the mechanic's garage next door, hoping to find out more about its identity and history.",
+      "zh": "莉莉決定把沙發運到隔壁修理工的車庫，希望能更了解它的身分與歷史。"
+     },
+     {
+      "en": "She wiped the tag with her sleeve first and then asked her parents for help.",
+      "zh": "她先用袖子擦了擦標籤，然後請父母幫忙。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Together, despite a few tumbles, they managed to move the ivory sofa across the yard, where there were a few small hollows.",
+      "zh": "儘管跌跌撞撞了幾次，他們還是一起成功把象牙色沙發搬過院子，院子裡有幾個小凹坑。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As they entered the mechanic's garage, they were greeted by a friendly blast from a car horn.",
+      "zh": "當他們進入修理工的車庫時，迎接他們的是一聲友善的汽車喇叭聲。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "The mechanic, Mr. Johnson, was surprised to see them but welcomed them with honesty.",
+      "zh": "修理工強森先生看到他們很驚訝，但以誠實的態度歡迎他們。"
+     },
+     {
+      "en": "He explained that the sofa had been in his family for generations and was made from the trunk of a giant tree.",
+      "zh": "他解釋說，這張沙發在他的家族中已經傳了好幾代，是用一棵巨樹的樹幹製成的。"
+     },
+     {
+      "en": "Hearing this, Lily nearly choked on the peanut butter and jelly sandwich one of the mechanics had offered her.",
+      "zh": "聽到這話，莉莉差點被一位修理工遞給她的花生醬果醬三明治噎到。"
+     },
+     {
+      "en": "She was very surprised.",
+      "zh": "她非常驚訝。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "With Mr. Johnson's help, they uncovered the origin of the sofa.",
+      "zh": "在強森先生的幫助下，他們揭開了沙發的起源。"
+     },
+     {
+      "en": "It turned out that it was not an item the family had imported, as they had thought, but a family heirloom passed down through generations.",
+      "zh": "原來，它不是家人以為的進口物品，而是世代相傳的傳家寶。"
+     },
+     {
+      "en": "Lily's family felt deeply grateful to the mechanics and decided to cherish it even more.",
+      "zh": "莉莉的家人對修理工們深感感激，決定更加珍惜它。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "The unexpected adventure, filled with honesty and identity, inspired Lily in her journal writing, and when her final essay was due, she used her journal entry about the sofa.",
+      "zh": "這場充滿誠實與身分之謎的意外冒險，激發了莉莉的日記寫作，當她的期末作文到期時，她使用了那篇關於沙發的日記。"
+     },
+     {
+      "en": "After reading the essay, her teacher said Lily had achieved such an impressive level of writing and emphasized that she might even receive a scholarship for the advanced writing course, which was no more than her due.",
+      "zh": "老師讀完作文後說，莉莉的寫作已經達到令人印象深刻的程度，並強調她甚至可能獲得進階寫作課程的獎學金，那是她應得的。"
+     },
+     {
+      "en": "Lily was happy because she could continue to pursue her passion for writing, and for adventures as well.",
+      "zh": "莉莉很高興，因為她可以繼續追求她對寫作的熱情，也能繼續追求冒險。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Identity of a Sofa",
+  "title_zh": "沙發的身分之謎",
+  "unit": 3,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "advanced",
+    "pos": "adj.",
+    "zh": "先進的；高等的",
+    "example_en": "He had advanced knowledge in mathematics.",
+    "example_zh": "他擁有高深的數學知識。",
+    "marks": [
+     {
+      "form": "advanced",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 27
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "ivory",
+    "pos": "adj.",
+    "zh": "乳白色的；象牙色的",
+    "example_en": "She wore an exquisite ivory gown that shimmered under the soft lights of the ballroom.",
+    "example_zh": "她穿著一件精緻的象牙色禮服，在舞廳柔和的燈光下閃閃發光。",
+    "marks": [
+     {
+      "form": "ivory",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "achieve",
+    "pos": "v.",
+    "zh": "實現",
+    "example_en": "With hard work and dedication, she was able to achieve her goals.",
+    "example_zh": "憑藉努力工作和奉獻精神，她能夠實現自己的目標。",
+    "marks": [
+     {
+      "form": "achieved",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "choke",
+    "pos": "v.",
+    "zh": "使窒息；哽住",
+    "example_en": "He choked on a piece of food and needed assistance.",
+    "example_zh": "他被一塊食物噎住了，需要幫助。",
+    "marks": [
+     {
+      "form": "choked",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "couch",
+    "pos": "v.",
+    "zh": "表達；使躺下",
+    "example_en": "She couched her refusal in polite language.",
+    "example_zh": "她用禮貌的措辭表達她的拒絕。",
+    "marks": [
+     {
+      "form": "couched",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "emphasize",
+    "pos": "v.",
+    "zh": "強調",
+    "example_en": "She emphasized the importance of good communication skills.",
+    "example_zh": "她強調了良好溝通技巧的重要性。",
+    "marks": [
+     {
+      "form": "emphasized",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "import",
+    "pos": "v.",
+    "zh": "輸入；進口",
+    "example_en": "The company imported goods from overseas.",
+    "example_zh": "公司從海外進口商品。",
+    "marks": [
+     {
+      "form": "imported",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "spoil",
+    "pos": "v.",
+    "zh": "寵壞；溺愛；變質；破壞",
+    "example_en": "Leaving the food out for too long would spoil it.",
+    "example_zh": "將食物放在外面太久會變質。",
+    "marks": [
+     {
+      "form": "spoiled",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "transport",
+    "pos": "v.",
+    "zh": "運送；運輸",
+    "example_en": "The company uses trucks to transport goods from the warehouse to the distribution centers.",
+    "example_zh": "該公司使用卡車將貨物從倉庫運輸到配送中心。",
+    "marks": [
+     {
+      "form": "transport",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "auto",
+    "pos": "n.",
+    "zh": "汽車（= automobile）",
+    "example_en": "He bought a new auto to commute to work.",
+    "example_zh": "他買了一輛新車上下班。",
+    "marks": [
+     {
+      "form": "auto",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "bud",
+    "pos": "n.",
+    "zh": "葉芽；花蕾；少女",
+    "example_en": "The flower bud was about to bloom.",
+    "example_zh": "花蕾即將開花。",
+    "marks": [
+     {
+      "form": "bud",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "due",
+    "pos": "n.",
+    "zh": "應得之物；應得的權益；應付款",
+    "example_en": "He received a large reward, which was no more than his due.",
+    "example_zh": "他得到了重賞，但也是他應得的。",
+    "marks": [
+     {
+      "form": "due",
+      "occurrence": 2,
+      "page": 9,
+      "sentence": 1,
+      "token": 36
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "furniture",
+    "pos": "n.",
+    "zh": "家具",
+    "example_en": "They purchased new furniture for their living room.",
+    "example_zh": "他們為客廳購買了新家具。",
+    "marks": [
+     {
+      "form": "furniture",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "hollow",
+    "pos": "n.",
+    "zh": "洞；穴；坑",
+    "example_en": "The squirrel disappeared into a hollow at the base of the tree.",
+    "example_zh": "松鼠消失在樹底下的一個洞裡。",
+    "marks": [
+     {
+      "form": "hollows",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "honesty",
+    "pos": "n.",
+    "zh": "誠實",
+    "example_en": "Honesty is a virtue that should be valued.",
+    "example_zh": "誠實是一種美德，應該受到重視。",
+    "marks": [
+     {
+      "form": "honesty",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "horn",
+    "pos": "n.",
+    "zh": "角；觸角；喇叭",
+    "example_en": "He blew the horn to alert the other drivers.",
+    "example_zh": "他按喇叭提醒其他司機。",
+    "marks": [
+     {
+      "form": "horn",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "identity",
+    "pos": "n.",
+    "zh": "身分",
+    "example_en": "She couldn't remember her own identity after the accident.",
+    "example_zh": "事故發生後，她不記得自己的身分了。",
+    "marks": [
+     {
+      "form": "identity",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "jelly",
+    "pos": "n.",
+    "zh": "果凍；果醬",
+    "example_en": "The kids enjoyed eating jelly with their toast.",
+    "example_zh": "孩子們喜歡在吐司上塗果醬吃。",
+    "marks": [
+     {
+      "form": "jelly",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "journal",
+    "pos": "n.",
+    "zh": "日報；雜誌；期刊；日誌",
+    "example_en": "She kept a journal to document her daily experiences.",
+    "example_zh": "她寫日記記錄她每天的經歷。",
+    "marks": [
+     {
+      "form": "journal",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "scholarship",
+    "pos": "n.",
+    "zh": "獎學金",
+    "example_en": "She received a scholarship to study abroad.",
+    "example_zh": "她獲得了出國留學的獎學金。",
+    "marks": [
+     {
+      "form": "scholarship",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "sleeve",
+    "pos": "n.",
+    "zh": "袖子；袖套",
+    "example_en": "The shirt had long sleeves to keep him warm.",
+    "example_zh": "這件襯衫有長袖，可以讓他保暖。",
+    "marks": [
+     {
+      "form": "sleeve",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "tag",
+    "pos": "n.",
+    "zh": "標籤",
+    "example_en": "He attached a tag to his luggage for identification.",
+    "example_zh": "他在行李上貼了一個標籤以供識別。",
+    "marks": [
+     {
+      "form": "tag",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 29
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "tulip",
+    "pos": "n.",
+    "zh": "鬱金香",
+    "example_en": "The garden was full of colorful tulips.",
+    "example_zh": "花園裡開滿了五顏六色的鬱金香。",
+    "marks": [
+     {
+      "form": "tulip",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "tumble",
+    "pos": "n.",
+    "zh": "跌跤；墜落",
+    "example_en": "She stumbled and took a tumble down the stairs.",
+    "example_zh": "她跌跌撞撞地摔下了樓梯。",
+    "marks": [
+     {
+      "form": "tumbles",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "zip",
+    "pos": "n.",
+    "zh": "拉鍊（亦作 zipper）；郵遞區號",
+    "example_en": "My zip is stuck.",
+    "example_zh": "我的拉鍊卡住了。",
+    "marks": [
+     {
+      "form": "zip",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   }
+  ]
+ }
+}
