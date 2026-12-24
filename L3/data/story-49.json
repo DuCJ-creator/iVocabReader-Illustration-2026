@@ -1,0 +1,787 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U49",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the heart of the American Midwest, a historic event was unfolding. ",
+      "zh": "在美國中西部的中心地帶，一場歷史性的盛事正在展開。"
+     },
+     {
+      "en": "The region was known for its buffalo herds. ",
+      "zh": "這個地區以水牛群聞名。"
+     },
+     {
+      "en": "This year, the annual Buffalo Festival promised to be a major celebration, attracting visitors from across the country. ",
+      "zh": "今年，一年一度的水牛節預計將是一場盛大的慶典，吸引全國各地的訪客。"
+     },
+     {
+      "en": "The festival was more than just an adventure; it was a time for the tribes to come together, celebrate their traditions, and foster unity. ",
+      "zh": "這個節慶不只是一場冒險；它也是各部落齊聚一堂、慶祝傳統並促進團結的時刻。"
+     },
+     {
+      "en": "It was finally an opportunity for a little separation from the politics of the area.",
+      "zh": "這終於是個能暫時遠離當地政治的機會。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Among the festival's many attractions was a reenactment of an old frontier story. ",
+      "zh": "節慶的眾多活動之一，是重演一個古老的邊疆故事。"
+     },
+     {
+      "en": "The tale involved a brave monk and a group of settlers slaving for different lords. ",
+      "zh": "這個故事講述一位勇敢的修士，以及一群為不同領主賣命勞作的拓荒者。"
+     },
+     {
+      "en": "They had once faced a terrible winter chill. ",
+      "zh": "他們曾經歷過一個可怕的嚴冬。"
+     },
+     {
+      "en": "The monk, known for his charm, had guided them through the harsh season. ",
+      "zh": "這位修士以他的魅力聞名，曾引導他們度過那個嚴酷的季節。"
+     },
+     {
+      "en": "His wisdom and courage were honored as part of the festival's schedule of events.",
+      "zh": "他的智慧與勇氣作為節慶行程的一部分受到表揚。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As the festival began, the flock of attendees gathered around the main deck where the reenactment would take place. ",
+      "zh": "節慶開始時，成群的參加者聚集在即將上演重演劇的主舞台周圍。"
+     },
+     {
+      "en": "Seeing that the ground was pitted with holes, a volunteer quickly fixed it with a spade. ",
+      "zh": "看到地面坑坑洞洞，一名志工迅速用鏟子修補好。"
+     },
+     {
+      "en": "The air was filled with excitement, and there was an occasional hush of anticipation as everyone waited for the performance to start. ",
+      "zh": "空氣中充滿興奮之情，偶爾也有一陣期待的寂靜，因為大家都在等待表演開始。"
+     },
+     {
+      "en": "The actors, dressed in fancy costumes, were prepared to kneel in prayer and heel close behind the monk as they portrayed the historical figures.",
+      "zh": "演員們穿著華麗的服裝，準備跪下祈禱，並緊跟在修士身後，扮演那些歷史人物。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One of the festival highlights was a demonstration of traditional crafts. ",
+      "zh": "節慶的亮點之一是傳統工藝示範。"
+     },
+     {
+      "en": "Skilled artisans showed how to stitch intricate patterns into fabrics, a skill passed down through generations. ",
+      "zh": "技藝精湛的工匠展示如何把精巧的圖案縫進布料裡，這是一項代代相傳的技藝。"
+     },
+     {
+      "en": "It was incredible how they turned rags and tissue into beautiful works of art.",
+      "zh": "他們把破布和薄紙變成美麗的藝術品，真是令人難以置信。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In another part of the festival, a group of children participated in a treasure hunt. ",
+      "zh": "在節慶的另一區，一群孩子參加了尋寶活動。"
+     },
+     {
+      "en": "They used clues to solve mathematical puzzles that led them through the history of the tribes and settlers. ",
+      "zh": "他們利用線索解開數學謎題，這些謎題帶領他們認識部落與拓荒者的歷史。"
+     },
+     {
+      "en": "The activity was designed to be both educational and fun, highlighting the benefits of learning through play. ",
+      "zh": "這項活動旨在兼具教育與娛樂，凸顯從遊戲中學習的好處。"
+     },
+     {
+      "en": "Those who ranked highest got prizes, and they shared hugs with one another.",
+      "zh": "排名最高的人得到了獎品，他們彼此擁抱分享喜悅。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As night fell, the water in the buckets began to freeze. ",
+      "zh": "夜幕降臨時，水桶裡的水開始結冰。"
+     },
+     {
+      "en": "The campfires were lit, and people flocked around them, sharing stories. ",
+      "zh": "營火被點燃，人們聚集在營火周圍，分享故事。"
+     },
+     {
+      "en": "The sound of traditional music filled the air as musicians tuned their instruments and played melodies that had been passed down through the ages.",
+      "zh": "傳統音樂的聲音充滿空氣，音樂家們調好樂器，演奏代代相傳的旋律。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Meanwhile, the festival organizers kept a close watch on the event, using radar to monitor weather conditions and ensure the safety of the participants. ",
+      "zh": "與此同時，節慶主辦單位密切留意活動進行，用雷達監測天氣狀況，確保參加者的安全。"
+     },
+     {
+      "en": "There was a suspicion that a storm was approaching, which could mess up their plans, so they stood steady, ready to take action if necessary.",
+      "zh": "有人懷疑一場暴風雨正在接近，可能會打亂他們的計畫，所以他們堅定地做好準備，隨時採取行動。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Throughout the festival, the spirit of union was evident. ",
+      "zh": "整個節慶期間，團結的精神顯而易見。"
+     },
+     {
+      "en": "People from different backgrounds came together to celebrate their shared heritage. ",
+      "zh": "來自不同背景的人們齊聚一堂，慶祝他們共同的文化遺產。"
+     },
+     {
+      "en": "The festival was not just a celebration; it was a reminder of the strength and resilience of the human spirit.",
+      "zh": "這個節慶不只是一場慶典；它也提醒人們，人類精神擁有力量與韌性。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Historic Adventure in the Land of the Buffalo",
+  "title_zh": "水牛之地的歷史冒險",
+  "unit": 49,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "historic",
+    "pos": "adj.",
+    "zh": "歷史上著名的",
+    "example_en": "They visited a historic site to learn about the past.",
+    "example_zh": "他們參觀了一個歷史遺址，以了解過去。",
+    "marks": [
+     {
+      "form": "historic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "major",
+    "pos": "adj.",
+    "zh": "較多的；主要的",
+    "example_en": "He plays a major role in the company.",
+    "example_zh": "他在公司扮演著重要角色。",
+    "marks": [
+     {
+      "form": "major",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "mathematical",
+    "pos": "adj.",
+    "zh": "數學的",
+    "example_en": "She excelled in mathematical problem-solving.",
+    "example_zh": "她擅長解決數學問題。",
+    "marks": [
+     {
+      "form": "mathematical",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "freeze",
+    "pos": "v.",
+    "zh": "結冰；凝固；凍結",
+    "example_en": "The cold weather caused the water to freeze into ice.",
+    "example_zh": "寒冷的天氣使水結冰了。",
+    "marks": [
+     {
+      "form": "freeze",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "heel",
+    "pos": "v.",
+    "zh": "給（鞋等）裝後跟；緊跟；（船）傾斜",
+    "example_en": "The strong gusts of wind caused the sailboat to heel sharply to one side.",
+    "example_zh": "狂風使帆船急劇向一側傾斜。",
+    "marks": [
+     {
+      "form": "heel",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "kneel",
+    "pos": "v.",
+    "zh": "跪（下）",
+    "example_en": "He kneeled down to propose to his partner.",
+    "example_zh": "他跪下來向他的搭檔求婚。",
+    "marks": [
+     {
+      "form": "kneel",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "mess",
+    "pos": "v.",
+    "zh": "弄髒；弄亂",
+    "example_en": "Will you stop messing around and get on with some work?",
+    "example_zh": "你能不能別再胡鬧，做點正經事？",
+    "marks": [
+     {
+      "form": "mess",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "pit",
+    "pos": "v.",
+    "zh": "使成凹；挖坑於",
+    "example_en": "The surface of the moon is pitted with craters.",
+    "example_zh": "月球表面布滿隕石坑。",
+    "marks": [
+     {
+      "form": "pitted",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "rank",
+    "pos": "v.",
+    "zh": "把...分等；把...評級",
+    "example_en": "The tasks have been ranked in order of difficulty.",
+    "example_zh": "這些任務已按難度順序排列。",
+    "marks": [
+     {
+      "form": "ranked",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "slave",
+    "pos": "v.",
+    "zh": "奴隸般工作；苦幹",
+    "example_en": "I've been slaving away all day trying to get this work finished.",
+    "example_zh": "我一整天都在努力工作以完成這項工作。",
+    "marks": [
+     {
+      "form": "slaving",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "stitch",
+    "pos": "v.",
+    "zh": "縫；繡；編結",
+    "example_en": "She used a needle and thread to stitch the torn fabric.",
+    "example_zh": "她用針和線縫合了撕破的布料。",
+    "marks": [
+     {
+      "form": "stitch",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "tune",
+    "pos": "v.",
+    "zh": "為...調音",
+    "example_en": "They tuned the guitar strings to create the desired sound.",
+    "example_zh": "他們調整吉他弦以產生所需的聲音。",
+    "marks": [
+     {
+      "form": "tuned",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "steady",
+    "pos": "adv.",
+    "zh": "穩固地；穩定地",
+    "example_en": "In trading today the dollar held steady against the NTD.",
+    "example_zh": "今天交易中，美元兌新臺幣保持穩定。",
+    "marks": [
+     {
+      "form": "steady",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "adventure",
+    "pos": "n.",
+    "zh": "冒險；冒險活動",
+    "example_en": "They embarked on an exciting adventure in a foreign land.",
+    "example_zh": "他們在異國他鄉展開了一場令人興奮的冒險。",
+    "marks": [
+     {
+      "form": "adventure",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "benefit",
+    "pos": "n.",
+    "zh": "利益；好處",
+    "example_en": "The new regulations will be of benefit to everyone concerned.",
+    "example_zh": "新規定將使所有相關人員受益。",
+    "marks": [
+     {
+      "form": "benefits",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "buffalo",
+    "pos": "n.",
+    "zh": "水牛",
+    "example_en": "The buffalo grazed peacefully in the open field.",
+    "example_zh": "水牛在開闊的田野裡安詳地吃草。",
+    "marks": [
+     {
+      "form": "buffalo",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "charm",
+    "pos": "n.",
+    "zh": "魅力",
+    "example_en": "His charismatic personality and charm won over the audience.",
+    "example_zh": "他富有魅力的個性和魅力贏得了觀眾。",
+    "marks": [
+     {
+      "form": "charm",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "chill",
+    "pos": "n.",
+    "zh": "寒冷；寒氣",
+    "example_en": "A small fire was burning to take the chill off the room.",
+    "example_zh": "房間裡生著小火，驅散了寒冷。",
+    "marks": [
+     {
+      "form": "chill",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "deck",
+    "pos": "n.",
+    "zh": "（船的）艙面；甲板；（紙牌的）一副",
+    "example_en": "They gathered on the deck to enjoy the ocean view.",
+    "example_zh": "他們聚集在甲板上欣賞海景。",
+    "marks": [
+     {
+      "form": "deck",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "flock",
+    "pos": "n.",
+    "zh": "（飛禽；牲畜等的）群；人群；民眾",
+    "example_en": "A flock of birds flew across the sky in a graceful formation.",
+    "example_zh": "一群鳥以優美的隊形飛過天空。",
+    "marks": [
+     {
+      "form": "flock",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "hug",
+    "pos": "n.",
+    "zh": "緊抱；擁抱",
+    "example_en": "He gave her a warm hug to comfort her.",
+    "example_zh": "他給了她一個溫暖的擁抱來安慰她。",
+    "marks": [
+     {
+      "form": "hugs",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "hush",
+    "pos": "n.",
+    "zh": "靜寂；沉默",
+    "example_en": "There was a deathly hush in the room.",
+    "example_zh": "房間裡一片死一般的寂靜。",
+    "marks": [
+     {
+      "form": "hush",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "lord",
+    "pos": "n.",
+    "zh": "領主；（大寫）上帝；基督",
+    "example_en": "The lord ruled over the vast estate with authority.",
+    "example_zh": "領主以權威統治著廣闊的莊園。",
+    "marks": [
+     {
+      "form": "lords",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "monk",
+    "pos": "n.",
+    "zh": "修道士；僧侶",
+    "example_en": "The monk meditated in silence and solitude.",
+    "example_zh": "和尚在寂靜和孤獨中打坐。",
+    "marks": [
+     {
+      "form": "monk",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "politics",
+    "pos": "n.",
+    "zh": "政治；黨派關係；手腕；權術",
+    "example_en": "They engaged in a lively discussion about politics.",
+    "example_zh": "他們就政治問題進行了熱烈的討論。",
+    "marks": [
+     {
+      "form": "politics",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "radar",
+    "pos": "n.",
+    "zh": "雷達",
+    "example_en": "The radar detected incoming aircraft in the area.",
+    "example_zh": "雷達檢測到該地區有來襲飛機。",
+    "marks": [
+     {
+      "form": "radar",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "schedule",
+    "pos": "n.",
+    "zh": "清單；目錄；時間表；課程表",
+    "example_en": "They organized their activities according to a schedule.",
+    "example_zh": "他們按照時間表組織活動。",
+    "marks": [
+     {
+      "form": "schedule",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "separation",
+    "pos": "n.",
+    "zh": "分開；分離",
+    "example_en": "The separation from her loved ones was difficult to bear.",
+    "example_zh": "與親人的分離讓她難以忍受。",
+    "marks": [
+     {
+      "form": "separation",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "spade",
+    "pos": "n.",
+    "zh": "鏟；鍬",
+    "example_en": "He used a spade to dig a hole in the garden.",
+    "example_zh": "他用鏟子在花園裡挖了一個洞。",
+    "marks": [
+     {
+      "form": "spade",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "suspicion",
+    "pos": "n.",
+    "zh": "懷疑；疑心；猜疑",
+    "example_en": "There was a suspicion of foul play in the investigation.",
+    "example_zh": "調查中存在不正當行為的嫌疑。",
+    "marks": [
+     {
+      "form": "suspicion",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "tissue",
+    "pos": "n.",
+    "zh": "面紙；面紙；（動植物的）組織",
+    "example_en": "She used a tissue to wipe away her tears.",
+    "example_zh": "她用面紙擦乾眼淚。",
+    "marks": [
+     {
+      "form": "tissue",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "tribe",
+    "pos": "n.",
+    "zh": "部落；種族",
+    "example_en": "The tribe gathered around the bonfire for a traditional ceremony.",
+    "example_zh": "部落聚集在篝火旁舉行傳統儀式。",
+    "marks": [
+     {
+      "form": "tribes",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "word": "union",
+    "pos": "n.",
+    "zh": "工會；結合",
+    "example_en": "The union fought for the rights and welfare of workers.",
+    "example_zh": "工會為工人的權利和福利而戰。",
+    "marks": [
+     {
+      "form": "union",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   }
+  ]
+ }
+}

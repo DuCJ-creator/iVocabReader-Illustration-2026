@@ -1,0 +1,663 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U43",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small coastal town known for its environmental protection and natural beauty lived a retired athlete named James. ",
+      "zh": "在一座以環境保護和自然之美聞名的小海濱城鎮，住著一位名叫詹姆士的退休運動員。"
+     },
+     {
+      "en": "James was known for his bold moves and accurate skills in surfing. ",
+      "zh": "詹姆士以衝浪時大膽的動作和精準的技巧聞名。"
+     },
+     {
+      "en": "Despite his fame as a surfer, his wealth as a millionaire, and his ownership of several Olympic gold medals, he remained humble and always loved engaging with the community.",
+      "zh": "儘管他身為衝浪選手名聲響亮、是位百萬富翁，還擁有好幾面奧運金牌，他依然保持謙遜，總是喜歡與社區居民互動。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "A few years ago, during a surfing match, James fainted and fell into the sea. ",
+      "zh": "幾年前，在一場衝浪比賽中，詹姆士昏倒並跌入海中。"
+     },
+     {
+      "en": "He was soon rescued but had injured one leg. ",
+      "zh": "他很快就被救起，但一條腿受了傷。"
+     },
+     {
+      "en": "With screws inside his leg and the help of a crutch, James could stand and walk again, but he could not risk competing in sports anymore. ",
+      "zh": "靠著腿裡的螺絲和拐杖的幫助，詹姆士能再次站立行走，卻不能再冒險參加運動比賽了。"
+     },
+     {
+      "en": "At first he was upset and considered life nothing but a bore. ",
+      "zh": "起初他很沮喪，覺得人生只剩下無聊。"
+     },
+     {
+      "en": "Then, after medical and psychological treatment, together with the strength of his religion, James gradually picked himself up and continued to take part in local community affairs, especially environmental protection.",
+      "zh": "後來，經過醫療與心理治療，再加上宗教信仰的力量，詹姆士逐漸振作起來，繼續參與當地社區事務，尤其是環境保護。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "James was often seen walking around with his pet tortoise, Max. ",
+      "zh": "人們常看見詹姆士帶著他的寵物陸龜麥克斯四處散步。"
+     },
+     {
+      "en": "One sunny afternoon, he was strolling through a lush meadow, enjoying the tranquility that nature provided. ",
+      "zh": "一個陽光燦爛的午後，他漫步穿過一片翠綠的草原，享受大自然帶來的寧靜。"
+     },
+     {
+      "en": "The green grassland stretched into the distance, where a few kangaroos were hopping gracefully and some farmers were harvesting crops, creating a harmonious picture of humans and nature. ",
+      "zh": "綠色的草原向遠方延伸，幾隻袋鼠優雅地跳躍著，一些農夫正在收割作物，構成一幅人與自然和諧的畫面。"
+     },
+     {
+      "en": "Suddenly, he noticed a faint spray of paint in the air, drifting from a nearby alley. ",
+      "zh": "突然，他注意到空氣中有一抹淡淡的噴漆，從附近的一條巷子飄來。"
+     },
+     {
+      "en": "Curious, he decided to investigate.",
+      "zh": "出於好奇，他決定前去一探究竟。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "As he approached the alley, he was taken aback by the sight of a group of kids using bottles made of plastic to create fake graffiti art on the walls. ",
+      "zh": "當他走近那條巷子時，眼前的景象讓他大吃一驚：一群孩子正用塑膠瓶在牆上創作仿冒的塗鴉藝術。"
+     },
+     {
+      "en": "Their artwork, while vibrant, portrayed an evil image of pollution and environmental degradation. ",
+      "zh": "他們的作品雖然色彩鮮豔，卻描繪出汙染與環境惡化的邪惡景象。"
+     },
+     {
+      "en": "James felt a mix of emotions—sadness and anger. ",
+      "zh": "詹姆士心裡百感交集——既悲傷又憤怒。"
+     },
+     {
+      "en": "He decided to take immediate action to educate the young artists about the importance of preserving their environment.",
+      "zh": "他決定立刻採取行動，教育這些年輕的藝術家保護環境的重要性。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "James gathered the kids and led them to the beach, where they could witness the beauty of nature firsthand: the stretching coastline, the big waves splashing, and even some cute crabs and lobsters scuttling across the sand. ",
+      "zh": "詹姆士把孩子們聚集起來，帶他們到海邊，讓他們親身見證大自然的美：綿延的海岸線、拍打的大浪，甚至還有可愛的螃蟹和龍蝦在沙灘上橫行。"
+     },
+     {
+      "en": "Among all this, however, there was also some plastic trash on the beach. ",
+      "zh": "然而，在這一切之中，海灘上也有一些塑膠垃圾。"
+     },
+     {
+      "en": "James explained how even small actions could have a significant impact on the environment. ",
+      "zh": "詹姆士解釋，即使是小小的行動，也能對環境產生重大的影響。"
+     },
+     {
+      "en": "All the children listened attentively as he spoke. ",
+      "zh": "他說話時，所有孩子都專心地聆聽。"
+     },
+     {
+      "en": "Afterward, they cleaned up the beach trash together and headed back with not only bags of trash but also newly learned environmental awareness. ",
+      "zh": "之後，他們一起清理了海灘上的垃圾，帶著的不只是好幾袋垃圾，還有新學到的環保意識，踏上歸途。"
+     },
+     {
+      "en": "Tired and exhausted from the hard work, one of the kids said with a yawn, “That was fun.”",
+      "zh": "辛苦工作後又累又疲憊，其中一個孩子打著呵欠說：「真好玩。」"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As the sun set, James stared at the horizon, feeling a sense of accomplishment. ",
+      "zh": "夕陽西下時，詹姆士凝視著地平線，感到一股成就感。"
+     },
+     {
+      "en": "He had managed to squeeze so much good out of a single day. ",
+      "zh": "他成功地從短短一天裡擠出了這麼多美好的事。"
+     },
+     {
+      "en": "He especially hoped he had left a lasting impact on those wonderful young kids.",
+      "zh": "他尤其希望，自己已在那些出色的孩子心中留下了長久的影響。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Surfer's Redemption",
+  "title_zh": "衝浪者的救贖",
+  "unit": 43,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "accurate",
+    "pos": "adj.",
+    "zh": "準確的",
+    "example_en": "The measurements were accurate and precise.",
+    "example_zh": "測量準確而精確。",
+    "marks": [
+     {
+      "form": "accurate",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "bold",
+    "pos": "adj.",
+    "zh": "無畏的；大膽的",
+    "example_en": "He made a bold move by quitting his stable job to pursue his passion.",
+    "example_zh": "他辭去了穩定的工作去追求自己的熱情，這是一個大膽的舉動。",
+    "marks": [
+     {
+      "form": "bold",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "environmental",
+    "pos": "adj.",
+    "zh": "環境的；有關環境保護的",
+    "example_en": "Environmental activists work to protect and preserve the natural world.",
+    "example_zh": "環保人士致力於保護和保存自然世界。",
+    "marks": [
+     {
+      "form": "environmental",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "evil",
+    "pos": "adj.",
+    "zh": "邪惡的",
+    "example_en": "The villain in the story had an evil plan to take over the city.",
+    "example_zh": "故事中的惡棍有一個接管這座城市的邪惡計畫。",
+    "marks": [
+     {
+      "form": "evil",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "fake",
+    "pos": "adj.",
+    "zh": "假的；冒充的",
+    "example_en": "She wore a fake smile to hide her true emotions.",
+    "example_zh": "她用假笑來掩飾自己的真實情緒。",
+    "marks": [
+     {
+      "form": "fake",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "immediate",
+    "pos": "adj.",
+    "zh": "即刻的",
+    "example_en": "They had to take immediate action to prevent further damage.",
+    "example_zh": "他們必須立即採取行動以防止進一步的破壞。",
+    "marks": [
+     {
+      "form": "immediate",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "engage",
+    "pos": "v.",
+    "zh": "使訂婚；使忙於",
+    "example_en": "The performance engaged the audience from beginning to end.",
+    "example_zh": "這場演出從頭到尾都吸引著觀眾。",
+    "marks": [
+     {
+      "form": "engaging",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 25
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "faint",
+    "pos": "v.",
+    "zh": "昏厥；暈倒",
+    "example_en": "She fainted after standing in the hot sun for too long.",
+    "example_zh": "在烈日下站得太久，她暈過去了。",
+    "marks": [
+     {
+      "form": "fainted",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "harvest",
+    "pos": "v.",
+    "zh": "收割；收穫",
+    "example_en": "Farmers harvested the ripe crops from the field.",
+    "example_zh": "農民們從田裡收割成熟的莊稼。",
+    "marks": [
+     {
+      "form": "harvesting",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "risk",
+    "pos": "v.",
+    "zh": "冒……的風險；大膽做",
+    "example_en": "She risked everything to pursue her dream of becoming an artist.",
+    "example_zh": "她冒著一切風險去追求成為一名藝術家的夢想。",
+    "marks": [
+     {
+      "form": "risk",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "squeeze",
+    "pos": "v.",
+    "zh": "榨；擠；壓",
+    "example_en": "She squeezed the lemon to extract its juice.",
+    "example_zh": "她擠檸檬汁。",
+    "marks": [
+     {
+      "form": "squeeze",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "stare",
+    "pos": "v.",
+    "zh": "盯；凝視",
+    "example_en": "He is staring at her, making her feel uncomfortable.",
+    "example_zh": "他瞪著她，讓她覺得有些不自在。",
+    "marks": [
+     {
+      "form": "stared",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "alley",
+    "pos": "n.",
+    "zh": "小巷；後街",
+    "example_en": "They walked through a narrow alley between the buildings.",
+    "example_zh": "他們穿過建築物之間的狹窄小巷。",
+    "marks": [
+     {
+      "form": "alley",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "athlete",
+    "pos": "n.",
+    "zh": "運動員",
+    "example_en": "The athlete trained hard to compete in the upcoming marathon.",
+    "example_zh": "為了參加即將到來的馬拉松比賽，這位運動員刻苦訓練。",
+    "marks": [
+     {
+      "form": "athlete",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "bore",
+    "pos": "n.",
+    "zh": "令人討厭的人（或事物）",
+    "example_en": "Attending that lecture was such a bore; the monotonous speaker seemed to go on endlessly.",
+    "example_zh": "參加那個講座實在太無聊了；演講者語調單調，似乎沒完沒了地講下去。",
+    "marks": [
+     {
+      "form": "bore",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "crutch",
+    "pos": "n.",
+    "zh": "丁形拐杖",
+    "example_en": "He used crutches to support his injured leg.",
+    "example_zh": "他用拐杖支撐受傷的腿。",
+    "marks": [
+     {
+      "form": "crutch",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "kangaroo",
+    "pos": "n.",
+    "zh": "袋鼠",
+    "example_en": "The kangaroo hopped gracefully through the grassy meadow.",
+    "example_zh": "袋鼠在長滿青草的草地上優雅地跳躍著。",
+    "marks": [
+     {
+      "form": "kangaroos",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "lobster",
+    "pos": "n.",
+    "zh": "龍蝦",
+    "example_en": "The seafood restaurant served delicious lobster dishes.",
+    "example_zh": "海鮮餐廳供應美味的龍蝦菜餚。",
+    "marks": [
+     {
+      "form": "lobsters",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 32
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "meadow",
+    "pos": "n.",
+    "zh": "草地；牧草地",
+    "example_en": "They took a walk in the peaceful meadow, enjoying the beauty of nature.",
+    "example_zh": "他們在寧靜的草地上散步，享受大自然的美景。",
+    "marks": [
+     {
+      "form": "meadow",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "millionaire",
+    "pos": "n.",
+    "zh": "百萬富翁",
+    "example_en": "The millionaire donated a large sum of money to charity.",
+    "example_zh": "這位百萬富翁捐了一大筆錢給慈善機構。",
+    "marks": [
+     {
+      "form": "millionaire",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "ownership",
+    "pos": "n.",
+    "zh": "所有人身分；所有權",
+    "example_en": "Responsible ownership of pets includes providing proper care and attention.",
+    "example_zh": "負責任地飼養寵物，包括提供適當的照顧與關愛。",
+    "marks": [
+     {
+      "form": "ownership",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "plastic",
+    "pos": "n.",
+    "zh": "塑膠；塑膠製品；信用卡",
+    "example_en": "The toy was made of durable plastic.",
+    "example_zh": "該玩具由耐用塑膠製成。",
+    "marks": [
+     {
+      "form": "plastic",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "religion",
+    "pos": "n.",
+    "zh": "宗教；宗教信仰",
+    "example_en": "Religion plays an important role in many people's lives.",
+    "example_zh": "宗教在許多人的生活中扮演著重要的角色。",
+    "marks": [
+     {
+      "form": "religion",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "screw",
+    "pos": "n.",
+    "zh": "螺釘；螺絲釘",
+    "example_en": "He used a screwdriver to tighten the loose screw.",
+    "example_zh": "他用螺絲起子鎖緊鬆動的螺絲。",
+    "marks": [
+     {
+      "form": "screws",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "spray",
+    "pos": "n.",
+    "zh": "浪花；噴霧",
+    "example_en": "She grabbed the can of bug spray and gave a quick spray around the picnic area to keep the pesky insects away.",
+    "example_zh": "她抓起一罐殺蟲劑，在野餐區周圍快速噴灑，以趕走討厭的昆蟲。",
+    "marks": [
+     {
+      "form": "spray",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "tortoise",
+    "pos": "n.",
+    "zh": "陸龜；龜；烏龜",
+    "example_en": "The tortoise slowly walked across the garden.",
+    "example_zh": "烏龜慢慢地穿過花園。",
+    "marks": [
+     {
+      "form": "tortoise",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "yawn",
+    "pos": "n.",
+    "zh": "呵欠",
+    "example_en": "He let out a big yawn, feeling tired from the long day.",
+    "example_zh": "他打了個呵欠，因為漫長的一天感到疲倦。",
+    "marks": [
+     {
+      "form": "yawn",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 5,
+      "token": 14
+     }
+    ]
+   }
+  ]
+ }
+}

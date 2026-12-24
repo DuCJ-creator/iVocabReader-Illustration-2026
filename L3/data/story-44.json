@@ -1,0 +1,626 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U44",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "On a chilly morning in the heart of the city, excitement filled the air. ",
+      "zh": "在市中心一個寒冷的早晨，空氣中充滿了興奮的氣氛。"
+     },
+     {
+      "en": "The headline in the local newspaper read, “The Circus Is in Town!” ",
+      "zh": "當地報紙的頭條寫著：「馬戲團來到鎮上了！」"
+     },
+     {
+      "en": "Children and adults alike were eager to see the impressive performances and admire the skills of the circus artists. ",
+      "zh": "孩子和大人都迫不及待想看精彩的表演，欣賞馬戲團藝人的技巧。"
+     },
+     {
+      "en": "Among the crowd was Emily, a young girl who thought joining the circus one day would be ideal and who had a deep sense of responsibility.",
+      "zh": "人群當中有艾蜜莉，一個年輕女孩，她認為有一天加入馬戲團會是理想的選擇，而且她有著強烈的責任感。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Emily had always admired the circus and dreamed of being part of it one day. ",
+      "zh": "艾蜜莉一直很仰慕馬戲團，夢想有一天能成為其中一員。"
+     },
+     {
+      "en": "As she walked through the bustling streets, her excitement was briefly dampened when a faint smell of dust hit her nose, but she quickly brushed it off, not wanting anything to spoil her day.",
+      "zh": "當她走過繁忙的街道時，一股淡淡的灰塵味衝進鼻子，短暫地澆熄了她的興奮，但她很快就把它拋開，不想讓任何事破壞她的一天。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Upon arriving at the circus, Emily was greeted by a colorful parade of performers. ",
+      "zh": "抵達馬戲團時，迎接艾蜜莉的是一隊色彩繽紛的表演者遊行隊伍。"
+     },
+     {
+      "en": "The ringmaster, with his booming voice, announced the start of the show. ",
+      "zh": "團長用他洪亮的聲音宣布表演開始。"
+     },
+     {
+      "en": "Emily found a seat and waited with plenty of patience. ",
+      "zh": "艾蜜莉找了個座位，耐心十足地等待。"
+     },
+     {
+      "en": "As the show began, she was immediately captivated when a jet of water splashed from an acrobat's routine, creating a mesmerizing spectacle.",
+      "zh": "表演一開始，一道水柱從一位特技演員的表演中噴濺而出，形成令人目眩神迷的奇景，立刻吸引了她。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The performers were truly impressive. ",
+      "zh": "表演者真的令人印象深刻。"
+     },
+     {
+      "en": "There were tightrope walkers who seemed to defy gravity, and clowns who confused the audience with their silly antics. ",
+      "zh": "有彷彿能抵抗地心引力的走鋼索演員，也有用滑稽動作把觀眾弄糊塗的小丑。"
+     },
+     {
+      "en": "One act in particular caught Emily's eye: a magician who could microwave popcorn kernels and turn them into gum in the blink of an eye. ",
+      "zh": "有一場表演特別吸引艾蜜莉的目光：一位魔術師能用微波爐加熱爆米花粒，眨眼間就把它們變成口香糖。"
+     },
+     {
+      "en": "She watched in awe as he continued his tricks, ending with a spectacular finale that left the audience gasping.",
+      "zh": "她敬畏地看著他繼續表演戲法，最後以一場讓觀眾驚呼連連的壯觀結尾收場。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "During the intermission, Emily wandered around the circus grounds. ",
+      "zh": "中場休息時，艾蜜莉在馬戲團場地裡四處閒逛。"
+     },
+     {
+      "en": "She spied a performer dusting off his costume and screwing all the parts of his motorcycle together, preparing for the next act. ",
+      "zh": "她瞥見一位表演者正拍掉服裝上的灰塵，並把他的機車各個零件一一鎖緊，為下一場表演做準備。"
+     },
+     {
+      "en": "She also noticed a tent where a trainer was feeding a group of elephants, each patiently waiting its turn. ",
+      "zh": "她還注意到一頂帳篷，裡面有位訓練師正在餵一群大象，每隻大象都耐心地等著輪到自己。"
+     },
+     {
+      "en": "She realized that it must take a lot of preparation and patience to make the circus run smoothly.",
+      "zh": "她意識到，要讓馬戲團順利運作，一定需要大量的準備和耐心。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As she made her way back to her seat, Emily saw a young boy struggling to decide where to place a comma in his grammar homework on the topic of humankind. ",
+      "zh": "當她走回座位時，艾蜜莉看見一個小男孩正苦惱著，不知該把逗號放在以人類為主題的文法作業的哪裡。"
+     },
+     {
+      "en": "She couldn't help but advise him on its correct usage. ",
+      "zh": "她忍不住指導他正確的用法。"
+     },
+     {
+      "en": "The boy's sigh of relief was audible when he knew his homework was finished and he could finally enjoy the performance.",
+      "zh": "當男孩知道作業完成了、終於可以享受表演時，他鬆了一口氣的嘆息聲清晰可聞。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "The final act of the evening featured a daring stunt involving a jet of fire and an acrobat. ",
+      "zh": "當晚的最後一場表演，是一項涉及一道火焰噴流和一位特技演員的大膽特技。"
+     },
+     {
+      "en": "The performer, suspended high above the ground, swung gracefully through the air before landing flawlessly. ",
+      "zh": "表演者懸吊在高空中，優雅地在空中擺盪，然後完美落地。"
+     },
+     {
+      "en": "The crowd erupted in applause, and Emily's heart swelled with admiration and awe.",
+      "zh": "人群爆發出掌聲，艾蜜莉的心中充滿了仰慕與敬畏。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "As the circus came to an end, Emily couldn't help but feel inspired. ",
+      "zh": "馬戲團結束時，艾蜜莉忍不住感到深受鼓舞。"
+     },
+     {
+      "en": "She knew that with plenty of preparation, she too could achieve her dreams. ",
+      "zh": "她知道，只要有充分的準備，她也能實現自己的夢想。"
+     },
+     {
+      "en": "She left the circus with a smile on her face, ready to embrace the challenges ahead.",
+      "zh": "她臉上帶著微笑離開馬戲團，準備好迎接前方的挑戰。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Circus in Town",
+  "title_zh": "馬戲團來到鎮上",
+  "unit": 44,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "chilly",
+    "pos": "adj.",
+    "zh": "冷颼颼的",
+    "example_en": "She wrapped herself in a warm blanket to keep away the chilly breeze.",
+    "example_zh": "她把自己裹在溫暖的毯子裡，以抵禦寒冷的微風。",
+    "marks": [
+     {
+      "form": "chilly",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "faint",
+    "pos": "adj.",
+    "zh": "頭暈的；暗淡的",
+    "example_en": "After running for a long time, he felt faint and had to sit down to catch his breath.",
+    "example_zh": "跑了半天，他覺得頭暈目眩，不得不坐下來喘口氣。",
+    "marks": [
+     {
+      "form": "faint",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "ideal",
+    "pos": "adj.",
+    "zh": "理想的；完美的",
+    "example_en": "He had an ideal vision of how he wanted his life to be.",
+    "example_zh": "他對自己想要的生活有一個理想的願景。",
+    "marks": [
+     {
+      "form": "ideal",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "impressive",
+    "pos": "adj.",
+    "zh": "予人深刻印象的",
+    "example_en": "Her performance was impressive and received a standing ovation.",
+    "example_zh": "她的表演令人印象深刻，贏得了全場起立鼓掌。",
+    "marks": [
+     {
+      "form": "impressive",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "admire",
+    "pos": "v.",
+    "zh": "欽佩；欣賞",
+    "example_en": "They admire her for her courage and determination.",
+    "example_zh": "他們欽佩她的勇氣和決心。",
+    "marks": [
+     {
+      "form": "admire",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "advise",
+    "pos": "v.",
+    "zh": "勸告",
+    "example_en": "Police are advising people to stay at home.",
+    "example_zh": "警方建議人們待在家裡。",
+    "marks": [
+     {
+      "form": "advise",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "confuse",
+    "pos": "v.",
+    "zh": "使迷惑",
+    "example_en": "The complex instructions confused him, and he had to ask for help.",
+    "example_zh": "複雜的說明讓他感到困惑，他不得不尋求幫助。",
+    "marks": [
+     {
+      "form": "confused",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "dust",
+    "pos": "v.",
+    "zh": "撣去；擦去",
+    "example_en": "She used a cloth to dust off the shelves and furniture.",
+    "example_zh": "她用布擦去架子和家具上的灰塵。",
+    "marks": [
+     {
+      "form": "dusting",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "microwave",
+    "pos": "v.",
+    "zh": "用微波爐烹調",
+    "example_en": "I'll microwave the leftovers for a quick and easy meal.",
+    "example_zh": "我會用微波爐加熱剩菜，以便快速簡單地吃一頓飯。",
+    "marks": [
+     {
+      "form": "microwave",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "screw",
+    "pos": "v.",
+    "zh": "（用螺釘等）固定；扭歪（臉等）",
+    "example_en": "Please screw the light bulb into the socket.",
+    "example_zh": "請將燈泡旋入插座。",
+    "marks": [
+     {
+      "form": "screwing",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "splash",
+    "pos": "v.",
+    "zh": "濺；潑",
+    "example_en": "The kids love to splash in the pool on hot summer days.",
+    "example_zh": "炎熱的夏天，孩子們喜歡在游泳池裡戲水。",
+    "marks": [
+     {
+      "form": "splashed",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "spy",
+    "pos": "v.",
+    "zh": "暗中監視",
+    "example_en": "The detective was sent to spy on the suspect and gather information.",
+    "example_zh": "偵探被派去監視嫌疑人並收集資訊。",
+    "marks": [
+     {
+      "form": "spied",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "circus",
+    "pos": "n.",
+    "zh": "馬戲團",
+    "example_en": "The circus performers entertained the audience with their incredible skills.",
+    "example_zh": "馬戲團的表演者以精湛的技巧娛樂觀眾。",
+    "marks": [
+     {
+      "form": "Circus",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "comma",
+    "pos": "n.",
+    "zh": "逗號；停頓",
+    "example_en": "She added a comma in the correct place to improve the clarity of the sentence.",
+    "example_zh": "她在正確的地方加了一個逗號，以提高句子的清晰度。",
+    "marks": [
+     {
+      "form": "comma",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "dust",
+    "pos": "n.",
+    "zh": "灰塵；塵土",
+    "example_en": "He brushed the dust off his shoes before entering.",
+    "example_zh": "他進門前拍掉鞋子上的灰塵。",
+    "marks": [
+     {
+      "form": "dust",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "gum",
+    "pos": "n.",
+    "zh": "口香糖（＝chewing gum）；牙齦",
+    "example_en": "He popped a piece of mint-flavored gum into his mouth, enjoying the refreshing burst of flavor and the satisfying chew.",
+    "example_zh": "他把一塊薄荷味口香糖塞進嘴裡，享受著清爽的味道和令人滿意的咀嚼。",
+    "marks": [
+     {
+      "form": "gum",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "headline",
+    "pos": "n.",
+    "zh": "（報紙等的）標題",
+    "example_en": "The headline of the newspaper caught everyone's attention.",
+    "example_zh": "報紙的標題引起了所有人的注意。",
+    "marks": [
+     {
+      "form": "headline",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "humankind",
+    "pos": "n.",
+    "zh": "人類",
+    "example_en": "Humankind has made significant advancements in technology over the years.",
+    "example_zh": "多年來，人類在技術方面取得了重大進步。",
+    "marks": [
+     {
+      "form": "humankind",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 30
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "jet",
+    "pos": "n.",
+    "zh": "噴射；噴出物；噴射機",
+    "example_en": "The jet flew across the sky, leaving a trail behind.",
+    "example_zh": "噴射機飛過天空，留下一道尾跡。",
+    "marks": [
+     {
+      "form": "jet",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "patience",
+    "pos": "n.",
+    "zh": "耐心；忍耐；耐性；毅力",
+    "example_en": "He showed great patience while waiting in line.",
+    "example_zh": "他在排隊等候時表現出了極大的耐心。",
+    "marks": [
+     {
+      "form": "patience",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "plenty",
+    "pos": "n.",
+    "zh": "豐富；充足；大量",
+    "example_en": "There was plenty of food at the party to satisfy everyone.",
+    "example_zh": "晚會上有很多食物可以滿足每個人。",
+    "marks": [
+     {
+      "form": "plenty",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "preparation",
+    "pos": "n.",
+    "zh": "準備；預備",
+    "example_en": "Preparation is key to success in any endeavor.",
+    "example_zh": "準備是任何努力取得成功的關鍵。",
+    "marks": [
+     {
+      "form": "preparation",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "responsibility",
+    "pos": "n.",
+    "zh": "責任",
+    "example_en": "Taking responsibility for one's actions is a sign of maturity.",
+    "example_zh": "對自己的行為負責是成熟的標誌。",
+    "marks": [
+     {
+      "form": "responsibility",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 25
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "sigh",
+    "pos": "n.",
+    "zh": "嘆氣；嘆息",
+    "example_en": "She let out a sigh of relief after finishing her exams.",
+    "example_zh": "考試結束後，她鬆了口氣。",
+    "marks": [
+     {
+      "form": "sigh",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,612 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U46",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "A young boy named Little John lived in a small village with his father. ",
+      "zh": "一個名叫小約翰的男孩和父親住在一座小村莊裡。"
+     },
+     {
+      "en": "Little John's father was a hardworking man who had a ceramic shop in the village.",
+      "zh": "小約翰的父親是個勤奮的人，在村裡經營一家陶器店。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Due to the electronic revolution, many people started buying electronic devices instead of ceramic goods. ",
+      "zh": "由於電子革命，許多人開始購買電子產品，而不再買陶器。"
+     },
+     {
+      "en": "This greatly affected Little John's father's business. ",
+      "zh": "這對小約翰父親的生意造成了很大的影響。"
+     },
+     {
+      "en": "With the rent due and sales cycling up and down, mostly down, the shop was struggling to survive. ",
+      "zh": "房租到期，銷售額起起伏伏，而且多半往下跌，店鋪勉力求生。"
+     },
+     {
+      "en": "More and more shops were affected, like bacteria spreading throughout a body, and cobwebs began to web the corners of empty shelves. ",
+      "zh": "越來越多店鋪受到影響，就像細菌在身體裡擴散一樣，空蕩蕩的架子角落也開始結滿蜘蛛網。"
+     },
+     {
+      "en": "Many shop owners were losing business and became drunks. ",
+      "zh": "許多店主生意做不下去，成了酒鬼。"
+     },
+     {
+      "en": "John's father, however, did not let the setbacks upset him, but remained positive and determined. ",
+      "zh": "然而，約翰的父親沒有讓挫折使他沮喪，反而保持樂觀與堅定。"
+     },
+     {
+      "en": "Encouraged by his father, Little John also tried to help in any way he could. ",
+      "zh": "受到父親的鼓勵，小約翰也盡力幫忙。"
+     },
+     {
+      "en": "He offered to edit the shop's website to attract more customers. ",
+      "zh": "他主動提出要編輯店鋪的網站，以吸引更多顧客。"
+     },
+     {
+      "en": "He knew that a strong online presence could help renew interest in the ceramic shop.",
+      "zh": "他知道，強大的網路曝光能幫助人們重新對陶器店產生興趣。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One evening, as Little John and his father were about to dine on their favorite soup made with peas, they heard a loud noise coming from the shop, as if something had just exploded. ",
+      "zh": "一天晚上，小約翰和父親正準備享用他們最喜歡的豌豆湯時，聽見店裡傳來一聲巨響，彷彿有什麼東西剛剛爆炸了。"
+     },
+     {
+      "en": "They rushed to the source of the sound and found that the pipes had burst, causing water to flood the entire store.",
+      "zh": "他們衝向聲音的來源，發現水管爆裂，水淹了整間店。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Seeing what had happened, Little John's father remained calm and even joked, “What a mess! ",
+      "zh": "看到眼前的景象，小約翰的父親依然冷靜，甚至開玩笑說：「真是一團亂！"
+     },
+     {
+      "en": "But we are lucky—this is only a burst pipe, not a murder.” ",
+      "zh": "不過我們很幸運——這只是水管爆裂，不是謀殺案。」"
+     },
+     {
+      "en": "Then a plumber was called; John had memorized the plumber's number from a sticker by the phone. ",
+      "zh": "接著他們叫了水電工；約翰早就記住了電話旁貼紙上的水電工號碼。"
+     },
+     {
+      "en": "While they waited, John used a pail to drain the excess water, and it somewhat worked. ",
+      "zh": "等待期間，約翰用一個水桶舀出多餘的水，還算有些效果。"
+     },
+     {
+      "en": "He kept draining water until the plumber arrived.",
+      "zh": "他一直舀水，直到水電工抵達。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "The unexpected incident did not discourage Little John. ",
+      "zh": "這場意外並沒有讓小約翰灰心。"
+     },
+     {
+      "en": "He continued to work on his website. ",
+      "zh": "他繼續經營他的網站。"
+     },
+     {
+      "en": "One day, a famous editor stumbled upon the website and was impressed by Little John's creativity and skill. ",
+      "zh": "有一天，一位知名的編輯偶然發現了這個網站，對小約翰的創意與能力印象深刻。"
+     },
+     {
+      "en": "The editor decided to write a fable about Little John and his father, in which a small clay creature came to life to help them, highlighting their resilience and their fight for justice against unfair competition.",
+      "zh": "這位編輯決定寫一篇關於小約翰和他父親的寓言，故事中一個小小的黏土生物活了過來幫助他們，凸顯了他們的韌性，以及他們對抗不公平競爭、爭取正義的奮鬥。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The fable became widely popular, and people from all over the country started visiting the little village to meet Little John and his father. ",
+      "zh": "這篇寓言廣受歡迎，全國各地的人都開始造訪這座小村莊，想見見小約翰和他的父親。"
+     },
+     {
+      "en": "The ceramic shop flourished once again, and the father-and-son duo became known as the heroes who revived the dying industry. ",
+      "zh": "陶器店再度興旺起來，這對父子也成了讓垂死產業起死回生的英雄。"
+     },
+     {
+      "en": "They were no longer seen as victims of the electronic revolution but as a courageous team who defied the odds. ",
+      "zh": "他們不再被視為電子革命的受害者，而是一支勇敢挑戰逆境的團隊。"
+     },
+     {
+      "en": "Not even the devil himself could hold them back.",
+      "zh": "就連魔鬼本人也無法阻擋他們。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Flame Rekindled at the Ceramic Shop",
+  "title_zh": "陶器店重燃的火焰",
+  "unit": 46,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "ceramic",
+    "pos": "adj.",
+    "zh": "陶器的；製陶藝術的",
+    "example_en": "The ceramic vase was beautifully crafted.",
+    "example_zh": "陶瓷花瓶做工精美。",
+    "marks": [
+     {
+      "form": "ceramic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "due",
+    "pos": "adj.",
+    "zh": "應支付的；欠款的",
+    "example_en": "The assignment is due next week, so make sure to submit it on time.",
+    "example_zh": "作業將於下週到期，因此請務必按時繳交。",
+    "marks": [
+     {
+      "form": "due",
+      "occurrence": 2,
+      "page": 2,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "electronic",
+    "pos": "adj.",
+    "zh": "電子的",
+    "example_en": "The electronic device malfunctioned and stopped working.",
+    "example_zh": "電子裝置發生故障並停止工作。",
+    "marks": [
+     {
+      "form": "electronic",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "affect",
+    "pos": "v.",
+    "zh": "影響",
+    "example_en": "His behavior began to affect the overall atmosphere of the room.",
+    "example_zh": "他的行為開始影響房間的整體氣氛。",
+    "marks": [
+     {
+      "form": "affected",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "cycle",
+    "pos": "v.",
+    "zh": "循環；輪轉；騎乘",
+    "example_en": "He cycles to work every day to stay fit.",
+    "example_zh": "他每天騎腳踏車上班以保持健康。",
+    "marks": [
+     {
+      "form": "cycling",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "dine",
+    "pos": "v.",
+    "zh": "進餐；用餐",
+    "example_en": "They decided to dine at their favorite restaurant for their anniversary.",
+    "example_zh": "他們決定在他們最喜歡的餐廳用餐慶祝他們的週年紀念日。",
+    "marks": [
+     {
+      "form": "dine",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "drain",
+    "pos": "v.",
+    "zh": "排出（液體）",
+    "example_en": "The water started to drain slowly in the clogged sink.",
+    "example_zh": "水開始在堵塞的水槽中緩慢流出。",
+    "marks": [
+     {
+      "form": "drain",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "edit",
+    "pos": "v.",
+    "zh": "編輯；校訂",
+    "example_en": "She had to edit her essay to improve its clarity and structure.",
+    "example_zh": "她不得不編輯她的文章以提高其清晰度和結構。",
+    "marks": [
+     {
+      "form": "edit",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 7,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "explode",
+    "pos": "v.",
+    "zh": "使爆炸",
+    "example_en": "Bombs were exploding all around the city.",
+    "example_zh": "炸彈在城市各處爆炸。",
+    "marks": [
+     {
+      "form": "exploded",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 33
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "memorize",
+    "pos": "v.",
+    "zh": "記住；背熟（美式拼字）",
+    "example_en": "She had to memorize a long list of vocabulary words for the exam.",
+    "example_zh": "為了考試，她不得不背熟一長串單字。",
+    "marks": [
+     {
+      "form": "memorized",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "remain",
+    "pos": "v.",
+    "zh": "剩下；餘留；保持",
+    "example_en": "Despite the challenges, he remained determined to achieve his goals.",
+    "example_zh": "儘管困難重重，他仍然決心實現自己的目標。",
+    "marks": [
+     {
+      "form": "remained",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 5,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "renew",
+    "pos": "v.",
+    "zh": "換新；修補",
+    "example_en": "They decided to renew their gym membership for another year.",
+    "example_zh": "他們決定再續一年的健身房會員資格。",
+    "marks": [
+     {
+      "form": "renew",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 8,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "upset",
+    "pos": "v.",
+    "zh": "使心煩意亂；翻倒；傾覆",
+    "example_en": "It upset him that nobody had bothered to tell him about it.",
+    "example_zh": "沒有人費心告訴他這件事，這讓他很不安。",
+    "marks": [
+     {
+      "form": "upset",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 5,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "web",
+    "pos": "v.",
+    "zh": "（蜘蛛等）結網於；形成網狀",
+    "example_en": "The spider began to web the corner of the window.",
+    "example_zh": "蜘蛛開始在窗角結網。",
+    "marks": [
+     {
+      "form": "web",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "bacterium",
+    "pos": "n.",
+    "zh": "細菌",
+    "example_en": "A bacterium is a microscopic organism that can be found almost anywhere.",
+    "example_zh": "細菌是一種幾乎無所不在的微觀生物。",
+    "marks": [
+     {
+      "form": "bacteria",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "creature",
+    "pos": "n.",
+    "zh": "生物；動物",
+    "example_en": "The mythical creature was depicted as a fierce dragon.",
+    "example_zh": "神話中的生物被描繪成一條兇猛的龍。",
+    "marks": [
+     {
+      "form": "creature",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "devil",
+    "pos": "n.",
+    "zh": "魔鬼；惡魔",
+    "example_en": "The devil is often portrayed as a symbol of evil.",
+    "example_zh": "魔鬼經常被描繪成邪惡的象徵。",
+    "marks": [
+     {
+      "form": "devil",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "drunk",
+    "pos": "n.",
+    "zh": "醉漢；酒鬼；酒宴；鬧飲",
+    "example_en": "The party was wild, with laughter and cheers filling the air as the drunks danced and sang into the early hours of the morning.",
+    "example_zh": "聚會很瘋狂，空氣中充滿了笑聲和歡呼聲，醉漢們載歌載舞，直到凌晨。",
+    "marks": [
+     {
+      "form": "drunks",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 4,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "editor",
+    "pos": "n.",
+    "zh": "編者；校訂者",
+    "example_en": "The editor reviewed the manuscript for grammatical errors.",
+    "example_zh": "編輯審閱了手稿中的語法錯誤。",
+    "marks": [
+     {
+      "form": "editor",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "fable",
+    "pos": "n.",
+    "zh": "寓言",
+    "example_en": "The fable taught a moral lesson through an imaginative story.",
+    "example_zh": "這個寓言透過一個富有想像力的故事傳達了道德寓意。",
+    "marks": [
+     {
+      "form": "fable",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "justice",
+    "pos": "n.",
+    "zh": "正義；公平",
+    "example_en": "Justice must be served for the victims of the crime.",
+    "example_zh": "必須為罪行的受害者伸張正義。",
+    "marks": [
+     {
+      "form": "justice",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 32
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "murder",
+    "pos": "n.",
+    "zh": "謀殺；兇殺",
+    "example_en": "The detective was investigating a murder.",
+    "example_zh": "偵探正在調查一起謀殺案。",
+    "marks": [
+     {
+      "form": "murder",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "pail",
+    "pos": "n.",
+    "zh": "桶；提桶",
+    "example_en": "She filled the pail with water from the well.",
+    "example_zh": "她用井裡的水裝滿桶。",
+    "marks": [
+     {
+      "form": "pail",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "pea",
+    "pos": "n.",
+    "zh": "豌豆",
+    "example_en": "They enjoyed fresh peas from their garden for dinner.",
+    "example_zh": "他們享用了自家花園裡的新鮮豌豆作為晚餐。",
+    "marks": [
+     {
+      "form": "peas",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 18
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U41",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the world of science, every discovery is a step toward understanding the universe. ",
+      "zh": "在科學的世界裡，每一項發現都是邁向理解宇宙的一步。"
+     },
+     {
+      "en": "Imagine a traveler exploring the mysteries of nature, eager to learn. ",
+      "zh": "想像一位旅行者正在探索大自然的奧祕，渴望學習新知。"
+     },
+     {
+      "en": "The engine of curiosity drives scientists to look beyond what is visible. ",
+      "zh": "好奇心這具引擎，驅使科學家去探看肉眼可見之外的事物。"
+     },
+     {
+      "en": "They often unite their efforts, collaborating to achieve results greater than what one person can accomplish alone. ",
+      "zh": "他們經常團結力量、彼此合作，取得比一個人單獨努力更豐碩的成果。"
+     },
+     {
+      "en": "When they reach a breakthrough together, a team of scientists hugs one another warmly to celebrate.",
+      "zh": "當他們一起取得突破時，一整隊科學家會熱情地互相擁抱慶祝。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Various methods are used to gather data. ",
+      "zh": "人們運用各種方法來蒐集資料。"
+     },
+     {
+      "en": "Some experiments can be quite automatic, relying on machines to perform tasks with precision.",
+      "zh": "有些實驗相當自動化，仰賴機器精準地執行工作。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The essential equipment is usually expensive but worth every penny. ",
+      "zh": "必要的設備通常很昂貴，卻值得花每一分錢。"
+     },
+     {
+      "en": "For instance, a scientist may set up an engine to analyze samples without constant supervision. ",
+      "zh": "舉例來說，科學家可能會架設一具引擎來分析樣本，不需要時時在旁監督。"
+     },
+     {
+      "en": "However, not all results are clear-cut; sometimes a rumor of a breakthrough makes scientists whistle with excitement and creates a stir, only for the excitement to fade when the truth is revealed.",
+      "zh": "然而，並非所有結果都一清二楚；有時一則關於突破的傳言，會讓科學家興奮得吹起口哨、引起一陣騷動，卻在真相揭曉時讓興奮隨之消退。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In a laboratory, you might find boots to protect feet from spills, an axe for chopping materials, bubble wrap for packing fragile items, a sharp knife to slice experimental materials, and test strips to determine the pH value of a liquid sample. ",
+      "zh": "在實驗室裡，你可能會看到保護雙腳免於潑濺的靴子、用來砍切材料的斧頭、包裝易碎物品的氣泡布、用來切開實驗材料的鋒利刀子，以及測定液體樣本酸鹼值的試紙。"
+     },
+     {
+      "en": "When conducting research, scientists spin like tops, busy with lab routines such as mixing the contents of beakers, observing reactions, and even cleaning up litter and mopping the floor to maintain a clean workspace and prevent contamination of their findings.",
+      "zh": "做研究時，科學家忙得像旋轉的陀螺，處理各種實驗室日常工作，例如攪拌燒杯裡的內容物、觀察反應，甚至清理垃圾、拖地，以維持工作環境整潔，避免研究發現受到汙染。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As they work, they often toss ideas around, seeking different perspectives. ",
+      "zh": "工作時，他們經常互相拋出各種想法，尋求不同的觀點。"
+     },
+     {
+      "en": "This brainstorming can lead to innovative solutions for scientists to choose from, much as voters choose among candidates in an election. ",
+      "zh": "這種腦力激盪能帶來創新的解決方案供科學家選擇，就像選民在選舉中從候選人當中做出選擇一樣。"
+     },
+     {
+      "en": "The volume of data collected can be overwhelming, but it is essential for understanding complex systems.",
+      "zh": "蒐集到的資料量可能龐大得令人難以招架，但它對於理解複雜的系統不可或缺。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Nature itself offers lessons in survival as well. ",
+      "zh": "大自然本身也同樣教導我們生存的功課。"
+     },
+     {
+      "en": "For instance, birds that flock together might demonstrate how teamwork leads to success. ",
+      "zh": "舉例來說，成群飛行的鳥，或許正展現了團隊合作如何帶來成功。"
+     },
+     {
+      "en": "Observing such phenomena can provide valuable insights into the wisdom of ecological balance. ",
+      "zh": "觀察這類現象，能讓我們寶貴地洞察生態平衡的智慧。"
+     },
+     {
+      "en": "The changing seasons can also serve as a metaphor for the fate of discoveries. ",
+      "zh": "四季更迭，也可以成為發現之命運的隱喻。"
+     },
+     {
+      "en": "Just as a cherry tree blooms and then sheds its fruit, research can lead to fruitful outcomes or unexpected challenges. ",
+      "zh": "就像櫻桃樹先開花、後落果，研究可能帶來豐碩的成果，也可能帶來意想不到的挑戰。"
+     },
+     {
+      "en": "It is crucial to keep a calm temper and embrace both success and failure.",
+      "zh": "保持平靜的脾氣，坦然擁抱成功與失敗，是非常重要的。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "As technology evolves, so does the way we share our findings. ",
+      "zh": "隨著科技演進，我們分享研究發現的方式也跟著改變。"
+     },
+     {
+      "en": "The media plays a significant role in informing the public about scientific advancements. ",
+      "zh": "媒體在向大眾傳達科學進展方面，扮演著重要的角色。"
+     },
+     {
+      "en": "A well-communicated discovery can shine like a jewel in the vast landscape of knowledge.",
+      "zh": "一項溝通良好的發現，能在知識的廣袤版圖中如寶石般閃耀。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "In conclusion, the journey of scientific exploration is filled with twists and turns. ",
+      "zh": "總而言之，科學探索之旅充滿了曲折與轉折。"
+     },
+     {
+      "en": "By examining our surroundings, we can learn to present knowledge in a way that is accessible to everyone. ",
+      "zh": "透過檢視我們周遭的環境，我們能學會以人人都能理解的方式呈現知識。"
+     },
+     {
+      "en": "Each step, however small, brings us closer to understanding the world.",
+      "zh": "每一步，無論多麼微小，都讓我們更接近理解這個世界。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Journey of Discovery in Science",
+  "title_zh": "科學探索之旅",
+  "unit": 41,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "automatic",
+    "pos": "adj.",
+    "zh": "自動的；習慣性的",
+    "example_en": "The automatic doors opened as we approached the entrance.",
+    "example_zh": "當我們接近入口時，自動門開啟了。",
+    "marks": [
+     {
+      "form": "automatic",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "cherry",
+    "pos": "n. adj.",
+    "zh": "櫻桃；櫻桃口味的；鮮紅色的",
+    "example_en": "She picked a ripe cherry from the tree and enjoyed its sweetness.",
+    "example_zh": "她從樹上摘下一顆成熟的櫻桃，享受著它的甜美。",
+    "marks": [
+     {
+      "form": "cherry",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "various",
+    "pos": "adj.",
+    "zh": "各種各樣的；好幾個的",
+    "example_en": "There were various options to choose from.",
+    "example_zh": "有多種選擇可供選擇。",
+    "marks": [
+     {
+      "form": "Various",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 0
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "flock",
+    "pos": "v.",
+    "zh": "聚集；成群地去（或來）",
+    "example_en": "During the migration season, many birds flock together for the long journey to warmer climates.",
+    "example_zh": "在遷徙季節，許多鳥類聚集在一起，踏上前往溫暖氣候的長途旅行。",
+    "marks": [
+     {
+      "form": "flock",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "hug",
+    "pos": "v.",
+    "zh": "摟抱",
+    "example_en": "He hugged her tightly to comfort her.",
+    "example_zh": "他緊緊擁抱她以給她安慰。",
+    "marks": [
+     {
+      "form": "hugs",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "mop",
+    "pos": "v.",
+    "zh": "拖洗；擦去",
+    "example_en": "She wiped all the surfaces and mopped the floor.",
+    "example_zh": "她擦拭了所有表面並拖了地板。",
+    "marks": [
+     {
+      "form": "mopping",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 26
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "slice",
+    "pos": "v.",
+    "zh": "切成薄片",
+    "example_en": "He carefully sliced the loaf of bread for sandwiches.",
+    "example_zh": "他小心翼翼地把麵包切成薄片作為三明治。",
+    "marks": [
+     {
+      "form": "slice",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 27
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "spin",
+    "pos": "v.",
+    "zh": "使（陀螺等）旋轉",
+    "example_en": "The DJ made the crowd spin on the dance floor with upbeat music.",
+    "example_zh": "DJ 用歡快的音樂讓人群在舞池中旋轉。",
+    "marks": [
+     {
+      "form": "spin",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "toss",
+    "pos": "v.",
+    "zh": "拋；扔；投",
+    "example_en": "They played catch and tossed the ball back and forth.",
+    "example_zh": "他們玩接球遊戲，把球來回拋接。",
+    "marks": [
+     {
+      "form": "toss",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "unite",
+    "pos": "v.",
+    "zh": "統一；使團結",
+    "example_en": "The team worked together to unite different ideas and perspectives.",
+    "example_zh": "該團隊通力合作，統一了不同的想法和觀點。",
+    "marks": [
+     {
+      "form": "unite",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "whistle",
+    "pos": "v.",
+    "zh": "吹口哨；鳴笛",
+    "example_en": "He whistled to signal the start of the race.",
+    "example_zh": "他吹響了比賽開始的哨子。",
+    "marks": [
+     {
+      "form": "whistle",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "axe",
+    "pos": "n.",
+    "zh": "斧頭 （同 ax）",
+    "example_en": "He used an axe to chop firewood for the winter.",
+    "example_zh": "他用斧頭砍柴過冬。",
+    "marks": [
+     {
+      "form": "axe",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "boot",
+    "pos": "n.",
+    "zh": "（長筒）靴",
+    "example_en": "She laced up her boots before going for a hike.",
+    "example_zh": "她在去遠足前繫好靴子。",
+    "marks": [
+     {
+      "form": "boots",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "discovery",
+    "pos": "n.",
+    "zh": "發現",
+    "example_en": "The scientist made a groundbreaking discovery in the field of medicine.",
+    "example_zh": "這位科學家在醫學領域有了突破性的發現。",
+    "marks": [
+     {
+      "form": "discovery",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "election",
+    "pos": "n.",
+    "zh": "選舉",
+    "example_en": "People eagerly participated in the election to choose their leaders.",
+    "example_zh": "人們熱切地參加選舉以選出他們的領導人。",
+    "marks": [
+     {
+      "form": "election",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "engine",
+    "pos": "n.",
+    "zh": "引擎",
+    "example_en": "The engine of the car roared to life as he turned the key.",
+    "example_zh": "他轉動鑰匙時，汽車的引擎轟鳴起來。",
+    "marks": [
+     {
+      "form": "engine",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "fate",
+    "pos": "n.",
+    "zh": "命運",
+    "example_en": "She wondered what fate had in store for her.",
+    "example_zh": "她想知道命運為她準備了什麼。",
+    "marks": [
+     {
+      "form": "fate",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "jewel",
+    "pos": "n.",
+    "zh": "寶石",
+    "example_en": "The necklace sparkled with precious jewels.",
+    "example_zh": "項鍊上鑲嵌著珍貴的珠寶，閃閃發光。",
+    "marks": [
+     {
+      "form": "jewel",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "litter",
+    "pos": "n.",
+    "zh": "廢棄物；零亂之物",
+    "example_en": "He picked up the litter and disposed of it in the trash bin.",
+    "example_zh": "他把垃圾撿起來扔進了垃圾桶。",
+    "marks": [
+     {
+      "form": "litter",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "media",
+    "pos": "n.",
+    "zh": "媒介物；新聞媒介",
+    "example_en": "The media reported on the latest news and events.",
+    "example_zh": "媒體報導了最新的訊息和事件。",
+    "marks": [
+     {
+      "form": "media",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "penny",
+    "pos": "n.",
+    "zh": "便士；一便士硬幣",
+    "example_en": "She found a penny on the ground and picked it up for good luck.",
+    "example_zh": "她在地上發現一枚一便士硬幣，便撿起來討個好運。",
+    "marks": [
+     {
+      "form": "penny",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "rumor",
+    "pos": "n.",
+    "zh": "謠言；謠傳 （美式拼字）",
+    "example_en": "The rumor spread like wildfire throughout the town.",
+    "example_zh": "謠言像野火一樣傳遍了整個小鎮。",
+    "marks": [
+     {
+      "form": "rumor",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "stir",
+    "pos": "n.",
+    "zh": "撥動；攪拌",
+    "example_en": "She gave the soup a stir with a spoon and blended the flavors.",
+    "example_zh": "她用湯匙攪拌了一下湯，讓味道融合。",
+    "marks": [
+     {
+      "form": "stir",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "strip",
+    "pos": "n.",
+    "zh": "條；帶；脫衣舞",
+    "example_en": "He bought a strip of colorful lights to decorate his room.",
+    "example_zh": "他買了一條彩色燈條來裝飾房間。",
+    "marks": [
+     {
+      "form": "strips",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 32
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "survival",
+    "pos": "n.",
+    "zh": "倖存；殘存",
+    "example_en": "The survival skills he learned in the wilderness helped him overcome challenges.",
+    "example_zh": "他在荒野中學到的生存技能幫助他克服了挑戰。",
+    "marks": [
+     {
+      "form": "survival",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "temper",
+    "pos": "n.",
+    "zh": "情緒；脾氣；暴躁",
+    "example_en": "He lost his temper and shouted in frustration.",
+    "example_zh": "他發了脾氣，沮喪地大叫起來。",
+    "marks": [
+     {
+      "form": "temper",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 5,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "traveler",
+    "pos": "n.",
+    "zh": "旅客；遊客 （美式拼字）",
+    "example_en": "The traveler embarked on an exciting journey to explore new places.",
+    "example_zh": "這位旅行者踏上了探索新地方的令人興奮的旅程。",
+    "marks": [
+     {
+      "form": "traveler",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "volume",
+    "pos": "n.",
+    "zh": "卷；冊；音量；容量",
+    "example_en": "The volume of the music was turned up for the party.",
+    "example_zh": "派對的音樂音量調大了。",
+    "marks": [
+     {
+      "form": "volume",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "wisdom",
+    "pos": "n.",
+    "zh": "智慧；才智；名言",
+    "example_en": "She shared her wisdom and knowledge with the younger generation.",
+    "example_zh": "她與年輕一代分享她的智慧和知識。",
+    "marks": [
+     {
+      "form": "wisdom",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "wrap",
+    "pos": "n.",
+    "zh": "覆蓋物",
+    "example_en": "We stock a wide range of cards and gift wrap.",
+    "example_zh": "我們備有各種卡片和禮品包裝。",
+    "marks": [
+     {
+      "form": "wrap",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 18
+     }
+    ]
+   }
+  ]
+ }
+}

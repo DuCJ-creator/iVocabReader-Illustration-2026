@@ -1,0 +1,661 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U29",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Maria was a liberal young woman with big dreams and great ambition. ",
+      "zh": "瑪麗亞是一位思想開放的年輕女子，懷抱著遠大的夢想和強烈的企圖心。"
+     },
+     {
+      "en": "She had just graduated from a university with a degree in literature. ",
+      "zh": "她剛從大學畢業，拿到文學學位。"
+     },
+     {
+      "en": "Her dream was to become a famous author and share her stories with the world. ",
+      "zh": "她的夢想是成為一位著名的作家，和全世界分享她的故事。"
+     },
+     {
+      "en": "Maria was a romantic at heart, so she loved to write romance novels and stories about the glory of everyday heroes.",
+      "zh": "瑪麗亞骨子裡是個浪漫的人，所以她喜歡寫愛情小說，以及關於平凡英雄榮耀的故事。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, Maria visited the city aquarium. ",
+      "zh": "有一天，瑪麗亞去參觀了市立水族館。"
+     },
+     {
+      "en": "When she was little, she had dreamed of being part of the navy crew.",
+      "zh": "她小時候曾夢想成為海軍船員的一員。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Though the dream didn’t come true, she thought the aquarium was a peaceful place where she could think and write. ",
+      "zh": "雖然那個夢想沒有成真，她覺得水族館是個寧靜的地方，可以讓她思考和寫作。"
+     },
+     {
+      "en": "As she watched the fish swim, a bright ray of sunlight shone through the water, inspiring her with new ideas for her stories. ",
+      "zh": "她看著魚兒游動，一道明亮的陽光穿透水面，啟發了她故事的新想法。"
+     },
+     {
+      "en": "She quickly opened her bag, which she had zipped shut, pulled out her notebook, clipped back her hair, and started writing.",
+      "zh": "她迅速打開她拉上拉鍊的包包，拿出筆記本，把頭髮夾到腦後，開始寫作。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "After spending a few hours at the aquarium, Maria realized it was time to go home. ",
+      "zh": "在水族館待了幾個小時後，瑪麗亞意識到該回家了。"
+     },
+     {
+      "en": "She decided to exit through the gift shop, where she noticed a musical box on sale. ",
+      "zh": "她決定從禮品店離開，在那裡她注意到一個特價的音樂盒。"
+     },
+     {
+      "en": "If only the shop had discounted the musical box, she might have been able to afford it, but she admired its beauty nonetheless.",
+      "zh": "要是店家把音樂盒打了折，她或許就買得起了，但她依然欣賞它的美。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "On her way home, Maria saw a hawk soaring high in the sky. ",
+      "zh": "在回家的路上，瑪麗亞看見一隻老鷹在高空翱翔。"
+     },
+     {
+      "en": "It reminded her of the freedom she felt when she wrote. ",
+      "zh": "那讓她想起寫作時感受到的自由。"
+     },
+     {
+      "en": "She dreamed of a life where she could write without any concern for money or time. ",
+      "zh": "她夢想著一種生活，能不必擔心金錢或時間地寫作。"
+     },
+     {
+      "en": "This ideal kept her motivated.",
+      "zh": "這個理想讓她一直保持動力。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "When Maria arrived home, she was greeted by her mother, who worked as a maid. ",
+      "zh": "瑪麗亞回到家時，迎接她的是她的母親，她母親的工作是女傭。"
+     },
+     {
+      "en": "Her mother had always shown her concern and supported Maria’s dreams, even though life was not easy for them.",
+      "zh": "她母親一直關心她、支持她的夢想，儘管她們的生活並不容易。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Maria pitied her mother’s hard work and promised herself that she would one day provide a better life for her.",
+      "zh": "瑪麗亞心疼母親的辛勞，並向自己保證，有一天她會為母親帶來更好的生活。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Maria spent the evening working on her novel. ",
+      "zh": "瑪麗亞用整個晚上寫她的小說。"
+     },
+     {
+      "en": "She felt the balance between her ambition and her family’s needs was delicate. ",
+      "zh": "她覺得她的企圖心和家庭需求之間的平衡很微妙。"
+     },
+     {
+      "en": "However, she was determined to succeed with the superior quality of her writing, which was also the way she planned to loosen the grip of their struggles and find a path to a brighter future.",
+      "zh": "然而，她決心靠著她作品的優越品質獲得成功，那也是她打算鬆開困境束縛、找到通往更光明未來之路的方法。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "Finally, the day came when Maria received an acceptance letter from a well-known publisher. ",
+      "zh": "終於，那一天來了，瑪麗亞收到了一家知名出版社的錄取信。"
+     },
+     {
+      "en": "Her hard work had paid off, and her dreams were starting to become reality. ",
+      "zh": "她的努力有了回報，她的夢想開始成真。"
+     },
+     {
+      "en": "Her muscles tensed with excitement as she read the letter aloud to her mother.",
+      "zh": "她大聲把信讀給母親聽時，肌肉因興奮而繃緊。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "Maria’s first book became a bestseller, and she quickly gained a reputation as a talented author. ",
+      "zh": "瑪麗亞的第一本書成了暢銷書，她很快就贏得了才華洋溢作家的名聲。"
+     },
+     {
+      "en": "Her success allowed her to provide a better life for her family. ",
+      "zh": "她的成功讓她能為家人帶來更好的生活。"
+     },
+     {
+      "en": "The struggles of the past began to vanish, replaced by the happiness and security they had always dreamed of. ",
+      "zh": "過去的掙扎開始消散，取而代之的是她們一直夢想的幸福與安穩。"
+     },
+     {
+      "en": "Her ambition and the support of her loved ones had led her to success.",
+      "zh": "她的企圖心和所愛之人的支持，帶領她走向成功。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Ambitious Author's Journey",
+  "title_zh": "有抱負的作家之旅",
+  "unit": 29,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "liberal",
+    "pos": "adj.",
+    "zh": "自由主義的",
+    "example_en": "She holds liberal views on social and political issues.",
+    "example_zh": "她在社會和政治問題上持有自由主義觀點。",
+    "marks": [
+     {
+      "form": "liberal",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "musical",
+    "pos": "adj.",
+    "zh": "音樂的",
+    "example_en": "He has a musical talent and can play multiple instruments.",
+    "example_zh": "他有音樂天賦，能演奏多種樂器。",
+    "marks": [
+     {
+      "form": "musical",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "superior",
+    "pos": "adj.",
+    "zh": "優秀的；上等的",
+    "example_en": "She believes her work is of superior quality compared to others.",
+    "example_zh": "她相信自己的作品品質優於他人。",
+    "marks": [
+     {
+      "form": "superior",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "clip",
+    "pos": "v.",
+    "zh": "剪；修剪；剪短；剪除",
+    "example_en": "She carefully clipped the flowers from her garden to create a beautiful bouquet.",
+    "example_zh": "她小心翼翼地從花園裡剪下花朵，製作出一束美麗的花束。",
+    "marks": [
+     {
+      "form": "clipped",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "discount",
+    "pos": "v.",
+    "zh": "將…打折扣",
+    "example_en": "The store manager decided to discount the price of the item to attract more customers.",
+    "example_zh": "商店經理決定為商品打折，以吸引更多顧客。",
+    "marks": [
+     {
+      "form": "discounted",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "exit",
+    "pos": "v.",
+    "zh": "出去；離去；退去",
+    "example_en": "They exited the building through the main entrance.",
+    "example_zh": "他們從正門離開大樓。",
+    "marks": [
+     {
+      "form": "exit",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "graduate",
+    "pos": "v.",
+    "zh": "畢業",
+    "example_en": "She recently graduated from university with a degree in engineering.",
+    "example_zh": "她最近從大學畢業，獲得了工程學位。",
+    "marks": [
+     {
+      "form": "graduated",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "loosen",
+    "pos": "v.",
+    "zh": "鬆開；解開",
+    "example_en": "He loosened the screws to dismantle the furniture.",
+    "example_zh": "他鬆開螺絲，拆掉家具。",
+    "marks": [
+     {
+      "form": "loosen",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "pity",
+    "pos": "v.",
+    "zh": "憐憫；同情",
+    "example_en": "I couldn't help but pity the stray dog shivering in the cold rain.",
+    "example_zh": "我不禁憐憫這隻在冷雨中瑟瑟發抖的流浪狗。",
+    "marks": [
+     {
+      "form": "pitied",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "vanish",
+    "pos": "v.",
+    "zh": "使不見；使消失",
+    "example_en": "The magician made the rabbit vanish into thin air.",
+    "example_zh": "魔術師讓兔子憑空消失。",
+    "marks": [
+     {
+      "form": "vanish",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "zip",
+    "pos": "v.",
+    "zh": "拉上拉鍊",
+    "example_en": "She zipped up her jacket.",
+    "example_zh": "她拉上夾克的拉鍊。",
+    "marks": [
+     {
+      "form": "zipped",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "ambition",
+    "pos": "n.",
+    "zh": "野心；抱負",
+    "example_en": "He had a strong ambition to become a successful entrepreneur.",
+    "example_zh": "他有成為一名成功企業家的強烈抱負。",
+    "marks": [
+     {
+      "form": "ambition",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "aquarium",
+    "pos": "n.",
+    "zh": "養魚缸；水族館",
+    "example_en": "They visited the aquarium to see the diverse marine life.",
+    "example_zh": "他們參觀了水族館，觀看了多樣化的海洋生物。",
+    "marks": [
+     {
+      "form": "aquarium",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "author",
+    "pos": "n.",
+    "zh": "作者；作家",
+    "example_en": "The author published several bestselling novels.",
+    "example_zh": "作者出版了多部暢銷小說。",
+    "marks": [
+     {
+      "form": "author",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "balance",
+    "pos": "n.",
+    "zh": "平衡",
+    "example_en": "He maintained a balance between work and personal life.",
+    "example_zh": "他在工作和個人生活之間保持平衡。",
+    "marks": [
+     {
+      "form": "balance",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "concern",
+    "pos": "n.",
+    "zh": "關懷；擔心；憂慮",
+    "example_en": "The concern for the environment motivated them to start a recycling program.",
+    "example_zh": "對環境的關注促使他們開始回收計畫。",
+    "marks": [
+     {
+      "form": "concern",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "crew",
+    "pos": "n.",
+    "zh": "（飛機／輪船上的）全體工作人員；工作團隊",
+    "example_en": "The crew worked together to complete the construction project.",
+    "example_zh": "施工團隊齊心協力完成了建設計畫。",
+    "marks": [
+     {
+      "form": "crew",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "glory",
+    "pos": "n.",
+    "zh": "光榮；榮譽",
+    "example_en": "They basked in the glory of their team's victory.",
+    "example_zh": "他們沉浸在球隊勝利的榮耀中。",
+    "marks": [
+     {
+      "form": "glory",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "hawk",
+    "pos": "n.",
+    "zh": "鷹；隼",
+    "example_en": "The hawk soared high in the sky, searching for prey.",
+    "example_zh": "鷹在高空翱翔，尋找獵物。",
+    "marks": [
+     {
+      "form": "hawk",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "ideal",
+    "pos": "n.",
+    "zh": "理想",
+    "example_en": "He found it hard to live up to his high political ideals.",
+    "example_zh": "他發現很難實現他崇高的政治理想。",
+    "marks": [
+     {
+      "form": "ideal",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "maid",
+    "pos": "n.",
+    "zh": "侍女；女僕",
+    "example_en": "The maid cleaned the house and ensured it was spotless.",
+    "example_zh": "女僕打掃了房子，確保一塵不染。",
+    "marks": [
+     {
+      "form": "maid",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "muscle",
+    "pos": "n.",
+    "zh": "肌肉",
+    "example_en": "He trained regularly to build his muscle strength.",
+    "example_zh": "他定期訓練以增強肌肉力量。",
+    "marks": [
+     {
+      "form": "muscles",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "navy",
+    "pos": "n.",
+    "zh": "海軍；深藍色",
+    "example_en": "He served in the navy for several years before retiring.",
+    "example_zh": "退役前，他在海軍服役多年。",
+    "marks": [
+     {
+      "form": "navy",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "ray",
+    "pos": "n.",
+    "zh": "光線；輻射線",
+    "example_en": "The ray of sunlight illuminated the room.",
+    "example_zh": "陽光照亮了房間。",
+    "marks": [
+     {
+      "form": "ray",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "romantic",
+    "pos": "n.",
+    "zh": "浪漫的人；愛幻想者",
+    "example_en": "He was a romantic at heart and longed for adventure.",
+    "example_zh": "他骨子裡是一個浪漫的人，渴望冒險。",
+    "marks": [
+     {
+      "form": "romantic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 3
+     }
+    ]
+   }
+  ]
+ }
+}

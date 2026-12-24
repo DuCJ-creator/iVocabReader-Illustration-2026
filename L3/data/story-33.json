@@ -1,0 +1,708 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U33",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last weekend, my friends and I planned to hike in a nearby neighborhood.",
+      "zh": "上週末，我和朋友計畫在附近的社區健行。"
+     },
+     {
+      "en": "The main factor that made the neighborhood special was an old jail there.",
+      "zh": "讓這個社區與眾不同的主要因素，是那裡有一座舊監獄。"
+     },
+     {
+      "en": "The city had contracted a company to tear it down years ago, yet it still stood, a reminder of the neighborhood’s early origin.",
+      "zh": "市政府多年前就已承包給一家公司拆除它，但它至今仍矗立著，提醒人們這個社區的早期起源。"
+     },
+     {
+      "en": "Thus, there were not many tourists, which weakened its economy.",
+      "zh": "因此，這裡遊客不多，經濟也因此衰弱。"
+     },
+     {
+      "en": "For us, however, an adventure in a place with few tourists would be more manageable.",
+      "zh": "不過對我們來說，在遊客少的地方冒險會比較輕鬆可行。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The weather was perfect.",
+      "zh": "天氣完美無瑕。"
+     },
+     {
+      "en": "We started our hike early in the morning, eager and having skipped breakfast.",
+      "zh": "我們一大早就開始健行，興致勃勃，而且還跳過了早餐。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The path was well marked, making it easy for everyone to keep up.",
+      "zh": "小徑標示得很清楚，讓每個人都能輕鬆跟上。"
+     },
+     {
+      "en": "As we walked across a stadium, we bumped into some children playing pop music and dancing there.",
+      "zh": "當我們穿過一座體育場時，遇到了一些正在放流行音樂、跳舞的孩子。"
+     },
+     {
+      "en": "Their laughter echoed through the trees, which shaded the ground.",
+      "zh": "他們的笑聲在樹林間迴盪，樹木為地面遮住了陽光。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "As we hiked higher, the path became steeper, and we felt our legs getting stiff.",
+      "zh": "我們爬得越高，小徑越陡，雙腿也越來越僵硬。"
+     },
+     {
+      "en": "But the effort was worth it when we reached the top and saw the beautiful view.",
+      "zh": "但當我們抵達山頂、看到美麗的景色時，這一切努力都值得了。"
+     },
+     {
+      "en": "The sun was setting, and the sky was filled with brilliant colors.",
+      "zh": "太陽正在下山，天空布滿了絢麗的色彩。"
+     },
+     {
+      "en": "The glow of the sun reflecting on the water made us feel at peace.",
+      "zh": "陽光映照在水面上的光輝，讓我們感到內心平靜。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "On our way back, we took a gamble by taking a different route across the road, where we saw a truck crash into a fallen branch.",
+      "zh": "回程時，我們冒險選擇了另一條穿越馬路的路線，在那裡看到一輛卡車撞上倒下的樹枝。"
+     },
+     {
+      "en": "The truck was transporting several tons of gowns and dresses.",
+      "zh": "那輛卡車載運著好幾噸的禮服和洋裝。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Luckily, the driver only got some bruises on his brow and arms.",
+      "zh": "幸好，司機只有眉毛和手臂上有些瘀青。"
+     },
+     {
+      "en": "An inspector was checking the condition of the truck and decided that it needed a firm tug from a tow truck to move it away from the crash site.",
+      "zh": "一名檢查員正在檢查卡車的狀況，認為需要拖吊車用力拉一把，才能把卡車移離事故現場。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "As we continued, we found a lost puppy shivering under a bush and wagging its tail.",
+      "zh": "繼續往前走時，我們發現一隻迷路的小狗在灌木叢下發抖，搖著尾巴。"
+     },
+     {
+      "en": "We decided to help it, hoping to find its owner.",
+      "zh": "我們決定幫助牠，希望能找到牠的主人。"
+     },
+     {
+      "en": "We gently folded a blanket around it, carefully dosed it with a small amount of vitamins, and then carried it with us.",
+      "zh": "我們輕輕地把毯子摺好裹住牠，小心地餵牠少量維生素，然後抱著牠一起走。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "The day had been filled with little adventures and manageable challenges.",
+      "zh": "這一天充滿了小小的冒險和輕鬆可行的挑戰。"
+     },
+     {
+      "en": "We returned home tired but happy, grateful for the experiences we had shared.",
+      "zh": "我們回到家時雖然疲倦卻很快樂，感謝我們共同經歷的一切。"
+     },
+     {
+      "en": "Our hike had not only brought us closer to nature but also deepened our connection with the local community.",
+      "zh": "這次健行不僅讓我們更親近大自然，也加深了我們與當地社區的連結。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "We all agreed to plan another adventure soon, eager to explore more of the beautiful world around us.",
+      "zh": "我們都同意很快再計畫另一場冒險，渴望探索身邊更多美麗的世界。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Manageable Hike",
+  "title_zh": "輕鬆可行的健行",
+  "unit": 33,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "manageable",
+    "pos": "adj.",
+    "zh": "可控制的",
+    "example_en": "The workload was manageable, allowing her to complete tasks efficiently.",
+    "example_zh": "工作量是可控的，使她能夠高效地完成任務。",
+    "marks": [
+     {
+      "form": "manageable",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "pop",
+    "pos": "adj.",
+    "zh": "通俗的；流行的",
+    "example_en": "Many young people today like pop songs only.",
+    "example_zh": "如今很多年輕人都只喜歡流行歌曲。",
+    "marks": [
+     {
+      "form": "pop",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "stiff",
+    "pos": "adj.",
+    "zh": "硬的；挺的；拘謹的；不自然的",
+    "example_en": "The stiff breeze made it hard to walk.",
+    "example_zh": "強勁的風讓人寸步難行。",
+    "marks": [
+     {
+      "form": "stiff",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "bump",
+    "pos": "v.",
+    "zh": "碰；撞",
+    "example_en": "He accidentally bumped into the table, causing a slight disruption.",
+    "example_zh": "他不小心撞到桌子，造成一點小騷動。",
+    "marks": [
+     {
+      "form": "bumped",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "contract",
+    "pos": "v.",
+    "zh": "締結；訂契約；承包；收縮",
+    "example_en": "They plan to contract a professional designer to create the company's new logo.",
+    "example_zh": "他們計畫委託專業設計師設計公司的新標誌。",
+    "marks": [
+     {
+      "form": "contracted",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "crash",
+    "pos": "v.",
+    "zh": "碰撞；倒下；墜落",
+    "example_en": "The car crashed into a tree, causing significant damage.",
+    "example_zh": "汽車撞到一棵樹上，造成重大損失。",
+    "marks": [
+     {
+      "form": "crash",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "deepen",
+    "pos": "v.",
+    "zh": "使加深；使強烈；使變濃",
+    "example_en": "The investigation will deepen to uncover the truth.",
+    "example_zh": "調查將深入以揭開真相。",
+    "marks": [
+     {
+      "form": "deepened",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "dose",
+    "pos": "v.",
+    "zh": "（按劑量）給……服藥",
+    "example_en": "He was heavily dosed with painkillers.",
+    "example_zh": "他被餵了大劑量的止痛藥。",
+    "marks": [
+     {
+      "form": "dosed",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "echo",
+    "pos": "v.",
+    "zh": "發出回聲",
+    "example_en": "Her voice echoed in the empty hallway.",
+    "example_zh": "空蕩蕩的走廊裡迴盪著她的聲音。",
+    "marks": [
+     {
+      "form": "echoed",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "fold",
+    "pos": "v.",
+    "zh": "摺疊；對摺",
+    "example_en": "She carefully folded the clothes and placed them in the drawer.",
+    "example_zh": "她小心翼翼地把衣服疊好，放進抽屜裡。",
+    "marks": [
+     {
+      "form": "folded",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "hike",
+    "pos": "v.",
+    "zh": "徒步旅行",
+    "example_en": "We decided to hike to the top of the mountain and enjoy the breathtaking view.",
+    "example_zh": "我們決定徒步到山頂，欣賞令人驚嘆的景色。",
+    "marks": [
+     {
+      "form": "hike",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "shade",
+    "pos": "v.",
+    "zh": "遮蔽；遮蔭",
+    "example_en": "She shaded her eyes from the bright sun with her hand.",
+    "example_zh": "她用手遮住眼睛，避開明亮的陽光。",
+    "marks": [
+     {
+      "form": "shaded",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "skip",
+    "pos": "v.",
+    "zh": "略過；漏掉",
+    "example_en": "He decided to skip the party and stay home instead.",
+    "example_zh": "他決定不參加聚會，而是待在家裡。",
+    "marks": [
+     {
+      "form": "skipped",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "wag",
+    "pos": "v.",
+    "zh": "搖；搖擺；搖尾巴",
+    "example_en": "The dog wagged its tail happily upon seeing its owner.",
+    "example_zh": "狗看到主人高興地搖著尾巴。",
+    "marks": [
+     {
+      "form": "wagging",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "weaken",
+    "pos": "v.",
+    "zh": "削弱；減弱",
+    "example_en": "The harsh weather conditions weakened the structure.",
+    "example_zh": "惡劣的天氣條件削弱了結構。",
+    "marks": [
+     {
+      "form": "weakened",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "brow",
+    "pos": "n.",
+    "zh": "眉頭；眉毛",
+    "example_en": "She raised her brow in surprise.",
+    "example_zh": "她驚訝地揚起眉毛。",
+    "marks": [
+     {
+      "form": "brow",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "condition",
+    "pos": "n.",
+    "zh": "情況；條件",
+    "example_en": "The condition of the house was poor and required repairs.",
+    "example_zh": "房子的狀況很差，需要維修。",
+    "marks": [
+     {
+      "form": "condition",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "connection",
+    "pos": "n.",
+    "zh": "連線；聯絡；銜接",
+    "example_en": "They established a strong connection through mutual interests.",
+    "example_zh": "他們因共同興趣建立了深厚的聯絡。",
+    "marks": [
+     {
+      "form": "connection",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "factor",
+    "pos": "n.",
+    "zh": "因素；要素",
+    "example_en": "Financial stability was a key factor in their decision-making.",
+    "example_zh": "財務穩定是他們決策的關鍵因素。",
+    "marks": [
+     {
+      "form": "factor",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "gamble",
+    "pos": "n.",
+    "zh": "賭博；打賭；冒險",
+    "example_en": "She knew she was taking a gamble but decided it was worth it.",
+    "example_zh": "她知道自己正在冒險，但她認為這是值得的。",
+    "marks": [
+     {
+      "form": "gamble",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "glow",
+    "pos": "n.",
+    "zh": "灼熱；光輝",
+    "example_en": "The fireflies emitted a gentle glow in the dark.",
+    "example_zh": "螢火蟲在黑暗中發出柔和的光芒。",
+    "marks": [
+     {
+      "form": "glow",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "gown",
+    "pos": "n.",
+    "zh": "（婦女穿的）長禮服；晨衣；睡袍",
+    "example_en": "She wore a beautiful gown to the formal event.",
+    "example_zh": "她穿著漂亮的禮服參加正式活動。",
+    "marks": [
+     {
+      "form": "gowns",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "inspector",
+    "pos": "n.",
+    "zh": "檢查員；視察員；督察員",
+    "example_en": "The inspector thoroughly examined the building for safety compliance.",
+    "example_zh": "檢查員徹底檢查了建築物的安全合規性。",
+    "marks": [
+     {
+      "form": "inspector",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "jail",
+    "pos": "n.",
+    "zh": "監獄；拘留所",
+    "example_en": "The criminal was sentenced to jail for his crimes.",
+    "example_zh": "罪犯因其罪行被判入獄。",
+    "marks": [
+     {
+      "form": "jail",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "neighborhood",
+    "pos": "n.",
+    "zh": "社區；鄰里（美式拼字）",
+    "example_en": "They lived in a peaceful neighborhood with friendly neighbors.",
+    "example_zh": "他們住在寧靜的社區，鄰居都很友善。",
+    "marks": [
+     {
+      "form": "neighborhood",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "origin",
+    "pos": "n.",
+    "zh": "起源；由來",
+    "example_en": "They traced the origin of the mysterious artifact to ancient Egypt.",
+    "example_zh": "他們追溯這件神祕文物的起源，發現它來自古埃及。",
+    "marks": [
+     {
+      "form": "origin",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "stadium",
+    "pos": "n.",
+    "zh": "體育場；運動場；球場；競技場",
+    "example_en": "The stadium was filled with enthusiastic fans cheering for their team.",
+    "example_zh": "體育場內擠滿了熱情的球迷，為他們的球隊歡呼。",
+    "marks": [
+     {
+      "form": "stadium",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "ton",
+    "pos": "n.",
+    "zh": "噸",
+    "example_en": "The truck weighed several tons, requiring special handling.",
+    "example_zh": "卡車重達數噸，需要特殊處理。",
+    "marks": [
+     {
+      "form": "tons",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "tug",
+    "pos": "n.",
+    "zh": "牽引；拖曳",
+    "example_en": "He gave a gentle tug to release the stuck door.",
+    "example_zh": "他輕輕一拉，鬆開卡住的門。",
+    "marks": [
+     {
+      "form": "tug",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 16
+     }
+    ]
+   }
+  ]
+ }
+}

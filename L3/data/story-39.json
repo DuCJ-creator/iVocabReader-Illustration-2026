@@ -1,0 +1,613 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U39",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the capital city, where the frequent hustle and bustle made it hard to find a moment of peace, Emma was often jealous of her friends living in more remote areas.",
+      "zh": "在首都，頻繁的喧囂忙碌讓人很難找到片刻安寧，艾瑪常常羨慕住在較偏遠地區的朋友。"
+     },
+     {
+      "en": "The city’s tight streets and towering skyscrapers, together with the overwhelming flood of responsibilities that burdened her daily life, often made her ache for the open spaces of the countryside.",
+      "zh": "城市狹窄的街道和高聳的摩天大樓，加上壓在她日常生活上那如洪水般沉重的責任，常讓她渴望鄉間開闊的空間。"
+     },
+     {
+      "en": "One morning, she awoke early and decided to take a walk to clear her mind.",
+      "zh": "一天早上，她早早醒來，決定去散步，清理思緒。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "As she strolled through the city, she saw an advertisement, its headline written in capital letters, for a new show featuring fire dancers and sword wielders.",
+      "zh": "她在城市裡漫步時，看見一則廣告，標題以大寫字母寫成，宣傳一場有火舞者和舞劍者的新表演。"
+     },
+     {
+      "en": "The vivid images made her think of the flame of her own passions, which she had set aside for too long.",
+      "zh": "生動的影像讓她想起自己熱情的火焰，那是她擱置太久的熱情。"
+     },
+     {
+      "en": "As she walked by, she couldn’t help but peep into the nearby disco, where preparations for the show were in full swing, with the strong, graceful movements of the dancers and the subtle gestures of the instructor as she critiqued them.",
+      "zh": "她走過時，忍不住偷看附近的迪斯可舞廳，那裡正如火如荼地為表演做準備，舞者動作強而優雅，指導老師則以細微的手勢評點他們。"
+     },
+     {
+      "en": "A few other fans were standing next to Emma outside, watching the dancers with equal interest.",
+      "zh": "幾位其他粉絲站在艾瑪旁邊的外面，以同樣的興趣看著舞者。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Bottling up her emotions, Emma continued her walk and soon arrived at the old mill by the river near the canyon, where the river had been dammed to turn the great wheel.",
+      "zh": "艾瑪壓抑著情緒，繼續散步，很快來到峽谷附近河邊的老磨坊，那裡的河水被築壩攔住，推動巨大的水車輪。"
+     },
+     {
+      "en": "As she sat down and looked at gallons of water pushing against the wheel, she couldn’t help but weep a little, the tears revealing the depth of her emotions.",
+      "zh": "她坐下來，看著一加侖又一加侖的水衝擊著水車輪，忍不住輕輕哭了起來，淚水流露出她情感的深度。"
+     },
+     {
+      "en": "A kind passerby, noticing her distress, offered her a cup of tea and a boiled egg, which she gratefully accepted.",
+      "zh": "一位好心的路人注意到她的痛苦，給她一杯茶和一顆水煮蛋，她感激地接受了。"
+     },
+     {
+      "en": "The warmth of the tea, the creamy yolk, and the kindness of the stranger felt like a much-needed dose of comfort and a sense of renewal.",
+      "zh": "茶的溫暖、濃郁的蛋黃，以及陌生人的善意，感覺就像她迫切需要的慰藉，也帶來煥然一新的感受。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Refreshed, Emma headed toward the summit of the hill overlooking the city.",
+      "zh": "艾瑪精神一振，朝俯瞰城市的山丘頂端走去。"
+     },
+     {
+      "en": "The view from the top was breathtaking.",
+      "zh": "從山頂望去的景色令人屏息。"
+     },
+     {
+      "en": "She could see the entire city, from the tall buildings downtown to the remote outskirts.",
+      "zh": "她能看見整座城市，從市中心的高樓到偏遠的郊區。"
+     },
+     {
+      "en": "The sight reminded her of how all the different parts of her life were chained together.",
+      "zh": "這景象提醒她，她生活的各個部分如何環環相扣。"
+     },
+     {
+      "en": "Emma made a silent promise to herself to find a better balance, to manage her burdens without being overwhelmed, and to let her passions burn brightly like the flame she had seen in the advertisement.",
+      "zh": "艾瑪默默向自己許諾，要找到更好的平衡，管理自己的負擔而不被壓垮，並讓熱情像她在廣告中看見的火焰一樣明亮燃燒。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Sense of Renewal",
+  "title_zh": "煥然一新的感受",
+  "unit": 39,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "capital",
+    "pos": "adj.",
+    "zh": "可處死刑的；大寫的",
+    "example_en": "Drug dealing is a capital offense.",
+    "example_zh": "販毒是死罪。",
+    "marks": [
+     {
+      "form": "capital",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "frequent",
+    "pos": "adj.",
+    "zh": "頻繁的；屢次的",
+    "example_en": "He made frequent trips to the library to study.",
+    "example_zh": "他經常去圖書館學習。",
+    "marks": [
+     {
+      "form": "frequent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "jealous",
+    "pos": "adj.",
+    "zh": "嫉妒的",
+    "example_en": "She felt jealous when she saw her partner talking to someone else.",
+    "example_zh": "當她看到她的伴侶和別人說話時，她感到嫉妒。",
+    "marks": [
+     {
+      "form": "jealous",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "remote",
+    "pos": "adj.",
+    "zh": "遙遠的；偏僻的",
+    "example_en": "They lived in a remote village with limited access to amenities.",
+    "example_zh": "他們住在一個偏遠的村莊，設施有限。",
+    "marks": [
+     {
+      "form": "remote",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 29
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "tight",
+    "pos": "adj.",
+    "zh": "緊的",
+    "example_en": "The shirt was too tight, making it uncomfortable to wear.",
+    "example_zh": "襯衫太緊了，穿起來不舒服。",
+    "marks": [
+     {
+      "form": "tight",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "ache",
+    "pos": "v.",
+    "zh": "（持續地）疼痛；渴望",
+    "example_en": "My muscles ache after a long day of physical activity.",
+    "example_zh": "經過一整天的體力活動後，我的肌肉疼痛。",
+    "marks": [
+     {
+      "form": "ache",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "awake",
+    "pos": "v.",
+    "zh": "喚醒",
+    "example_en": "The loud alarm awoke him early in the morning.",
+    "example_zh": "響亮的鬧鐘清早把他喚醒。",
+    "marks": [
+     {
+      "form": "awoke",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "burden",
+    "pos": "v.",
+    "zh": "加重壓於",
+    "example_en": "I don't want to burden you with my problems, but I could really use someone to talk to.",
+    "example_zh": "我不想讓我的問題給你帶來負擔，但我真的需要有人傾訴。",
+    "marks": [
+     {
+      "form": "burdened",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "chain",
+    "pos": "v.",
+    "zh": "拘禁；束縛",
+    "example_en": "The workers chain the bicycles to the rack for added security.",
+    "example_zh": "工人把腳踏車鎖在車架上，更加安全。",
+    "marks": [
+     {
+      "form": "chained",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "dam",
+    "pos": "v.",
+    "zh": "築壩於；築壩攔（水）",
+    "example_en": "The engineers are working to dam the river to control the water flow.",
+    "example_zh": "工程師們正在努力在河上築水壩以控制水流。",
+    "marks": [
+     {
+      "form": "dammed",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 26
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "peep",
+    "pos": "v.",
+    "zh": "窺；偷看",
+    "example_en": "He peeped through the window to see who was outside.",
+    "example_zh": "他透過窗戶瞥了一眼外面的人。",
+    "marks": [
+     {
+      "form": "peep",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "reveal",
+    "pos": "v.",
+    "zh": "展現；顯露出",
+    "example_en": "The magician revealed a surprising trick to the audience.",
+    "example_zh": "魔術師向觀眾展示了一個令人驚訝的魔術。",
+    "marks": [
+     {
+      "form": "revealing",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "weep",
+    "pos": "v.",
+    "zh": "哭泣；流淚",
+    "example_en": "Overwhelmed with emotion, she couldn't help but weep.",
+    "example_zh": "她情緒激動，忍不住哭了。",
+    "marks": [
+     {
+      "form": "weep",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "aside",
+    "pos": "adv.",
+    "zh": "在旁邊；到（或向）旁邊",
+    "example_en": "She put the book aside and decided to take a break.",
+    "example_zh": "她把書放在一邊，決定休息一下。",
+    "marks": [
+     {
+      "form": "aside",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "advertisement",
+    "pos": "n.",
+    "zh": "廣告（= ad）",
+    "example_en": "The advertisement on the billboard caught everyone's attention.",
+    "example_zh": "廣告牌上的廣告吸引了大家的注意。",
+    "marks": [
+     {
+      "form": "advertisement",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "burden",
+    "pos": "n.",
+    "zh": "重擔；負擔",
+    "example_en": "Carrying heavy bags became a burden for her.",
+    "example_zh": "背著沉重的包袱成了她的負擔。",
+    "marks": [
+     {
+      "form": "burdens",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "canyon",
+    "pos": "n.",
+    "zh": "峽谷",
+    "example_en": "The grand canyon offered breathtaking views of the natural landscape.",
+    "example_zh": "大峽谷提供了自然地貌的壯麗景色。",
+    "marks": [
+     {
+      "form": "canyon",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "disco",
+    "pos": "n.",
+    "zh": "迪斯可音樂；迪斯可舞廳",
+    "example_en": "They danced all night at the disco and had a great time.",
+    "example_zh": "他們在迪斯可舞廳整夜跳舞，玩得很開心。",
+    "marks": [
+     {
+      "form": "disco",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "dose",
+    "pos": "n.",
+    "zh": "（藥物等的）一劑；一服",
+    "example_en": "He took a small dose of medicine to relieve the pain.",
+    "example_zh": "他服用了小劑量的藥來減輕疼痛。",
+    "marks": [
+     {
+      "form": "dose",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "fan",
+    "pos": "n.",
+    "zh": "電風扇；扇子；粉絲；愛好者",
+    "example_en": "She waved her fan to cool herself down in the hot weather.",
+    "example_zh": "在炎熱的天氣裡，她揮舞著扇子讓自己涼快下來。",
+    "marks": [
+     {
+      "form": "fans",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "flame",
+    "pos": "n.",
+    "zh": "火焰；火舌",
+    "example_en": "The flame flickered in the candlelight, casting a warm glow.",
+    "example_zh": "火焰在燭光中閃爍，散發出溫暖的光芒。",
+    "marks": [
+     {
+      "form": "flame",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "gallon",
+    "pos": "n.",
+    "zh": "加侖",
+    "example_en": "He filled up the car's tank with a gallon of gasoline.",
+    "example_zh": "他往油箱加了一加侖汽油。",
+    "marks": [
+     {
+      "form": "gallons",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "gesture",
+    "pos": "n.",
+    "zh": "姿勢；表示",
+    "example_en": "His gesture of kindness touched everyone's heart.",
+    "example_zh": "他的善舉感動了每個人的心。",
+    "marks": [
+     {
+      "form": "gestures",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 33
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "mill",
+    "pos": "n.",
+    "zh": "磨坊",
+    "example_en": "The old mill by the river was no longer in use.",
+    "example_zh": "河邊的舊磨坊已經不用了。",
+    "marks": [
+     {
+      "form": "mill",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "summit",
+    "pos": "n.",
+    "zh": "頂峰；高峰會",
+    "example_en": "They reached the summit of the mountain and enjoyed the view.",
+    "example_zh": "他們到達山頂，欣賞美景。",
+    "marks": [
+     {
+      "form": "summit",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "sword",
+    "pos": "n.",
+    "zh": "劍；刀",
+    "example_en": "He held the sword firmly in his hand, ready for battle.",
+    "example_zh": "他將劍牢牢握在手中，做好了戰鬥的準備。",
+    "marks": [
+     {
+      "form": "sword",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "yolk",
+    "pos": "n.",
+    "zh": "蛋黃",
+    "example_en": "She cracked the egg and separated the yolk from the white.",
+    "example_zh": "她把雞蛋打碎，把蛋黃和蛋白分開。",
+    "marks": [
+     {
+      "form": "yolk",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   }
+  ]
+ }
+}

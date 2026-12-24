@@ -1,0 +1,661 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U38",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "On a joyful summer day, Emma found herself in the vast lobby of a marvelous skyscraper in the heart of a major city in China.",
+      "zh": "在一個愉快的夏日，艾瑪發現自己身處中國一座大城市中心一棟宏偉摩天大樓寬敞的大廳裡。"
+     },
+     {
+      "en": "The building was not just any ordinary structure, but one that housed the dairy company where her uncle worked.",
+      "zh": "這棟建築不只是普通的建築物，而是她叔叔工作的乳品公司所在地。"
+     },
+     {
+      "en": "As she waited for him, she couldn’t help noticing the reliable employees, each bustling with purpose — a stark contrast to the rusty old factory she had once visited as a child.",
+      "zh": "當她等他時，她忍不住注意到那些可靠的員工，每個人都帶著目標忙碌著——與她小時候曾參觀過的那座生鏽舊工廠形成鮮明對比。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Emma’s attention was soon drawn to the shallow pool near the entrance, beside a wooden chest filled with towels, where children were playing.",
+      "zh": "艾瑪的注意力很快被入口附近的淺水池吸引，池邊有一個裝滿毛巾的木箱，孩子們正在那裡玩耍。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "They crawled around, pretending to be explorers on a grand adventure.",
+      "zh": "他們爬來爬去，假裝自己是正在進行宏大冒險的探險家。"
+     },
+     {
+      "en": "The vivid scene was a snapshot of joy and innocence.",
+      "zh": "這生動的場景是歡樂與純真的寫照。"
+     },
+     {
+      "en": "She could hear a mother yelling to her son to be careful, her voice echoing off the walls and wakening Emma from her daydream about when she had been a carefree child.",
+      "zh": "她聽見一位母親對兒子大喊要小心，她的聲音在牆壁間迴盪，把艾瑪從她還是無憂無慮孩子時的白日夢中喚醒。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Suddenly, a gust of wind blew through the open doors, causing papers to scatter everywhere.",
+      "zh": "突然，一陣風吹過敞開的大門，讓紙張四處飛散。"
+     },
+     {
+      "en": "As Emma helped collect them, she found herself near a small table where a group of people were having a chat over tea and biscuits.",
+      "zh": "艾瑪幫忙撿拾時，來到一張小桌旁，一群人正在那裡邊喝茶吃餅乾邊聊天。"
+     },
+     {
+      "en": "The aroma of freshly baked goods reminded her of the pine trees at her childhood home and her mother’s fancy for fresh biscuits.",
+      "zh": "剛出爐烘焙食品的香氣，讓她想起童年家中的松樹，以及母親對新鮮餅乾的喜愛。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In the middle of the lobby stood a grand ladder adorned with flowers, symbolizing the company’s climb to success.",
+      "zh": "大廳中央立著一座裝飾著鮮花的宏偉梯子，象徵公司邁向成功的攀登。"
+     },
+     {
+      "en": "Emma’s uncle finally appeared, wearing a neatly pressed shirt and a vest.",
+      "zh": "艾瑪的叔叔終於出現了，穿著熨燙整齊的襯衫和背心。"
+     },
+     {
+      "en": "He was the company’s chief guardian of quality, ensuring that every product met its high standards.",
+      "zh": "他是公司品質把關的首席守護者，確保每件產品都符合高標準。"
+     },
+     {
+      "en": "With a warm smile, he beckoned her to follow him, her curiosity piqued.",
+      "zh": "他帶著溫暖的微笑示意她跟上，艾瑪的好奇心也被勾起了。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As they walked, he detailed the intricate processes involved in their production line.",
+      "zh": "他們邊走，他邊詳細說明生產線中錯綜複雜的流程。"
+     },
+     {
+      "en": "They passed through various departments, each with its own features.",
+      "zh": "他們經過各個部門，每個部門都有自己的特色。"
+     },
+     {
+      "en": "Emma was particularly fascinated by the microscopic analysis area, where scientists used powerful lenses to inspect the purity of their milk products.",
+      "zh": "艾瑪對顯微分析區特別著迷，科學家在那裡用強大的鏡片檢查乳製品的純度。"
+     },
+     {
+      "en": "She learned about the importance of quality control and how each step was meticulously monitored to ensure the best outcomes.",
+      "zh": "她了解到品質管制的重要性，以及每個步驟如何被一絲不苟地監控，以確保最佳成果。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Her uncle led her to his office, where he showed her a peculiar knot he kept on his desk, a symbol of the intertwined destinies of the employees and the company.",
+      "zh": "叔叔帶她到他的辦公室，向她展示他放在桌上的一個奇特的結，象徵員工與公司命運交織在一起。"
+     },
+     {
+      "en": "He explained that every employee, like the strands of the knot, was crucial to their success.",
+      "zh": "他解釋說，每位員工就像結中的股線，對他們的成功至關重要。"
+     },
+     {
+      "en": "Emma felt inspired, realizing that every situation could be approached with the same meticulous care and dedication.",
+      "zh": "艾瑪受到啟發，意識到每一種情況都可以用同樣細緻的關心與奉獻來面對。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "As the day came to a close, Emma felt a renewed sense of purpose.",
+      "zh": "當這一天接近尾聲，艾瑪感到目標感煥然一新。"
+     },
+     {
+      "en": "She knew that the experiences of the day would stay with her forever, a reminder of the importance of diligence, reliability, and the joyful pursuit of excellence.",
+      "zh": "她知道，這一天的經歷將永遠留在她心中，提醒她勤奮、可靠，以及愉快追求卓越的重要性。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Visit to the Dairy Company",
+  "title_zh": "參訪乳品公司",
+  "unit": 38,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "joyful",
+    "pos": "adj.",
+    "zh": "高興的；充滿喜悅的",
+    "example_en": "The children were joyful as they played in the park.",
+    "example_zh": "孩子們在公園裡玩得很開心。",
+    "marks": [
+     {
+      "form": "joyful",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "marvelous",
+    "pos": "adj.",
+    "zh": "了不起的",
+    "example_en": "The performance was marvelous, captivating the audience.",
+    "example_zh": "表演精彩紛呈，令觀眾為之傾倒。",
+    "marks": [
+     {
+      "form": "marvelous",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "reliable",
+    "pos": "adj.",
+    "zh": "可信賴的；可靠的；確實的",
+    "example_en": "He is a reliable person who always keeps his promises.",
+    "example_zh": "他是一個可靠的人，總是信守諾言。",
+    "marks": [
+     {
+      "form": "reliable",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "rusty",
+    "pos": "adj.",
+    "zh": "生鏽的",
+    "example_en": "The old bicycle had rusty handlebars and a worn-out chain.",
+    "example_zh": "這輛舊腳踏車的車把生鏽了，鏈條也破舊了。",
+    "marks": [
+     {
+      "form": "rusty",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "shallow",
+    "pos": "adj.",
+    "zh": "淺的",
+    "example_en": "Be cautious when swimming in shallow waters to avoid injury.",
+    "example_zh": "在淺水區游泳時要小心，以免受傷。",
+    "marks": [
+     {
+      "form": "shallow",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "crawl",
+    "pos": "v.",
+    "zh": "爬行；蠕動",
+    "example_en": "The baby started to crawl and explore the room.",
+    "example_zh": "嬰兒開始爬行並探索房間。",
+    "marks": [
+     {
+      "form": "crawled",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "detail",
+    "pos": "v.",
+    "zh": "詳述；詳細說明",
+    "example_en": "She meticulously detailed every aspect of the report to ensure accuracy.",
+    "example_zh": "她詳細說明報告的每個部分，以確保正確無誤。",
+    "marks": [
+     {
+      "form": "detailed",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "scatter",
+    "pos": "v.",
+    "zh": "使分散；使潰散",
+    "example_en": "The wind caused the leaves to scatter across the yard.",
+    "example_zh": "風吹得樹葉散落在院子裡。",
+    "marks": [
+     {
+      "form": "scatter",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "waken",
+    "pos": "v.",
+    "zh": "醒來；睡醒；喚醒",
+    "example_en": "The alarm clock wakened her from a deep sleep.",
+    "example_zh": "鬧鐘將她從沉睡中喚醒。",
+    "marks": [
+     {
+      "form": "wakening",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "yell",
+    "pos": "v.",
+    "zh": "吼叫",
+    "example_en": "He yelled loudly to express his excitement.",
+    "example_zh": "他大聲喊叫，以表達他的激動。",
+    "marks": [
+     {
+      "form": "yelling",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "forever",
+    "pos": "adv.",
+    "zh": "永遠",
+    "example_en": "Their friendship lasted forever, through thick and thin.",
+    "example_zh": "他們的友誼歷久彌新，風雨同舟。",
+    "marks": [
+     {
+      "form": "forever",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "biscuit",
+    "pos": "n.",
+    "zh": "（美國）小麵包",
+    "example_en": "She enjoyed a freshly baked biscuit with her tea.",
+    "example_zh": "她配著茶，享用新鮮出爐的小麵包。",
+    "marks": [
+     {
+      "form": "biscuits",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "chat",
+    "pos": "n.",
+    "zh": "閒談；聊天",
+    "example_en": "They engaged in a friendly chat over a cup of coffee.",
+    "example_zh": "他們邊喝咖啡邊友善地聊天。",
+    "marks": [
+     {
+      "form": "chat",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "chest",
+    "pos": "n.",
+    "zh": "胸；箱子；盒子",
+    "example_en": "He kept his valuables in a locked chest for safekeeping.",
+    "example_zh": "他把他的貴重物品放在一個上鎖的箱子裡妥善保管。",
+    "marks": [
+     {
+      "form": "chest",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "China",
+    "pos": "n.",
+    "zh": "中國",
+    "example_en": "They traveled to China to experience its rich culture.",
+    "example_zh": "他們前往中國體驗其豐富的文化。",
+    "marks": [
+     {
+      "form": "China",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 24
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "dairy",
+    "pos": "n.",
+    "zh": "乳品業；乳牛場；牛奶店",
+    "example_en": "The dairy farm produced fresh milk and cheese.",
+    "example_zh": "乳牛場生產新鮮的牛奶和起司。",
+    "marks": [
+     {
+      "form": "dairy",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "fancy",
+    "pos": "n.",
+    "zh": "興趣；迷戀；想像；怪念頭",
+    "example_en": "She said she wanted a dog but it was only a passing fancy.",
+    "example_zh": "她說想養狗，但那只是一時興起的念頭。",
+    "marks": [
+     {
+      "form": "fancy",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "feature",
+    "pos": "n.",
+    "zh": "特徵；特色",
+    "example_en": "The new smartphone has an advanced camera feature.",
+    "example_zh": "這款新智慧手機具有先進的相機功能。",
+    "marks": [
+     {
+      "form": "features",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "guardian",
+    "pos": "n.",
+    "zh": "保護者；守護者；管理員",
+    "example_en": "He acted as a guardian and protected his younger siblings.",
+    "example_zh": "他充當監護人，保護他的弟弟妹妹。",
+    "marks": [
+     {
+      "form": "guardian",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "knot",
+    "pos": "n.",
+    "zh": "結；花結；蝴蝶結",
+    "example_en": "She tied a knot to secure the rope in place.",
+    "example_zh": "她打了一個結，將繩子固定到位。",
+    "marks": [
+     {
+      "form": "knot",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "ladder",
+    "pos": "n.",
+    "zh": "梯子",
+    "example_en": "He climbed up the ladder to reach the top shelf.",
+    "example_zh": "他爬上梯子到達最上面的架子。",
+    "marks": [
+     {
+      "form": "ladder",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "lens",
+    "pos": "n.",
+    "zh": "透鏡；鏡片",
+    "example_en": "She put on her glasses and looked through the lenses.",
+    "example_zh": "她戴上眼鏡，透過鏡片看得更清楚。",
+    "marks": [
+     {
+      "form": "lenses",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "lobby",
+    "pos": "n.",
+    "zh": "大廳；門廊",
+    "example_en": "They waited in the hotel lobby for their friends to arrive.",
+    "example_zh": "他們在飯店大廳等朋友到來。",
+    "marks": [
+     {
+      "form": "lobby",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "pine",
+    "pos": "n.",
+    "zh": "松樹",
+    "example_en": "The scent of pine filled the air in the forest.",
+    "example_zh": "松樹的氣味瀰漫在森林的空氣中。",
+    "marks": [
+     {
+      "form": "pine",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "situation",
+    "pos": "n.",
+    "zh": "處境；境遇",
+    "example_en": "The difficult situation required careful consideration.",
+    "example_zh": "困難的情況需要仔細考慮。",
+    "marks": [
+     {
+      "form": "situation",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "skyscraper",
+    "pos": "n.",
+    "zh": "摩天樓",
+    "example_en": "The city skyline was dominated by towering skyscrapers.",
+    "example_zh": "高聳的摩天大樓佔據了城市天際線。",
+    "marks": [
+     {
+      "form": "skyscraper",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "vest",
+    "pos": "n.",
+    "zh": "背心",
+    "example_en": "He wore a vest to keep warm in the chilly weather.",
+    "example_zh": "他穿了一件背心以在寒冷的天氣裡保暖。",
+    "marks": [
+     {
+      "form": "vest",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   }
+  ]
+ }
+}

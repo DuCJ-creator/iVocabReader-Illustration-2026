@@ -1,0 +1,533 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U36",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the small town of Redbrook, it was apparent that the annual fair was the most enjoyable event of the year.",
+      "zh": "在紅溪鎮這個小鎮上，大家都明顯感受到，一年一度的市集是全年最令人愉快的活動。"
+     },
+     {
+      "en": "However, this year, everyone felt upset when something disturbed the usual fair routine.",
+      "zh": "然而，今年當某件事打亂了市集平常的慣例時，每個人都感到心煩。"
+     },
+     {
+      "en": "It was rumored that the famous pottery exhibit would be canceled.",
+      "zh": "據傳，那場著名的陶器展覽將會取消。"
+     },
+     {
+      "en": "The fair organizers, determined to keep the audience engaged as before, decided to combine different elements to create a new and unique experience.",
+      "zh": "市集主辦單位決心像以往一樣讓觀眾投入，於是決定結合不同的元素，創造一個全新而獨特的體驗。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "On the morning of the fair, visitors received instructions at the entrance, hinting at the surprises awaiting them.",
+      "zh": "市集當天早上，訪客在入口處收到了指示，暗示著前方有驚喜在等著他們。"
+     },
+     {
+      "en": "The scent of bacon, sausage, and spaghetti filled the air, tempting visitors to buy food at the food stalls.",
+      "zh": "培根、香腸和義大利麵的香氣瀰漫在空氣中，引誘訪客到美食攤位買吃的。"
+     },
+     {
+      "en": "Nearby, a tub of punch awaited those looking for a refreshing drink.",
+      "zh": "附近有一桶賓治酒，等著想喝清涼飲料的人。"
+     },
+     {
+      "en": "The children, dressed as caterpillars in a parade, delighted everyone.",
+      "zh": "孩子們在遊行中打扮成毛毛蟲，讓每個人都開心不已。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The event turned out to be more enjoyable than ever.",
+      "zh": "這場活動結果比以往任何時候都更令人愉快。"
+     },
+     {
+      "en": "The local band’s performance included an unexpected whistle solo that wowed the audience.",
+      "zh": "在地樂團的表演包括一段意想不到的口哨獨奏，讓觀眾驚豔不已。"
+     },
+     {
+      "en": "Many pursued activities they had never tried before, like pottery making, which, thankfully, had not been canceled but was instead held as a surprise evening event.",
+      "zh": "許多人嘗試了從未試過的活動，例如做陶器；幸好陶器活動沒有取消，反而成了晚上的驚喜活動。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In the end, a heartfelt tribute to the survivors of the fire that had destroyed the town’s library served as the conclusion of the fair, ensuring no one left with spite in their hearts.",
+      "zh": "最後，市集以向摧毀小鎮圖書館的那場大火的倖存者致上真誠敬意作結，確保沒有人帶著怨恨離開。"
+     },
+     {
+      "en": "The troop of volunteers was thanked for their dedication, and each volunteer was labeled a hero of the day.",
+      "zh": "志工隊因他們的奉獻受到感謝，每位志工都被稱為當天的英雄。"
+     }
+    ]
+   }
+  ],
+  "title_en": "Redbrook Fair: A Day of Surprises and Unity",
+  "title_zh": "紅溪鎮市集：驚喜與團結的一天",
+  "unit": 36,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "apparent",
+    "pos": "adj.",
+    "zh": "明顯的；顯而易見的",
+    "example_en": "The cause of the fire was not immediately apparent.",
+    "example_zh": "火災原因尚不明確。",
+    "marks": [
+     {
+      "form": "apparent",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "enjoyable",
+    "pos": "adj.",
+    "zh": "令人愉快的；有樂趣的",
+    "example_en": "They had an enjoyable time at the amusement park.",
+    "example_zh": "他們在遊樂園玩得很開心。",
+    "marks": [
+     {
+      "form": "enjoyable",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "upset",
+    "pos": "adj.",
+    "zh": "心煩的；苦惱的",
+    "example_en": "She was upset by the news of her friend's accident.",
+    "example_zh": "聽到她朋友出事的訊息，她很傷心。",
+    "marks": [
+     {
+      "form": "upset",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "combine",
+    "pos": "v.",
+    "zh": "使結合",
+    "example_en": "They decided to combine their resources and work together.",
+    "example_zh": "他們決定結合他們的資源，共同努力。",
+    "marks": [
+     {
+      "form": "combine",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "hint",
+    "pos": "v.",
+    "zh": "暗示；示意",
+    "example_en": "What are you hinting at?",
+    "example_zh": "你在暗示什麼？",
+    "marks": [
+     {
+      "form": "hinting",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "label",
+    "pos": "v.",
+    "zh": "貼標籤於",
+    "example_en": "Please remember to label your belongings with your name and contact information.",
+    "example_zh": "請記得在物品上貼標籤，寫上你的名字和聯絡資訊。",
+    "marks": [
+     {
+      "form": "labeled",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "pursue",
+    "pos": "v.",
+    "zh": "追求；從事",
+    "example_en": "She decided to pursue her dream of becoming a professional dancer.",
+    "example_zh": "她決定追求成為一名專業舞者的夢想。",
+    "marks": [
+     {
+      "form": "pursued",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "rumor",
+    "pos": "v.",
+    "zh": "謠傳；傳說（美式拼字）",
+    "example_en": "It was rumored that there would be a surprise guest at the event.",
+    "example_zh": "據傳活動中將有一位驚喜嘉賓。",
+    "marks": [
+     {
+      "form": "rumored",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "audience",
+    "pos": "n.",
+    "zh": "聽眾；觀眾",
+    "example_en": "The play had a large audience who applauded enthusiastically.",
+    "example_zh": "該劇贏得了眾多觀眾的熱烈掌聲。",
+    "marks": [
+     {
+      "form": "audience",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "bacon",
+    "pos": "n.",
+    "zh": "燻豬肉",
+    "example_en": "He cooked crispy bacon for breakfast.",
+    "example_zh": "他早餐煮了香脆的培根。",
+    "marks": [
+     {
+      "form": "bacon",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "caterpillar",
+    "pos": "n.",
+    "zh": "毛毛蟲",
+    "example_en": "The caterpillar crawled along the leaf, slowly transforming into a butterfly.",
+    "example_zh": "毛毛蟲順著樹葉爬行，慢慢地蛻變成了一隻蝴蝶。",
+    "marks": [
+     {
+      "form": "caterpillars",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 3,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "conclusion",
+    "pos": "n.",
+    "zh": "結論；推論",
+    "example_en": "In conclusion, the research supported their hypothesis.",
+    "example_zh": "總之，研究結果支持他們的假設。",
+    "marks": [
+     {
+      "form": "conclusion",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "instruction",
+    "pos": "n.",
+    "zh": "指示；說明；教學",
+    "example_en": "The teacher gave clear instructions for the assignment.",
+    "example_zh": "老師對作業給出了明確的指示。",
+    "marks": [
+     {
+      "form": "instructions",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "pottery",
+    "pos": "n.",
+    "zh": "陶器",
+    "example_en": "She enjoyed making pottery and creating unique ceramic pieces.",
+    "example_zh": "她喜歡製作陶器和創作獨特的陶瓷作品。",
+    "marks": [
+     {
+      "form": "pottery",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "punch",
+    "pos": "n.",
+    "zh": "重拳；潘趣酒（一種用酒、果汁、香料等調和的飲料）",
+    "example_en": "He threw a punch at his opponent during the boxing match.",
+    "example_zh": "他在拳擊比賽中向對手揮拳。",
+    "marks": [
+     {
+      "form": "punch",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "routine",
+    "pos": "n.",
+    "zh": "例行公事",
+    "example_en": "They followed a daily routine to stay organized and productive.",
+    "example_zh": "他們遵循固定的日常作息，保持井井有條、有效率。",
+    "marks": [
+     {
+      "form": "routine",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "sausage",
+    "pos": "n.",
+    "zh": "香腸；臘腸",
+    "example_en": "The sizzling sausage was served with breakfast.",
+    "example_zh": "滋滋作響的香腸與早餐一起供應。",
+    "marks": [
+     {
+      "form": "sausage",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "spaghetti",
+    "pos": "n.",
+    "zh": "義大利麵條",
+    "example_en": "They twirled their spaghetti around their forks and enjoyed the meal.",
+    "example_zh": "他們用叉子捲起義大利麵，盡情享用。",
+    "marks": [
+     {
+      "form": "spaghetti",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "spite",
+    "pos": "n.",
+    "zh": "惡意；心術不良",
+    "example_en": "She acted out of spite and said hurtful things.",
+    "example_zh": "她出於惡意行事，說了傷人的話。",
+    "marks": [
+     {
+      "form": "spite",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 30
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "survivor",
+    "pos": "n.",
+    "zh": "倖存者；生還者",
+    "example_en": "The survivor of the shipwreck was rescued by a passing boat.",
+    "example_zh": "海難的倖存者被路過的小船救起。",
+    "marks": [
+     {
+      "form": "survivors",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "troop",
+    "pos": "n.",
+    "zh": "軍隊；部隊",
+    "example_en": "The troop of scouts went on a camping trip in the wilderness.",
+    "example_zh": "童軍隊伍去野外露營。",
+    "marks": [
+     {
+      "form": "troop",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "tub",
+    "pos": "n.",
+    "zh": "浴缸",
+    "example_en": "She relaxed in the warm bath, soaking in the tub.",
+    "example_zh": "她泡在浴缸的溫水裡放鬆。",
+    "marks": [
+     {
+      "form": "tub",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "whistle",
+    "pos": "n.",
+    "zh": "口哨；警笛",
+    "example_en": "The referee blew the whistle to start the soccer game.",
+    "example_zh": "裁判員吹響了足球比賽開始的哨聲。",
+    "marks": [
+     {
+      "form": "whistle",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   }
+  ]
+ }
+}

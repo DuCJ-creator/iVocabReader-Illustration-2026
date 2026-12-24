@@ -1,0 +1,670 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U34",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last winter, my family decided to go on a skiing trip to the mountains.",
+      "zh": "去年冬天，我們全家決定去山裡滑雪旅行。"
+     },
+     {
+      "en": "The ski resort was founded years ago and helped raise money every year to relieve poverty in the local community.",
+      "zh": "這座滑雪度假村多年前就已創立，每年都協助募款，以緩解當地社區的貧困。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "We rented a cozy cabin for a temporary stay.",
+      "zh": "我們租了一間溫馨的小木屋暫住。"
+     },
+     {
+      "en": "The cabin had a darling little fireplace that kept us warm and made the place feel homey.",
+      "zh": "小木屋裡有一座可愛的小壁爐，讓我們保持溫暖，也讓這個地方感覺像家一樣。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "On the first morning, we were all energetic and excited to hit the slopes.",
+      "zh": "第一個早晨，我們都精力充沛，興奮地想衝上雪坡。"
+     },
+     {
+      "en": "We had breakfast quickly, although the bread was a bit stale — perhaps it had been made with flour milled from rotten wheat.",
+      "zh": "我們很快吃完早餐，雖然麵包有點不新鮮——也許是用腐爛的小麥磨成的麵粉做的。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "My brother, always full of energy, accidentally banged the table, which made us all laugh loudly and then hush one another, since it was still very early in the morning and we didn’t want to wake the sleeping neighbors.",
+      "zh": "我弟弟總是精力旺盛，不小心砰地撞到桌子，逗得我們大笑，接著又互相噓聲提醒安靜，因為當時還很早，我們不想吵醒睡著的鄰居。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "When we arrived at the ski resort, it was bustling with shouting people, nearly deafening our ears.",
+      "zh": "當我們抵達滑雪度假村時，那裡擠滿了大聲喊叫的人，幾乎震耳欲聾。"
+     },
+     {
+      "en": "I had never been skiing before, so I felt like a clumsy beast trying to navigate the snow.",
+      "zh": "我以前從未滑過雪，所以感覺自己像一隻笨拙的野獸，在雪地裡摸索前進。"
+     },
+     {
+      "en": "My father, who loves to ski, acted as our instructor.",
+      "zh": "我爸爸喜歡滑雪，擔任我們的教練。"
+     },
+     {
+      "en": "We were so excited to climb aboard the ski lift and enjoy the beautiful view.",
+      "zh": "我們非常興奮地登上滑雪纜車，欣賞美麗的景色。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As we started skiing, my sister, usually very cautious, ended up in a small mess.",
+      "zh": "開始滑雪後，我妹妹平時非常謹慎，卻陷入了一團小混亂。"
+     },
+     {
+      "en": "Without any hint of control, she skied down the hill at full speed, fell, and sprained her ankle.",
+      "zh": "她完全無法控制，以全速滑下山坡，摔倒並扭傷了腳踝。"
+     },
+     {
+      "en": "We helped her up and took her to the resort’s clinic.",
+      "zh": "我們扶她起來，帶她去度假村的診所。"
+     },
+     {
+      "en": "The medic there was very kind and assured us it was just a minor injury.",
+      "zh": "那裡的醫護人員非常親切，向我們保證只是輕傷。"
+     },
+     {
+      "en": "Despite this, I could see the regret in her eyes at missing out on the fun.",
+      "zh": "儘管如此，我仍能從她眼中看到錯過樂趣的遺憾。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "After making sure my sister was comfortable, I decided to take a break and have a sip of hot chocolate in the café by myself.",
+      "zh": "確認妹妹舒適安頓後，我決定休息一下，獨自在咖啡廳喝一口熱巧克力。"
+     },
+     {
+      "en": "All the cutlery was brass, which, in sharp comparison with the modern technology of the ski resort, looked outdated.",
+      "zh": "所有餐具都是黃銅製的，與滑雪度假村的現代科技形成鮮明對比，顯得過時。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "I felt a sudden urge to scout the area around the resort.",
+      "zh": "我突然有股衝動，想去探查度假村周邊地區。"
+     },
+     {
+      "en": "In an area known as a dump, I stumbled upon a beautiful piece of jewelry half-buried in the snow.",
+      "zh": "在一個被稱為垃圾場的地方，我偶然發現了一件半埋在雪中的美麗珠寶。"
+     },
+     {
+      "en": "It looked old and valuable.",
+      "zh": "它看起來古老而珍貴。"
+     },
+     {
+      "en": "I pocketed the jewelry and planned to report it to the resort’s lost-and-found desk after I got back to the cabin.",
+      "zh": "我把珠寶放進口袋，計畫回到小木屋後，向度假村的失物招領處報告。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "That evening, as we gathered around the fireplace, we had a playful quarrel over who was the best skier.",
+      "zh": "那天晚上，我們圍坐在壁爐旁，為誰是最棒的滑雪者展開了一場好玩的爭論。"
+     },
+     {
+      "en": "My brother claimed he could ski better than any of us, despite his frequent falls.",
+      "zh": "我弟弟聲稱自己滑得比我們任何人都好，儘管他經常摔倒。"
+     },
+     {
+      "en": "My sister, despite her injury, joined in, making jokes about our skiing skills.",
+      "zh": "我妹妹雖然受了傷，也加入其中，拿我們的滑雪技巧開玩笑。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "In short, our winter trip was a mix of excitement, minor mishaps, and treasured family time.",
+      "zh": "總之，我們的冬季之旅融合了興奮、小插曲和珍貴的家庭時光。"
+     },
+     {
+      "en": "It was the connections we made and the moments we shared that truly mattered.",
+      "zh": "真正重要的是我們建立的連結和共同分享的時刻。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Memorable Family Trip",
+  "title_zh": "難忘的家庭之旅",
+  "unit": 34,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "darling",
+    "pos": "adj.",
+    "zh": "親愛的；心愛的；寵愛的（= dear）",
+    "example_en": "She looked lovely in her darling dress.",
+    "example_zh": "她穿著心愛的洋裝，看起來很可愛。",
+    "marks": [
+     {
+      "form": "darling",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "energetic",
+    "pos": "adj.",
+    "zh": "精力充沛的",
+    "example_en": "The children were energetic and couldn't sit still for long.",
+    "example_zh": "孩子們精力充沛，坐不住了。",
+    "marks": [
+     {
+      "form": "energetic",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "rotten",
+    "pos": "adj.",
+    "zh": "腐爛的；發臭的",
+    "example_en": "The smell of rotten food filled the room, indicating it had gone bad.",
+    "example_zh": "房間裡充滿了腐爛食物的味道，表明它已經變質了。",
+    "marks": [
+     {
+      "form": "rotten",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 20
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "stale",
+    "pos": "adj.",
+    "zh": "不新鮮的；汙濁的；陳舊的",
+    "example_en": "The bread was stale and no longer enjoyable to eat.",
+    "example_zh": "麵包不新鮮了，一點也不好吃。",
+    "marks": [
+     {
+      "form": "stale",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "temporary",
+    "pos": "adj.",
+    "zh": "臨時的；暫時的",
+    "example_en": "The temporary solution provided a quick fix until a permanent one could be implemented.",
+    "example_zh": "這個臨時方案能先應急，直到永久方案完成。",
+    "marks": [
+     {
+      "form": "temporary",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "bang",
+    "pos": "v.",
+    "zh": "發出砰的一聲；砰地敲",
+    "example_en": "He accidentally banged his knee against the table, causing a sharp pain.",
+    "example_zh": "他不小心把膝蓋撞到桌子上，疼得厲害。",
+    "marks": [
+     {
+      "form": "banged",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "deafen",
+    "pos": "v.",
+    "zh": "使聾；淹沒（聲音）",
+    "example_en": "The explosion deafened him for a few seconds.",
+    "example_zh": "爆炸使他耳聾了幾秒鐘。",
+    "marks": [
+     {
+      "form": "deafening",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "found",
+    "pos": "v.",
+    "zh": "建立；建造；鑄造；熔化",
+    "example_en": "The company was founded in 2000.",
+    "example_zh": "這家公司是2000年成立的。",
+    "marks": [
+     {
+      "form": "founded",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "hush",
+    "pos": "v.",
+    "zh": "使沉默；使安靜",
+    "example_en": "“Hush,” she whispered, trying to calm the crying baby.",
+    "example_zh": "「噓，」她低聲說，試圖讓哭鬧的嬰兒安靜下來。",
+    "marks": [
+     {
+      "form": "hush",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "mill",
+    "pos": "v.",
+    "zh": "碾碎",
+    "example_en": "The farmers milled the wheat into flour at the local grain mill.",
+    "example_zh": "農民們在當地的穀物磨坊將小麥磨成麵粉。",
+    "marks": [
+     {
+      "form": "milled",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "scout",
+    "pos": "v.",
+    "zh": "偵察；搜尋",
+    "example_en": "They sent a team to scout the area for potential camping sites.",
+    "example_zh": "他們派了一組人去勘查可能的露營地點。",
+    "marks": [
+     {
+      "form": "scout",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "ski",
+    "pos": "v.",
+    "zh": "滑雪",
+    "example_en": "They enjoyed skiing down the snow-covered slopes.",
+    "example_zh": "他們喜歡在白雪覆蓋的山坡上滑雪。",
+    "marks": [
+     {
+      "form": "skiing",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "sprain",
+    "pos": "v.",
+    "zh": "扭；扭傷",
+    "example_en": "She accidentally sprained her ankle while playing basketball.",
+    "example_zh": "她打籃球時不小心扭傷了腳踝。",
+    "marks": [
+     {
+      "form": "sprained",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "aboard",
+    "pos": "adv.",
+    "zh": "在船（或飛機、車）上；上船（或飛機、車）",
+    "example_en": "“Welcome aboard,” said the flight attendant.",
+    "example_zh": "「歡迎登機，」空服員說。",
+    "marks": [
+     {
+      "form": "aboard",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "beast",
+    "pos": "n.",
+    "zh": "野獸",
+    "example_en": "The fierce beast roared, sending shivers down their spines.",
+    "example_zh": "兇猛的野獸咆哮，讓他們脊背發涼。",
+    "marks": [
+     {
+      "form": "beast",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "brass",
+    "pos": "n./adj.",
+    "zh": "黃銅（製／色的）",
+    "example_en": "The trumpet was made of shiny brass.",
+    "example_zh": "小號是用閃亮的黃銅製成的。",
+    "marks": [
+     {
+      "form": "brass",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "comparison",
+    "pos": "n.",
+    "zh": "比較；對照",
+    "example_en": "The comparison between the two products revealed significant differences.",
+    "example_zh": "兩種產品之間的比較顯示出顯著差異。",
+    "marks": [
+     {
+      "form": "comparison",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "dump",
+    "pos": "n.",
+    "zh": "垃圾場",
+    "example_en": "The room is a complete dump.",
+    "example_zh": "這房間簡直像個垃圾場。",
+    "marks": [
+     {
+      "form": "dump",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "hint",
+    "pos": "n.",
+    "zh": "暗示",
+    "example_en": "He dropped a hint about his surprise birthday party.",
+    "example_zh": "他暗示了他的驚喜生日派對。",
+    "marks": [
+     {
+      "form": "hint",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "jewelry",
+    "pos": "n.",
+    "zh": "（總稱）珠寶；首飾（美式拼字）",
+    "example_en": "She wore exquisite jewelry to the gala event.",
+    "example_zh": "她佩戴精美的珠寶出席晚會。",
+    "marks": [
+     {
+      "form": "jewelry",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "mess",
+    "pos": "n.",
+    "zh": "混亂；凌亂的狀態",
+    "example_en": "The room was a mess, with clothes and papers scattered everywhere.",
+    "example_zh": "房間亂七八糟，衣服和文件散落一地。",
+    "marks": [
+     {
+      "form": "mess",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "poverty",
+    "pos": "n.",
+    "zh": "貧窮；貧困",
+    "example_en": "Many people in the village lived in poverty and struggled to meet their basic needs.",
+    "example_zh": "村裡許多人生活貧困，連基本需求都難以滿足。",
+    "marks": [
+     {
+      "form": "poverty",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "quarrel",
+    "pos": "n.",
+    "zh": "爭吵",
+    "example_en": "They had a heated quarrel over a misunderstanding.",
+    "example_zh": "他們因誤會發生了激烈的爭吵。",
+    "marks": [
+     {
+      "form": "quarrel",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "regret",
+    "pos": "n.",
+    "zh": "懊悔；悔恨；遺憾",
+    "example_en": "She expressed her regret at the decision.",
+    "example_zh": "她對這個決定表示遺憾。",
+    "marks": [
+     {
+      "form": "regret",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 4,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "sip",
+    "pos": "n.",
+    "zh": "一小口",
+    "example_en": "She took a sip of her coffee, savoring the rich flavor.",
+    "example_zh": "她啜飲一口咖啡，品味濃郁的香氣。",
+    "marks": [
+     {
+      "form": "sip",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "technology",
+    "pos": "n.",
+    "zh": "科技；技術",
+    "example_en": "The rapid advancement of technology has revolutionized various industries.",
+    "example_zh": "科技快速進步，徹底改變了許多產業。",
+    "marks": [
+     {
+      "form": "technology",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,732 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U48",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In the bustling port city of Harborview, a horrible crime sent panic through the community. ",
+      "zh": "在繁忙的港口城市哈伯維尤，一起可怕的罪案讓整個社區陷入恐慌。"
+     },
+     {
+      "en": "Workers there had discovered a dead body, which put the police in a spin. ",
+      "zh": "那裡的工人發現了一具屍體，讓警方忙得團團轉。"
+     },
+     {
+      "en": "The body had been beaten, and marks left by a whip could be seen across the victim's breast. ",
+      "zh": "屍體曾遭毆打，死者的胸口可以看見鞭子留下的痕跡。"
+     },
+     {
+      "en": "After some initial investigation, the police confirmed the identity of the victim: Name: Joe Wales; Sex: Male; Age: 42. ",
+      "zh": "經過初步調查，警方確認了死者的身分：姓名：喬．威爾斯；性別：男性；年齡：42歲。"
+     },
+     {
+      "en": "The police announced that they would conduct a further investigation, which would benefit the whole community.",
+      "zh": "警方宣布將展開進一步調查，這將造福整個社區。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Detective Anna took the case; she was known for her keen ability to trace the slightest clue. ",
+      "zh": "安娜探長接下了這個案子；她以敏銳追蹤最細微線索的能力聞名。"
+     },
+     {
+      "en": "She wore her thick overcoat as she walked along the cold, foggy port, and went aboard one of the moored ships to question the crew, determined to get to the bottom of the mystery. ",
+      "zh": "她穿著厚重的大衣，走在寒冷多霧的港口邊，登上一艘停泊的船詢問船員，決心查清這起謎案的真相。"
+     },
+     {
+      "en": "The victim, Joe, a homeless beggar with a gentle, tame nature, was a familiar face around the port.",
+      "zh": "死者喬是一名性情溫和、溫馴的流浪乞丐，是港口一帶的熟面孔。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As Anna began to investigate, she found herself delving into the darker side of Harborview. ",
+      "zh": "安娜展開調查後，發現自己正深入哈伯維尤的黑暗面。"
+     },
+     {
+      "en": "The city, which had begun as a small trading colony, was now thriving and prosperous, yet it had a hidden side of crime and corruption. ",
+      "zh": "這座城市最初只是一個小小的貿易殖民地，如今繁榮興盛，卻隱藏著犯罪與腐敗的一面。"
+     },
+     {
+      "en": "She started by questioning the workers and sailors. ",
+      "zh": "她先從詢問工人和水手開始。"
+     },
+     {
+      "en": "One man, a former slave who had escaped to the city for a better life, didn't mention anything but gestured toward the warehouses, hinting that illegal activities happened there.",
+      "zh": "其中一名男子曾是奴隸，逃到這座城市尋求更好的生活，他什麼也沒說，只是朝倉庫比了個手勢，暗示那裡有非法活動。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Anna's investigation took her to the rich parts of Harborview, where the wealthy sipped cocktails and enjoyed dishes that chefs had flavored with exotic spices. ",
+      "zh": "安娜的調查把她帶到哈伯維尤的富人區，那裡的有錢人啜飲雞尾酒，享用廚師以異國香料調味的菜餚。"
+     },
+     {
+      "en": "It was here that she met a man named Victor, a well-known political figure with ties to various shipping companies. ",
+      "zh": "她正是在這裡遇見了維克多，一位與多家航運公司有往來的知名政界人物。"
+     },
+     {
+      "en": "He was hosting a lavish party on this specific occasion, and Anna decided to attend to gather more information.",
+      "zh": "在這個特別的場合，他正舉辦一場奢華的派對，安娜決定出席以蒐集更多資訊。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Victor was charming, but Anna could sense his involvement in the city's darker dealings. ",
+      "zh": "維克多很有魅力，但安娜能感覺到他與這座城市的黑暗交易有關。"
+     },
+     {
+      "en": "As the evening progressed, she noticed a group of guests discussing a new venture to fund a series of unregistered shipments. ",
+      "zh": "隨著夜色漸深，她注意到一群賓客正在討論一項新計畫，要資助一系列未登記的貨運。"
+     },
+     {
+      "en": "Anna's heart raced as she realized these shipments might be the key to solving Joe's murder.",
+      "zh": "安娜心跳加速，她意識到這些貨運可能是破解喬謀殺案的關鍵。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "She followed Victor secretly after the party, watching as he met with shady characters in a secluded area where many ships were docked and the moon was waxing above the harbor. ",
+      "zh": "派對結束後，她暗中跟蹤維克多，看著他在許多船隻停泊的偏僻處與形跡可疑的人見面，當時一輪漸盈的月亮高掛在港口上空。"
+     },
+     {
+      "en": "The conversation she overheard confirmed her suspicions: Joe had stumbled upon one of their illegal operations and paid the price for it. ",
+      "zh": "她偷聽到的對話證實了她的懷疑：喬偶然發現了他們的一項非法行動，並為此付出了代價。"
+     },
+     {
+      "en": "The murderers lied, saying that Joe had just gone for a dive when the accident occurred. ",
+      "zh": "兇手們撒謊說，意外發生時喬只是去潛水了。"
+     },
+     {
+      "en": "Anna knew she had to act fast to bring justice.",
+      "zh": "安娜知道她必須迅速行動，伸張正義。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Back at the station, Anna marched inside, piecing together the evidence. ",
+      "zh": "回到警局後，安娜大步走進去，拼湊著證據。"
+     },
+     {
+      "en": "The stereo in the background played a sad tune. ",
+      "zh": "背景中，音響播放著一首悲傷的曲子。"
+     },
+     {
+      "en": "She sighed and could almost hear Joe's final weep as she wrote her report.",
+      "zh": "她嘆了口氣，寫報告時彷彿幾乎能聽見喬最後的哭泣聲。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "With the gathered evidence, the police were able to make several arrests. ",
+      "zh": "憑著蒐集到的證據，警方得以逮捕數人。"
+     },
+     {
+      "en": "In the end, the city's crime operation was dismantled, and Victor was among those charged. ",
+      "zh": "最後，這座城市的犯罪組織被瓦解，維克多也成了被起訴的人之一。"
+     },
+     {
+      "en": "The investigation had not only brought closure to Joe's death but also exposed the corrupt activities that had plagued Harborview for years.",
+      "zh": "這次調查不僅讓喬的死有了交代，也揭露了多年來困擾哈伯維尤的腐敗活動。"
+     }
+    ]
+   }
+  ],
+  "title_en": "The Mystery of the Docks",
+  "title_zh": "碼頭謎案",
+  "unit": 48,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "horrible",
+    "pos": "adj.",
+    "zh": "可怕的",
+    "example_en": "The movie was so horrible that they couldn't bear to watch it until the end.",
+    "example_zh": "這部電影太恐怖了，他們不忍心看到最後。",
+    "marks": [
+     {
+      "form": "horrible",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "political",
+    "pos": "adj.",
+    "zh": "政治的；政治上的",
+    "example_en": "They engaged in a political debate, discussing various issues and perspectives.",
+    "example_zh": "他們進行了政治辯論，討論了各種問題和觀點。",
+    "marks": [
+     {
+      "form": "political",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "specific",
+    "pos": "adj.",
+    "zh": "特殊的；特定的",
+    "example_en": "She provided specific instructions on how to complete the task.",
+    "example_zh": "她提供了有關如何完成任務的具體說明。",
+    "marks": [
+     {
+      "form": "specific",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "tame",
+    "pos": "adj.",
+    "zh": "經馴養的；馴服的",
+    "example_en": "The pet cat is very tame and enjoys being around people.",
+    "example_zh": "這隻寵物貓非常溫順，喜歡和人在一起。",
+    "marks": [
+     {
+      "form": "tame",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "benefit",
+    "pos": "v.",
+    "zh": "對...有益",
+    "example_en": "The charity event aimed to benefit the local community.",
+    "example_zh": "該慈善活動旨在造福當地社群。",
+    "marks": [
+     {
+      "form": "benefit",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 4,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "dock",
+    "pos": "v.",
+    "zh": "靠碼頭；入船塢",
+    "example_en": "The ship docked at the harbor after a long journey at sea.",
+    "example_zh": "船在海上長途跋涉後停靠在港口。",
+    "marks": [
+     {
+      "form": "docked",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "flavor",
+    "pos": "v.",
+    "zh": "給...調味 （美式拼字）",
+    "example_en": "She flavored the soup with herbs and spices.",
+    "example_zh": "她用香草和香料給湯調味。",
+    "marks": [
+     {
+      "form": "flavored",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "fund",
+    "pos": "v.",
+    "zh": "提供（事業；活動等的）資金",
+    "example_en": "They decided to fund the project with their own money.",
+    "example_zh": "他們決定用自己的錢資助這個專案。",
+    "marks": [
+     {
+      "form": "fund",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "gesture",
+    "pos": "v.",
+    "zh": "做手勢；用動作示意",
+    "example_en": "She gestured for them to come closer.",
+    "example_zh": "她示意他們靠近一些。",
+    "marks": [
+     {
+      "form": "gestured",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "investigate",
+    "pos": "v.",
+    "zh": "調查；研究",
+    "example_en": "The detective was assigned to investigate the mysterious disappearance.",
+    "example_zh": "偵探被指派調查這起神秘失蹤事件。",
+    "marks": [
+     {
+      "form": "investigate",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "march",
+    "pos": "v.",
+    "zh": "行軍；把（人）強行帶走",
+    "example_en": "They marched in the protest, advocating for their rights.",
+    "example_zh": "他們遊行示威，維護自己的權利。",
+    "marks": [
+     {
+      "form": "marched",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "mention",
+    "pos": "v.",
+    "zh": "提到；說起",
+    "example_en": "She casually mentioned her upcoming vacation during the conversation.",
+    "example_zh": "她在談話中不經意地提到了即將到來的假期。",
+    "marks": [
+     {
+      "form": "mention",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "sigh",
+    "pos": "v.",
+    "zh": "嘆氣；嘆息",
+    "example_en": "She sighed heavily after a long day at work.",
+    "example_zh": "經過一整天的工作後，她重重地嘆了口氣。",
+    "marks": [
+     {
+      "form": "sighed",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "trace",
+    "pos": "v.",
+    "zh": "追蹤；描繪",
+    "example_en": "He traced his family history back several generations.",
+    "example_zh": "他將他的家族歷史追溯到幾代人之前。",
+    "marks": [
+     {
+      "form": "trace",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "wax",
+    "pos": "v.",
+    "zh": "給...上蠟； （月亮）漸圓/漸滿",
+    "example_en": "The moon waxes and wanes throughout its lunar cycle.",
+    "example_zh": "月亮在整個週期中都會有盈虧變化。",
+    "marks": [
+     {
+      "form": "waxing",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 27
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "aboard",
+    "pos": "prep.",
+    "zh": "上（船；飛機；車）；在（船；飛機；車）上",
+    "example_en": "He was already aboard the plane.",
+    "example_zh": "他已經登機了。",
+    "marks": [
+     {
+      "form": "aboard",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "beggar",
+    "pos": "n.",
+    "zh": "乞丐",
+    "example_en": "The beggar sat on the street corner, asking for spare change.",
+    "example_zh": "乞丐坐在街角，要零錢。",
+    "marks": [
+     {
+      "form": "beggar",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "breast",
+    "pos": "n.",
+    "zh": "胸膛；乳房",
+    "example_en": "She held her baby close to her breast, providing comfort and nourishment.",
+    "example_zh": "她將嬰兒抱在胸前，給予安慰與滋養。",
+    "marks": [
+     {
+      "form": "breast",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "clue",
+    "pos": "n.",
+    "zh": "線索；跡象；提示",
+    "example_en": "The detective found a clue that would help solve the case.",
+    "example_zh": "偵探找到了有助於破案的線索。",
+    "marks": [
+     {
+      "form": "clue",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "cocktail",
+    "pos": "n.",
+    "zh": "雞尾酒",
+    "example_en": "They enjoyed a refreshing cocktail at the rooftop bar.",
+    "example_zh": "他們在屋頂酒吧享用了清爽的雞尾酒。",
+    "marks": [
+     {
+      "form": "cocktails",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "colony",
+    "pos": "n.",
+    "zh": "殖民地；群落",
+    "example_en": "The colony of ants worked together to gather food for the queen.",
+    "example_zh": "螞蟻群齊心協力為蟻后採集食物。",
+    "marks": [
+     {
+      "form": "colony",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "dive",
+    "pos": "n.",
+    "zh": "跳水；俯衝；急劇下降",
+    "example_en": "The graceful dolphin performed a perfect dive, soaring through the air before elegantly reentering the water with a splash.",
+    "example_zh": "優雅的海豚完成了一次完美的俯衝，在空中翱翔，然後優雅地重新落入水中，濺起水花。",
+    "marks": [
+     {
+      "form": "dive",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "occasion",
+    "pos": "n.",
+    "zh": "場合；時刻",
+    "example_en": "The special occasion called for them to dress up in formal attire.",
+    "example_zh": "這個特殊的場合要求他們穿著正式的服裝。",
+    "marks": [
+     {
+      "form": "occasion",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "overcoat",
+    "pos": "n.",
+    "zh": "外套；大衣",
+    "example_en": "He put on his warm overcoat to protect himself from the cold.",
+    "example_zh": "他穿上暖和的大衣以禦寒。",
+    "marks": [
+     {
+      "form": "overcoat",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "sex",
+    "pos": "n.",
+    "zh": "性別；色情；性交；性慾；性感",
+    "example_en": "The book provided a detailed account of the history of sex.",
+    "example_zh": "這本書詳細描述了性的歷史。",
+    "marks": [
+     {
+      "form": "Sex",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 3,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "slave",
+    "pos": "n.",
+    "zh": "奴隸；完全依賴（某事物）的人",
+    "example_en": "During ancient times, slaves were often forced to work under harsh conditions.",
+    "example_zh": "在古代，奴隸常常被迫在惡劣的條件下工作。",
+    "marks": [
+     {
+      "form": "slave",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "spin",
+    "pos": "n.",
+    "zh": "旋轉；自旋",
+    "example_en": "There is one thing that slows down the Earth's spin: the moon.",
+    "example_zh": "有一種東西可以減慢地球的自轉：月球。",
+    "marks": [
+     {
+      "form": "spin",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "stereo",
+    "pos": "n.",
+    "zh": "立體音響裝置",
+    "example_en": "They listened to music through the stereo.",
+    "example_zh": "他們透過立體音響聽音樂。",
+    "marks": [
+     {
+      "form": "stereo",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "weep",
+    "pos": "n.",
+    "zh": "哭泣",
+    "example_en": "Her uncontrollable weep echoed through the room, as tears streamed down her face.",
+    "example_zh": "房間裡迴盪著她無法控制的哭泣聲，淚水從她的臉上流下來。",
+    "marks": [
+     {
+      "form": "weep",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "whip",
+    "pos": "n.",
+    "zh": "鞭子；抽打；拍擊",
+    "example_en": "He used a whip to control the horses during the race.",
+    "example_zh": "他在比賽中用鞭子控制馬匹。",
+    "marks": [
+     {
+      "form": "whip",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   }
+  ]
+ }
+}

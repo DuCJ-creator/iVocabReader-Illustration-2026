@@ -1,0 +1,771 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U28",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Amelia was a creative scholar, known for her brilliant mind and her ability to solve the most technical problems. ",
+      "zh": "艾蜜莉亞是一位富有創意的學者，以聰明的頭腦和解決最棘手技術問題的能力聞名。"
+     },
+     {
+      "en": "She lived in a cozy hut, which was filled with books. ",
+      "zh": "她住在一間溫馨的小屋裡，屋裡堆滿了書。"
+     },
+     {
+      "en": "In her workshop, where she would often experiment with new ideas and theories, there were jars, tubes, and various protective gear.",
+      "zh": "在她的工作坊裡，她常常用新想法和理論做實驗，那裡有瓶瓶罐罐、試管和各種防護裝備。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Amelia would strip down complex machines to their core parts and put them back together, which spiced up the boring science and gave her new ideas.",
+      "zh": "艾蜜莉亞會把複雜的機器拆解到核心零件，再重新組裝起來，這讓無聊的科學變得生動有趣，也給了她新的想法。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Nevertheless, being a scientist was not easy. ",
+      "zh": "儘管如此，當科學家並不容易。"
+     },
+     {
+      "en": "Amelia sometimes felt a deep melancholy, and even small things like fruit peels on the floor would upset her.",
+      "zh": "艾蜜莉亞有時會感到深深的憂鬱，甚至地板上的果皮這類小事都會讓她心煩。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The pressure to succeed and the constant work often felt overwhelming, leading her to scream sometimes, and even contemplate suicide during her darkest moments. ",
+      "zh": "成功的壓力和不停的工作常讓她覺得喘不過氣，有時會讓她尖叫，甚至在最黑暗的時刻想過自殺。"
+     },
+     {
+      "en": "She knew she had to have someone in the field to chat with.",
+      "zh": "她知道自己需要有個同領域的人可以聊聊。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "One day, she decided to meet her superior, a scientist who had made significant breakthroughs in technical fields. ",
+      "zh": "有一天，她決定去見她的上司，一位在技術領域有重大突破的科學家。"
+     },
+     {
+      "en": "The scientist lived in a distant city about 500 kilometers away. ",
+      "zh": "那位科學家住在約五百公里外的一座遙遠城市。"
+     },
+     {
+      "en": "Her friends were doubtful about the success of her trip, but Amelia’s determination was unwavering. ",
+      "zh": "她的朋友們對這趟旅程能否成功抱持懷疑，但艾蜜莉亞的決心毫不動搖。"
+     },
+     {
+      "en": "She packed her bags and belongings onto her van, including a portable microwave, her beloved guitar inlaid with pearl, food, and some bandages, all essential for a long trip. ",
+      "zh": "她把行李和物品裝上她的廂型車，包括一台攜帶型微波爐、她心愛的鑲珍珠吉他、食物和一些繃帶，全都是長途旅行必備的東西。"
+     },
+     {
+      "en": "She hoped her van could carry the heavy load.",
+      "zh": "她希望她的廂型車能載得動這沉重的負荷。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In order to save time, Amelia stopped only to make a quick dash to the bathroom. ",
+      "zh": "為了節省時間，艾蜜莉亞只停下來快速衝去上廁所。"
+     },
+     {
+      "en": "Then, a crash happened because Amelia didn’t see that a tree had fallen and blocked the road, and she drove right into it. ",
+      "zh": "接著，一場車禍發生了，因為艾蜜莉亞沒看到一棵倒下的樹擋住了道路，就直接撞了上去。"
+     },
+     {
+      "en": "It was a miracle that she only got a couple of bruises on her limbs, including her elbow, and spat some blood from her cut lip. ",
+      "zh": "奇蹟的是，她只有四肢上幾處瘀傷，包括手肘，還從割傷的嘴唇吐了一些血。"
+     },
+     {
+      "en": "After treating the wounds, she managed to rid the path of the obstacle with great might, and set off again.",
+      "zh": "處理好傷口後，她使出很大的力氣把障礙物從路上移開，又再次出發。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the city, Amelia met her superior. ",
+      "zh": "在城市裡，艾蜜莉亞見到了她的上司。"
+     },
+     {
+      "en": "They had a long and intense discussion about their work. ",
+      "zh": "他們針對工作進行了一場漫長而深入的討論。"
+     },
+     {
+      "en": "The scientist was also very generous to cover all the expenses of her trip, and Amelia did not need to spend a dime. ",
+      "zh": "那位科學家也非常慷慨，負擔了她這趟旅程的所有費用，艾蜜莉亞一毛錢都不用花。"
+     },
+     {
+      "en": "At that moment, Amelia felt like the scientist was her guardian angel.",
+      "zh": "在那一刻，艾蜜莉亞覺得那位科學家就像她的守護天使。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Encouraged and inspired by the scientist, Amelia returned to her village with a newfound sense of purpose. ",
+      "zh": "受到那位科學家的鼓勵與啟發，艾蜜莉亞帶著全新的使命感回到了她的村莊。"
+     },
+     {
+      "en": "Back in her workshop, she plugged in her equipment and put her newfound knowledge to work in her experiments. ",
+      "zh": "回到工作坊後，她插上設備，把新學到的知識運用在實驗中。"
+     },
+     {
+      "en": "She fancied that one day her work might help people far beyond her village. ",
+      "zh": "她想像有一天，她的工作或許能幫助到遠在村莊之外的人們。"
+     },
+     {
+      "en": "Amelia realized that with the right support and determination, any challenge could be overcome.",
+      "zh": "艾蜜莉亞領悟到，只要有適當的支持和決心，任何挑戰都能克服。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Journey of Creative Discovery",
+  "title_zh": "創意探索之旅",
+  "unit": 28,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "creative",
+    "pos": "adj.",
+    "zh": "有創造力（或想像力）的",
+    "example_en": "She has a creative mind and enjoys expressing herself through art.",
+    "example_zh": "她有創造性的頭腦，喜歡透過藝術表達自己。",
+    "marks": [
+     {
+      "form": "creative",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "doubtful",
+    "pos": "adj.",
+    "zh": "懷疑的",
+    "example_en": "He was doubtful about the success of the project.",
+    "example_zh": "他對這個專案的成功表示懷疑。",
+    "marks": [
+     {
+      "form": "doubtful",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "protective",
+    "pos": "adj.",
+    "zh": "保護的；防護的",
+    "example_en": "The mother bear was protective of her cubs.",
+    "example_zh": "熊媽媽保護她的幼崽。",
+    "marks": [
+     {
+      "form": "protective",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "technical",
+    "pos": "adj.",
+    "zh": "專門的；技術性的",
+    "example_en": "He has a technical background and is skilled in programming.",
+    "example_zh": "他有技術背景，擅長程式設計。",
+    "marks": [
+     {
+      "form": "technical",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "chat",
+    "pos": "v.",
+    "zh": "閒談；聊天",
+    "example_en": "We can chat about our weekend plans over a cup of coffee.",
+    "example_zh": "我們可以一邊喝咖啡，一邊聊聊週末的計畫。",
+    "marks": [
+     {
+      "form": "chat",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "experiment",
+    "pos": "v.",
+    "zh": "進行實驗；試驗",
+    "example_en": "The scientists will experiment with different variables to test their hypothesis.",
+    "example_zh": "科學家們將嘗試不同的變數來檢驗他們的假設。",
+    "marks": [
+     {
+      "form": "experiment",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "fancy",
+    "pos": "v.",
+    "zh": "想像；猜想；想要；愛慕（異性）",
+    "example_en": "She fancied a cup of tea, so she boiled some water and brewed her favorite blend.",
+    "example_zh": "她想喝杯茶，所以燒了些水，泡了她最喜歡的茶。",
+    "marks": [
+     {
+      "form": "fancied",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "plug",
+    "pos": "v.",
+    "zh": "把…塞住；堵塞；插上電源",
+    "example_en": "He quickly plugged in his phone to charge it before the battery died.",
+    "example_zh": "他迅速將手機插上電源，在電池沒電之前給它充電。",
+    "marks": [
+     {
+      "form": "plugged",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "rid",
+    "pos": "v.",
+    "zh": "使免除；使擺脫；從…清除",
+    "example_en": "She wanted to rid herself of all the unnecessary clutter.",
+    "example_zh": "她想擺脫所有不必要的雜物。",
+    "marks": [
+     {
+      "form": "rid",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "scream",
+    "pos": "v.",
+    "zh": "尖叫；放聲大哭",
+    "example_en": "The crowd screamed in excitement as the team scored a goal.",
+    "example_zh": "當球隊進球時，人群興奮地尖叫起來。",
+    "marks": [
+     {
+      "form": "scream",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "spice",
+    "pos": "v.",
+    "zh": "加香料於",
+    "example_en": "She likes to spice up her dishes with a variety of herbs and seasonings.",
+    "example_zh": "她喜歡用各種香草和調味料給她的菜餚調味。",
+    "marks": [
+     {
+      "form": "spiced",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "spit",
+    "pos": "v.",
+    "zh": "吐（唾液等）",
+    "example_en": "He accidentally spat out his drink when he heard the unexpected news.",
+    "example_zh": "聽到這個突如其來的消息，他不小心把飲料吐了出來。",
+    "marks": [
+     {
+      "form": "spat",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "strip",
+    "pos": "v.",
+    "zh": "剝去；剝光",
+    "example_en": "He decided to strip the old wallpaper from the walls before painting.",
+    "example_zh": "他決定在粉刷之前把牆上的舊壁紙剝掉。",
+    "marks": [
+     {
+      "form": "strip",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "onto",
+    "pos": "prep.",
+    "zh": "到…之上；向…之上",
+    "example_en": "They climbed onto the rooftop to get a better view.",
+    "example_zh": "為了看得更清楚，他們爬上了屋頂。",
+    "marks": [
+     {
+      "form": "onto",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "angel",
+    "pos": "n.",
+    "zh": "天使",
+    "example_en": "She was like an angel, always helping others without expecting anything in return.",
+    "example_zh": "她就像一個天使，總是幫助別人而不求回報。",
+    "marks": [
+     {
+      "form": "angel",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 3,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "bandage",
+    "pos": "n.",
+    "zh": "繃帶",
+    "example_en": "He wrapped a bandage around his wounded arm.",
+    "example_zh": "他在受傷的手臂上包了繃帶。",
+    "marks": [
+     {
+      "form": "bandages",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "crash",
+    "pos": "n.",
+    "zh": "相撞（事故）",
+    "example_en": "A girl was killed yesterday in a crash involving a stolen car.",
+    "example_zh": "昨天，一名女孩在一場涉及失竊汽車的車禍中喪生。",
+    "marks": [
+     {
+      "form": "crash",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "dash",
+    "pos": "n.",
+    "zh": "急衝；奔跑；破折號",
+    "example_en": "He made a dash for the bus before it drove away.",
+    "example_zh": "他在公車開走之前衝向公車。",
+    "marks": [
+     {
+      "form": "dash",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "dime",
+    "pos": "n.",
+    "zh": "一角硬幣",
+    "example_en": "He found a dime on the sidewalk and picked it up.",
+    "example_zh": "他在人行道上找到一枚一角硬幣，撿了起來。",
+    "marks": [
+     {
+      "form": "dime",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "elbow",
+    "pos": "n.",
+    "zh": "肘部",
+    "example_en": "She bumped her elbow against the table, causing a momentary pain.",
+    "example_zh": "她的手肘撞在桌子上，引起了短暫的疼痛。",
+    "marks": [
+     {
+      "form": "elbow",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "expense",
+    "pos": "n.",
+    "zh": "費用；支出；消耗",
+    "example_en": "The vacation expenses were higher than expected.",
+    "example_zh": "假期費用高於預期。",
+    "marks": [
+     {
+      "form": "expenses",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "hut",
+    "pos": "n.",
+    "zh": "小屋；臨時營房",
+    "example_en": "They lived in a small hut in the countryside.",
+    "example_zh": "他們住在鄉下的一間小屋裡。",
+    "marks": [
+     {
+      "form": "hut",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "kilometer",
+    "pos": "n.",
+    "zh": "公里（美式拼字）",
+    "example_en": "The distance from their house to the city center was ten kilometers.",
+    "example_zh": "他們家離市中心有十公里。",
+    "marks": [
+     {
+      "form": "kilometers",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "limb",
+    "pos": "n.",
+    "zh": "肢；臂",
+    "example_en": "He injured his limb during the sports game.",
+    "example_zh": "他在體育比賽中弄傷了肢體。",
+    "marks": [
+     {
+      "form": "limbs",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "load",
+    "pos": "n.",
+    "zh": "裝載；擔子；工作量",
+    "example_en": "The trucks waited at the warehouse to pick up their loads.",
+    "example_zh": "卡車在倉庫等著裝載貨物。",
+    "marks": [
+     {
+      "form": "load",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "microwave",
+    "pos": "n.",
+    "zh": "微波爐",
+    "example_en": "She heated her food in the microwave for a quick meal.",
+    "example_zh": "她用微波爐加熱食物，快速吃了一餐。",
+    "marks": [
+     {
+      "form": "microwave",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "might",
+    "pos": "n.",
+    "zh": "力量；威力",
+    "example_en": "The kid pushed the door open with all his might.",
+    "example_zh": "這個孩子用盡全力把門推開了。",
+    "marks": [
+     {
+      "form": "might",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 3,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "miracle",
+    "pos": "n.",
+    "zh": "奇蹟",
+    "example_en": "The recovery of the patient was considered a medical miracle.",
+    "example_zh": "病人的康復被認為是一個醫學奇蹟。",
+    "marks": [
+     {
+      "form": "miracle",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "pearl",
+    "pos": "n.",
+    "zh": "珍珠",
+    "example_en": "She wore a necklace with a beautiful pearl pendant.",
+    "example_zh": "她戴著一條項鍊，上面有一個漂亮的珍珠墜子。",
+    "marks": [
+     {
+      "form": "pearl",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 18
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "peel",
+    "pos": "n.",
+    "zh": "（水果、蔬菜等的）皮；（蝦等的）殼",
+    "example_en": "There is an orange peel on the floor.",
+    "example_zh": "地板上有一片柳橙皮。",
+    "marks": [
+     {
+      "form": "peels",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "scholar",
+    "pos": "n.",
+    "zh": "學者",
+    "example_en": "He was a dedicated scholar, always immersed in his studies.",
+    "example_zh": "他是一個敬業的學者，總是沉浸在他的研究中。",
+    "marks": [
+     {
+      "form": "scholar",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "suicide",
+    "pos": "n.",
+    "zh": "自殺；自殺行為",
+    "example_en": "The topic of suicide is a sensitive and serious matter.",
+    "example_zh": "自殺是一個敏感而嚴肅的話題。",
+    "marks": [
+     {
+      "form": "suicide",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "word": "superior",
+    "pos": "n.",
+    "zh": "上司；長官",
+    "example_en": "He is my immediate superior.",
+    "example_zh": "他是我的直屬上司。",
+    "marks": [
+     {
+      "form": "superior",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   }
+  ]
+ }
+}

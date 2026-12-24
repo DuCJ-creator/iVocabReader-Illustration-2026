@@ -1,0 +1,762 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U26",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last summer, I had the opportunity to visit a tropical island with my family. ",
+      "zh": "去年夏天，我有機會和家人一起去拜訪一座熱帶島嶼。"
+     },
+     {
+      "en": "It was a romantic place of breathtaking beauty, with sandy beaches, lush forests, and crystal-clear waters. ",
+      "zh": "那是一個浪漫的地方，美得令人屏息，有沙灘、茂密的森林和清澈見底的海水。"
+     },
+     {
+      "en": "From the moment we arrived, I felt optimistic and excited about the adventures that awaited us.",
+      "zh": "從我們抵達的那一刻起，我就對即將展開的冒險感到樂觀又興奮。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "We stayed in a charming little beach bungalow surrounded by palm trees. ",
+      "zh": "我們住在一間迷人的海灘小屋裡，四周環繞著棕櫚樹。"
+     },
+     {
+      "en": "It was a structure solid enough to protect us against the strong wind. ",
+      "zh": "它的結構夠堅固，能保護我們不受強風侵襲。"
+     },
+     {
+      "en": "Each morning, we woke up to the sound of waves crashing on the shore and the sweet smell of tropical fruits. ",
+      "zh": "每天早晨，我們都在海浪拍打岸邊的聲音和熱帶水果的甜香中醒來。"
+     },
+     {
+      "en": "It was like waking up in paradise.",
+      "zh": "那感覺就像在天堂醒來一樣。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, we decided to explore the area opposite our bungalow. ",
+      "zh": "有一天，我們決定去探索小屋對面的那片區域。"
+     },
+     {
+      "en": "We attempted to hike through the dense jungle, hoping to catch a glimpse of some wildlife. ",
+      "zh": "我們試著徒步穿越茂密的叢林，希望能瞥見一些野生動物。"
+     },
+     {
+      "en": "As we walked, sunlight beamed through the canopy and cast light on the forest floor. ",
+      "zh": "我們走著走著，陽光穿過樹冠，灑落在森林的地面上。"
+     },
+     {
+      "en": "It was a sight that filled us with amazement.",
+      "zh": "那景象讓我們驚嘆不已。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "After a while, we came across a small clearing where a group of monkeys were playing. ",
+      "zh": "過了一下，我們來到一小片空地，一群猴子正在那裡玩耍。"
+     },
+     {
+      "en": "They grinned mischievously at us as we watched them. ",
+      "zh": "我們看著牠們時，牠們調皮地對我們咧嘴笑。"
+     },
+     {
+      "en": "The jungle monkeys were known for taking tourists’ belongings without permission. ",
+      "zh": "叢林裡的猴子出了名地會未經許可就拿走遊客的東西。"
+     },
+     {
+      "en": "My sister, always the adventurous one, tried to charm them with some bananas we had brought along. ",
+      "zh": "我妹妹一向最愛冒險，她試著用我們帶來的香蕉來吸引牠們。"
+     },
+     {
+      "en": "It was a moment of joy and laughter.",
+      "zh": "那是一個充滿歡樂與笑聲的時刻。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As we continued our hike, we sometimes had to shovel aside fallen branches and vines to clear the path, which was tiring. ",
+      "zh": "我們繼續健行，有時得把倒下的樹枝和藤蔓鏟到一旁來清出道路，累人極了。"
+     },
+     {
+      "en": "Then, we encountered a river with a fairly strong current. ",
+      "zh": "接著，我們遇到一條水流頗為湍急的河流。"
+     },
+     {
+      "en": "My dad, who liked to compete, suggested an individual contest to see who could swim across the fastest. ",
+      "zh": "我爸爸喜歡競賽，他提議來一場個人比賽，看誰能最快游到對岸。"
+     },
+     {
+      "en": "We all laughed and eagerly accepted the challenge. ",
+      "zh": "我們都笑了，迫不及待地接受挑戰。"
+     },
+     {
+      "en": "I knotted my hair back and dived into the water. ",
+      "zh": "我把頭髮打結綁到腦後，跳進水裡。"
+     },
+     {
+      "en": "By the time I got to the other side, I was so tired that I got out of the river and could only move at a crawl. ",
+      "zh": "等我到達對岸時，我已經累到爬出河流後只能用爬的移動。"
+     },
+     {
+      "en": "Guess what?",
+      "zh": "猜猜怎麼著？"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "I won and was presented with a crown made of twigs.",
+      "zh": "我贏了，還獲頒一頂用細枝做成的王冠。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "My dad did not win the swimming race, but he won at catching fish. ",
+      "zh": "我爸爸沒有贏得游泳比賽，但他在抓魚方面贏了。"
+     },
+     {
+      "en": "The sum of his catch was five fish, and one was even more than 50 centimeters long. ",
+      "zh": "他總共抓到了五條魚，其中一條甚至超過五十公分長。"
+     },
+     {
+      "en": "We found a spot by the riverbank to fry the fish for lunch.",
+      "zh": "我們在河岸邊找了個地方，準備煎魚當午餐。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "My mom cooked up a delicious, crunchy meal over an open fire. ",
+      "zh": "我媽媽在露天營火上煮出了一頓美味又酥脆的餐點。"
+     },
+     {
+      "en": "The smell of freshly cooked fish filled the air, making our mouths water.",
+      "zh": "新鮮煎魚的香味瀰漫在空氣中，讓我們口水直流。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "In the afternoon, we visited a local village where we were permitted to participate in a traditional dance ceremony. ",
+      "zh": "下午，我們拜訪了一個當地村莊，獲准參加一場傳統舞蹈儀式。"
+     },
+     {
+      "en": "The villagers welcomed us with open arms, teaching us the steps and rhythms of their dances, each in its own free style. ",
+      "zh": "村民們張開雙臂歡迎我們，教我們他們舞蹈的舞步和節奏，每個人都跳出自己自由的風格。"
+     },
+     {
+      "en": "It was an experience I would never forget.",
+      "zh": "那是一次我永遠不會忘記的體驗。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "As the sun began to set, we made our way back to our bungalow, tired but happy. ",
+      "zh": "太陽開始西沉時，我們踏上回小屋的路，雖然疲倦卻很開心。"
+     },
+     {
+      "en": "We sat on the porch, watching the colors of the sky change as the day turned into night. ",
+      "zh": "我們坐在門廊上，看著天空的色彩隨著白天轉入夜晚而變化。"
+     },
+     {
+      "en": "In the distance, we could hear the echo of waves crashing against the shore.",
+      "zh": "遠處，我們能聽見海浪拍打岸邊的回音。"
+     }
+    ]
+   },
+   {
+    "page": 11,
+    "sentences": [
+     {
+      "en": "That night, as I lay in bed, I couldn’t help but feel grateful for the fortune of being able to experience such a beautiful place with my loved ones.",
+      "zh": "那天晚上，我躺在床上，不禁感謝自己有幸能和所愛的人一起體驗這麼美麗的地方。"
+     }
+    ]
+   },
+   {
+    "page": 12,
+    "sentences": [
+     {
+      "en": "Looking up at the stars through the bungalow’s window, I felt connected to the universe. ",
+      "zh": "透過小屋的窗戶仰望星星，我感覺自己與宇宙相連。"
+     },
+     {
+      "en": "The vast expanse above seemed to mirror the endless possibilities and adventures that awaited us. ",
+      "zh": "頭頂那片遼闊的穹蒼，彷彿映照著前方無盡的可能性與冒險。"
+     },
+     {
+      "en": "As I closed my eyes, I felt at peace, knowing that our journey was just one small but cherished chapter in the grand story of life.",
+      "zh": "我閉上眼睛，內心平靜，知道我們的旅程只是生命這部宏大故事中一個小小的、卻珍貴的篇章。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Day in Paradise",
+  "title_zh": "天堂般的一天",
+  "unit": 26,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "crunchy",
+    "pos": "adj.",
+    "zh": "發出嘎吱聲的；易碎的；酥脆的",
+    "example_en": "She enjoyed eating the crunchy potato chips.",
+    "example_zh": "她喜歡吃酥脆的洋芋片。",
+    "marks": [
+     {
+      "form": "crunchy",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "individual",
+    "pos": "adj.",
+    "zh": "個別的",
+    "example_en": "The individual effort of each team member contributed to the project's success.",
+    "example_zh": "每位團隊成員的個人努力都為計畫的成功做出了貢獻。",
+    "marks": [
+     {
+      "form": "individual",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "optimistic",
+    "pos": "adj.",
+    "zh": "樂觀的",
+    "example_en": "He always looks on the bright side and is optimistic about the future.",
+    "example_zh": "他總是往好的方面看，對未來持樂觀態度。",
+    "marks": [
+     {
+      "form": "optimistic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "romantic",
+    "pos": "adj.",
+    "zh": "富於浪漫色彩的",
+    "example_en": "They went on a romantic getaway to a tropical island.",
+    "example_zh": "他們去一個熱帶島嶼度過了一個浪漫的假期。",
+    "marks": [
+     {
+      "form": "romantic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "tropical",
+    "pos": "adj.",
+    "zh": "熱帶的",
+    "example_en": "All tropical storm warnings had been discontinued.",
+    "example_zh": "所有熱帶風暴警報都已停止。",
+    "marks": [
+     {
+      "form": "tropical",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "attempt",
+    "pos": "v.",
+    "zh": "試圖；企圖",
+    "example_en": "She will attempt to climb the mountain for the first time this weekend.",
+    "example_zh": "這個週末她將第一次嘗試爬山。",
+    "marks": [
+     {
+      "form": "attempted",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "beam",
+    "pos": "v.",
+    "zh": "照射；露出笑容",
+    "example_en": "The sun's rays beamed through the window, filling the room with warmth and light.",
+    "example_zh": "陽光透過窗戶照射進來，房間裡充滿了溫暖和光明。",
+    "marks": [
+     {
+      "form": "beamed",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "charm",
+    "pos": "v.",
+    "zh": "使陶醉",
+    "example_en": "He used his wit and charisma to charm the audience during his speech.",
+    "example_zh": "他在演講中用自己的智慧和魅力吸引了聽眾。",
+    "marks": [
+     {
+      "form": "charm",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "compete",
+    "pos": "v.",
+    "zh": "競爭；對抗",
+    "example_en": "They trained hard to compete in the upcoming race.",
+    "example_zh": "他們刻苦訓練，為即將到來的比賽而戰。",
+    "marks": [
+     {
+      "form": "compete",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "fry",
+    "pos": "v.",
+    "zh": "油炸",
+    "example_en": "He learned how to fry an egg in cooking class.",
+    "example_zh": "他在烹飪課上學會了如何煎蛋。",
+    "marks": [
+     {
+      "form": "fry",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "grin",
+    "pos": "v.",
+    "zh": "露齒而笑",
+    "example_en": "She couldn't help but grin when she heard the good news.",
+    "example_zh": "聽到這個好消息，她忍不住露齒而笑。",
+    "marks": [
+     {
+      "form": "grinned",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "knot",
+    "pos": "v.",
+    "zh": "把…打結；捆紮",
+    "example_en": "She carefully knotted the rope to secure the tent in place.",
+    "example_zh": "她小心翼翼地把繩子打結，將帳篷固定到位。",
+    "marks": [
+     {
+      "form": "knotted",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 4,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "permit",
+    "pos": "v.",
+    "zh": "允許；許可；準許",
+    "example_en": "The city council decided to permit outdoor seating for restaurants during the summer months.",
+    "example_zh": "市議會決定在夏季允許餐廳設有戶外座位。",
+    "marks": [
+     {
+      "form": "permitted",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 0,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "fairly",
+    "pos": "adv.",
+    "zh": "公平地；公正地；相當地",
+    "example_en": "The price of the product was fairly reasonable.",
+    "example_zh": "該產品的價格相當合理。",
+    "marks": [
+     {
+      "form": "fairly",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "opposite",
+    "pos": "prep.",
+    "zh": "在…對面",
+    "example_en": "The bookstore is located opposite the park.",
+    "example_zh": "書店位於公園對面。",
+    "marks": [
+     {
+      "form": "opposite",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "amazement",
+    "pos": "n.",
+    "zh": "驚奇；詫異",
+    "example_en": "The magician's tricks left the audience in amazement.",
+    "example_zh": "魔術師的魔術讓觀眾驚嘆不已。",
+    "marks": [
+     {
+      "form": "amazement",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "centimeter",
+    "pos": "n.",
+    "zh": "公分（美式拼字）",
+    "example_en": "He measured the length in centimeters.",
+    "example_zh": "他以公分為單位測量長度。",
+    "marks": [
+     {
+      "form": "centimeters",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "chapter",
+    "pos": "n.",
+    "zh": "（書籍的）章；回",
+    "example_en": "She read the final chapter of the book.",
+    "example_zh": "她讀了這本書的最後一章。",
+    "marks": [
+     {
+      "form": "chapter",
+      "occurrence": 1,
+      "page": 12,
+      "sentence": 2,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "crawl",
+    "pos": "n.",
+    "zh": "緩慢的行進；自由泳",
+    "example_en": "The traffic was at a crawl.",
+    "example_zh": "車流緩慢得幾乎停滯。",
+    "marks": [
+     {
+      "form": "crawl",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 5,
+      "token": 26
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "crown",
+    "pos": "n.",
+    "zh": "王冠",
+    "example_en": "The queen wore a crown on her head.",
+    "example_zh": "女王頭上戴著王冠。",
+    "marks": [
+     {
+      "form": "crown",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "echo",
+    "pos": "n.",
+    "zh": "回聲；回響",
+    "example_en": "The deep echo of her voice reverberated through the canyon, filling the vast space with its powerful resonance.",
+    "example_zh": "她聲音的回聲在峽谷中迴盪，讓浩瀚的空間充滿了強大的共鳴。",
+    "marks": [
+     {
+      "form": "echo",
+      "occurrence": 1,
+      "page": 10,
+      "sentence": 2,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "fortune",
+    "pos": "n.",
+    "zh": "運氣；財產；財富；鉅款",
+    "example_en": "He considered himself lucky and believed in fortune.",
+    "example_zh": "他認為自己很幸運，相信命運。",
+    "marks": [
+     {
+      "form": "fortune",
+      "occurrence": 1,
+      "page": 11,
+      "sentence": 0,
+      "token": 15
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "permission",
+    "pos": "n.",
+    "zh": "允許；許可；同意",
+    "example_en": "They asked for permission to enter the restricted area.",
+    "example_zh": "他們請求允許進入禁區。",
+    "marks": [
+     {
+      "form": "permission",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "shovel",
+    "pos": "n. v.",
+    "zh": "鏟子；鐵鍬；用鐵鍬挖",
+    "example_en": "He used a shovel to dig a hole in the ground.",
+    "example_zh": "他用鏟子在地上挖了一個洞。",
+    "marks": [
+     {
+      "form": "shovel",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "structure",
+    "pos": "n.",
+    "zh": "結構；構造；建築物",
+    "example_en": "The building had a unique and modern structure.",
+    "example_zh": "該建築具有獨特而現代的結構。",
+    "marks": [
+     {
+      "form": "structure",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "style",
+    "pos": "n.",
+    "zh": "時尚；風格；文體",
+    "example_en": "She has her own sense of style and dresses creatively.",
+    "example_zh": "她很有自己的風格，穿著充滿創意。",
+    "marks": [
+     {
+      "form": "style",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 21
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "sum",
+    "pos": "n.",
+    "zh": "總和；總計",
+    "example_en": "They calculated the sum of the numbers.",
+    "example_zh": "他們計算了數字的總和。",
+    "marks": [
+     {
+      "form": "sum",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "universe",
+    "pos": "n.",
+    "zh": "宇宙",
+    "example_en": "The universe is vast and filled with stars and galaxies.",
+    "example_zh": "宇宙浩瀚無際，充滿了恆星和星系。",
+    "marks": [
+     {
+      "form": "universe",
+      "occurrence": 1,
+      "page": 12,
+      "sentence": 0,
+      "token": 14
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,791 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U32",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last summer, I went on a brilliant adventure outdoors with my best friend, Sarah.",
+      "zh": "去年夏天，我和最好的朋友莎拉一起展開了一場精彩的戶外冒險。"
+     },
+     {
+      "en": "Sarah would soon jet off to the Republic of Ireland to study, so we decided to spend some quality time together.",
+      "zh": "莎拉很快就要搭飛機前往愛爾蘭共和國求學，所以我們決定好好共度一段時光。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "We packed our bags and started our journey early in the morning.",
+      "zh": "我們打包好行李，一大早就出發了。"
+     },
+     {
+      "en": "The weather was perfect, and the constant sunshine made everything look beautiful.",
+      "zh": "天氣完美無瑕，持續的陽光讓一切看起來都很美。"
+     },
+     {
+      "en": "We decided to take the scenic route, which was a bit farther than the usual trail but promised better views.",
+      "zh": "我們決定走風景優美的路線，雖然比平常的小徑稍遠一些，卻能欣賞到更好的景色。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "During our hike, we came across an old clinic.",
+      "zh": "健行途中，我們偶然發現了一間舊診所。"
+     },
+     {
+      "en": "It looked abandoned, but it had a certain charm.",
+      "zh": "它看起來已經荒廢了，卻有一種獨特的魅力。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Sarah was a history enthusiast and dreamed of becoming a historian, which was also why she was going to study abroad.",
+      "zh": "莎拉是歷史愛好者，夢想成為歷史學家，這也是她要出國留學的原因。"
+     },
+     {
+      "en": "Although I had a dislike for anything creepy, Sarah insisted and requested that we at least take a look.",
+      "zh": "雖然我討厭任何陰森可怕的東西，莎拉卻堅持要求我們至少看一眼。"
+     },
+     {
+      "en": "We peeked inside, but it was dark.",
+      "zh": "我們往裡面偷看，但裡面一片漆黑。"
+     },
+     {
+      "en": "I supposed we would leave after a quick peek through the window, but Sarah twisted the knob on the door and entered instead.",
+      "zh": "我以為我們從窗戶快速看一眼就會離開，但莎拉卻轉動門把，走了進去。"
+     },
+     {
+      "en": "A ray of light came through an old window, and the broken shelves shadowed some old furniture and medical equipment covered in dust.",
+      "zh": "一道光線從舊窗戶透進來，破損的架子在一些覆滿灰塵的舊家具和醫療器材上投下陰影。"
+     },
+     {
+      "en": "Sarah asked me to wait outside while she kept exploring.",
+      "zh": "莎拉要我在外面等，她則繼續探索。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "About twenty minutes later, Sarah came out excitedly, saying the place might be related to something from the war, because she had found some old bullets on the floor, some old envelopes with postage, and even a few riddles written on the wall.",
+      "zh": "大約二十分鐘後，莎拉興奮地走出來，說這個地方可能與戰爭有關，因為她在地板上發現了一些舊子彈、一些貼著郵資的舊信封，甚至還有幾道寫在牆上的謎語。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "“I can even imagine it was about a spy disguised as a plumber, who suffered a stab wound and received treatment there,” Sarah said excitedly.",
+      "zh": "「我甚至可以想像，這和一個偽裝成水電工的間諜有關，他受了刺傷，在這裡接受治療，」莎拉興奮地說。"
+     },
+     {
+      "en": "“You want to be a historian, not a novelist,” I joked.",
+      "zh": "「妳想當的是歷史學家，不是小說家，」我開玩笑道。"
+     },
+     {
+      "en": "“It’s time for us to continue hiking!”",
+      "zh": "「該繼續健行了！」"
+     },
+     {
+      "en": "We finally reached the top of the mountain by late afternoon.",
+      "zh": "傍晚時分，我們終於抵達了山頂。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "We set up our tent and built a small campfire beside a willow tree.",
+      "zh": "我們搭起帳篷，在一棵柳樹旁生了一小堆營火。"
+     },
+     {
+      "en": "Sarah, who loves cooking, made us some hot chocolate and lightly powdered the top of each cup with cocoa.",
+      "zh": "喜歡烹飪的莎拉為我們做了熱巧克力，並在每杯上面輕輕撒上可可粉。"
+     },
+     {
+      "en": "As night fell, we lay under the stars with a blanket.",
+      "zh": "夜幕降臨，我們裹著毯子躺在星空下。"
+     },
+     {
+      "en": "The sky was clear, and the stars shone brightly.",
+      "zh": "天空晴朗，星星閃爍著明亮的光芒。"
+     },
+     {
+      "en": "We talked about our experience that day, as well as our dreams and plans for the future.",
+      "zh": "我們聊著那天的經歷，也談到夢想和未來的計畫。"
+     },
+     {
+      "en": "Sarah sang a sweet lullaby, and I played along on my guitar, with a tune matching her voice.",
+      "zh": "莎拉唱了一首甜美的搖籃曲，我用吉他伴奏，旋律與她的歌聲相配。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "The next day, we explored the other side of the mountain.",
+      "zh": "第二天，我們探索了山的另一邊。"
+     },
+     {
+      "en": "Then we stumbled upon a small village where a wedding was being hosted by an old priest.",
+      "zh": "接著我們偶然來到一個小村莊，那裡正由一位老神父主持一場婚禮。"
+     },
+     {
+      "en": "The sexy bride and the handsome groom, together with other locals, were very welcoming.",
+      "zh": "性感的新娘和英俊的新郎，以及其他當地居民，都非常熱情好客。"
+     },
+     {
+      "en": "We were thankful and rated their village five stars on Google.",
+      "zh": "我們心懷感謝，在 Google 上給他們的村莊評了五顆星。"
+     },
+     {
+      "en": "After expressing our best wishes, we continued our hike.",
+      "zh": "獻上祝福後，我們繼續健行。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "Finally, we made it back to our starting point, tired but happy.",
+      "zh": "最後，我們回到了出發點，雖然疲倦卻很快樂。"
+     },
+     {
+      "en": "The hike had been a wonderful experience, filled with adventure, beautiful scenery, and the joy of journeying through nature.",
+      "zh": "這次健行是一次美好的經歷，充滿冒險、美麗的風景，以及在大自然中旅行的喜悅。"
+     },
+     {
+      "en": "As we drove home, we concluded that this trip was one of the best decisions we had ever made.",
+      "zh": "開車回家時，我們得出結論：這趟旅程是我們做過最棒的決定之一。"
+     },
+     {
+      "en": "We were both sure that we would cherish all the wonderful memories of this brilliant journey outdoors together.",
+      "zh": "我們都確信，會珍藏這場精彩戶外之旅的所有美好回憶。"
+     }
+    ]
+   }
+  ],
+  "title_en": "A Brilliant Journey Outdoors",
+  "title_zh": "精彩的戶外之旅",
+  "unit": 32,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "brilliant",
+    "pos": "adj.",
+    "zh": "明亮的；才華橫溢的；傑出的",
+    "example_en": "The scientist made a brilliant discovery that could revolutionize the field.",
+    "example_zh": "這位科學家做出了可能徹底改變該領域的傑出發現。",
+    "marks": [
+     {
+      "form": "brilliant",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "constant",
+    "pos": "adj.",
+    "zh": "固定的；不變的；持續的",
+    "example_en": "She maintained constant communication with her colleagues throughout the project.",
+    "example_zh": "在整個專案期間，她與同事保持著持續的溝通。",
+    "marks": [
+     {
+      "form": "constant",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 6
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "farther",
+    "pos": "adj./adv.",
+    "zh": "far 的比較級；（距離／時間）更遠的；再往前的",
+    "example_en": "They decided to drive farther to reach their destination.",
+    "example_zh": "他們決定開得更遠才能到達目的地。",
+    "marks": [
+     {
+      "form": "farther",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "sexy",
+    "pos": "adj.",
+    "zh": "性感的",
+    "example_en": "She wore a sexy dress to the party, turning heads as she walked in.",
+    "example_zh": "她穿著性感的裙子參加派對，一走進去就吸引了眾人的目光。",
+    "marks": [
+     {
+      "form": "sexy",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "thankful",
+    "pos": "adj.",
+    "zh": "感謝的；感激的",
+    "example_en": "He felt thankful for the support and encouragement he received.",
+    "example_zh": "他對得到的支援和鼓勵深表感謝。",
+    "marks": [
+     {
+      "form": "thankful",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 3,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "conclude",
+    "pos": "v.",
+    "zh": "推斷出；斷定",
+    "example_en": "After careful analysis, they concluded that the experiment was successful.",
+    "example_zh": "經過仔細分析，他們得出結論，實驗是成功的。",
+    "marks": [
+     {
+      "form": "concluded",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 2,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "jet",
+    "pos": "v.",
+    "zh": "噴出；射出",
+    "example_en": "Water jetted from the broken pipe.",
+    "example_zh": "水從破裂的水管噴出來。",
+    "marks": [
+     {
+      "form": "jet",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "journey",
+    "pos": "v.",
+    "zh": "旅行",
+    "example_en": "They journeyed for months to explore new places.",
+    "example_zh": "他們花了幾個月的時間去探索新的地方。",
+    "marks": [
+     {
+      "form": "journeying",
+      "occurrence": 1,
+      "page": 9,
+      "sentence": 1,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "powder",
+    "pos": "v.",
+    "zh": "變成粉末；搽粉",
+    "example_en": "She carefully powdered her face to achieve a smooth complexion.",
+    "example_zh": "她仔細地給臉上撲了粉，以達到光滑的膚色。",
+    "marks": [
+     {
+      "form": "powdered",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "rate",
+    "pos": "v.",
+    "zh": "對……評價",
+    "example_en": "The hotel guests were asked to rate their experience on a scale of one to five stars.",
+    "example_zh": "飯店請客人以一到五顆星評價入住體驗。",
+    "marks": [
+     {
+      "form": "rated",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 3,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "request",
+    "pos": "v.",
+    "zh": "請求給予",
+    "example_en": "He decided to request a refund for the faulty product he had purchased.",
+    "example_zh": "他決定為買到的瑕疵產品申請退款。",
+    "marks": [
+     {
+      "form": "requested",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 11
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "shadow",
+    "pos": "v.",
+    "zh": "使變暗；使陰鬱",
+    "example_en": "The tall buildings shadowed the park, casting a cool shade over the grassy area.",
+    "example_zh": "高樓遮蔽了公園，在草地上投下涼爽的陰影。",
+    "marks": [
+     {
+      "form": "shadowed",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 4,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "suppose",
+    "pos": "v.",
+    "zh": "猜想；以為；假定",
+    "example_en": "Let's suppose that the plan doesn't work and consider other options.",
+    "example_zh": "我們先假設計畫行不通，再考慮其他選擇。",
+    "marks": [
+     {
+      "form": "supposed",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "instead",
+    "pos": "adv.",
+    "zh": "反而；卻",
+    "example_en": "Instead of going to the movies, they decided to have a picnic outdoors.",
+    "example_zh": "他們沒有去看電影，而是決定到戶外野餐。",
+    "marks": [
+     {
+      "form": "instead",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 22
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "outdoors",
+    "pos": "adv.",
+    "zh": "在戶外；在野外；在露天；往戶外",
+    "example_en": "The rain prevented them from eating outdoors.",
+    "example_zh": "下雨使得他們無法在戶外用餐。",
+    "marks": [
+     {
+      "form": "outdoors",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "blanket",
+    "pos": "n.",
+    "zh": "毯子",
+    "example_en": "She wrapped herself in a warm blanket to stay cozy.",
+    "example_zh": "她把自己裹在溫暖的毯子裡以保持舒適。",
+    "marks": [
+     {
+      "form": "blanket",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 2,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "bride",
+    "pos": "n.",
+    "zh": "新娘",
+    "example_en": "The bride looked stunning in her white wedding gown.",
+    "example_zh": "新娘身著潔白的婚紗，看起來美極了。",
+    "marks": [
+     {
+      "form": "bride",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 2,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "bullet",
+    "pos": "n.",
+    "zh": "子彈",
+    "example_en": "The detective found a bullet at the crime scene as evidence.",
+    "example_zh": "偵探在犯罪現場發現了一顆子彈作為證據。",
+    "marks": [
+     {
+      "form": "bullets",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 25
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "clinic",
+    "pos": "n.",
+    "zh": "診所；門診",
+    "example_en": "She visited the local clinic for a routine check-up.",
+    "example_zh": "她去當地診所進行例行檢查。",
+    "marks": [
+     {
+      "form": "clinic",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "dislike",
+    "pos": "n.",
+    "zh": "不喜愛；厭惡",
+    "example_en": "He expressed his dislike for spicy food.",
+    "example_zh": "他表示不喜歡辛辣的食物。",
+    "marks": [
+     {
+      "form": "dislike",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "historian",
+    "pos": "n.",
+    "zh": "歷史學家",
+    "example_en": "The historian conducted extensive research on the ancient civilization.",
+    "example_zh": "這位歷史學家對古代文明進行了廣泛的研究。",
+    "marks": [
+     {
+      "form": "historian",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "knob",
+    "pos": "n.",
+    "zh": "球形把手；門把",
+    "example_en": "She turned the knob and opened the door to her room.",
+    "example_zh": "她轉動門把，打開房門。",
+    "marks": [
+     {
+      "form": "knob",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 3,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "lullaby",
+    "pos": "n.",
+    "zh": "催眠曲；搖籃曲",
+    "example_en": "She sang a soothing lullaby to put the baby to sleep.",
+    "example_zh": "她唱了一首舒緩的搖籃曲讓嬰兒入睡。",
+    "marks": [
+     {
+      "form": "lullaby",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 5,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "plumber",
+    "pos": "n.",
+    "zh": "水電工；管線工",
+    "example_en": "The plumber fixed the leaky faucet in the kitchen.",
+    "example_zh": "水電工修理了廚房漏水的水龍頭。",
+    "marks": [
+     {
+      "form": "plumber",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "postage",
+    "pos": "n.",
+    "zh": "郵資；郵費",
+    "example_en": "He placed the stamp on the envelope to pay for the postage.",
+    "example_zh": "他把郵票貼在信封上，支付郵資。",
+    "marks": [
+     {
+      "form": "postage",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 33
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "priest",
+    "pos": "n.",
+    "zh": "牧師；神父",
+    "example_en": "The priest conducted a wedding ceremony at the church.",
+    "example_zh": "牧師在教堂主持了婚禮。",
+    "marks": [
+     {
+      "form": "priest",
+      "occurrence": 1,
+      "page": 8,
+      "sentence": 1,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "republic",
+    "pos": "n.",
+    "zh": "共和國；共和政體",
+    "example_en": "The republic held democratic elections to choose its leaders.",
+    "example_zh": "共和國舉行民主選舉來選出其領導人。",
+    "marks": [
+     {
+      "form": "Republic",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 7
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "riddle",
+    "pos": "n.",
+    "zh": "謎；謎語",
+    "example_en": "He enjoyed solving riddles as a form of entertainment.",
+    "example_zh": "他喜歡把解謎作為一種娛樂方式。",
+    "marks": [
+     {
+      "form": "riddles",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 0,
+      "token": 38
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "spy",
+    "pos": "n.",
+    "zh": "間諜",
+    "example_en": "The spy gathered valuable information for the intelligence agency.",
+    "example_zh": "間諜為情報機構收集了有價值的資訊。",
+    "marks": [
+     {
+      "form": "spy",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 8
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "stab",
+    "pos": "n.",
+    "zh": "刺；戳；刺傷；劇痛",
+    "example_en": "He received several stabs in the chest.",
+    "example_zh": "他的胸口被刺了好幾下。",
+    "marks": [
+     {
+      "form": "stab",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "tune",
+    "pos": "n.",
+    "zh": "曲調；歌曲",
+    "example_en": "The musician played a beautiful tune on the piano.",
+    "example_zh": "音樂家用鋼琴彈奏了一首優美的曲子。",
+    "marks": [
+     {
+      "form": "tune",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 5,
+      "token": 14
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "word": "willow",
+    "pos": "n.",
+    "zh": "柳",
+    "example_en": "The willow tree swayed gently in the breeze.",
+    "example_zh": "柳樹在微風中輕輕搖擺。",
+    "marks": [
+     {
+      "form": "willow",
+      "occurrence": 1,
+      "page": 7,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   }
+  ]
+ }
+}

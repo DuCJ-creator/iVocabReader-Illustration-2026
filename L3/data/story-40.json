@@ -1,0 +1,707 @@
+{
+ "all_story_titles": [
+  "Tom's Mobile Adventure",
+  "Sarah's Sensible Success",
+  "The Identity of a Sofa",
+  "A Getaway to the Mighty Violet Cabin",
+  "A Classical Engagement",
+  "The Frozen Hearts Melt",
+  "The Parade of Hope",
+  "A Weekend Adventure",
+  "A Day at the Beach",
+  "A Democratic Exhibition",
+  "An Adventure by the Harbor",
+  "A Visit to the Indoor Market",
+  "An Announcement",
+  "A Community Experiment",
+  "The Value of Advice in Aging Gracefully",
+  "A Bright Weekend for a Bright Future",
+  "A Summer at the Farm",
+  "A Work-Life Balance",
+  "An Unexpected Adventure",
+  "A Journey Through the Historical Village",
+  "A Day at the Science Fair",
+  "A Day in the Life of a Knight",
+  "Lily's Coconut Stall",
+  "A Memorable Day",
+  "A Day of Adventure and Lessons",
+  "A Day in Paradise",
+  "An Adventure in the Mountains",
+  "A Journey of Creative Discovery",
+  "The Ambitious Author's Journey",
+  "A Day at the Palace Gardens",
+  "A Memorable Hiking Trip",
+  "A Brilliant Journey Outdoors",
+  "A Manageable Hike",
+  "A Memorable Family Trip",
+  "The Inner Journey of a Miner",
+  "Redbrook Fair: A Day of Surprises and Unity",
+  "A Day at the Science Fair",
+  "A Visit to the Dairy Company",
+  "A Sense of Renewal",
+  "An Escape from the Ivory Tower",
+  "The Journey of Discovery in Science",
+  "A Grand Awards Ceremony",
+  "The Surfer's Redemption",
+  "The Circus in Town",
+  "Memories of an Old Oak Tree",
+  "A Flame Rekindled at the Ceramic Shop",
+  "A Lively Concert",
+  "The Mystery of the Docks",
+  "A Historic Adventure in the Land of the Buffalo",
+  "The Merry Festival of Champions"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 3",
+  "title_zh": "高中核心單字三級",
+  "total_stories": 50
+ },
+ "story": {
+  "code": "L3U40",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Lately, Lily had often been blamed for things beyond her control, which concerned her very much.",
+      "zh": "最近，莉莉常常為自己無法控制的事情受到責備，這讓她非常擔心。"
+     },
+     {
+      "en": "She thought it might be because she had been staying in the “ivory tower” for too long.",
+      "zh": "她想，這可能是因為她在「象牙塔」裡待得太久了。"
+     },
+     {
+      "en": "She decided it was time for a change and planned a canoeing trip, where it was probable that she would reconnect with nature and escape the gossip of city life.",
+      "zh": "她決定是時候改變了，並計畫了一趟獨木舟之旅，在那裡她很可能重新與大自然連結，逃離城市生活的流言蜚語。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "She packed her baggage with essentials, including a few grocery items, a portrait of her family, and her fishing permit, hoping the trip would offer some much-needed peace.",
+      "zh": "她把必需品裝進行李，包括一些雜貨、一幅家人的肖像，以及她的釣魚許可證，希望這趟旅程能帶來迫切需要的平靜。"
+     },
+     {
+      "en": "Early one morning, she tidied her apartment, left a text message sharing her location with a friend to be safe, and headed to the river, where a small canoe awaited her.",
+      "zh": "一天清晨，她整理好公寓，留了一則簡訊與朋友分享她的位置以策安全，然後前往河邊，一艘小獨木舟在那裡等著她。"
+     },
+     {
+      "en": "The staff at the rental place were friendly and provided her with a password for the lock securing her gear.",
+      "zh": "租借處的工作人員很友善，給了她保管裝備的鎖的密碼。"
+     },
+     {
+      "en": "Then Lily set off.",
+      "zh": "然後莉莉出發了。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As she paddled down the river, the water was as pure as she had imagined, offering a stark contrast to the city’s hustle and bustle.",
+      "zh": "她划著獨木舟順流而下，河水如她想像般純淨，與城市的喧囂忙碌形成鮮明對比。"
+     },
+     {
+      "en": "Despite a close shave when the canoe almost hit a rock, the canoeing trip was smooth.",
+      "zh": "儘管獨木舟差點撞上岩石、驚險萬分，這趟獨木舟之旅還是很順利。"
+     },
+     {
+      "en": "Downstream, Lily found a spot along the riverbank and decided to take a break by dipping her bare feet in the water and napping for a short while under the shade of a tree.",
+      "zh": "在下游，莉莉在河岸邊找到一個地方，決定休息一下，把赤腳浸在水裡，在樹蔭下小睡一下。"
+     },
+     {
+      "en": "The calm surroundings were a welcome change, and she felt all her concerns shrink.",
+      "zh": "平靜的環境是受歡迎的改變，她感到所有憂慮都縮小了。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Waking up refreshed, Lily continued her journey, occasionally stopping to peel a piece of fruit or clear weeds from the canoe’s path.",
+      "zh": "莉莉睡醒後精神煥發，繼續旅程，偶爾停下來剝一顆水果，或清除獨木舟路徑上的雜草。"
+     },
+     {
+      "en": "Her journey peaked just as the sun began to set, casting a golden glow over the river.",
+      "zh": "她的旅程在太陽開始西下時達到高峰，金色的光芒灑在河面上。"
+     },
+     {
+      "en": "She paused to steady herself and took in the vision of the serene landscape.",
+      "zh": "她停下來穩住自己，欣賞寧靜景色的美景。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "On her way back, Lily encountered a small village and decided to pay a visit.",
+      "zh": "在回程的路上，莉莉遇到一個小村莊，決定去拜訪一下。"
+     },
+     {
+      "en": "The fare for a bus ride around the village was reasonable.",
+      "zh": "搭公車繞村莊一圈的票價很合理。"
+     },
+     {
+      "en": "A friendly dog pawed gently at her shoe, and a stall keeper heaped fresh fruit into her bag.",
+      "zh": "一隻友善的狗輕輕用爪子碰她的鞋子，攤販把新鮮水果堆進她的袋子裡。"
+     },
+     {
+      "en": "While wandering around the village, Lily enjoyed the local views and hospitality, and even overheard a couple quarreling, but pretended she didn’t understand their accents.",
+      "zh": "莉莉在村莊裡漫步時，享受當地的景色與熱情款待，甚至聽見一對夫婦在爭吵，但假裝聽不懂他們的口音。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "For Lily, village life was simple and had a certain substance that the city lacked.",
+      "zh": "對莉莉來說，村莊生活簡單樸實，有一種城市所缺乏的實質感。"
+     },
+     {
+      "en": "She knew that upon returning to the city, she would handle her responsibilities with a newfound perspective, no longer weighed down by unnecessary panic or stress.",
+      "zh": "她知道，回到城市後，她會以全新的視角處理自己的責任，不再被不必要的恐慌或壓力壓垮。"
+     }
+    ]
+   }
+  ],
+  "title_en": "An Escape from the Ivory Tower",
+  "title_zh": "逃離象牙塔",
+  "unit": 40,
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "bare",
+    "pos": "adj.",
+    "zh": "裸的；僅僅的",
+    "example_en": "She likes to walk around in bare feet.",
+    "example_zh": "她喜歡光著腳走來走去。",
+    "marks": [
+     {
+      "form": "bare",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "word": "probable",
+    "pos": "adj.",
+    "zh": "很可能發生的",
+    "example_en": "It is probable that it will rain later today.",
+    "example_zh": "今天稍晚很可能會下雨。",
+    "marks": [
+     {
+      "form": "probable",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 16
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "word": "pure",
+    "pos": "adj.",
+    "zh": "純粹的",
+    "example_en": "The water in the lake is pure and clean.",
+    "example_zh": "湖中的水純淨而乾淨。",
+    "marks": [
+     {
+      "form": "pure",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "word": "blame",
+    "pos": "v.",
+    "zh": "歸咎於",
+    "example_en": "Don't blame others for your mistakes.",
+    "example_zh": "不要因為你的錯誤而責怪別人。",
+    "marks": [
+     {
+      "form": "blamed",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 5
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "word": "concern",
+    "pos": "v.",
+    "zh": "使擔心",
+    "example_en": "The news concerned her very much.",
+    "example_zh": "這則消息讓她非常擔心。",
+    "marks": [
+     {
+      "form": "concerned",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "word": "heap",
+    "pos": "v.",
+    "zh": "堆起；堆滿",
+    "example_en": "She heaped the laundry in a pile on the floor.",
+    "example_zh": "她把待洗衣物在地板上堆成一堆。",
+    "marks": [
+     {
+      "form": "heaped",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "word": "nap",
+    "pos": "v.",
+    "zh": "打盹；小睡",
+    "example_en": "After a long day, I decided to nap on the couch for a while.",
+    "example_zh": "經過漫長的一天，我決定在沙發上小睡一下。",
+    "marks": [
+     {
+      "form": "napping",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 2,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "word": "paw",
+    "pos": "v.",
+    "zh": "（用腳爪等）抓；扒",
+    "example_en": "The puppy pawed at the ground, trying to dig a hole.",
+    "example_zh": "小狗用爪子抓著地面，試圖挖一個洞。",
+    "marks": [
+     {
+      "form": "pawed",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "word": "peak",
+    "pos": "v.",
+    "zh": "達到高峰；聳起",
+    "example_en": "After months of training, her running performance peaked at the marathon, allowing her to set a new personal record.",
+    "example_zh": "經過幾個月訓練，她在馬拉松比賽中表現達到高峰，刷新個人紀錄。",
+    "marks": [
+     {
+      "form": "peaked",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 1,
+      "token": 2
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "word": "peel",
+    "pos": "v.",
+    "zh": "削去；剝；去（皮；殼等）",
+    "example_en": "She carefully peeled the skin off the orange.",
+    "example_zh": "她小心翼翼地剝下柳橙的皮。",
+    "marks": [
+     {
+      "form": "peel",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "word": "pretend",
+    "pos": "v.",
+    "zh": "佯裝；假裝",
+    "example_en": "He tried to pretend that everything was fine, but his sadness was evident.",
+    "example_zh": "他試圖假裝一切都很好，但他的悲傷是顯而易見的。",
+    "marks": [
+     {
+      "form": "pretended",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "word": "quarrel",
+    "pos": "v.",
+    "zh": "爭吵",
+    "example_en": "They quarreled and exchanged heated words.",
+    "example_zh": "他們吵了一架，還說了些激烈的話。",
+    "marks": [
+     {
+      "form": "quarreling",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 3,
+      "token": 17
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "word": "shrink",
+    "pos": "v.",
+    "zh": "縮短；皺縮",
+    "example_en": "The fabric will shrink if you wash it in hot water.",
+    "example_zh": "如果用熱水洗滌，布料會縮水。",
+    "marks": [
+     {
+      "form": "shrink",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 3,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "word": "steady",
+    "pos": "v.",
+    "zh": "使穩固；使穩定",
+    "example_en": "She steadied the camera to capture a clear photo.",
+    "example_zh": "她穩穩地拿著相機拍下了一張清晰的照片。",
+    "marks": [
+     {
+      "form": "steady",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "word": "tidy",
+    "pos": "v.",
+    "zh": "使整潔",
+    "example_en": "She tidied up her room before the guests arrived.",
+    "example_zh": "她在客人到來之前收拾了房間。",
+    "marks": [
+     {
+      "form": "tidied",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 4
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "word": "baggage",
+    "pos": "n.",
+    "zh": "行李",
+    "example_en": "They collected their baggage from the airport carousel.",
+    "example_zh": "他們從機場傳送帶上提取行李。",
+    "marks": [
+     {
+      "form": "baggage",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "word": "canoe",
+    "pos": "v./n.",
+    "zh": "（劃）獨木舟",
+    "example_en": "They went canoeing on the river for an adventurous experience.",
+    "example_zh": "他們去河上劃獨木舟來體驗一次冒險。",
+    "marks": [
+     {
+      "form": "canoe",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 28
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "word": "fare",
+    "pos": "n.",
+    "zh": "（交通工具的）票價；車（船）費",
+    "example_en": "The bus fare to the city center was affordable.",
+    "example_zh": "去市中心的公車票價很實惠。",
+    "marks": [
+     {
+      "form": "fare",
+      "occurrence": 1,
+      "page": 5,
+      "sentence": 1,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "word": "gossip",
+    "pos": "n.",
+    "zh": "閒話；聊天；流言蜚語",
+    "example_en": "The gossip spread quickly throughout the office.",
+    "example_zh": "八卦很快傳遍了整個辦公室。",
+    "marks": [
+     {
+      "form": "gossip",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 2,
+      "token": 26
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "word": "grocery",
+    "pos": "n.",
+    "zh": "食品雜貨；雜貨店",
+    "example_en": "She went to the grocery store to buy some food.",
+    "example_zh": "她去雜貨店買了一些食物。",
+    "marks": [
+     {
+      "form": "grocery",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "word": "ivory",
+    "pos": "n.",
+    "zh": "象牙",
+    "example_en": "The intricate carving on the ivory figurine was exquisite.",
+    "example_zh": "象牙雕像上的雕刻精美絕倫。",
+    "marks": [
+     {
+      "form": "ivory",
+      "occurrence": 1,
+      "page": 1,
+      "sentence": 1,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "word": "panic",
+    "pos": "n.",
+    "zh": "恐慌；驚慌",
+    "example_en": "Panic set in as they realized they were lost.",
+    "example_zh": "當他們意識到自己迷路時，恐慌開始了。",
+    "marks": [
+     {
+      "form": "panic",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 1,
+      "token": 23
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "word": "password",
+    "pos": "n.",
+    "zh": "密碼；口令；暗語",
+    "example_en": "He forgot his password and couldn't access his account.",
+    "example_zh": "他忘了密碼，無法登入帳戶。",
+    "marks": [
+     {
+      "form": "password",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 13
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "word": "permit",
+    "pos": "n.",
+    "zh": "許可證；執照",
+    "example_en": "Applying for a permit takes about 5 business days.",
+    "example_zh": "申請許可證大約需要5個工作日。",
+    "marks": [
+     {
+      "form": "permit",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 19
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "word": "portrait",
+    "pos": "n.",
+    "zh": "肖像；畫像；相片",
+    "example_en": "The artist painted a beautiful portrait of her grandmother.",
+    "example_zh": "這位藝術家為她的祖母畫了一幅美麗的肖像。",
+    "marks": [
+     {
+      "form": "portrait",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 0,
+      "token": 12
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "word": "shave",
+    "pos": "n.",
+    "zh": "刮鬍子",
+    "example_en": "He needs a shave after working all night.",
+    "example_zh": "值了一整夜班後，他需要刮鬍子。",
+    "marks": [
+     {
+      "form": "shave",
+      "occurrence": 1,
+      "page": 3,
+      "sentence": 1,
+      "token": 3
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "word": "staff",
+    "pos": "n.",
+    "zh": "（全體）職員；工作人員",
+    "example_en": "The staff members were helpful and attentive.",
+    "example_zh": "工作人員樂於助人，細心周到。",
+    "marks": [
+     {
+      "form": "staff",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 2,
+      "token": 1
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "word": "substance",
+    "pos": "n.",
+    "zh": "物質；主旨；要義",
+    "example_en": "The substance was carefully analyzed in the laboratory.",
+    "example_zh": "該物質在實驗室進行了仔細分析。",
+    "marks": [
+     {
+      "form": "substance",
+      "occurrence": 1,
+      "page": 6,
+      "sentence": 0,
+      "token": 10
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "word": "text",
+    "pos": "n.",
+    "zh": "正文；本文；簡訊",
+    "example_en": "She received a text message from her friend.",
+    "example_zh": "她收到了朋友發來的簡訊。",
+    "marks": [
+     {
+      "form": "text",
+      "occurrence": 1,
+      "page": 2,
+      "sentence": 1,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "word": "vision",
+    "pos": "n.",
+    "zh": "視力；視覺；洞察力",
+    "example_en": "She had a clear vision of her goals and worked towards them.",
+    "example_zh": "她對自己的目標有清楚的願景，並為之努力。",
+    "marks": [
+     {
+      "form": "vision",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 2,
+      "token": 9
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "word": "weed",
+    "pos": "n.",
+    "zh": "雜草；野草",
+    "example_en": "The yard was overgrown with weeds.",
+    "example_zh": "庭院雜草叢生。",
+    "marks": [
+     {
+      "form": "weeds",
+      "occurrence": 1,
+      "page": 4,
+      "sentence": 0,
+      "token": 17
+     }
+    ]
+   }
+  ]
+ }
+}
