@@ -1,0 +1,2752 @@
+{
+ "id": "I-R1",
+ "book": "I",
+ "units": "U1-5",
+ "unit_ids": [
+  "I-U1",
+  "I-U2",
+  "I-U3",
+  "I-U4",
+  "I-U5"
+ ],
+ "title_en": "The Adventure of the Nature Walk",
+ "title_zh": "自然步道大冒險",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "On a beautiful Saturday morning, Maria woke up early, still in her pajamas and slippers, with a strong desire to explore the nature trail near her home.",
+     "zh": "一個美麗的星期六早晨，瑪麗亞很早就醒了，身上還穿著睡衣、腳上穿著拖鞋，心裡非常渴望去探索住家附近的自然步道。"
+    },
+    {
+     "en": "In the next room, her mother ironed a shirt with an old iron for Maria’s father, who had to wear a suit and a tie to a meeting that day.",
+     "zh": "隔壁房間裡，媽媽用一支舊熨斗替瑪麗亞的爸爸燙襯衫，因為他那天開會得穿西裝、打領帶。"
+    },
+    {
+     "en": "Maria looked at her clothes: a fancy dress hung on a hanger next to her school uniform, but neither was right for a hike.",
+     "zh": "一件花俏的洋裝掛在衣架上，旁邊是她的學校制服，但兩件都不適合健行。"
+    },
+    {
+     "en": "She chose a blue T-shirt, a pair of jeans, and a gray coat for the cool morning air, then put on a belt because the jeans were a little loose and checked that every button was fastened.",
+     "zh": "她選了一件藍色 T 恤、一條牛仔褲，還有一件灰色大衣來抵擋清晨的涼意；牛仔褲有點鬆，她繫上皮帶，又檢查每顆鈕扣都扣好了。"
+    },
+    {
+     "en": "She put on her socks and her trusty red sneakers, glad that they still fit well.",
+     "zh": "她穿上襪子和那雙可靠的紅色球鞋，很高興它們仍然很合腳。"
+    },
+    {
+     "en": "Then she packed her backpack with all the essentials, putting a handkerchief, a mask, her wallet, and a card with her name and home address on it into a small bag.",
+     "zh": "接著，她把需要的東西全都裝進後背包，並把一條手帕、口罩、皮夾，還有一張寫著她的名字和住家地址的卡片，放進一個小袋子裡。"
+    },
+    {
+     "en": "She added a light sweater in case the wind turned cold on the hill.",
+     "zh": "她另外帶了一件薄毛衣，以防山上風變冷。"
+    },
+    {
+     "en": "Wanting to look fashionable yet practical, she checked the color of her cap in the mirror and smiled.",
+     "zh": "她想穿得時尚又實用，於是照了照鏡子，看看自己鴨舌帽的顏色，笑了笑。"
+    },
+    {
+     "en": "Before leaving, she put in her contact lenses so that she could see the trail clearly.",
+     "zh": "出發前，她戴上隱形眼鏡，這樣就能清楚看見步道。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As she stepped out of her house, she noticed the bright yellow sun shining through the green leaves, and she could hear birds singing happily from the branches above.",
+     "zh": "她走出家門時，看見明亮的黃色陽光穿過綠色的葉子，也聽見鳥在上方的樹枝間快樂地歌唱。"
+    },
+    {
+     "en": "Maria’s mom came to the door in a pretty pink blouse and brown pants, wearing a silver necklace and a simple ring.",
+     "zh": "瑪麗亞的媽媽穿著漂亮的粉紅色女用襯衫和棕色長褲來到門口，戴著銀色項鍊和一枚素面戒指。"
+    },
+    {
+     "en": "Holding her purse in one hand, she waved with the other and said, “Be careful, and pay attention to your surroundings.”",
+     "zh": "她一手拿著錢包，一手揮手道別，說：「小心一點，要注意周遭環境。」"
+    },
+    {
+     "en": "“That is my best advice: always stay on the trail.”",
+     "zh": "「這是我最好的忠告：一定要走在步道上。」"
+    },
+    {
+     "en": "Maria nodded, feeling a sense of freedom as she ventured out past an old brick wall covered with colorful flowers.",
+     "zh": "瑪麗亞點點頭，帶著自由的感覺出發，經過一面開滿色彩繽紛花朵的舊磚牆。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "At the beginning of the trail, Maria saw her friends Jake and Emma waiting for her.",
+     "zh": "在步道的起點，瑪麗亞看見朋友傑克和艾瑪正在等她。"
+    },
+    {
+     "en": "Jake wore a white hat, a striped shirt, and trousers, with a black backpack over his shoulder and glasses he kept pushing up.",
+     "zh": "傑克戴著白色帽子，穿著條紋襯衫和長褲，肩上背著黑色後背包，眼鏡不時往上推。"
+    },
+    {
+     "en": "Emma was wearing a purple skirt and a colorful scarf, and her earrings sparkled in the sunlight.",
+     "zh": "艾瑪穿著紫色裙子，圍著一條色彩繽紛的圍巾，耳環在陽光下閃閃發亮。"
+    },
+    {
+     "en": "“That color really suits you,” Maria said.",
+     "zh": "「那個顏色真的很適合你，」瑪麗亞說。"
+    },
+    {
+     "en": "Emma laughed and pulled a pair of shorts out of her bag.",
+     "zh": "艾瑪笑了，從袋子裡拿出一條短褲。"
+    },
+    {
+     "en": "“In case we find a creek,” she said.",
+     "zh": "「以防我們找到小溪，」她說。"
+    },
+    {
+     "en": "“I even thought about a swimsuit, but the water is probably too cold.”",
+     "zh": "「我甚至想過帶泳裝，不過水大概太冷了。」"
+    },
+    {
+     "en": "Jake took off his vest and grinned.",
+     "zh": "傑克脫下背心，咧嘴一笑。"
+    },
+    {
+     "en": "“Sorry I’m a little late,” he said.",
+     "zh": "「抱歉，我遲到了一點，」他說。"
+    },
+    {
+     "en": "“My excuse is that I could not find my hiking shoes.”",
+     "zh": "「我的藉口是找不到我的健行鞋。」"
+    },
+    {
+     "en": "“It is not your fault,” Emma said.",
+     "zh": "「這不是你的錯，」艾瑪說。"
+    },
+    {
+     "en": "“We are all here now, and that is what matters.”",
+     "zh": "「我們都到齊了，這才重要。」"
+    },
+    {
+     "en": "“Are you ready for some action?” Jake asked.",
+     "zh": "「準備好來點行動了嗎？」傑克問。"
+    },
+    {
+     "en": "Maria and Emma both nodded at once.",
+     "zh": "瑪麗亞和艾瑪兩人都立刻點頭。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "“Absolutely!” Maria replied, adjusting her cap and pulling on her gloves.",
+     "zh": "「當然！」瑪麗亞回答，一邊調整鴨舌帽，一邊戴上手套。"
+    },
+    {
+     "en": "They set off, chatting and laughing as they walked, with Jake at the front, Maria in the center, and Emma close behind.",
+     "zh": "他們出發了，一邊走一邊聊天說笑；傑克走在最前面，瑪麗亞在中間，艾瑪緊跟在後面。"
+    },
+    {
+     "en": "The trail was surrounded by colorful wildflowers, and Maria could not help but admire their beauty.",
+     "zh": "步道兩旁開滿色彩繽紛的野花，瑪麗亞忍不住欣賞它們的美。"
+    },
+    {
+     "en": "“Look at that golden flower!” Emma exclaimed, pointing to a bright bloom.",
+     "zh": "「看那朵金色的花！」艾瑪指著一朵鮮豔的花驚呼。"
+    },
+    {
+     "en": "At one fork in the trail, they had a choice to make: left or right?",
+     "zh": "在步道的一個岔路口，他們必須做個抉擇：左邊還是右邊？"
+    },
+    {
+     "en": "Their decision was to follow the sound of water, and it turned out to be a good one, although Jake had made a small error reading the map at first.",
+     "zh": "他們決定循著水聲走，結果這個決定是對的，雖然傑克一開始看地圖時犯了個小錯誤。"
+    },
+    {
+     "en": "The cause of his error was simple: the map was old, and one path on it no longer existed.",
+     "zh": "他犯錯的原因很簡單：地圖太舊了，上面的一條小徑已經不存在了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As they walked deeper into the woods, they noticed a small creek.",
+     "zh": "他們往樹林深處走去，注意到一條小溪。"
+    },
+    {
+     "en": "The current was gentle and the sound of the water was soothing, so they sat on flat rocks at the edge of the water to take a break.",
+     "zh": "水流很平緩，水聲令人放鬆，他們坐在水邊的平坦岩石上休息。"
+    },
+    {
+     "en": "Maria opened her bag and pulled out a snack: an apple and a few cookies.",
+     "zh": "瑪麗亞打開袋子，拿出一份點心：一顆蘋果和幾片餅乾。"
+    },
+    {
+     "en": "“Who wants a cookie?” she asked, offering one to each of her friends.",
+     "zh": "「誰想吃餅乾？」她問，給兩個朋友各一片。"
+    },
+    {
+     "en": "They happily accepted and shared stories about their week.",
+     "zh": "他們開心地接受了，分享這一週的故事。"
+    },
+    {
+     "en": "Emma photographed the creek as an example of the beauty they had found.",
+     "zh": "艾瑪拍下小溪的照片，作為他們所發現之美的一個例子。"
+    },
+    {
+     "en": "“The fact is, we do not need to travel far to find a place like this,” she said.",
+     "zh": "「事實是，我們不必跑很遠就能找到這樣的地方，」她說。"
+    },
+    {
+     "en": "Maria took a deep breath and felt full of energy again.",
+     "zh": "瑪麗亞深吸一口氣，覺得自己又充滿精力了。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "After their snack, they resumed their hike and soon came upon a clearing filled with tall grass and a beautiful flower patch.",
+     "zh": "吃完點心後，他們繼續健行，不久來到一片長滿高草和美麗花叢的空地。"
+    },
+    {
+     "en": "“This is the perfect spot for a photo!” Maria suggested, taking her phone out of her pocket.",
+     "zh": "「這是拍照的完美地點！」瑪麗亞提議，並從口袋裡拿出手機。"
+    },
+    {
+     "en": "They posed together, wearing big smiles, and Maria’s watch glinted in the sunlight as she raised her hand.",
+     "zh": "他們一起擺好姿勢，笑容滿面；瑪麗亞舉起手時，手錶在陽光下閃了一下。"
+    },
+    {
+     "en": "“What a difference a quiet morning makes,” Jake whispered.",
+     "zh": "「一個安靜的早晨帶來的差別真大，」傑克輕聲說。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As the day continued, they came to a tall black rock formation where a sign warned of danger, so they knew they had to be careful.",
+     "zh": "隨著時間過去，他們來到一處高大的黑色岩石，那裡有一塊告示牌警告有危險，所以他們知道必須小心。"
+    },
+    {
+     "en": "“Let’s climb to the top!” Jake suggested, full of energy.",
+     "zh": "「我們爬到頂端吧！」傑克精力充沛地提議。"
+    },
+    {
+     "en": "Maria felt a rush of courage and agreed.",
+     "zh": "瑪麗亞感到一陣勇氣湧上來，答應了。"
+    },
+    {
+     "en": "They left their bags at the bottom of the rock and climbed with empty hands.",
+     "zh": "他們把袋子留在岩石底部，空著手往上爬。"
+    },
+    {
+     "en": "The climb took real effort, and the difficulty of the last part surprised them, so they moved slowly, taking care not to slip on the loose stones.",
+     "zh": "攀爬需要真正的努力，最後一段的困難程度讓他們吃了一驚；他們慢慢移動，小心不要在鬆動的石頭上滑倒。"
+    },
+    {
+     "en": "Once they reached the top, the view was breathtaking: blue sky stretching endlessly above them and green landscape below.",
+     "zh": "一到達頂端，眼前的景色令人屏息：藍天在頭頂無邊無際地展開，綠色的大地在下方鋪展。"
+    },
+    {
+     "en": "“We may never get another chance to see the valley like this,” Emma said.",
+     "zh": "「我們可能再也沒有機會這樣看這片山谷了，」艾瑪說。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Feeling proud, Maria tried to put her thoughts into words.",
+     "zh": "瑪麗亞感到自豪，試著把自己的想法說出來。"
+    },
+    {
+     "en": "“This is what friendship is all about,” she said.",
+     "zh": "「這就是友誼的真諦，」她說。"
+    },
+    {
+     "en": "“It means sharing experiences and encouraging each other to try new things.”",
+     "zh": "「它代表分享經驗，也互相鼓勵嘗試新事物。」"
+    },
+    {
+     "en": "Jake and Emma nodded, and the whole event felt like a small celebration.",
+     "zh": "傑克和艾瑪點點頭；整件事感覺像一場小小的慶祝。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "As the sun began to set, painting the sky in shades of pink and purple, they knew it was time to head back.",
+     "zh": "太陽開始下山，把天空染成粉紅和紫色的色調，他們知道該回去了。"
+    },
+    {
+     "en": "They retraced their steps, talking about their favorite parts of the day, and Maria felt a warm sense of friendship as they laughed together.",
+     "zh": "他們沿原路返回，聊著今天最喜歡的部分；他們一起笑著，瑪麗亞感受到溫暖的友誼。"
+    },
+    {
+     "en": "Near the end of the trail, an old man walking his dog wished them a safe trip home.",
+     "zh": "在步道接近尾端的地方，一位遛狗的老人祝他們平安回家。"
+    },
+    {
+     "en": "After reaching the trailhead, they heard the engine of a bus in the distance and agreed to meet again next weekend for another adventure.",
+     "zh": "回到步道入口後，他們聽見遠處傳來公車引擎的聲音，並約好下週末再見面，展開另一場冒險。"
+    },
+    {
+     "en": "Maria packed her bag with care, making sure nothing was left behind, and felt grateful for the day.",
+     "zh": "瑪麗亞仔細收好袋子，確定沒有遺漏任何東西，並對這一天心懷感謝。"
+    },
+    {
+     "en": "As they said their goodbyes, she realized that every experience, no matter how small, adds something to life.",
+     "zh": "道別時，她領悟到，每一段經驗，無論多小，都為生活增添了些什麼。"
+    },
+    {
+     "en": "With her backpack full and her heart even fuller, she headed home, excited for what the next adventure would bring.",
+     "zh": "她的後背包裝得滿滿的，心裡更是充實；她朝家走去，期待下一場冒險會帶來什麼。"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 2,
+   "form": "beautiful",
+   "word": "beautiful",
+   "pos": "adj.",
+   "unit_id": "I-U1",
+   "gloss_zh": "漂亮的",
+   "example_en": "The sunset was beautiful.",
+   "example_zh": "夕陽很美。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 12,
+   "form": "pajamas",
+   "word": "pajamas",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "睡衣",
+   "example_en": "She put on her pajamas before bed.",
+   "example_zh": "她在睡覺前穿上了睡衣。",
+   "n": 14
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 14,
+   "form": "slippers",
+   "word": "slippers",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "拖鞋(複數)",
+   "example_en": "She slipped on her slippers before bed.",
+   "example_zh": "她在睡覺前穿上了拖鞋。",
+   "n": 8
+  },
+  {
+   "para": 0,
+   "sent": 0,
+   "token_index": 18,
+   "form": "desire",
+   "word": "desire",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "渴望",
+   "example_en": "He had a burning desire to succeed.",
+   "example_zh": "他有一個炙熱的成功慾望。",
+   "n": 3
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 6,
+   "form": "ironed",
+   "word": "iron",
+   "pos": "v.",
+   "unit_id": "I-U2",
+   "gloss_zh": "熨燙",
+   "example_en": "She ironed her shirt before the interview.",
+   "example_zh": "她在面試前熨了她的襯衫。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 8,
+   "form": "shirt",
+   "word": "shirt",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "襯衫",
+   "example_en": "He wore a clean white shirt to the meeting.",
+   "example_zh": "他穿著一件乾淨的白色襯衫去開會。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 12,
+   "form": "iron",
+   "word": "iron",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "鐵;熨鬥",
+   "example_en": "She used an iron to press her clothes.",
+   "example_zh": "她用熨鬥來熨平她的衣服。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 19,
+   "form": "wear",
+   "word": "wear",
+   "pos": "v.",
+   "unit_id": "I-U3",
+   "gloss_zh": "穿著;戴著",
+   "example_en": "He likes to wear comfortable clothes.",
+   "example_zh": "他喜歡穿舒適的衣服。",
+   "n": 23
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 21,
+   "form": "suit",
+   "word": "suit",
+   "pos": "v.",
+   "unit_id": "I-U3",
+   "gloss_zh": "使適合",
+   "example_en": "The style doesn't suit her.",
+   "example_zh": "這種風格不適合她。",
+   "n": 11
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 24,
+   "form": "tie",
+   "word": "tie",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "領帶",
+   "example_en": "He adjusted his tie in the mirror.",
+   "example_zh": "他在鏡子前調整了他的領帶。",
+   "n": 16
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 4,
+   "form": "clothes",
+   "word": "clothes",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "衣服",
+   "example_en": "She folded her clothes neatly in the drawer.",
+   "example_zh": "她將她的衣服整齊地折疊在抽屜裡。",
+   "n": 11
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 6,
+   "form": "fancy",
+   "word": "fancy",
+   "pos": "adj.",
+   "unit_id": "I-U1",
+   "gloss_zh": "花俏的;高級的",
+   "example_en": "He threw a fancy party for his birthday.",
+   "example_zh": "他為他的生日辦了一場奢華的派對。",
+   "n": 18
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 7,
+   "form": "dress",
+   "word": "dress",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "洋裝",
+   "example_en": "She wore a beautiful dress to the party.",
+   "example_zh": "她穿了一條漂亮的洋裝去參加派對。",
+   "n": 16
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 11,
+   "form": "hanger",
+   "word": "hanger",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "衣架;掛勾",
+   "example_en": "She hung her coat on the hanger.",
+   "example_zh": "她把外套掛在衣架上。",
+   "n": 7
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 16,
+   "form": "uniform",
+   "word": "uniform",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "制服",
+   "example_en": "He wore a school uniform every day.",
+   "example_zh": "他每天穿著制服。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 3,
+   "form": "blue",
+   "word": "blue",
+   "pos": "adj.",
+   "unit_id": "I-U1",
+   "gloss_zh": "藍色的",
+   "example_en": "The sky was blue on a clear day.",
+   "example_zh": "在晴朗的一天，天空是藍色的。",
+   "n": 7
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 4,
+   "form": "T-shirt",
+   "word": "T-shirt",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "T 恤衫",
+   "example_en": "He wore a plain white T-shirt.",
+   "example_zh": "他穿著一件素白色的T恤。",
+   "n": 15
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 8,
+   "form": "jeans",
+   "word": "jeans",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "牛仔褲",
+   "example_en": "She prefers wearing jeans over skirts.",
+   "example_zh": "她更喜歡穿牛仔褲而不是裙子。",
+   "n": 11
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 11,
+   "form": "gray",
+   "word": "gray",
+   "pos": "adj.",
+   "unit_id": "I-U2",
+   "gloss_zh": "灰色的",
+   "example_en": "His hair turned gray as he aged.",
+   "example_zh": "隨著年齡增長，他的頭髮變灰了。",
+   "n": 4
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 12,
+   "form": "coat",
+   "word": "coat",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "大衣",
+   "example_en": "He put on his coat before going outside.",
+   "example_zh": "他在外出前穿上了外套。",
+   "n": 12
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 22,
+   "form": "belt",
+   "word": "belt",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "皮帶",
+   "example_en": "He tightened his belt after a big meal.",
+   "example_zh": "他在大餐後緊繃了腰帶。",
+   "n": 4
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "token_index": 34,
+   "form": "button",
+   "word": "button",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "鈕扣;按鈕",
+   "example_en": "She sewed a button onto her coat.",
+   "example_zh": "她為她的外套縫了一顆鈕扣。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 4,
+   "form": "socks",
+   "word": "socks",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "襪子",
+   "example_en": "He wore socks with his shoes.",
+   "example_zh": "他穿著襪子配他的鞋子。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 8,
+   "form": "red",
+   "word": "red",
+   "pos": "adj.",
+   "unit_id": "I-U2",
+   "gloss_zh": "紅色的",
+   "example_en": "He painted the door red.",
+   "example_zh": "他把門漆成了紅色。",
+   "n": 21
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 9,
+   "form": "sneakers",
+   "word": "sneakers",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "球鞋(複數)",
+   "example_en": "She wore sneakers for her morning run.",
+   "example_zh": "她在早晨跑步時穿著運動鞋。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "token_index": 14,
+   "form": "fit",
+   "word": "fit",
+   "pos": "v.",
+   "unit_id": "I-U1",
+   "gloss_zh": "合身;適合",
+   "example_en": "The dress didn't fit her properly.",
+   "example_zh": "這條裙子不合身。",
+   "n": 20
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 4,
+   "form": "backpack",
+   "word": "backpack",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "後背包",
+   "example_en": "She carries her books in a backpack.",
+   "example_zh": "她用背包帶著她的書。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 6,
+   "form": "all",
+   "word": "all",
+   "pos": "n./adj.",
+   "unit_id": "I-U4",
+   "gloss_zh": "全部(的)",
+   "example_en": "All the students participated in the activity.",
+   "example_zh": "所有學生都參加了這個活動。",
+   "n": 4
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 11,
+   "form": "handkerchief",
+   "word": "handkerchief",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "手帕",
+   "example_en": "She dabbed her eyes with a handkerchief.",
+   "example_zh": "她用手帕輕拭著眼睛。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 13,
+   "form": "mask",
+   "word": "mask",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "口罩",
+   "example_en": "He wore a mask to protect himself from the virus.",
+   "example_zh": "他戴著口罩保護自己免受病毒感染。",
+   "n": 12
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 15,
+   "form": "wallet",
+   "word": "wallet",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "皮夾",
+   "example_en": "He kept his money in his wallet.",
+   "example_zh": "他把錢放在錢包裡。",
+   "n": 21
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 24,
+   "form": "address",
+   "word": "address",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "地址;演講",
+   "example_en": "What's your email address?",
+   "example_zh": "你的電子郵件地址是什麼？",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "token_index": 30,
+   "form": "bag",
+   "word": "bag",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "袋子",
+   "example_en": "He put his groceries in a paper bag.",
+   "example_zh": "他把東西放在一個紙袋裡。",
+   "n": 2
+  },
+  {
+   "para": 0,
+   "sent": 6,
+   "token_index": 4,
+   "form": "sweater",
+   "word": "sweater",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "毛衣",
+   "example_en": "She knitted a sweater for her grandson.",
+   "example_zh": "她為她的孫子織了一件毛衣。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "token_index": 3,
+   "form": "fashionable",
+   "word": "fashionable",
+   "pos": "adj.",
+   "unit_id": "I-U1",
+   "gloss_zh": "時尚的",
+   "example_en": "She always wears fashionable clothes.",
+   "example_zh": "她總是穿著時尚的衣服。",
+   "n": 19
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "token_index": 9,
+   "form": "color",
+   "word": "color",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "顏色",
+   "example_en": "She added some color to her painting.",
+   "example_zh": "她在畫上增添了一些色彩。",
+   "n": 13
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "token_index": 12,
+   "form": "cap",
+   "word": "cap",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "鴨舌帽",
+   "example_en": "He wore a baseball cap to the game.",
+   "example_zh": "他戴著一頂棒球帽去看比賽。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 8,
+   "token_index": 6,
+   "form": "contact lenses",
+   "word": "contact lens",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "隱形眼鏡",
+   "example_en": "She wears contact lenses instead of glasses.",
+   "example_zh": "她戴著隱形眼鏡而不是眼鏡。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 11,
+   "form": "yellow",
+   "word": "yellow",
+   "pos": "adj.",
+   "unit_id": "I-U3",
+   "gloss_zh": "黃色的",
+   "example_en": "The flowers in the field were yellow.",
+   "example_zh": "田野中的花是黃色的。",
+   "n": 25
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 16,
+   "form": "green",
+   "word": "green",
+   "pos": "adj.",
+   "unit_id": "I-U2",
+   "gloss_zh": "綠色的",
+   "example_en": "The grass was green after the rain.",
+   "example_zh": "雨後草地變綠了。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 27,
+   "form": "branches",
+   "word": "branch",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "樹枝;分店",
+   "example_en": "The bank has a branch in the city center.",
+   "example_zh": "這家銀行在市中心設有一個分行。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 8,
+   "form": "pretty",
+   "word": "pretty",
+   "pos": "adj.",
+   "unit_id": "I-U2",
+   "gloss_zh": "漂亮的",
+   "example_en": "She looked pretty in her new dress.",
+   "example_zh": "她穿著新衣服看起來很漂亮。",
+   "n": 18
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 9,
+   "form": "pink",
+   "word": "pink",
+   "pos": "adj.",
+   "unit_id": "I-U2",
+   "gloss_zh": "粉紅色的",
+   "example_en": "She painted her room pink.",
+   "example_zh": "她把房間粉刷成粉紅色。",
+   "n": 16
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 10,
+   "form": "blouse",
+   "word": "blouse",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "(女用)襯衫",
+   "example_en": "She bought a new blouse for work.",
+   "example_zh": "她為了工作買了一件新的女襯衫。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 12,
+   "form": "brown",
+   "word": "brown",
+   "pos": "adj.",
+   "unit_id": "I-U1",
+   "gloss_zh": "棕色的",
+   "example_en": "He had brown hair and green eyes.",
+   "example_zh": "他有著棕色的頭髮和綠色的眼睛。",
+   "n": 8
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 13,
+   "form": "pants",
+   "word": "pants",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "長褲",
+   "example_en": "He wore khaki pants to work.",
+   "example_zh": "他穿了卡其色的褲子去上班。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 16,
+   "form": "silver",
+   "word": "silver",
+   "pos": "n./adj.",
+   "unit_id": "I-U3",
+   "gloss_zh": "銀(的);銀白的",
+   "example_en": "She wore a silver necklace.",
+   "example_zh": "她戴著一條銀色的項鍊。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 17,
+   "form": "necklace",
+   "word": "necklace",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "項鍊",
+   "example_en": "She received a beautiful necklace as a gift.",
+   "example_zh": "她收到了一條漂亮的項鍊作為禮物。",
+   "n": 13
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 21,
+   "form": "ring",
+   "word": "ring",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "戒指",
+   "example_en": "She wore a diamond ring on her finger.",
+   "example_zh": "她戴著一枚鑽石戒指在她的手指上。",
+   "n": 22
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 2,
+   "form": "purse",
+   "word": "purse",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "錢包",
+   "example_en": "She carried her wallet in her purse.",
+   "example_zh": "她把錢包放在手提包裡。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 17,
+   "form": "attention",
+   "word": "attention",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "注意;專心",
+   "example_en": "Pay attention to the details.",
+   "example_zh": "注意細節。",
+   "n": 6
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 4,
+   "form": "advice",
+   "word": "advice",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "忠告;勸告",
+   "example_en": "She gave me some good advice.",
+   "example_zh": "她給了我一些好建議。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 6,
+   "form": "freedom",
+   "word": "freedom",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "自由",
+   "example_en": "Many fought for the country's freedom.",
+   "example_zh": "許多人為了國家的自由而奮鬥。",
+   "n": 20
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 14,
+   "form": "brick",
+   "word": "brick",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "磚頭",
+   "example_en": "The wall is made of red bricks.",
+   "example_zh": "牆是由紅磚砌成的。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 18,
+   "form": "colorful",
+   "word": "colorful",
+   "pos": "adj.",
+   "unit_id": "I-U1",
+   "gloss_zh": "多采多姿的",
+   "example_en": "The garden was full of colorful flowers.",
+   "example_zh": "花園裡滿是色彩繽紛的花朵。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 2,
+   "form": "beginning",
+   "word": "beginning",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "開始",
+   "example_en": "It's just the beginning of a long journey.",
+   "example_zh": "這只是漫長旅程的開始。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 3,
+   "form": "white",
+   "word": "white",
+   "pos": "adj.",
+   "unit_id": "I-U3",
+   "gloss_zh": "白色的",
+   "example_en": "She wore a white dress to the party.",
+   "example_zh": "她穿了一條白色的洋裝去參加派對。",
+   "n": 24
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 4,
+   "form": "hat",
+   "word": "hat",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "帽子",
+   "example_en": "She wore a hat to protect herself from the sun.",
+   "example_zh": "她戴著帽子保護自己免受太陽的曬傷。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 9,
+   "form": "trousers",
+   "word": "trousers",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "長褲(英式說法)",
+   "example_en": "She bought a new pair of trousers for work.",
+   "example_zh": "她為了工作買了一條新的褲子。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 12,
+   "form": "black",
+   "word": "black",
+   "pos": "adj.",
+   "unit_id": "I-U1",
+   "gloss_zh": "黑色的",
+   "example_en": "She wore a black dress to the party.",
+   "example_zh": "她穿了一件黑色的洋裝去參加派對。",
+   "n": 5
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 18,
+   "form": "glasses",
+   "word": "glasses",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "眼鏡",
+   "example_en": "He wears glasses for reading.",
+   "example_zh": "他戴著眼鏡看書。",
+   "n": 1
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 4,
+   "form": "purple",
+   "word": "purple",
+   "pos": "adj.",
+   "unit_id": "I-U2",
+   "gloss_zh": "紫色的",
+   "example_en": "She wore a purple dress to the party.",
+   "example_zh": "她穿了一條紫色的洋裝去參加派對。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 5,
+   "form": "skirt",
+   "word": "skirt",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "裙子",
+   "example_en": "She wore a long skirt to the party.",
+   "example_zh": "她穿了一條長裙去參加派對。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 9,
+   "form": "scarf",
+   "word": "scarf",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "圍巾",
+   "example_en": "She wrapped a scarf around her neck.",
+   "example_zh": "她圍著圍巾把頸部包裹住。",
+   "n": 1
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 12,
+   "form": "earrings",
+   "word": "earrings",
+   "pos": "n.",
+   "unit_id": "I-U1",
+   "gloss_zh": "耳環(複數)",
+   "example_en": "She wore diamond earrings for the event.",
+   "example_zh": "她為了這個場合戴了鑽石耳環。",
+   "n": 17
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 3,
+   "form": "suits",
+   "word": "suit",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "套裝;訴訟",
+   "example_en": "He wore a suit to the wedding.",
+   "example_zh": "他穿著西裝去參加婚禮。",
+   "n": 12
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "token_index": 7,
+   "form": "shorts",
+   "word": "shorts",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "短褲",
+   "example_en": "He wore shorts and a T-shirt to the beach.",
+   "example_zh": "他穿著短褲和T恤去海灘。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 6,
+   "token_index": 5,
+   "form": "swimsuit",
+   "word": "swimsuit",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "泳裝",
+   "example_en": "She packed her swimsuit for the beach trip.",
+   "example_zh": "她為海灘旅行準備了泳衣。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 7,
+   "token_index": 4,
+   "form": "vest",
+   "word": "vest",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "背心",
+   "example_en": "He wore a vest under his shirt.",
+   "example_zh": "他在襯衫下穿了一件背心。",
+   "n": 20
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 1,
+   "form": "excuse",
+   "word": "excuse",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "藉口",
+   "example_en": "That's not a valid excuse for being late.",
+   "example_zh": "那不是遲到的合理理由。",
+   "n": 14
+  },
+  {
+   "para": 2,
+   "sent": 9,
+   "token_index": 10,
+   "form": "shoes",
+   "word": "shoes",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "鞋子",
+   "example_en": "She put on her shoes before leaving the house.",
+   "example_zh": "她在離開房子前穿上了鞋子。",
+   "n": 3
+  },
+  {
+   "para": 2,
+   "sent": 10,
+   "token_index": 4,
+   "form": "fault",
+   "word": "fault",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "過錯",
+   "example_en": "It's not your fault; accidents happen.",
+   "example_zh": "這不是你的錯，意外情況總會發生。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 12,
+   "token_index": 5,
+   "form": "action",
+   "word": "action",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "活動;行動",
+   "example_en": "He took swift action to resolve the issue.",
+   "example_zh": "他迅速採取行動解決了問題。",
+   "n": 1
+  },
+  {
+   "para": 2,
+   "sent": 13,
+   "token_index": 3,
+   "form": "both",
+   "word": "both",
+   "pos": "pron.",
+   "unit_id": "I-U4",
+   "gloss_zh": "兩者",
+   "example_en": "Both of my sisters are students.",
+   "example_zh": "我的兩個姊妹都是學生。",
+   "n": 9
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 10,
+   "form": "gloves",
+   "word": "glove",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "手套",
+   "example_en": "She put on her gloves before going outside.",
+   "example_zh": "她在外出前戴上了手套。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 13,
+   "form": "front",
+   "word": "front",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "前面;正面",
+   "example_en": "She stood at the front of the line.",
+   "example_zh": "她站在隊伍的最前面。",
+   "n": 22
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 17,
+   "form": "center",
+   "word": "center",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "中心;中央",
+   "example_en": "The city center is always bustling with activity.",
+   "example_zh": "市中心總是熙熙攘攘。",
+   "n": 16
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 3,
+   "form": "golden",
+   "word": "golden",
+   "pos": "adj.",
+   "unit_id": "I-U2",
+   "gloss_zh": "金色的",
+   "example_en": "The golden sunset cast a warm glow.",
+   "example_zh": "金色的夕陽投下了溫暖的光芒。",
+   "n": 3
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 9,
+   "form": "choice",
+   "word": "choice",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "抉擇",
+   "example_en": "You have a choice to make.",
+   "example_zh": "你需要做出選擇。",
+   "n": 18
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 1,
+   "form": "decision",
+   "word": "decision",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "決定",
+   "example_en": "It's a difficult decision to make.",
+   "example_zh": "這是一個難以做出的決定。",
+   "n": 2
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "token_index": 24,
+   "form": "error",
+   "word": "error",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "錯誤;差錯",
+   "example_en": "We apologize for the error in your bill.",
+   "example_zh": "我們為您的帳單中的錯誤道歉。",
+   "n": 11
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "token_index": 1,
+   "form": "cause",
+   "word": "cause",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "原因",
+   "example_en": "Pollution is a major cause of climate change.",
+   "example_zh": "汙染是氣候變化的主要原因。",
+   "n": 15
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 1,
+   "form": "current",
+   "word": "current",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "水流;電流",
+   "example_en": "The boat was pulled by a strong ocean current.",
+   "example_zh": "船被強大的海流拉住。",
+   "n": 22
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 20,
+   "form": "edge",
+   "word": "edge",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "邊緣;優勢",
+   "example_en": "Be careful not to fall off the edge.",
+   "example_zh": "小心不要從邊緣掉下去。",
+   "n": 6
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "token_index": 6,
+   "form": "example",
+   "word": "example",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "例子",
+   "example_en": "Let me give you an example.",
+   "example_zh": "讓我給你舉個例子。",
+   "n": 13
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "token_index": 1,
+   "form": "fact",
+   "word": "fact",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "事實",
+   "example_en": "The fact is, we need to work harder.",
+   "example_zh": "事實是，我們需要更努力工作。",
+   "n": 17
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "token_index": 9,
+   "form": "energy",
+   "word": "energy",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "精力;能量",
+   "example_en": "Renewable energy sources are becoming more popular.",
+   "example_zh": "再生能源變得越來越受歡迎。",
+   "n": 9
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 16,
+   "form": "pocket",
+   "word": "pocket",
+   "pos": "n.",
+   "unit_id": "I-U2",
+   "gloss_zh": "口袋",
+   "example_en": "He kept his keys in his pocket.",
+   "example_zh": "他把鑰匙放在口袋裡。",
+   "n": 17
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 8,
+   "form": "watch",
+   "word": "watch",
+   "pos": "n.",
+   "unit_id": "I-U3",
+   "gloss_zh": "錶",
+   "example_en": "She checked the time on her watch.",
+   "example_zh": "她查看了她手錶上的時間。",
+   "n": 22
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 2,
+   "form": "difference",
+   "word": "difference",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "差別",
+   "example_en": "What's the difference between these two products?",
+   "example_zh": "這兩種產品之間有什麼區別？",
+   "n": 4
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "token_index": 17,
+   "form": "danger",
+   "word": "danger",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "危險",
+   "example_en": "There's a sense of danger in the air.",
+   "example_zh": "空氣中有一種危險的感覺。",
+   "n": 1
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 5,
+   "form": "courage",
+   "word": "courage",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "勇氣",
+   "example_en": "It takes courage to speak up for what's right.",
+   "example_zh": "講真話需要勇氣。",
+   "n": 20
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 6,
+   "form": "bottom",
+   "word": "bottom",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "底部",
+   "example_en": "The key is at the bottom of the drawer.",
+   "example_zh": "鑰匙在抽屜的底部。",
+   "n": 10
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 4,
+   "form": "effort",
+   "word": "effort",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "努力",
+   "example_en": "She put a lot of effort into her studies.",
+   "example_zh": "她在學習上付出了很多努力。",
+   "n": 7
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 7,
+   "form": "difficulty",
+   "word": "difficulty",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "難處",
+   "example_en": "Overcoming difficulties makes us stronger.",
+   "example_zh": "克服困難使我們更加堅強。",
+   "n": 5
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 19,
+   "form": "care",
+   "word": "care",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "關心;看護",
+   "example_en": "She showed great care for her plants.",
+   "example_zh": "她對她的植物非常關心。",
+   "n": 13
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "token_index": 5,
+   "form": "chance",
+   "word": "chance",
+   "pos": "n.",
+   "unit_id": "I-U4",
+   "gloss_zh": "運氣;機會",
+   "example_en": "Don't miss your chance to apply for the job.",
+   "example_zh": "不要錯過申請這份工作的機會。",
+   "n": 17
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 3,
+   "form": "friendship",
+   "word": "friendship",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "友誼",
+   "example_en": "They have a strong friendship.",
+   "example_zh": "他們有一個堅固的友誼。",
+   "n": 21
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 3,
+   "form": "experiences",
+   "word": "experience",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "經驗",
+   "example_en": "Traveling abroad can be a life-changing experience.",
+   "example_zh": "出國旅行可能是一個改變人生的經歷。",
+   "n": 15
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "token_index": 7,
+   "form": "event",
+   "word": "event",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "事件",
+   "example_en": "The concert was the biggest event of the year.",
+   "example_zh": "這場音樂會是今年最重要的活動。",
+   "n": 12
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 2,
+   "form": "end",
+   "word": "end",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "末端;結束",
+   "example_en": "This is the end of the road.",
+   "example_zh": "這是路的盡頭。",
+   "n": 8
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 7,
+   "form": "engine",
+   "word": "engine",
+   "pos": "n.",
+   "unit_id": "I-U5",
+   "gloss_zh": "引擎",
+   "example_en": "The car's engine needs repair.",
+   "example_zh": "車子的引擎需要修理。",
+   "n": 10
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "I-U1",
+   "n": 1,
+   "word": "backpack",
+   "pos": "n.",
+   "gloss_zh": "後背包",
+   "example_en": "She carries her books in a backpack.",
+   "example_zh": "她用背包帶著她的書。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 2,
+   "word": "bag",
+   "pos": "n.",
+   "gloss_zh": "袋子",
+   "example_en": "He put his groceries in a paper bag.",
+   "example_zh": "他把東西放在一個紙袋裡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 3,
+   "word": "beautiful",
+   "pos": "adj.",
+   "gloss_zh": "漂亮的",
+   "example_en": "The sunset was beautiful.",
+   "example_zh": "夕陽很美。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 4,
+   "word": "belt",
+   "pos": "n.",
+   "gloss_zh": "皮帶",
+   "example_en": "He tightened his belt after a big meal.",
+   "example_zh": "他在大餐後緊繃了腰帶。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 5,
+   "word": "black",
+   "pos": "adj.",
+   "gloss_zh": "黑色的",
+   "example_en": "She wore a black dress to the party.",
+   "example_zh": "她穿了一件黑色的洋裝去參加派對。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 6,
+   "word": "blouse",
+   "pos": "n.",
+   "gloss_zh": "(女用)襯衫",
+   "example_en": "She bought a new blouse for work.",
+   "example_zh": "她為了工作買了一件新的女襯衫。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 7,
+   "word": "blue",
+   "pos": "adj.",
+   "gloss_zh": "藍色的",
+   "example_en": "The sky was blue on a clear day.",
+   "example_zh": "在晴朗的一天，天空是藍色的。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 8,
+   "word": "brown",
+   "pos": "adj.",
+   "gloss_zh": "棕色的",
+   "example_en": "He had brown hair and green eyes.",
+   "example_zh": "他有著棕色的頭髮和綠色的眼睛。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 9,
+   "word": "button",
+   "pos": "n.",
+   "gloss_zh": "鈕扣;按鈕",
+   "example_en": "She sewed a button onto her coat.",
+   "example_zh": "她為她的外套縫了一顆鈕扣。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 10,
+   "word": "cap",
+   "pos": "n.",
+   "gloss_zh": "鴨舌帽",
+   "example_en": "He wore a baseball cap to the game.",
+   "example_zh": "他戴著一頂棒球帽去看比賽。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 11,
+   "word": "clothes",
+   "pos": "n.",
+   "gloss_zh": "衣服",
+   "example_en": "She folded her clothes neatly in the drawer.",
+   "example_zh": "她將她的衣服整齊地折疊在抽屜裡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 12,
+   "word": "coat",
+   "pos": "n.",
+   "gloss_zh": "大衣",
+   "example_en": "He put on his coat before going outside.",
+   "example_zh": "他在外出前穿上了外套。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 13,
+   "word": "color",
+   "pos": "n.",
+   "gloss_zh": "顏色",
+   "example_en": "She added some color to her painting.",
+   "example_zh": "她在畫上增添了一些色彩。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 14,
+   "word": "colorful",
+   "pos": "adj.",
+   "gloss_zh": "多采多姿的",
+   "example_en": "The garden was full of colorful flowers.",
+   "example_zh": "花園裡滿是色彩繽紛的花朵。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 15,
+   "word": "contact lens",
+   "pos": "n.",
+   "gloss_zh": "隱形眼鏡",
+   "example_en": "She wears contact lenses instead of glasses.",
+   "example_zh": "她戴著隱形眼鏡而不是眼鏡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 16,
+   "word": "dress",
+   "pos": "n.",
+   "gloss_zh": "洋裝",
+   "example_en": "She wore a beautiful dress to the party.",
+   "example_zh": "她穿了一條漂亮的洋裝去參加派對。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 17,
+   "word": "earrings",
+   "pos": "n.",
+   "gloss_zh": "耳環(複數)",
+   "example_en": "She wore diamond earrings for the event.",
+   "example_zh": "她為了這個場合戴了鑽石耳環。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 18,
+   "word": "fancy",
+   "pos": "adj.",
+   "gloss_zh": "花俏的;高級的",
+   "example_en": "He threw a fancy party for his birthday.",
+   "example_zh": "他為他的生日辦了一場奢華的派對。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 19,
+   "word": "fashionable",
+   "pos": "adj.",
+   "gloss_zh": "時尚的",
+   "example_en": "She always wears fashionable clothes.",
+   "example_zh": "她總是穿著時尚的衣服。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U1",
+   "n": 20,
+   "word": "fit",
+   "pos": "v.",
+   "gloss_zh": "合身;適合",
+   "example_en": "The dress didn't fit her properly.",
+   "example_zh": "這條裙子不合身。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 1,
+   "word": "glasses",
+   "pos": "n.",
+   "gloss_zh": "眼鏡",
+   "example_en": "He wears glasses for reading.",
+   "example_zh": "他戴著眼鏡看書。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 2,
+   "word": "glove",
+   "pos": "n.",
+   "gloss_zh": "手套",
+   "example_en": "She put on her gloves before going outside.",
+   "example_zh": "她在外出前戴上了手套。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 3,
+   "word": "golden",
+   "pos": "adj.",
+   "gloss_zh": "金色的",
+   "example_en": "The golden sunset cast a warm glow.",
+   "example_zh": "金色的夕陽投下了溫暖的光芒。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 4,
+   "word": "gray",
+   "pos": "adj.",
+   "gloss_zh": "灰色的",
+   "example_en": "His hair turned gray as he aged.",
+   "example_zh": "隨著年齡增長，他的頭髮變灰了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 5,
+   "word": "green",
+   "pos": "adj.",
+   "gloss_zh": "綠色的",
+   "example_en": "The grass was green after the rain.",
+   "example_zh": "雨後草地變綠了。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 6,
+   "word": "handkerchief",
+   "pos": "n.",
+   "gloss_zh": "手帕",
+   "example_en": "She dabbed her eyes with a handkerchief.",
+   "example_zh": "她用手帕輕拭著眼睛。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 7,
+   "word": "hanger",
+   "pos": "n.",
+   "gloss_zh": "衣架;掛勾",
+   "example_en": "She hung her coat on the hanger.",
+   "example_zh": "她把外套掛在衣架上。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 8,
+   "word": "hat",
+   "pos": "n.",
+   "gloss_zh": "帽子",
+   "example_en": "She wore a hat to protect herself from the sun.",
+   "example_zh": "她戴著帽子保護自己免受太陽的曬傷。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 9,
+   "word": "iron",
+   "pos": "v.",
+   "gloss_zh": "熨燙",
+   "example_en": "She ironed her shirt before the interview.",
+   "example_zh": "她在面試前熨了她的襯衫。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 10,
+   "word": "iron",
+   "pos": "n.",
+   "gloss_zh": "鐵;熨鬥",
+   "example_en": "She used an iron to press her clothes.",
+   "example_zh": "她用熨鬥來熨平她的衣服。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 11,
+   "word": "jeans",
+   "pos": "n.",
+   "gloss_zh": "牛仔褲",
+   "example_en": "She prefers wearing jeans over skirts.",
+   "example_zh": "她更喜歡穿牛仔褲而不是裙子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 12,
+   "word": "mask",
+   "pos": "n.",
+   "gloss_zh": "口罩",
+   "example_en": "He wore a mask to protect himself from the virus.",
+   "example_zh": "他戴著口罩保護自己免受病毒感染。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 13,
+   "word": "necklace",
+   "pos": "n.",
+   "gloss_zh": "項鍊",
+   "example_en": "She received a beautiful necklace as a gift.",
+   "example_zh": "她收到了一條漂亮的項鍊作為禮物。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 14,
+   "word": "pajamas",
+   "pos": "n.",
+   "gloss_zh": "睡衣",
+   "example_en": "She put on her pajamas before bed.",
+   "example_zh": "她在睡覺前穿上了睡衣。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 15,
+   "word": "pants",
+   "pos": "n.",
+   "gloss_zh": "長褲",
+   "example_en": "He wore khaki pants to work.",
+   "example_zh": "他穿了卡其色的褲子去上班。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 16,
+   "word": "pink",
+   "pos": "adj.",
+   "gloss_zh": "粉紅色的",
+   "example_en": "She painted her room pink.",
+   "example_zh": "她把房間粉刷成粉紅色。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 17,
+   "word": "pocket",
+   "pos": "n.",
+   "gloss_zh": "口袋",
+   "example_en": "He kept his keys in his pocket.",
+   "example_zh": "他把鑰匙放在口袋裡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 18,
+   "word": "pretty",
+   "pos": "adj.",
+   "gloss_zh": "漂亮的",
+   "example_en": "She looked pretty in her new dress.",
+   "example_zh": "她穿著新衣服看起來很漂亮。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 19,
+   "word": "purple",
+   "pos": "adj.",
+   "gloss_zh": "紫色的",
+   "example_en": "She wore a purple dress to the party.",
+   "example_zh": "她穿了一條紫色的洋裝去參加派對。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 20,
+   "word": "purse",
+   "pos": "n.",
+   "gloss_zh": "錢包",
+   "example_en": "She carried her wallet in her purse.",
+   "example_zh": "她把錢包放在手提包裡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 21,
+   "word": "red",
+   "pos": "adj.",
+   "gloss_zh": "紅色的",
+   "example_en": "He painted the door red.",
+   "example_zh": "他把門漆成了紅色。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U2",
+   "n": 22,
+   "word": "ring",
+   "pos": "n.",
+   "gloss_zh": "戒指",
+   "example_en": "She wore a diamond ring on her finger.",
+   "example_zh": "她戴著一枚鑽石戒指在她的手指上。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 1,
+   "word": "scarf",
+   "pos": "n.",
+   "gloss_zh": "圍巾",
+   "example_en": "She wrapped a scarf around her neck.",
+   "example_zh": "她圍著圍巾把頸部包裹住。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 2,
+   "word": "shirt",
+   "pos": "n.",
+   "gloss_zh": "襯衫",
+   "example_en": "He wore a clean white shirt to the meeting.",
+   "example_zh": "他穿著一件乾淨的白色襯衫去開會。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 3,
+   "word": "shoes",
+   "pos": "n.",
+   "gloss_zh": "鞋子",
+   "example_en": "She put on her shoes before leaving the house.",
+   "example_zh": "她在離開房子前穿上了鞋子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 4,
+   "word": "shorts",
+   "pos": "n.",
+   "gloss_zh": "短褲",
+   "example_en": "He wore shorts and a T-shirt to the beach.",
+   "example_zh": "他穿著短褲和T恤去海灘。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 5,
+   "word": "silver",
+   "pos": "n./adj.",
+   "gloss_zh": "銀(的);銀白的",
+   "example_en": "She wore a silver necklace.",
+   "example_zh": "她戴著一條銀色的項鍊。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 6,
+   "word": "skinny",
+   "pos": "adj.",
+   "gloss_zh": "瘦到皮包骨的",
+   "example_en": "The skinny cat needs more food.",
+   "example_zh": "這隻瘦巴巴的貓需要更多食物。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 7,
+   "word": "skirt",
+   "pos": "n.",
+   "gloss_zh": "裙子",
+   "example_en": "She wore a long skirt to the party.",
+   "example_zh": "她穿了一條長裙去參加派對。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 8,
+   "word": "slippers",
+   "pos": "n.",
+   "gloss_zh": "拖鞋(複數)",
+   "example_en": "She slipped on her slippers before bed.",
+   "example_zh": "她在睡覺前穿上了拖鞋。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 9,
+   "word": "sneakers",
+   "pos": "n.",
+   "gloss_zh": "球鞋(複數)",
+   "example_en": "She wore sneakers for her morning run.",
+   "example_zh": "她在早晨跑步時穿著運動鞋。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 10,
+   "word": "socks",
+   "pos": "n.",
+   "gloss_zh": "襪子",
+   "example_en": "He wore socks with his shoes.",
+   "example_zh": "他穿著襪子配他的鞋子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 11,
+   "word": "suit",
+   "pos": "v.",
+   "gloss_zh": "使適合",
+   "example_en": "The style doesn't suit her.",
+   "example_zh": "這種風格不適合她。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 12,
+   "word": "suit",
+   "pos": "n.",
+   "gloss_zh": "套裝;訴訟",
+   "example_en": "He wore a suit to the wedding.",
+   "example_zh": "他穿著西裝去參加婚禮。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 13,
+   "word": "sweater",
+   "pos": "n.",
+   "gloss_zh": "毛衣",
+   "example_en": "She knitted a sweater for her grandson.",
+   "example_zh": "她為她的孫子織了一件毛衣。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 14,
+   "word": "swimsuit",
+   "pos": "n.",
+   "gloss_zh": "泳裝",
+   "example_en": "She packed her swimsuit for the beach trip.",
+   "example_zh": "她為海灘旅行準備了泳衣。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 15,
+   "word": "T-shirt",
+   "pos": "n.",
+   "gloss_zh": "T 恤衫",
+   "example_en": "He wore a plain white T-shirt.",
+   "example_zh": "他穿著一件素白色的T恤。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 16,
+   "word": "tie",
+   "pos": "n.",
+   "gloss_zh": "領帶",
+   "example_en": "He adjusted his tie in the mirror.",
+   "example_zh": "他在鏡子前調整了他的領帶。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 17,
+   "word": "trousers",
+   "pos": "n.",
+   "gloss_zh": "長褲(英式說法)",
+   "example_en": "She bought a new pair of trousers for work.",
+   "example_zh": "她為了工作買了一條新的褲子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 18,
+   "word": "underwear",
+   "pos": "n.",
+   "gloss_zh": "內衣",
+   "example_en": "She folded her underwear neatly in the drawer.",
+   "example_zh": "她將她的內衣整齊地折疊在抽屜裡。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 19,
+   "word": "uniform",
+   "pos": "n.",
+   "gloss_zh": "制服",
+   "example_en": "He wore a school uniform every day.",
+   "example_zh": "他每天穿著制服。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 20,
+   "word": "vest",
+   "pos": "n.",
+   "gloss_zh": "背心",
+   "example_en": "He wore a vest under his shirt.",
+   "example_zh": "他在襯衫下穿了一件背心。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 21,
+   "word": "wallet",
+   "pos": "n.",
+   "gloss_zh": "皮夾",
+   "example_en": "He kept his money in his wallet.",
+   "example_zh": "他把錢放在錢包裡。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 22,
+   "word": "watch",
+   "pos": "n.",
+   "gloss_zh": "錶",
+   "example_en": "She checked the time on her watch.",
+   "example_zh": "她查看了她手錶上的時間。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 23,
+   "word": "wear",
+   "pos": "v.",
+   "gloss_zh": "穿著;戴著",
+   "example_en": "He likes to wear comfortable clothes.",
+   "example_zh": "他喜歡穿舒適的衣服。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 24,
+   "word": "white",
+   "pos": "adj.",
+   "gloss_zh": "白色的",
+   "example_en": "She wore a white dress to the party.",
+   "example_zh": "她穿了一條白色的洋裝去參加派對。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U3",
+   "n": 25,
+   "word": "yellow",
+   "pos": "adj.",
+   "gloss_zh": "黃色的",
+   "example_en": "The flowers in the field were yellow.",
+   "example_zh": "田野中的花是黃色的。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 1,
+   "word": "action",
+   "pos": "n.",
+   "gloss_zh": "活動;行動",
+   "example_en": "He took swift action to resolve the issue.",
+   "example_zh": "他迅速採取行動解決了問題。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 2,
+   "word": "address",
+   "pos": "n.",
+   "gloss_zh": "地址;演講",
+   "example_en": "What's your email address?",
+   "example_zh": "你的電子郵件地址是什麼？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 3,
+   "word": "advice",
+   "pos": "n.",
+   "gloss_zh": "忠告;勸告",
+   "example_en": "She gave me some good advice.",
+   "example_zh": "她給了我一些好建議。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 4,
+   "word": "all",
+   "pos": "n./adj.",
+   "gloss_zh": "全部(的)",
+   "example_en": "All the students participated in the activity.",
+   "example_zh": "所有學生都參加了這個活動。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 5,
+   "word": "army",
+   "pos": "n.",
+   "gloss_zh": "軍隊;大群",
+   "example_en": "The army was deployed to the border.",
+   "example_zh": "軍隊被派往邊境。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 6,
+   "word": "attention",
+   "pos": "n.",
+   "gloss_zh": "注意;專心",
+   "example_en": "Pay attention to the details.",
+   "example_zh": "注意細節。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 7,
+   "word": "beginning",
+   "pos": "n.",
+   "gloss_zh": "開始",
+   "example_en": "It's just the beginning of a long journey.",
+   "example_zh": "這只是漫長旅程的開始。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 8,
+   "word": "bomb",
+   "pos": "n.",
+   "gloss_zh": "炸彈",
+   "example_en": "The bomb exploded with a deafening noise.",
+   "example_zh": "炸彈爆炸時發出震耳欲聾的聲音。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 9,
+   "word": "both",
+   "pos": "pron.",
+   "gloss_zh": "兩者",
+   "example_en": "Both of my sisters are students.",
+   "example_zh": "我的兩個姊妹都是學生。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 10,
+   "word": "bottom",
+   "pos": "n.",
+   "gloss_zh": "底部",
+   "example_en": "The key is at the bottom of the drawer.",
+   "example_zh": "鑰匙在抽屜的底部。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 11,
+   "word": "branch",
+   "pos": "n.",
+   "gloss_zh": "樹枝;分店",
+   "example_en": "The bank has a branch in the city center.",
+   "example_zh": "這家銀行在市中心設有一個分行。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 12,
+   "word": "brick",
+   "pos": "n.",
+   "gloss_zh": "磚頭",
+   "example_en": "The wall is made of red bricks.",
+   "example_zh": "牆是由紅磚砌成的。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 13,
+   "word": "care",
+   "pos": "n.",
+   "gloss_zh": "關心;看護",
+   "example_en": "She showed great care for her plants.",
+   "example_zh": "她對她的植物非常關心。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 14,
+   "word": "case",
+   "pos": "n.",
+   "gloss_zh": "案件",
+   "example_en": "The lawyer presented a strong case.",
+   "example_zh": "律師提出了一個有力的案例。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 15,
+   "word": "cause",
+   "pos": "n.",
+   "gloss_zh": "原因",
+   "example_en": "Pollution is a major cause of climate change.",
+   "example_zh": "汙染是氣候變化的主要原因。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 16,
+   "word": "center",
+   "pos": "n.",
+   "gloss_zh": "中心;中央",
+   "example_en": "The city center is always bustling with activity.",
+   "example_zh": "市中心總是熙熙攘攘。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 17,
+   "word": "chance",
+   "pos": "n.",
+   "gloss_zh": "運氣;機會",
+   "example_en": "Don't miss your chance to apply for the job.",
+   "example_zh": "不要錯過申請這份工作的機會。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 18,
+   "word": "choice",
+   "pos": "n.",
+   "gloss_zh": "抉擇",
+   "example_en": "You have a choice to make.",
+   "example_zh": "你需要做出選擇。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 19,
+   "word": "command",
+   "pos": "n.",
+   "gloss_zh": "命令",
+   "example_en": "The general issued a command to his troops.",
+   "example_zh": "將軍下達了對他的部隊的命令。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 20,
+   "word": "courage",
+   "pos": "n.",
+   "gloss_zh": "勇氣",
+   "example_en": "It takes courage to speak up for what's right.",
+   "example_zh": "講真話需要勇氣。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 21,
+   "word": "crime",
+   "pos": "n.",
+   "gloss_zh": "罪;犯罪行為",
+   "example_en": "The police are investigating the crime scene.",
+   "example_zh": "警方正在調查犯罪現場。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U4",
+   "n": 22,
+   "word": "current",
+   "pos": "n.",
+   "gloss_zh": "水流;電流",
+   "example_en": "The boat was pulled by a strong ocean current.",
+   "example_zh": "船被強大的海流拉住。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 1,
+   "word": "danger",
+   "pos": "n.",
+   "gloss_zh": "危險",
+   "example_en": "There's a sense of danger in the air.",
+   "example_zh": "空氣中有一種危險的感覺。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 2,
+   "word": "decision",
+   "pos": "n.",
+   "gloss_zh": "決定",
+   "example_en": "It's a difficult decision to make.",
+   "example_zh": "這是一個難以做出的決定。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 3,
+   "word": "desire",
+   "pos": "n.",
+   "gloss_zh": "渴望",
+   "example_en": "He had a burning desire to succeed.",
+   "example_zh": "他有一個炙熱的成功慾望。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 4,
+   "word": "difference",
+   "pos": "n.",
+   "gloss_zh": "差別",
+   "example_en": "What's the difference between these two products?",
+   "example_zh": "這兩種產品之間有什麼區別？",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 5,
+   "word": "difficulty",
+   "pos": "n.",
+   "gloss_zh": "難處",
+   "example_en": "Overcoming difficulties makes us stronger.",
+   "example_zh": "克服困難使我們更加堅強。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 6,
+   "word": "edge",
+   "pos": "n.",
+   "gloss_zh": "邊緣;優勢",
+   "example_en": "Be careful not to fall off the edge.",
+   "example_zh": "小心不要從邊緣掉下去。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 7,
+   "word": "effort",
+   "pos": "n.",
+   "gloss_zh": "努力",
+   "example_en": "She put a lot of effort into her studies.",
+   "example_zh": "她在學習上付出了很多努力。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 8,
+   "word": "end",
+   "pos": "n.",
+   "gloss_zh": "末端;結束",
+   "example_en": "This is the end of the road.",
+   "example_zh": "這是路的盡頭。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 9,
+   "word": "energy",
+   "pos": "n.",
+   "gloss_zh": "精力;能量",
+   "example_en": "Renewable energy sources are becoming more popular.",
+   "example_zh": "再生能源變得越來越受歡迎。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 10,
+   "word": "engine",
+   "pos": "n.",
+   "gloss_zh": "引擎",
+   "example_en": "The car's engine needs repair.",
+   "example_zh": "車子的引擎需要修理。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 11,
+   "word": "error",
+   "pos": "n.",
+   "gloss_zh": "錯誤;差錯",
+   "example_en": "We apologize for the error in your bill.",
+   "example_zh": "我們為您的帳單中的錯誤道歉。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 12,
+   "word": "event",
+   "pos": "n.",
+   "gloss_zh": "事件",
+   "example_en": "The concert was the biggest event of the year.",
+   "example_zh": "這場音樂會是今年最重要的活動。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 13,
+   "word": "example",
+   "pos": "n.",
+   "gloss_zh": "例子",
+   "example_en": "Let me give you an example.",
+   "example_zh": "讓我給你舉個例子。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 14,
+   "word": "excuse",
+   "pos": "n.",
+   "gloss_zh": "藉口",
+   "example_en": "That's not a valid excuse for being late.",
+   "example_zh": "那不是遲到的合理理由。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 15,
+   "word": "experience",
+   "pos": "n.",
+   "gloss_zh": "經驗",
+   "example_en": "Traveling abroad can be a life-changing experience.",
+   "example_zh": "出國旅行可能是一個改變人生的經歷。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 16,
+   "word": "express",
+   "pos": "n.",
+   "gloss_zh": "快遞",
+   "example_en": "The package was sent by express.",
+   "example_zh": "包裹是用快遞寄送的。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 17,
+   "word": "fact",
+   "pos": "n.",
+   "gloss_zh": "事實",
+   "example_en": "The fact is, we need to work harder.",
+   "example_zh": "事實是，我們需要更努力工作。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 18,
+   "word": "fair",
+   "pos": "n.",
+   "gloss_zh": "展覽會",
+   "example_en": "We went to a book fair last weekend.",
+   "example_zh": "我們上週末去了一個書展。",
+   "used": false
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 19,
+   "word": "fault",
+   "pos": "n.",
+   "gloss_zh": "過錯",
+   "example_en": "It's not your fault; accidents happen.",
+   "example_zh": "這不是你的錯，意外情況總會發生。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 20,
+   "word": "freedom",
+   "pos": "n.",
+   "gloss_zh": "自由",
+   "example_en": "Many fought for the country's freedom.",
+   "example_zh": "許多人為了國家的自由而奮鬥。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 21,
+   "word": "friendship",
+   "pos": "n.",
+   "gloss_zh": "友誼",
+   "example_en": "They have a strong friendship.",
+   "example_zh": "他們有一個堅固的友誼。",
+   "used": true
+  },
+  {
+   "unit_id": "I-U5",
+   "n": 22,
+   "word": "front",
+   "pos": "n.",
+   "gloss_zh": "前面;正面",
+   "example_en": "She stood at the front of the line.",
+   "example_zh": "她站在隊伍的最前面。",
+   "used": true
+  }
+ ]
+}

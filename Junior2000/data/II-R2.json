@@ -1,0 +1,1986 @@
+{
+ "id": "II-R2",
+ "book": "II",
+ "units": "U6-10",
+ "unit_ids": [
+  "II-U6",
+  "II-U7",
+  "II-U8",
+  "II-U9",
+  "II-U10"
+ ],
+ "title_en": "The Importance of Healthy Eating",
+ "title_zh": "健康飲食的重要性",
+ "paragraphs": [
+  {
+   "sentences": [
+    {
+     "en": "Eating healthy food is essential for our bodies to work well.",
+     "zh": "吃健康的食物對我們的身體正常運作非常重要。"
+    },
+    {
+     "en": "At a picnic, we can enjoy many kinds of produce and make our meals both delicious and nutritious.",
+     "zh": "野餐時，我們可以享用許多種類的農產品，讓餐點既美味又有營養。"
+    },
+    {
+     "en": "For example, a salad can be made with fresh vegetables like tomatoes and peppers, and even fruits like strawberries and peaches.",
+     "zh": "例如，沙拉可以用番茄、甜椒等新鮮蔬菜做成，甚至可以加入草莓和桃子等水果。"
+    },
+    {
+     "en": "A colorful plate of food not only looks appealing but also provides a variety of nutrients.",
+     "zh": "一盤色彩繽紛的食物不只看起來誘人，也提供多種營養。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Imagine preparing a meal with a pot of soup on the stove.",
+     "zh": "想像你正在準備一餐，爐子上有一鍋湯。"
+    },
+    {
+     "en": "You might add some pork or tofu for protein, along with potatoes, carrots, and a bowl of rice on the side.",
+     "zh": "你可以加入一些豬肉或豆腐來補充蛋白質，配上馬鈴薯、紅蘿蔔，旁邊再來一碗飯。"
+    },
+    {
+     "en": "When the soup simmers, steam rises and the flavors blend together, creating a yummy dish.",
+     "zh": "湯慢慢燉煮時，蒸氣升起，味道融合在一起，形成一道好吃的菜。"
+    },
+    {
+     "en": "To improve the taste, a pinch of salt and a dash of vinegar can be used.",
+     "zh": "為了提升味道，可以加一小撮鹽和少許醋。"
+    },
+    {
+     "en": "If you like a stronger flavor, you could add some pepper or a little soy sauce, but remember to chew well before you swallow.",
+     "zh": "如果你喜歡味道濃一點，可以加一些胡椒粉或少許醬油，但記得要細嚼慢嚥，咀嚼後再吞嚥。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "For dessert, a pie made from fresh pears or a sweet pumpkin pie can satisfy your sweet tooth.",
+     "zh": "甜點方面，用新鮮梨子做的派或香甜的南瓜派，可以滿足你想吃甜食的慾望。"
+    },
+    {
+     "en": "You might even enjoy a slice of pizza topped with pineapple, which adds a fruity twist.",
+     "zh": "你甚至可以享用一片加了鳳梨的披薩，增添水果的風味。"
+    },
+    {
+     "en": "If you crave something sweet, try a snack of popcorn or some strawberries dipped in sugar.",
+     "zh": "如果你想吃甜的，可以試試爆米花點心，或沾了糖的草莓。"
+    },
+    {
+     "en": "A piece of papaya or a slice of toast with jam can also end the meal nicely.",
+     "zh": "一塊木瓜或一片抹果醬的吐司，也能為這一餐畫下美好的句點。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "In summer, keeping cool is important, especially when you are thirsty.",
+     "zh": "夏天保持涼爽很重要，尤其是口渴的時候。"
+    },
+    {
+     "en": "A glass of iced tea or a refreshing soda can be perfect.",
+     "zh": "一杯冰茶或清爽的汽水就很完美。"
+    },
+    {
+     "en": "Have you ever tried making watermelon juice?",
+     "zh": "你試過做西瓜汁嗎？"
+    },
+    {
+     "en": "Just blend the fruit with ice and serve it in a tall glass with a straw.",
+     "zh": "只要把水果和冰塊一起打碎，倒進高玻璃杯裡，再插上吸管就可以了。"
+    },
+    {
+     "en": "Some people prefer a soft drink, but water is usually the best choice.",
+     "zh": "有些人喜歡汽水，但水通常是最好的選擇。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "At home, our refrigerator helps keep our food fresh.",
+     "zh": "在家裡，冰箱幫助我們保持食物新鮮。"
+    },
+    {
+     "en": "You can store fruits like peaches, tangerines, and pineapples there, along with leftovers from last night's supper.",
+     "zh": "你可以把桃子、橘子和鳳梨等水果放在裡面，還有昨晚晚餐的剩菜。"
+    },
+    {
+     "en": "If you had spaghetti with seafood or a steak, you can easily reheat it the next day.",
+     "zh": "如果你吃了海鮮義大利麵或牛排，隔天可以輕鬆加熱再吃。"
+    },
+    {
+     "en": "Just remember to use a pan or a pot, and pick up a spoon when you taste it!",
+     "zh": "記得用平底鍋或鍋子加熱，品嚐時拿起湯匙！"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When you eat out at a restaurant, you have the chance to try new dishes.",
+     "zh": "在餐廳外食時，你有機會嘗試新的菜色。"
+    },
+    {
+     "en": "Some places offer cage-free eggs from hens that do not live in a cage, as well as fresh local produce.",
+     "zh": "有些餐廳提供非籠飼雞蛋——母雞不住在籠子裡——以及新鮮的在地農產品。"
+    },
+    {
+     "en": "You can order a sandwich with grilled vegetables or a soft drink to wash it down.",
+     "zh": "你可以點一份烤蔬菜三明治，或一杯汽水配著喝。"
+    },
+    {
+     "en": "Do not forget to tip your server for good service!",
+     "zh": "別忘了給服務生小費，謝謝他們的好服務！"
+    },
+    {
+     "en": "Good food can support your health, but it is not medicine, so see a doctor when you are sick.",
+     "zh": "好的食物能支持你的健康，但它不是藥物，所以生病時要看醫生。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Besides cooking skills, it is fun to learn about healthy eating through games and crafts.",
+     "zh": "除了烹飪技巧，透過遊戲和手作學習健康飲食也很有趣。"
+    },
+    {
+     "en": "Playing chess or reading a comic while you wait for food to cook can be great fun.",
+     "zh": "等食物煮好時，下西洋棋或看漫畫都很有趣。"
+    },
+    {
+     "en": "You might keep a calendar to track seasonal fruits and vegetables, so you can eat fresh food all year round.",
+     "zh": "你可以用行事曆記錄當季的水果和蔬菜，這樣一整年都能吃到新鮮的食物。"
+    },
+    {
+     "en": "With crayons and a little glue, children can make a colorful food chart for the kitchen wall.",
+     "zh": "孩子們可以用蠟筆和一點膠水，做一張色彩繽紛的食物圖表，貼在廚房牆上。"
+    },
+    {
+     "en": "A magazine recipe or a map of the local farmers' market can give you new ideas, too.",
+     "zh": "雜誌上的食譜，或在地農夫市集的地圖，也能給你新的想法。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "When you prepare food, remember to be creative!",
+     "zh": "準備食物時，記得發揮創意！"
+    },
+    {
+     "en": "Use a wok for stir-frying vegetables, or a teapot for brewing herbal tea.",
+     "zh": "用炒鍋炒蔬菜，或用茶壺泡花草茶。"
+    },
+    {
+     "en": "A small saucer of soy sauce is handy for dipping vegetables.",
+     "zh": "一小碟醬油很方便，可以沾蔬菜吃。"
+    },
+    {
+     "en": "If you feel adventurous, try a recipe that uses pepper and soy sauce for a tasty Asian-style dish.",
+     "zh": "如果你想嘗試新口味，可以試試用胡椒和醬油做成的美味亞洲風味料理。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "After a meal, it is nice to relax and enjoy some family time.",
+     "zh": "吃完飯後，放鬆一下、享受家庭時光是很棒的。"
+    },
+    {
+     "en": "You can sit around the table, play games, or tell stories.",
+     "zh": "你們可以圍坐在桌邊，玩遊戲或說故事。"
+    },
+    {
+     "en": "Whether you are playing with a doll, flying a kite, reading a newspaper, or looking through a family album, sharing moments together is what makes meals special.",
+     "zh": "不論是玩洋娃娃、放風箏、看報紙，還是翻看家庭相簿，一起分享時光正是讓用餐變得特別的原因。"
+    },
+    {
+     "en": "Put your cellphone away during meals, and look at the people in front of you instead.",
+     "zh": "用餐時把手機收起來，看看坐在你面前的人吧。"
+    },
+    {
+     "en": "Later, the family might spread a mat on the grass, share fruit from a net bag of oranges, and watch a small flag flutter above their picnic blanket.",
+     "zh": "之後，一家人可能會在草地上鋪一張草席，分享一網袋橘子裡的水果，看著野餐墊上方一面小旗子飄動。"
+    },
+    {
+     "en": "When evening comes, a lantern or a flashlight can light the way home.",
+     "zh": "夜幕降臨時，燈籠或手電筒可以照亮回家的路。"
+    },
+    {
+     "en": "Seeds saved in an envelope can be planted in spring, so the family can grow its own vegetables.",
+     "zh": "把種子保存在信封裡，春天就可以種下，讓一家人種自己的蔬菜。"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "en": "Healthy eating is not just about the food we eat; it is also about enjoying the experience with others.",
+     "zh": "健康飲食不只是我們吃的食物，也包括與他人一起享受這段體驗。"
+    },
+    {
+     "en": "So pack your favorite snacks, fill your box with fruit, and enjoy a delightful picnic outside.",
+     "zh": "所以，帶上你最喜歡的點心，把盒子裝滿水果，到戶外享受愉快的野餐吧。"
+    },
+    {
+     "en": "Eating well can be both fun and good for your health!",
+     "zh": "吃得健康既有趣，又對身體有益！"
+    }
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 2,
+   "form": "picnic",
+   "word": "picnic",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "野餐",
+   "example_en": "They went on a picnic in the park.",
+   "example_zh": "他們在公園野餐。",
+   "n": 6
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "token_index": 9,
+   "form": "produce",
+   "word": "produce",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "農產品",
+   "example_en": "The grocery store sells fresh produce.",
+   "example_zh": "雜貨店出售新鮮的農產品。",
+   "n": 14
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 3,
+   "form": "salad",
+   "word": "salad",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "沙拉",
+   "example_en": "She made a Caesar salad for lunch.",
+   "example_zh": "她做了凱撒沙拉來吃午餐。",
+   "n": 1
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 9,
+   "form": "vegetables",
+   "word": "vegetable",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "蔬菜",
+   "example_en": "She likes to eat a variety of vegetables.",
+   "example_zh": "她喜歡吃各種蔬菜。",
+   "n": 10
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 11,
+   "form": "tomatoes",
+   "word": "tomato",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "番茄",
+   "example_en": "She sliced a tomato for the sandwich.",
+   "example_zh": "她切了一個番茄做三明治。",
+   "n": 9
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 18,
+   "form": "strawberries",
+   "word": "strawberry",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "草莓",
+   "example_en": "She picked some strawberries from the garden.",
+   "example_zh": "她從花園裡摘了一些草莓。",
+   "n": 18
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "token_index": 20,
+   "form": "peaches",
+   "word": "peach",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "桃子",
+   "example_en": "She bit into a juicy peach.",
+   "example_zh": "她咬了一口多汁的桃子。",
+   "n": 3
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 6,
+   "form": "pot",
+   "word": "pot",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "鍋子",
+   "example_en": "She boiled water in a large pot.",
+   "example_zh": "她在一個大鍋子裡煮水。",
+   "n": 12
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 8,
+   "form": "soup",
+   "word": "soup",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "湯",
+   "example_en": "She made chicken noodle soup for lunch.",
+   "example_zh": "她做了雞湯麵條來吃午餐。",
+   "n": 10
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "token_index": 11,
+   "form": "stove",
+   "word": "stove",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "爐子",
+   "example_en": "She cooked dinner on the gas stove.",
+   "example_zh": "她在瓦斯爐上煮晚餐。",
+   "n": 16
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 4,
+   "form": "pork",
+   "word": "pork",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "豬肉",
+   "example_en": "She marinated the pork chops overnight.",
+   "example_zh": "她將豬排醃過夜。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 6,
+   "form": "tofu",
+   "word": "tofu",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "豆腐",
+   "example_en": "She cooked tofu stir-fry for dinner.",
+   "example_zh": "她做了豆腐炒菜來吃晚餐。",
+   "n": 8
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 11,
+   "form": "potatoes",
+   "word": "potato",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "馬鈴薯",
+   "example_en": "She mashed the potatoes for dinner.",
+   "example_zh": "她把馬鈴薯搗成泥來吃晚餐。",
+   "n": 13
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "token_index": 17,
+   "form": "rice",
+   "word": "rice",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "飯(米)",
+   "example_en": "She cooked jasmine rice for dinner.",
+   "example_zh": "她做了香米飯來吃晚餐。",
+   "n": 18
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 4,
+   "form": "steam",
+   "word": "steam",
+   "pos": "v./n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "蒸;蒸氣",
+   "example_en": "The pot began to steam on the stove.",
+   "example_zh": "鍋裡開始冒蒸氣了。",
+   "n": 15
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "token_index": 13,
+   "form": "yummy",
+   "word": "yummy",
+   "pos": "adj.",
+   "unit_id": "II-U8",
+   "gloss_zh": "好吃的",
+   "example_en": "The chocolate cake was so yummy.",
+   "example_zh": "這個巧克力蛋糕非常美味。",
+   "n": 14
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 7,
+   "form": "salt",
+   "word": "salt",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "鹽",
+   "example_en": "She added a pinch of salt to the soup.",
+   "example_zh": "她在湯裡加了一撮鹽。",
+   "n": 2
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "token_index": 12,
+   "form": "vinegar",
+   "word": "vinegar",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "醋",
+   "example_en": "She added a splash of vinegar to the salad dressing.",
+   "example_zh": "她在沙拉醬裡加了一點醋。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 10,
+   "form": "pepper",
+   "word": "pepper",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "胡椒;胡椒粉",
+   "example_en": "She sprinkled black pepper on the pasta.",
+   "example_zh": "她在義大利麵上撒了黑胡椒。",
+   "n": 5
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 14,
+   "form": "soy sauce",
+   "word": "soy sauce",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "醬油",
+   "example_en": "She added a splash of soy sauce to the stir-fry.",
+   "example_zh": "她在炒菜裡加了一點醬油。",
+   "n": 11
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "token_index": 23,
+   "form": "swallow",
+   "word": "swallow",
+   "pos": "v.",
+   "unit_id": "II-U7",
+   "gloss_zh": "吞嚥",
+   "example_en": "He had to swallow his pride and apologize.",
+   "example_zh": "他不得不忍辱認錯。",
+   "n": 21
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 3,
+   "form": "pie",
+   "word": "pie",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "派",
+   "example_en": "She baked a cherry pie for dessert.",
+   "example_zh": "她烤了一個櫻桃派作甜點。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 7,
+   "form": "pears",
+   "word": "pear",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "梨子",
+   "example_en": "She sliced the pear into wedges.",
+   "example_zh": "她把梨切成了楔形。",
+   "n": 4
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "token_index": 11,
+   "form": "pumpkin",
+   "word": "pumpkin",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "南瓜",
+   "example_en": "She carved a spooky face on the pumpkin.",
+   "example_zh": "她在南瓜上雕刻了一個恐怖的面孔。",
+   "n": 15
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 7,
+   "form": "pizza",
+   "word": "pizza",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "披薩",
+   "example_en": "She ordered a large pizza for the party.",
+   "example_zh": "她為派對點了一個大披薩。",
+   "n": 9
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "token_index": 10,
+   "form": "pineapple",
+   "word": "pineapple",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "鳳梨",
+   "example_en": "She sliced up a fresh pineapple.",
+   "example_zh": "她切了一個新鮮的鳳梨。",
+   "n": 8
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 7,
+   "form": "snack",
+   "word": "snack",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "點心",
+   "example_en": "She packed some fruit for a mid-morning snack.",
+   "example_zh": "她帶了一些水果作為上午點心。",
+   "n": 7
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 9,
+   "form": "popcorn",
+   "word": "popcorn",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "爆米花",
+   "example_en": "They popped some popcorn for movie night.",
+   "example_zh": "他們爆了一些爆米花來看電影。",
+   "n": 10
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "token_index": 15,
+   "form": "sugar",
+   "word": "sugar",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "糖",
+   "example_en": "She added a spoonful of sugar to her tea.",
+   "example_zh": "她在茶裡加了一匙糖。",
+   "n": 19
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 3,
+   "form": "papaya",
+   "word": "papaya",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "木瓜",
+   "example_en": "She sliced up a ripe papaya for breakfast.",
+   "example_zh": "她切了一個熟透的木瓜當早餐。",
+   "n": 2
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "token_index": 8,
+   "form": "toast",
+   "word": "toast",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "吐司",
+   "example_en": "She made toast for breakfast.",
+   "example_zh": "她做了烤麵包當早餐。",
+   "n": 7
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "token_index": 10,
+   "form": "thirsty",
+   "word": "thirsty",
+   "pos": "adj.",
+   "unit_id": "II-U8",
+   "gloss_zh": "口渴的",
+   "example_en": "He was thirsty after playing basketball.",
+   "example_zh": "打完籃球後他很口渴。",
+   "n": 5
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 4,
+   "form": "tea",
+   "word": "tea",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "茶",
+   "example_en": "She brewed a pot of green tea.",
+   "example_zh": "她沖了一壺綠茶。",
+   "n": 3
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "token_index": 8,
+   "form": "soda",
+   "word": "soda",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "蘇打水;汽水",
+   "example_en": "Would you like some soda with your meal?",
+   "example_zh": "你的餐裡要不要喝點蘇打水？",
+   "n": 8
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "token_index": 5,
+   "form": "watermelon",
+   "word": "watermelon",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "西瓜",
+   "example_en": "She cut up a ripe watermelon.",
+   "example_zh": "她切了一個熟透的西瓜。",
+   "n": 12
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 7,
+   "form": "serve",
+   "word": "serve",
+   "pos": "v.",
+   "unit_id": "II-U7",
+   "gloss_zh": "提供(食物或飲料);服務",
+   "example_en": "She served the guests appetizers.",
+   "example_zh": "她為客人上了開胃菜。",
+   "n": 6
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "token_index": 15,
+   "form": "straw",
+   "word": "straw",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "吸管;稻草",
+   "example_en": "She sipped her drink through a straw.",
+   "example_zh": "她用吸管啜飲她的飲料。",
+   "n": 17
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "token_index": 4,
+   "form": "soft drink",
+   "word": "soft drink",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "汽水",
+   "example_en": "She prefers to drink soft drinks instead of juice.",
+   "example_zh": "她喜歡喝汽水而不是果汁。",
+   "n": 9
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "token_index": 3,
+   "form": "refrigerator",
+   "word": "refrigerator",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "冰箱",
+   "example_en": "She stored the milk in the refrigerator.",
+   "example_zh": "她把牛奶放在冰箱裡。",
+   "n": 16
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 6,
+   "form": "tangerines",
+   "word": "tangerine",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "橘子",
+   "example_en": "She peeled a tangerine for a snack.",
+   "example_zh": "她剝了一個橘子吃點心。",
+   "n": 2
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "token_index": 16,
+   "form": "supper",
+   "word": "supper",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "晚餐",
+   "example_en": "We had a light supper before the concert.",
+   "example_zh": "我們在音樂會前吃了一頓輕食。",
+   "n": 20
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 3,
+   "form": "spaghetti",
+   "word": "spaghetti",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "義大利麵",
+   "example_en": "She cooked spaghetti with marinara sauce.",
+   "example_zh": "她做了番茄醬義大利麵。",
+   "n": 12
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 5,
+   "form": "seafood",
+   "word": "seafood",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "海鮮",
+   "example_en": "She ordered seafood pasta for dinner.",
+   "example_zh": "她點了海鮮義大利麵來吃晚餐。",
+   "n": 5
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "token_index": 8,
+   "form": "steak",
+   "word": "steak",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "牛排",
+   "example_en": "She ordered a medium-rare steak.",
+   "example_zh": "她點了一塊五分熟的牛排。",
+   "n": 14
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 5,
+   "form": "pan",
+   "word": "pan",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "平底鍋",
+   "example_en": "She heated the oil in a frying pan.",
+   "example_zh": "她在平底鍋裡加熱了油。",
+   "n": 1
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "token_index": 13,
+   "form": "spoon",
+   "word": "spoon",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "湯匙",
+   "example_en": "She stirred her tea with a spoon.",
+   "example_zh": "她用湯匙攪拌她的茶。",
+   "n": 13
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "token_index": 6,
+   "form": "restaurant",
+   "word": "restaurant",
+   "pos": "n.",
+   "unit_id": "II-U6",
+   "gloss_zh": "餐廳",
+   "example_en": "They went to a fancy restaurant for their anniversary.",
+   "example_zh": "他們去了一家高級餐廳慶祝他們的週年紀念。",
+   "n": 17
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "token_index": 14,
+   "form": "cage",
+   "word": "cage",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "籠子",
+   "example_en": "The lion was kept in a cage at the zoo.",
+   "example_zh": "獅子被關在動物園的籠子裡。",
+   "n": 3
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "token_index": 4,
+   "form": "sandwich",
+   "word": "sandwich",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "三明治",
+   "example_en": "She made a turkey sandwich for lunch.",
+   "example_zh": "她做了一個火雞三明治來吃午餐。",
+   "n": 3
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "token_index": 4,
+   "form": "tip",
+   "word": "tip",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "小費;尖端;秘訣",
+   "example_en": "He left a generous tip for the waiter.",
+   "example_zh": "他給了服務生一筆慷慨的小費。",
+   "n": 6
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "token_index": 10,
+   "form": "medicine",
+   "word": "medicine",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "藥物",
+   "example_en": "Take this medicine three times a day.",
+   "example_zh": "每天服用這種藥物三次。",
+   "n": 9
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 1,
+   "form": "chess",
+   "word": "chess",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "西洋棋",
+   "example_en": "They play chess every Sunday afternoon.",
+   "example_zh": "他們每個星期天下午下棋。",
+   "n": 6
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "token_index": 5,
+   "form": "comic",
+   "word": "comic",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "漫畫",
+   "example_en": "She enjoys reading comic books.",
+   "example_zh": "她喜歡看漫畫書。",
+   "n": 7
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "token_index": 4,
+   "form": "calendar",
+   "word": "calendar",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "日(月)曆;行事曆",
+   "example_en": "Mark your appointments on the calendar.",
+   "example_zh": "在日曆上標記你的約會。",
+   "n": 4
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 1,
+   "form": "crayons",
+   "word": "crayon",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "蠟筆",
+   "example_en": "Can I borrow a crayon to color with?",
+   "example_zh": "我可以借用一支蠟筆來畫嗎？",
+   "n": 8
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "token_index": 5,
+   "form": "glue",
+   "word": "glue",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "膠水",
+   "example_en": "I need some glue to fix this broken vase.",
+   "example_zh": "我需要一些膠水來修理這個破花瓶。",
+   "n": 1
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 1,
+   "form": "magazine",
+   "word": "magazine",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "雜誌",
+   "example_en": "She reads fashion magazines regularly.",
+   "example_zh": "她經常閱讀時尚雜誌。",
+   "n": 6
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "token_index": 5,
+   "form": "map",
+   "word": "map",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "地圖",
+   "example_en": "Can you show me on the map where we are?",
+   "example_zh": "你能在地圖上給我看我們在哪裡嗎？",
+   "n": 7
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 2,
+   "form": "wok",
+   "word": "wok",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "(帶把的中國)炒鍋",
+   "example_en": "She stir-fried vegetables in the wok.",
+   "example_zh": "她在炒鍋裡炒蔬菜。",
+   "n": 13
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "token_index": 9,
+   "form": "teapot",
+   "word": "teapot",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "茶壺",
+   "example_en": "She poured the tea from the teapot.",
+   "example_zh": "她從茶壺裡倒茶。",
+   "n": 4
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "token_index": 2,
+   "form": "saucer",
+   "word": "saucer",
+   "pos": "n.",
+   "unit_id": "II-U7",
+   "gloss_zh": "醬料碟",
+   "example_en": "She placed the teacup on the saucer.",
+   "example_zh": "她把茶杯放在茶碟上。",
+   "n": 4
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "token_index": 5,
+   "form": "table",
+   "word": "table",
+   "pos": "n.",
+   "unit_id": "II-U8",
+   "gloss_zh": "桌子",
+   "example_en": "They sat at a table near the window.",
+   "example_zh": "他們坐在靠窗的一張桌子旁。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 6,
+   "form": "doll",
+   "word": "doll",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "洋娃娃",
+   "example_en": "She collects antique dolls.",
+   "example_zh": "她收藏古董娃娃。",
+   "n": 10
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 9,
+   "form": "kite",
+   "word": "kite",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "風箏",
+   "example_en": "Let's go fly a kite in the park.",
+   "example_zh": "我們去公園放風箏吧。",
+   "n": 4
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 12,
+   "form": "newspaper",
+   "word": "newspaper",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "報紙",
+   "example_en": "He reads the newspaper every morning.",
+   "example_zh": "他每天早上都看報紙。",
+   "n": 12
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "token_index": 18,
+   "form": "album",
+   "word": "album",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "相簿;專輯",
+   "example_en": "She keeps her photos in an album.",
+   "example_zh": "她把照片放在相簿裡。",
+   "n": 1
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "token_index": 2,
+   "form": "cellphone",
+   "word": "cellphone",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "手機",
+   "example_en": "Don't forget to bring your cellphone.",
+   "example_zh": "別忘了帶上你的手機。",
+   "n": 5
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 6,
+   "form": "mat",
+   "word": "mat",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "草席",
+   "example_en": "Please wipe your feet on the mat.",
+   "example_zh": "請在地墊上擦擦你的腳。",
+   "n": 8
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 14,
+   "form": "net",
+   "word": "net",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "網子",
+   "example_en": "The fisherman cast his net into the sea.",
+   "example_zh": "漁夫把網撒進了大海。",
+   "n": 11
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "token_index": 22,
+   "form": "flag",
+   "word": "flag",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "旗子",
+   "example_en": "The flag was waving in the wind.",
+   "example_zh": "旗子在風中飄揚。",
+   "n": 12
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 4,
+   "form": "lantern",
+   "word": "lantern",
+   "pos": "n.",
+   "unit_id": "II-U10",
+   "gloss_zh": "燈籠",
+   "example_en": "They used lanterns to light their way.",
+   "example_zh": "他們用燈籠照亮了路。",
+   "n": 5
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "token_index": 7,
+   "form": "flashlight",
+   "word": "flashlight",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "手電筒",
+   "example_en": "Do you have a flashlight in case of power outage?",
+   "example_zh": "你有手電筒以防停電嗎？",
+   "n": 13
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "token_index": 4,
+   "form": "envelope",
+   "word": "envelope",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "信封",
+   "example_en": "Please put the letter in the envelope.",
+   "example_zh": "請把信放在信封裡。",
+   "n": 11
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "token_index": 7,
+   "form": "box",
+   "word": "box",
+   "pos": "n.",
+   "unit_id": "II-U9",
+   "gloss_zh": "盒子",
+   "example_en": "Can you pass me that box, please?",
+   "example_zh": "你能請遞給我那個盒子嗎？",
+   "n": 2
+  }
+ ],
+ "vocabulary": [
+  {
+   "unit_id": "II-U6",
+   "n": 1,
+   "word": "pan",
+   "pos": "n.",
+   "gloss_zh": "平底鍋",
+   "example_en": "She heated the oil in a frying pan.",
+   "example_zh": "她在平底鍋裡加熱了油。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 2,
+   "word": "papaya",
+   "pos": "n.",
+   "gloss_zh": "木瓜",
+   "example_en": "She sliced up a ripe papaya for breakfast.",
+   "example_zh": "她切了一個熟透的木瓜當早餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 3,
+   "word": "peach",
+   "pos": "n.",
+   "gloss_zh": "桃子",
+   "example_en": "She bit into a juicy peach.",
+   "example_zh": "她咬了一口多汁的桃子。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 4,
+   "word": "pear",
+   "pos": "n.",
+   "gloss_zh": "梨子",
+   "example_en": "She sliced the pear into wedges.",
+   "example_zh": "她把梨切成了楔形。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 5,
+   "word": "pepper",
+   "pos": "n.",
+   "gloss_zh": "胡椒;胡椒粉",
+   "example_en": "She sprinkled black pepper on the pasta.",
+   "example_zh": "她在義大利麵上撒了黑胡椒。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 6,
+   "word": "picnic",
+   "pos": "n.",
+   "gloss_zh": "野餐",
+   "example_en": "They went on a picnic in the park.",
+   "example_zh": "他們在公園野餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 7,
+   "word": "pie",
+   "pos": "n.",
+   "gloss_zh": "派",
+   "example_en": "She baked a cherry pie for dessert.",
+   "example_zh": "她烤了一個櫻桃派作甜點。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 8,
+   "word": "pineapple",
+   "pos": "n.",
+   "gloss_zh": "鳳梨",
+   "example_en": "She sliced up a fresh pineapple.",
+   "example_zh": "她切了一個新鮮的鳳梨。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 9,
+   "word": "pizza",
+   "pos": "n.",
+   "gloss_zh": "披薩",
+   "example_en": "She ordered a large pizza for the party.",
+   "example_zh": "她為派對點了一個大披薩。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 10,
+   "word": "popcorn",
+   "pos": "n.",
+   "gloss_zh": "爆米花",
+   "example_en": "They popped some popcorn for movie night.",
+   "example_zh": "他們爆了一些爆米花來看電影。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 11,
+   "word": "pork",
+   "pos": "n.",
+   "gloss_zh": "豬肉",
+   "example_en": "She marinated the pork chops overnight.",
+   "example_zh": "她將豬排醃過夜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 12,
+   "word": "pot",
+   "pos": "n.",
+   "gloss_zh": "鍋子",
+   "example_en": "She boiled water in a large pot.",
+   "example_zh": "她在一個大鍋子裡煮水。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 13,
+   "word": "potato",
+   "pos": "n.",
+   "gloss_zh": "馬鈴薯",
+   "example_en": "She mashed the potatoes for dinner.",
+   "example_zh": "她把馬鈴薯搗成泥來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 14,
+   "word": "produce",
+   "pos": "n.",
+   "gloss_zh": "農產品",
+   "example_en": "The grocery store sells fresh produce.",
+   "example_zh": "雜貨店出售新鮮的農產品。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 15,
+   "word": "pumpkin",
+   "pos": "n.",
+   "gloss_zh": "南瓜",
+   "example_en": "She carved a spooky face on the pumpkin.",
+   "example_zh": "她在南瓜上雕刻了一個恐怖的面孔。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 16,
+   "word": "refrigerator",
+   "pos": "n.",
+   "gloss_zh": "冰箱",
+   "example_en": "She stored the milk in the refrigerator.",
+   "example_zh": "她把牛奶放在冰箱裡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 17,
+   "word": "restaurant",
+   "pos": "n.",
+   "gloss_zh": "餐廳",
+   "example_en": "They went to a fancy restaurant for their anniversary.",
+   "example_zh": "他們去了一家高級餐廳慶祝他們的週年紀念。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U6",
+   "n": 18,
+   "word": "rice",
+   "pos": "n.",
+   "gloss_zh": "飯(米)",
+   "example_en": "She cooked jasmine rice for dinner.",
+   "example_zh": "她做了香米飯來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 1,
+   "word": "salad",
+   "pos": "n.",
+   "gloss_zh": "沙拉",
+   "example_en": "She made a Caesar salad for lunch.",
+   "example_zh": "她做了凱撒沙拉來吃午餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 2,
+   "word": "salt",
+   "pos": "n.",
+   "gloss_zh": "鹽",
+   "example_en": "She added a pinch of salt to the soup.",
+   "example_zh": "她在湯裡加了一撮鹽。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 3,
+   "word": "sandwich",
+   "pos": "n.",
+   "gloss_zh": "三明治",
+   "example_en": "She made a turkey sandwich for lunch.",
+   "example_zh": "她做了一個火雞三明治來吃午餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 4,
+   "word": "saucer",
+   "pos": "n.",
+   "gloss_zh": "醬料碟",
+   "example_en": "She placed the teacup on the saucer.",
+   "example_zh": "她把茶杯放在茶碟上。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 5,
+   "word": "seafood",
+   "pos": "n.",
+   "gloss_zh": "海鮮",
+   "example_en": "She ordered seafood pasta for dinner.",
+   "example_zh": "她點了海鮮義大利麵來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 6,
+   "word": "serve",
+   "pos": "v.",
+   "gloss_zh": "提供(食物或飲料);服務",
+   "example_en": "She served the guests appetizers.",
+   "example_zh": "她為客人上了開胃菜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 7,
+   "word": "snack",
+   "pos": "n.",
+   "gloss_zh": "點心",
+   "example_en": "She packed some fruit for a mid-morning snack.",
+   "example_zh": "她帶了一些水果作為上午點心。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 8,
+   "word": "soda",
+   "pos": "n.",
+   "gloss_zh": "蘇打水;汽水",
+   "example_en": "Would you like some soda with your meal?",
+   "example_zh": "你的餐裡要不要喝點蘇打水？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 9,
+   "word": "soft drink",
+   "pos": "n.",
+   "gloss_zh": "汽水",
+   "example_en": "She prefers to drink soft drinks instead of juice.",
+   "example_zh": "她喜歡喝汽水而不是果汁。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 10,
+   "word": "soup",
+   "pos": "n.",
+   "gloss_zh": "湯",
+   "example_en": "She made chicken noodle soup for lunch.",
+   "example_zh": "她做了雞湯麵條來吃午餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 11,
+   "word": "soy sauce",
+   "pos": "n.",
+   "gloss_zh": "醬油",
+   "example_en": "She added a splash of soy sauce to the stir-fry.",
+   "example_zh": "她在炒菜裡加了一點醬油。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 12,
+   "word": "spaghetti",
+   "pos": "n.",
+   "gloss_zh": "義大利麵",
+   "example_en": "She cooked spaghetti with marinara sauce.",
+   "example_zh": "她做了番茄醬義大利麵。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 13,
+   "word": "spoon",
+   "pos": "n.",
+   "gloss_zh": "湯匙",
+   "example_en": "She stirred her tea with a spoon.",
+   "example_zh": "她用湯匙攪拌她的茶。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 14,
+   "word": "steak",
+   "pos": "n.",
+   "gloss_zh": "牛排",
+   "example_en": "She ordered a medium-rare steak.",
+   "example_zh": "她點了一塊五分熟的牛排。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 15,
+   "word": "steam",
+   "pos": "v./n.",
+   "gloss_zh": "蒸;蒸氣",
+   "example_en": "The pot began to steam on the stove.",
+   "example_zh": "鍋裡開始冒蒸氣了。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 16,
+   "word": "stove",
+   "pos": "n.",
+   "gloss_zh": "爐子",
+   "example_en": "She cooked dinner on the gas stove.",
+   "example_zh": "她在瓦斯爐上煮晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 17,
+   "word": "straw",
+   "pos": "n.",
+   "gloss_zh": "吸管;稻草",
+   "example_en": "She sipped her drink through a straw.",
+   "example_zh": "她用吸管啜飲她的飲料。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 18,
+   "word": "strawberry",
+   "pos": "n.",
+   "gloss_zh": "草莓",
+   "example_en": "She picked some strawberries from the garden.",
+   "example_zh": "她從花園裡摘了一些草莓。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 19,
+   "word": "sugar",
+   "pos": "n.",
+   "gloss_zh": "糖",
+   "example_en": "She added a spoonful of sugar to her tea.",
+   "example_zh": "她在茶裡加了一匙糖。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 20,
+   "word": "supper",
+   "pos": "n.",
+   "gloss_zh": "晚餐",
+   "example_en": "We had a light supper before the concert.",
+   "example_zh": "我們在音樂會前吃了一頓輕食。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U7",
+   "n": 21,
+   "word": "swallow",
+   "pos": "v.",
+   "gloss_zh": "吞嚥",
+   "example_en": "He had to swallow his pride and apologize.",
+   "example_zh": "他不得不忍辱認錯。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 1,
+   "word": "table",
+   "pos": "n.",
+   "gloss_zh": "桌子",
+   "example_en": "They sat at a table near the window.",
+   "example_zh": "他們坐在靠窗的一張桌子旁。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 2,
+   "word": "tangerine",
+   "pos": "n.",
+   "gloss_zh": "橘子",
+   "example_en": "She peeled a tangerine for a snack.",
+   "example_zh": "她剝了一個橘子吃點心。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 3,
+   "word": "tea",
+   "pos": "n.",
+   "gloss_zh": "茶",
+   "example_en": "She brewed a pot of green tea.",
+   "example_zh": "她沖了一壺綠茶。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 4,
+   "word": "teapot",
+   "pos": "n.",
+   "gloss_zh": "茶壺",
+   "example_en": "She poured the tea from the teapot.",
+   "example_zh": "她從茶壺裡倒茶。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 5,
+   "word": "thirsty",
+   "pos": "adj.",
+   "gloss_zh": "口渴的",
+   "example_en": "He was thirsty after playing basketball.",
+   "example_zh": "打完籃球後他很口渴。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 6,
+   "word": "tip",
+   "pos": "n.",
+   "gloss_zh": "小費;尖端;秘訣",
+   "example_en": "He left a generous tip for the waiter.",
+   "example_zh": "他給了服務生一筆慷慨的小費。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 7,
+   "word": "toast",
+   "pos": "n.",
+   "gloss_zh": "吐司",
+   "example_en": "She made toast for breakfast.",
+   "example_zh": "她做了烤麵包當早餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 8,
+   "word": "tofu",
+   "pos": "n.",
+   "gloss_zh": "豆腐",
+   "example_en": "She cooked tofu stir-fry for dinner.",
+   "example_zh": "她做了豆腐炒菜來吃晚餐。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 9,
+   "word": "tomato",
+   "pos": "n.",
+   "gloss_zh": "番茄",
+   "example_en": "She sliced a tomato for the sandwich.",
+   "example_zh": "她切了一個番茄做三明治。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 10,
+   "word": "vegetable",
+   "pos": "n.",
+   "gloss_zh": "蔬菜",
+   "example_en": "She likes to eat a variety of vegetables.",
+   "example_zh": "她喜歡吃各種蔬菜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 11,
+   "word": "vinegar",
+   "pos": "n.",
+   "gloss_zh": "醋",
+   "example_en": "She added a splash of vinegar to the salad dressing.",
+   "example_zh": "她在沙拉醬裡加了一點醋。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 12,
+   "word": "watermelon",
+   "pos": "n.",
+   "gloss_zh": "西瓜",
+   "example_en": "She cut up a ripe watermelon.",
+   "example_zh": "她切了一個熟透的西瓜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 13,
+   "word": "wok",
+   "pos": "n.",
+   "gloss_zh": "(帶把的中國)炒鍋",
+   "example_en": "She stir-fried vegetables in the wok.",
+   "example_zh": "她在炒鍋裡炒蔬菜。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U8",
+   "n": 14,
+   "word": "yummy",
+   "pos": "adj.",
+   "gloss_zh": "好吃的",
+   "example_en": "The chocolate cake was so yummy.",
+   "example_zh": "這個巧克力蛋糕非常美味。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 1,
+   "word": "album",
+   "pos": "n.",
+   "gloss_zh": "相簿;專輯",
+   "example_en": "She keeps her photos in an album.",
+   "example_zh": "她把照片放在相簿裡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 2,
+   "word": "box",
+   "pos": "n.",
+   "gloss_zh": "盒子",
+   "example_en": "Can you pass me that box, please?",
+   "example_zh": "你能請遞給我那個盒子嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 3,
+   "word": "cage",
+   "pos": "n.",
+   "gloss_zh": "籠子",
+   "example_en": "The lion was kept in a cage at the zoo.",
+   "example_zh": "獅子被關在動物園的籠子裡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 4,
+   "word": "calendar",
+   "pos": "n.",
+   "gloss_zh": "日(月)曆;行事曆",
+   "example_en": "Mark your appointments on the calendar.",
+   "example_zh": "在日曆上標記你的約會。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 5,
+   "word": "cellphone",
+   "pos": "n.",
+   "gloss_zh": "手機",
+   "example_en": "Don't forget to bring your cellphone.",
+   "example_zh": "別忘了帶上你的手機。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 6,
+   "word": "chess",
+   "pos": "n.",
+   "gloss_zh": "西洋棋",
+   "example_en": "They play chess every Sunday afternoon.",
+   "example_zh": "他們每個星期天下午下棋。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 7,
+   "word": "comic",
+   "pos": "n.",
+   "gloss_zh": "漫畫",
+   "example_en": "She enjoys reading comic books.",
+   "example_zh": "她喜歡看漫畫書。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 8,
+   "word": "crayon",
+   "pos": "n.",
+   "gloss_zh": "蠟筆",
+   "example_en": "Can I borrow a crayon to color with?",
+   "example_zh": "我可以借用一支蠟筆來畫嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 9,
+   "word": "diamond",
+   "pos": "n.",
+   "gloss_zh": "鑽石",
+   "example_en": "She wears a diamond ring on her finger.",
+   "example_zh": "她戴著一枚鑽石戒指。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 10,
+   "word": "doll",
+   "pos": "n.",
+   "gloss_zh": "洋娃娃",
+   "example_en": "She collects antique dolls.",
+   "example_zh": "她收藏古董娃娃。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 11,
+   "word": "envelope",
+   "pos": "n.",
+   "gloss_zh": "信封",
+   "example_en": "Please put the letter in the envelope.",
+   "example_zh": "請把信放在信封裡。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 12,
+   "word": "flag",
+   "pos": "n.",
+   "gloss_zh": "旗子",
+   "example_en": "The flag was waving in the wind.",
+   "example_zh": "旗子在風中飄揚。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U9",
+   "n": 13,
+   "word": "flashlight",
+   "pos": "n.",
+   "gloss_zh": "手電筒",
+   "example_en": "Do you have a flashlight in case of power outage?",
+   "example_zh": "你有手電筒以防停電嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 1,
+   "word": "glue",
+   "pos": "n.",
+   "gloss_zh": "膠水",
+   "example_en": "I need some glue to fix this broken vase.",
+   "example_zh": "我需要一些膠水來修理這個破花瓶。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 2,
+   "word": "gun",
+   "pos": "n.",
+   "gloss_zh": "槍",
+   "example_en": "He pointed the gun at the target.",
+   "example_zh": "他將槍指向了目標。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 3,
+   "word": "key",
+   "pos": "n.",
+   "gloss_zh": "鑰匙",
+   "example_en": "Do you have the key to the front door?",
+   "example_zh": "你有前門的鑰匙嗎？",
+   "used": false
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 4,
+   "word": "kite",
+   "pos": "n.",
+   "gloss_zh": "風箏",
+   "example_en": "Let's go fly a kite in the park.",
+   "example_zh": "我們去公園放風箏吧。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 5,
+   "word": "lantern",
+   "pos": "n.",
+   "gloss_zh": "燈籠",
+   "example_en": "They used lanterns to light their way.",
+   "example_zh": "他們用燈籠照亮了路。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 6,
+   "word": "magazine",
+   "pos": "n.",
+   "gloss_zh": "雜誌",
+   "example_en": "She reads fashion magazines regularly.",
+   "example_zh": "她經常閱讀時尚雜誌。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 7,
+   "word": "map",
+   "pos": "n.",
+   "gloss_zh": "地圖",
+   "example_en": "Can you show me on the map where we are?",
+   "example_zh": "你能在地圖上給我看我們在哪裡嗎？",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 8,
+   "word": "mat",
+   "pos": "n.",
+   "gloss_zh": "草席",
+   "example_en": "Please wipe your feet on the mat.",
+   "example_zh": "請在地墊上擦擦你的腳。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 9,
+   "word": "medicine",
+   "pos": "n.",
+   "gloss_zh": "藥物",
+   "example_en": "Take this medicine three times a day.",
+   "example_zh": "每天服用這種藥物三次。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 10,
+   "word": "needle",
+   "pos": "n.",
+   "gloss_zh": "針",
+   "example_en": "She pricked her finger with a needle.",
+   "example_zh": "她用針刺了自己的手指。",
+   "used": false
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 11,
+   "word": "net",
+   "pos": "n.",
+   "gloss_zh": "網子",
+   "example_en": "The fisherman cast his net into the sea.",
+   "example_zh": "漁夫把網撒進了大海。",
+   "used": true
+  },
+  {
+   "unit_id": "II-U10",
+   "n": 12,
+   "word": "newspaper",
+   "pos": "n.",
+   "gloss_zh": "報紙",
+   "example_en": "He reads the newspaper every morning.",
+   "example_zh": "他每天早上都看報紙。",
+   "used": true
+  }
+ ]
+}
