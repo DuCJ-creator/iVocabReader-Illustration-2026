@@ -1,0 +1,133 @@
+/* Interactive Story Chart overlay — parchment sheet with the site's
+   theme accent (html[data-site] vars from parchment.css), hardcover
+   framing, dark variant, and a clean A4 print layout. */
+
+body.sc-open { overflow: hidden; }
+#storychart-root { position: fixed; inset: 0; z-index: 200; }
+.sc-backdrop {
+  position: absolute; inset: 0;
+  background: rgba(43, 30, 16, .62);
+  backdrop-filter: blur(2px);
+}
+.sc-sheet {
+  position: absolute; inset: 0; overflow-y: auto;
+  padding: .8rem .6rem 2.2rem;
+  -webkit-overflow-scrolling: touch;
+}
+.sc-toolbar {
+  position: sticky; top: 0; z-index: 2;
+  max-width: 860px; margin: 0 auto .7rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;
+  padding: .55rem .7rem; border-radius: 12px;
+  background: #2b1e10; color: #f3e3bd;
+  box-shadow: 0 6px 22px rgba(0,0,0,.4), inset 0 0 0 1px rgba(201,162,39,.55);
+}
+.sc-toolbar-title { font-weight: 800; margin-right: auto; }
+.sc-saved { font-size: .85rem; color: #cfe3b8; min-width: 5.5em; }
+.sc-btn {
+  font: inherit; font-size: .9rem; cursor: pointer;
+  padding: .42rem .8rem; border-radius: 999px;
+  border: 1px solid rgba(201,162,39,.7);
+  background: transparent; color: inherit;
+}
+.sc-btn:hover { background: rgba(201,162,39,.18); }
+.sc-btn.sc-primary { background: #c9a227; color: #2b1e10; font-weight: 800; border-color: #c9a227; }
+.sc-tool[aria-pressed="true"] { background: var(--parch-accent, #123b31); color: #fff8e7; }
+
+.sc-paper {
+  --sc-ink: #332619; --sc-dim: #6f5a3e; --sc-line: #c8a96f;
+  --sc-field: rgba(255, 250, 235, .72);
+  max-width: 860px; margin: 0 auto;
+  padding: 1.6rem clamp(1rem, 4vw, 2.4rem) 1.8rem;
+  color: var(--sc-ink);
+  border: 1px solid rgba(122, 84, 40, .55);
+  border-radius: 6px 14px 14px 6px;
+  box-shadow: 0 14px 40px rgba(0,0,0,.45), inset 4px 0 10px rgba(101,67,33,.25);
+  background-color: #f1dfba;
+  background-image:
+    radial-gradient(ellipse 120% 105% at 50% 45%, transparent 58%, rgba(122,84,40,.28) 100%),
+    linear-gradient(to right, rgba(101,67,33,.34) 0, rgba(101,67,33,.12) 3%, transparent 8%,
+      transparent 94%, rgba(101,67,33,.18) 100%),
+    radial-gradient(620px 320px at 18% 8%, rgba(255,248,220,.5), transparent 62%);
+}
+.sc-sheet.sc-dark .sc-paper {
+  --sc-ink: #f0dfba; --sc-dim: #c4a878; --sc-line: #7a5c33;
+  --sc-field: rgba(255, 240, 210, .08);
+  background-color: #2e2114;
+  background-image:
+    radial-gradient(ellipse 120% 105% at 50% 45%, transparent 55%, rgba(0,0,0,.5) 100%),
+    linear-gradient(to right, rgba(0,0,0,.5) 0, transparent 8%, transparent 94%, rgba(0,0,0,.4) 100%);
+}
+.sc-eyebrow {
+  text-align: center; letter-spacing: .14em; font-size: .78rem;
+  color: var(--sc-dim); margin: 0 0 .3rem; text-transform: uppercase;
+}
+.sc-title {
+  text-align: center; margin: 0 0 .4rem;
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: clamp(1.5rem, 4.5vw, 2.1rem);
+  color: var(--parch-accent, #123b31);
+}
+.sc-sheet.sc-dark .sc-title { color: #e8c96a; }
+.sc-intro { text-align: center; color: var(--sc-dim); margin: 0 0 1.2rem; line-height: 1.55; }
+.sc-h {
+  margin: 1.3rem 0 .55rem; font-size: 1.05rem;
+  color: var(--parch-accent, #123b31);
+  border-bottom: 2px solid var(--sc-line); padding-bottom: .3rem;
+}
+.sc-sheet.sc-dark .sc-h { color: #e8c96a; }
+.sc-h span { font-size: .88rem; color: var(--sc-dim); font-weight: 600; }
+.sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem .9rem; }
+.sc-grid-id { grid-template-columns: repeat(4, 1fr); }
+.sc-field { display: block; }
+.sc-wide { grid-column: 1 / -1; }
+.sc-label { display: block; font-size: .85rem; font-weight: 700; color: var(--sc-dim); margin-bottom: .25rem; }
+.sc-label:empty { display: none; }
+.sc-paper input, .sc-paper textarea {
+  width: 100%; box-sizing: border-box; font: inherit; color: var(--sc-ink);
+  background: var(--sc-field);
+  border: 1px solid var(--sc-line); border-radius: 8px;
+  padding: .5rem .65rem; line-height: 1.55; resize: vertical;
+}
+.sc-paper input[readonly] { background: transparent; border-style: dashed; font-weight: 700; }
+.sc-paper input:focus, .sc-paper textarea:focus {
+  outline: 2px solid var(--parch-accent, #123b31); outline-offset: 1px;
+}
+.sc-draw-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;
+  margin: .8rem 0 .5rem; color: var(--sc-dim); font-weight: 700; font-size: .9rem;
+}
+.sc-draw-tools .sc-btn { color: var(--sc-ink); border-color: var(--sc-line); }
+.sc-sw {
+  width: 26px; height: 26px; border-radius: 50%; cursor: pointer;
+  border: 2px solid rgba(255,255,255,.85); box-shadow: 0 0 0 1px var(--sc-line);
+}
+.sc-sw[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--parch-accent, #123b31); }
+#sc-canvas {
+  width: 100%; height: auto; display: block; touch-action: none;
+  background: var(--sc-field);
+  border: 1px solid var(--sc-line); border-radius: 8px;
+}
+.sc-foot { text-align: center; color: var(--sc-dim); font-size: .85rem; margin: 1.4rem 0 0; }
+
+@media (max-width: 640px) {
+  .sc-grid, .sc-grid-id { grid-template-columns: 1fr 1fr; }
+  .sc-toolbar-title { width: 100%; }
+}
+
+/* Print: only the chart, clean A4 worksheet. */
+@media print {
+  body.sc-printing > *:not(#storychart-root) { display: none !important; }
+  #storychart-root { position: static; }
+  .sc-backdrop, .sc-toolbar, .sc-draw-tools { display: none !important; }
+  .sc-sheet { position: static; overflow: visible; padding: 0; }
+  .sc-paper {
+    max-width: none; box-shadow: none; border: none; border-radius: 0;
+    background: #fff !important; color: #111;
+    --sc-ink: #111; --sc-dim: #444; --sc-line: #999; --sc-field: #fff;
+    padding: 0;
+  }
+  .sc-title, .sc-h { color: #111; }
+  .sc-paper textarea, .sc-paper input { border-color: #999; }
+  @page { size: A4; margin: 14mm; }
+}
