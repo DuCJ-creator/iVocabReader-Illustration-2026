@@ -327,9 +327,9 @@ window.IVOCAB_CATALOG = [
  {
   "unit": 37,
   "code": "L4U37",
-  "titleEn": "Amateur Photographer Discovers Passion in Underwater",
+  "titleEn": "Amateur Photographer Discovers Passion in Underwater World",
   "titleZh": "業餘攝影師在水下世界發現熱情",
-  "pageCount": 9,
+  "pageCount": 8,
   "vocabCount": 43,
   "available": true
  },
