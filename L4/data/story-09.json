@@ -1,0 +1,482 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 9,
+  "code": "L4U9",
+  "title_en": "From Minimum Admiration to Delight",
+  "title_zh": "從最少的欣賞到喜悅",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "As a sophomore in an urban college, I had the minimum admiration for abstract art.",
+      "zh": "身為一所都市大學的二年級學生，我對抽象藝術的欣賞少得不能再少。"
+     },
+     {
+      "en": "However, after attending an art exhibition with many artists campaigning to promote their works, my perspective began to adjust.",
+      "zh": "然而，在參加了一場有許多藝術家宣傳自己作品的藝術展覽後，我的觀點開始改變。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "On the eve of the art exhibition, I had conducted some research about abstract art.",
+      "zh": "藝術展覽前夕，我已對抽象藝術做過一些研究。"
+     },
+     {
+      "en": "However, I was still stunned by seeing those real works at the exhibition.",
+      "zh": "然而，親眼看到展覽上那些真正的作品，我還是大為震撼。"
+     },
+     {
+      "en": "The most delightful observation was the reception of a particular painting.",
+      "zh": "最令人欣喜的觀察，是某一幅畫所受到的歡迎。"
+     },
+     {
+      "en": "The artist had departed from their usual style and created a beautiful abstract piece.",
+      "zh": "這位藝術家偏離了自己一貫的風格，創作了一件美麗的抽象作品。"
+     },
+     {
+      "en": "The colors and shapes were so impressive that I couldn't help but feel a sense of admiration for the artist's creativity.",
+      "zh": "色彩和形狀如此令人印象深刻，我忍不住對藝術家的創意心生讚賞。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The essay accompanying the painting provided some insight into the artist's process.",
+      "zh": "伴隨這幅畫的文章，讓人得以一窺藝術家的創作過程。"
+     },
+     {
+      "en": "It described how the artist had been inspired by taking a retreat in the peaceful countryside.",
+      "zh": "它描述藝術家如何因到寧靜的鄉間靜修而獲得靈感。"
+     },
+     {
+      "en": "The artist's intention was to capture the continuous movement and energy of the country life.",
+      "zh": "藝術家的用意，是捕捉鄉村生活持續的律動與能量。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "After that exhibition, I decided to try my hand at creating an abstract sketch as well.",
+      "zh": "那次展覽之後，我決定也試著創作一幅抽象素描。"
+     },
+     {
+      "en": "Inspired by the artist's work, I wanted to experiment with colors and shapes.",
+      "zh": "受到這位藝術家作品的啟發，我想實驗色彩與形狀。"
+     },
+     {
+      "en": "I found that this form of art allowed me to express my emotions in a way that words couldn't.",
+      "zh": "我發現這種藝術形式讓我能以言語無法做到的方式表達情緒。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As I continued to explore abstract art, I discovered a new appreciation for its beauty and complexity.",
+      "zh": "隨著我繼續探索抽象藝術，我對它的美與複雜性有了新的欣賞。"
+     },
+     {
+      "en": "It wasn't just about random brush strokes or shapes; it was a deliberate and thoughtful process.",
+      "zh": "它不只是隨機的筆觸或形狀；它是一個深思熟慮的過程。"
+     },
+     {
+      "en": "Abstract art had the power to evoke emotions and challenge traditional notions of representation.",
+      "zh": "抽象藝術有力量喚起情緒，並挑戰傳統的再現觀念。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "My experience with abstract art has been a journey of discovery and growth.",
+      "zh": "我與抽象藝術的經驗，是一趟探索與成長的旅程。"
+     },
+     {
+      "en": "From initially having the minimum admiration to now finding delight in its beauty, I have come to appreciate the depth and meaning behind these artworks.",
+      "zh": "從最初最少的欣賞，到如今在它的美中找到喜悅，我已學會欣賞這些藝術作品背後的深度與意義。"
+     },
+     {
+      "en": "Abstract art has the ability to transport us to a realm of imagination and creativity, and I am grateful for the opportunity to have been exposed to its wonders.",
+      "zh": "抽象藝術能把我們帶到想像與創意的境界，我很感激有機會接觸它的奇妙之處。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "abstract",
+    "pos": "adj.",
+    "zh": "抽象的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 13,
+      "form": "abstract",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The artist created an abstract painting that left viewers contemplating its meaning.",
+    "example_zh": "這位藝術家創作了一幅抽象畫，讓觀眾思考其含義。"
+   },
+   {
+    "n": 2,
+    "word": "continuous",
+    "pos": "adj.",
+    "zh": "連續的;不斷的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 7,
+      "form": "continuous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Continuous improvement is crucial for success in any endeavor.",
+    "example_zh": "持續改進對於任何努力的成功都是至關重要的。"
+   },
+   {
+    "n": 3,
+    "word": "minimum",
+    "pos": "adj.",
+    "zh": "最小的;最少的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "minimum",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The minimum age requirement for the job is 18 years.",
+    "example_zh": "該職位的最低年齡要求為 18 歲。"
+   },
+   {
+    "n": 4,
+    "word": "urban",
+    "pos": "adj.",
+    "zh": "城市的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "urban",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The city underwent rapid urban development in recent years.",
+    "example_zh": "近年來，這座城市經歷了快速的城市發展。"
+   },
+   {
+    "n": 5,
+    "word": "adjust",
+    "pos": "v.",
+    "zh": "校準;調整;適應",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 18,
+      "form": "adjust",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She needed to adjust her schedule to accommodate the new project.",
+    "example_zh": "她需要調整她的日程安排以適應新專案。"
+   },
+   {
+    "n": 6,
+    "word": "campaign",
+    "pos": "v.",
+    "zh": "參加競選",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 9,
+      "form": "campaigning",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The political candidate tirelessly campaigned across the country, holding rallies, giving speeches, and meeting with voters.",
+    "example_zh": "這位政治候選人不知疲倦地在全國各地競選，舉行集會、發表演講、會見選民。"
+   },
+   {
+    "n": 7,
+    "word": "depart",
+    "pos": "v.",
+    "zh": "起程;出發;離開;離去",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 3,
+      "form": "departed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The train will depart from the station in five minutes.",
+    "example_zh": "火車將在五分鐘後離開車站。"
+   },
+   {
+    "n": 8,
+    "word": "mostly",
+    "pos": "adv.",
+    "zh": "一般地;通常",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 1,
+      "form": "most",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The party was mostly attended by close friends and family.",
+    "example_zh": "參加聚會的主要是親密的朋友和家人。"
+   },
+   {
+    "n": 9,
+    "word": "admiration",
+    "pos": "n.",
+    "zh": "欽佩;羨慕",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 11,
+      "form": "admiration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She expressed her admiration for his talent and hard work.",
+    "example_zh": "她對他的才華和努力表示欽佩。"
+   },
+   {
+    "n": 10,
+    "word": "delight",
+    "pos": "n.",
+    "zh": "欣喜;愉快",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 9,
+      "form": "delight",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The unexpected surprise brought great delight to everyone.",
+    "example_zh": "意想不到的驚喜給大家帶來了莫大的欣喜。"
+   },
+   {
+    "n": 11,
+    "word": "essay",
+    "pos": "n.",
+    "zh": "論說文;散文",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 1,
+      "form": "essay",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He wrote an insightful essay on the topic of climate change.",
+    "example_zh": "他寫了一篇關於氣候變化主題的有見地的文章。"
+   },
+   {
+    "n": 12,
+    "word": "eve",
+    "pos": "n.",
+    "zh": "前夕",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "eve",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They gathered at the park to celebrate New Year's Eve.",
+    "example_zh": "他們聚集在公園慶祝除夕。"
+   },
+   {
+    "n": 13,
+    "word": "observation",
+    "pos": "n.",
+    "zh": "觀察;觀測",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "observation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His keen observation skills helped him notice the smallest details.",
+    "example_zh": "他敏銳的觀察力幫助他注意到最小的細節。"
+   },
+   {
+    "n": 14,
+    "word": "reception",
+    "pos": "n.",
+    "zh": "接待;接見;接待處",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 6,
+      "form": "reception",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The wedding reception was held in a grand ballroom.",
+    "example_zh": "婚宴在一個大宴會廳舉行。"
+   },
+   {
+    "n": 15,
+    "word": "retreat",
+    "pos": "n.",
+    "zh": "撤退",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 11,
+      "form": "retreat",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They decided to go on a retreat to relax and recharge.",
+    "example_zh": "他們決定去靜修以放鬆和充電。"
+   },
+   {
+    "n": 16,
+    "word": "sketch",
+    "pos": "n.",
+    "zh": "速寫;素描",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 13,
+      "form": "sketch",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She made a quick sketch of the landscape before it changed.",
+    "example_zh": "在它改變之前，她快速地畫了一幅風景草圖。"
+   },
+   {
+    "n": 17,
+    "word": "sophomore",
+    "pos": "n.",
+    "zh": "(大學;高中的)二年級學生",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 2,
+      "form": "sophomore",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He is a sophomore in college, studying computer science.",
+    "example_zh": "他是大學二年級學生，主修電腦科學。"
+   }
+  ]
+ }
+}

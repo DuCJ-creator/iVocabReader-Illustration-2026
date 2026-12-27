@@ -1,0 +1,514 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 6,
+  "code": "L4U6",
+  "title_en": "The Great Escape",
+  "title_zh": "大逃亡",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Mr. Johnson was running a greasy diner in a small town.",
+      "zh": "強森先生在小鎮經營一間油膩的小餐館。"
+     },
+     {
+      "en": "The food there was good and it was not expensive, so his business went well and the local people liked to dine there.",
+      "zh": "那裡的食物好吃又不貴，所以生意很好，當地人喜歡去那裡用餐。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, however, some dangerous pirates were on the loose.",
+      "zh": "然而，有一天，一些危險的海盜逍遙法外。"
+     },
+     {
+      "en": "Many people planned to flee for their safety.",
+      "zh": "許多人計畫逃走以保安全。"
+     },
+     {
+      "en": "Seeing the townspeople packing their belongings and fueling up their cars, Mr. Johnson realized that there was nothing else he could do but to escape as well.",
+      "zh": "看到鎮民打包行李、為汽車加油，強森先生意識到，除了跟著逃走，他別無選擇。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As they reached the neighboring town, they saw a grand celebration with a parade sleighing down the snow-covered streets.",
+      "zh": "當他們抵達鄰近小鎮時，看見一場盛大的慶典，遊行隊伍乘著雪橇滑過覆雪的街道。"
+     },
+     {
+      "en": "It was an annual tradition to honor the victorious candidate in the recent election campaign for their local literature association.",
+      "zh": "這是一項年度傳統，表彰最近當地文學協會選舉活動中獲勝的候選人。"
+     },
+     {
+      "en": "The reason the candidate won this year was because he rhymed in the literature he created.",
+      "zh": "這位候選人今年獲勝的原因，是因為他在自己創作的文學作品中押韻。"
+     },
+     {
+      "en": "During the celebration, Mr. Johnson shared his explanation of the events that led them to flee their town.",
+      "zh": "慶典期間，強森先生分享了他對導致他們逃離小鎮的事件的說明。"
+     },
+     {
+      "en": "He used vivid illustrations, painting a picture of the danger they had escaped.",
+      "zh": "他用生動的描繪，勾勒出他們逃離的危險景象。"
+     },
+     {
+      "en": "The people expressed their understanding, but they also said that if the pirates came to their town, they would not flee but fight.",
+      "zh": "人們表示理解，但也說，如果海盜來到他們的小鎮，他們不會逃跑，而會奮戰。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Encouraged by the local people, who welcomed them whole-heartedly, Mr. Johnson and his people decided not to flee any more.",
+      "zh": "受到熱情歡迎他們的當地人鼓舞，強森先生和他的人決定不再逃跑。"
+     },
+     {
+      "en": "Mr. Johnson also planned to open his diner again, which could serve as a remedy for their loss during the escape.",
+      "zh": "強森先生也計畫重新開張他的小餐館，這可以彌補他們在逃亡中的損失。"
+     },
+     {
+      "en": "When planning the cost of opening a diner, he calculated objectively and then uploaded a document requesting the bank to loan him money.",
+      "zh": "在規畫開餐館的成本時，他客觀地計算，然後上傳了一份文件，請求銀行貸款給他。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "After a few days, his loan application was approved.",
+      "zh": "幾天後，他的貸款申請獲准了。"
+     },
+     {
+      "en": "Mr. Johnson smiled, knowing that his financial status was secure now, and at least he could afford to pay the salary for his staff.",
+      "zh": "強森先生笑了，他知道自己的財務狀況現在穩固了，至少他付得起員工的薪水。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Although Mr. Johnson did not want to leave his town, the escape turned out to be a great one for him and his friends.",
+      "zh": "雖然強森先生不想離開自己的小鎮，但這次逃亡對他和朋友們來說，結果成了一次很棒的經歷。"
+     },
+     {
+      "en": "It was a life experience that taught Mr. Johnson that good things can come out of hard situations.",
+      "zh": "這是一次人生經驗，教會強森先生：困境中也能生出好事。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "greasy",
+    "pos": "adj.",
+    "zh": "油膩的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "greasy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The greasy pizza left an oily residue on his hands.",
+    "example_zh": "油膩的披薩在他的手上留下了油膩的殘留物。"
+   },
+   {
+    "n": 2,
+    "word": "calculate",
+    "pos": "v.",
+    "zh": "計算",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 9,
+      "form": "calculated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She used a calculator to calculate the complex math problem.",
+    "example_zh": "她用計算機計算了這道複雜的數學題。"
+   },
+   {
+    "n": 3,
+    "word": "flee",
+    "pos": "v.",
+    "zh": "逃離;逃避",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 4,
+      "form": "flee",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The deer fled into the woods to escape from the predator.",
+    "example_zh": "鹿逃進樹林以躲避捕食者。"
+   },
+   {
+    "n": 4,
+    "word": "fuel",
+    "pos": "v.",
+    "zh": "加燃料;加油",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 7,
+      "form": "fueling",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The power plant fuels its generators with coal to produce electricity.",
+    "example_zh": "該發電廠用煤炭為發電機提供燃料來發電。"
+   },
+   {
+    "n": 5,
+    "word": "loan",
+    "pos": "v.",
+    "zh": "借出;貸與",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 20,
+      "form": "loan",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The bank is happy to loan money to small businesses.",
+    "example_zh": "該銀行很樂意向小企業提供貸款。"
+   },
+   {
+    "n": 6,
+    "word": "rhyme",
+    "pos": "v.",
+    "zh": "押韻",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 10,
+      "form": "rhymed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I prefer poems that rhyme.",
+    "example_zh": "我更喜歡押韻的詩。"
+   },
+   {
+    "n": 7,
+    "word": "sleigh",
+    "pos": "v.",
+    "zh": "駕雪橇;用雪橇運輸",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 14,
+      "form": "sleighing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "We sleighed down the hill, feeling the rush of the cold wind against our faces.",
+    "example_zh": "我們乘著雪橇下了山，感受著冷風吹拂著我們的臉。"
+   },
+   {
+    "n": 8,
+    "word": "upload",
+    "pos": "v.",
+    "zh": "[電腦]上傳",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 13,
+      "form": "uploaded",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He uploaded the photos to his social media account.",
+    "example_zh": "他將照片上傳到自己的社群媒體帳戶。"
+   },
+   {
+    "n": 9,
+    "word": "association",
+    "pos": "n.",
+    "zh": "協會;公會;社團",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 19,
+      "form": "association",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The association works to promote the interests of its members.",
+    "example_zh": "該協會致力於促進其成員的利益。"
+   },
+   {
+    "n": 10,
+    "word": "campaign",
+    "pos": "n.",
+    "zh": "運動;活動",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 14,
+      "form": "campaign",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The politician launched a campaign to gain public support.",
+    "example_zh": "這位政客發起了一場運動以獲得公眾支持。"
+   },
+   {
+    "n": 11,
+    "word": "candidate",
+    "pos": "n.",
+    "zh": "候選人;候補者",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 9,
+      "form": "candidate",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The candidate delivered a powerful speech during the rally.",
+    "example_zh": "這位候選人在集會期間發表了一篇強有力的演講。"
+   },
+   {
+    "n": 12,
+    "word": "celebration",
+    "pos": "n.",
+    "zh": "慶祝",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 10,
+      "form": "celebration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They organized a celebration to mark the anniversary of their company.",
+    "example_zh": "他們組織了一次慶祝活動來紀念他們公司的周年紀念日。"
+   },
+   {
+    "n": 13,
+    "word": "explanation",
+    "pos": "n.",
+    "zh": "說明;解釋",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 7,
+      "form": "explanation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The professor provided a detailed explanation of the scientific concept.",
+    "example_zh": "教授對科學概念進行了詳細的解釋。"
+   },
+   {
+    "n": 14,
+    "word": "illustration",
+    "pos": "n.",
+    "zh": "說明;圖解",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 3,
+      "form": "illustrations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The book included colorful illustrations to enhance the reading experience.",
+    "example_zh": "這本書包括豐富多彩的插圖，以增強閱讀體驗。"
+   },
+   {
+    "n": 15,
+    "word": "objective",
+    "pos": "n.",
+    "zh": "目的;目標",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 10,
+      "form": "objectively",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His objective was to complete the project ahead of schedule.",
+    "example_zh": "他的目標是提前完成專案。"
+   },
+   {
+    "n": 16,
+    "word": "pirate",
+    "pos": "n.",
+    "zh": "海盜;劫掠者",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "pirates",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The pirate sailed the high seas in search of hidden treasure.",
+    "example_zh": "海盜航行在公海尋找隱藏的寶藏。"
+   },
+   {
+    "n": 17,
+    "word": "remedy",
+    "pos": "n.",
+    "zh": "治療;治療法;藥物",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 14,
+      "form": "remedy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She tried a natural remedy to relieve her headache.",
+    "example_zh": "她嘗試了一種自然療法來緩解頭痛。"
+   },
+   {
+    "n": 18,
+    "word": "salary",
+    "pos": "n.",
+    "zh": "薪資;薪水",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 20,
+      "form": "salary",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He received a raise in salary for his outstanding performance.",
+    "example_zh": "由於表現出色，他獲得了加薪。"
+   },
+   {
+    "n": 19,
+    "word": "status",
+    "pos": "n.",
+    "zh": "狀況;狀態",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 7,
+      "form": "status",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She achieved a high status within the organization due to her hard work and dedication.",
+    "example_zh": "由於她的努力工作和奉獻精神，她在組織中獲得了很高的地位。"
+   }
+  ]
+ }
+}

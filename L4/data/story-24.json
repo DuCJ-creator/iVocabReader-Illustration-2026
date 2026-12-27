@@ -1,0 +1,755 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 24,
+  "code": "L4U24",
+  "title_en": "The Journey of an Amateur Detective",
+  "title_zh": "一位業餘偵探的旅程",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small town by the seaside cliff, there lived an amateur detective named Jack.",
+      "zh": "在海邊懸崖旁的一座小鎮上，住著一位名叫傑克的業餘偵探。"
+     },
+     {
+      "en": "He had a definite passion for solving mysteries and had an uncanny ability to detect clues that others would overlook.",
+      "zh": "他對解開謎團有著明確的熱情，也有一種不可思議的能力，能察覺別人忽略的線索。"
+     },
+     {
+      "en": "One day, a poisonous incident occurred that shook the peaceful town.",
+      "zh": "有一天，一起有毒事件發生，震撼了這座寧靜的小鎮。"
+     },
+     {
+      "en": "Two raging gangs clashed with each other in a hostel, resulting in chaos and panic among the civilians.",
+      "zh": "兩個狂怒的幫派在一家旅舍裡互相衝突，在平民之間造成混亂與恐慌。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The mayor of the town declared a state of emergency and called upon Jack to emerge as the head examiner of the town.",
+      "zh": "鎮長宣布進入緊急狀態，請傑克出面擔任小鎮的首席調查員。"
+     },
+     {
+      "en": "With his trusty magnifying glass and notepad in hand, Jack began his investigation.",
+      "zh": "傑克手拿他信賴的放大鏡與筆記本，開始調查。"
+     },
+     {
+      "en": "He visited the crime scene where he carefully studied the surroundings, hoping to fetch some clues.",
+      "zh": "他前往犯罪現場，仔細研究周遭環境，希望能找到一些線索。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As the town awaited Jack's findings, they started to fear that this incident might highlight the town's need to industrialize and improve its security measures.",
+      "zh": "當小鎮等待傑克的調查結果時，人們開始擔心，這起事件可能凸顯小鎮需要工業化並改善治安措施。"
+     },
+     {
+      "en": "Tensions grew as rumors spread that the clash might have been orchestrated as an act of revenge by a rival gang looking to infect the town with fear.",
+      "zh": "謠言四起，說這場衝突可能是敵對幫派策劃的報復行動，想讓恐懼感染整個小鎮，緊張氣氛隨之升高。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Jack, however, remained focused on his mission to preserve the town's innocence and uncover the truth.",
+      "zh": "然而，傑克始終專注於自己的使命，要維護小鎮的清白，揭開真相。"
+     },
+     {
+      "en": "He revised his notes, connected the dots and analyzed every detail.",
+      "zh": "他修訂筆記、串連線索，分析每一個細節。"
+     },
+     {
+      "en": "Days turned into weeks, but Jack's determination never wavered.",
+      "zh": "日子變成好幾個星期，但傑克的決心從未動搖。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Finally, after months of intense investigation, Jack made a breakthrough.",
+      "zh": "最後，經過好幾個月的深入調查，傑克取得了突破。"
+     },
+     {
+      "en": "He discovered some key evidence that refuted any objections.",
+      "zh": "他發現了一些關鍵證據，駁斥了所有異議。"
+     },
+     {
+      "en": "With this new information, he sought the help of the local police force to withdraw the suspected criminal from society, leading to a collapse of the evil doings.",
+      "zh": "憑藉這些新資訊，他尋求當地警方的協助，將涉嫌的罪犯從社會中帶走，讓邪惡的行徑隨之瓦解。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The town celebrated Jack's success and offered him an award to honor his courage for slighting the evil.",
+      "zh": "小鎮慶祝傑克的成功，並頒獎給他，表彰他藐視邪惡的勇氣。"
+     },
+     {
+      "en": "Jack's acceptance of this recognition further humbled him, and he vowed to continue using his intelligence and maturity to protect his community from any future threats.",
+      "zh": "接受這份肯定讓傑克更加謙遜，他發誓要繼續運用自己的智慧與成熟，保護社區免受未來任何威脅。"
+     },
+     {
+      "en": "He felt like he had just won a championship.",
+      "zh": "他覺得自己彷彿剛贏得冠軍。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "With a celebration happening yearly since then, Jack would often reflect on his journey from time to time.",
+      "zh": "從那時起，小鎮每年都舉行慶祝活動，傑克常會不時回想自己的旅程。"
+     },
+     {
+      "en": "He lived simply, eating yogurt for breakfast, and trimming his mustache before work.",
+      "zh": "他過著簡單的生活，早餐吃優格，上班前修剪鬍子。"
+     },
+     {
+      "en": "He always felt pride.",
+      "zh": "他總是感到自豪。"
+     },
+     {
+      "en": "From an amateur detective like a little sparrow to a respected physician of justice, he had come a long way.",
+      "zh": "從像小麻雀般的業餘偵探，到受人尊敬的正義醫者，他走過了漫長的路。"
+     },
+     {
+      "en": "The town's trust in him never wavered, and his legacy as a true hero continued to inspire future generations.",
+      "zh": "小鎮對他的信任從未動搖，他作為真正英雄的傳奇，繼續激勵未來的一代代人。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "amateur",
+    "pos": "adj.",
+    "zh": "業餘的；外行的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 11,
+      "form": "amateur",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He is just an amateur musician, but he plays with passion.",
+    "example_zh": "他只是一個業餘音樂家，但他演奏得很有激情。"
+   },
+   {
+    "n": 2,
+    "word": "definite",
+    "pos": "adj.",
+    "zh": "明確的；確切的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "definite",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The answer to the question is definite and clear.",
+    "example_zh": "問題的答案是明確而清楚的。"
+   },
+   {
+    "n": 3,
+    "word": "poisonous",
+    "pos": "adj.",
+    "zh": "有毒的；有害的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 3,
+      "form": "poisonous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Be careful not to touch those poisonous plants.",
+    "example_zh": "小心不要碰那些有毒的植物。"
+   },
+   {
+    "n": 4,
+    "word": "clash",
+    "pos": "v.",
+    "zh": "砰地相碰撞；衝突",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 3,
+      "form": "clashed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The two rival soccer teams clashed on the field, fiercely competing for victory.",
+    "example_zh": "兩支敵對足球隊在場上交鋒，激烈爭奪勝利。"
+   },
+   {
+    "n": 5,
+    "word": "declare",
+    "pos": "v.",
+    "zh": "宣布；宣告",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "declared",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He stood up to declare his support for the cause.",
+    "example_zh": "他站起來宣布支持這項事業。"
+   },
+   {
+    "n": 6,
+    "word": "emerge",
+    "pos": "v.",
+    "zh": "浮現；出現",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 15,
+      "form": "emerge",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The sun began to emerge from behind the clouds.",
+    "example_zh": "太陽開始從雲層後面露出來。"
+   },
+   {
+    "n": 7,
+    "word": "fetch",
+    "pos": "v.",
+    "zh": "（去）拿來",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 13,
+      "form": "fetch",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Can you fetch me a glass of water, please?",
+    "example_zh": "請給我倒杯水好嗎？"
+   },
+   {
+    "n": 8,
+    "word": "industrialize",
+    "pos": "v.",
+    "zh": "使工業化（美式拼寫）",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 19,
+      "form": "industrialize",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The country aimed to industrialize its economy and create more jobs.",
+    "example_zh": "該國旨在實現經濟工業化並創造更多就業機會。"
+   },
+   {
+    "n": 9,
+    "word": "infect",
+    "pos": "v.",
+    "zh": "傳染；侵染；感染",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 23,
+      "form": "infect",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The virus has the potential to infect a large number of people.",
+    "example_zh": "該病毒有可能感染大量人群。"
+   },
+   {
+    "n": 10,
+    "word": "preserve",
+    "pos": "v.",
+    "zh": "保存；保藏；防腐",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 8,
+      "form": "preserve",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It's important to preserve our natural resources for future generations.",
+    "example_zh": "為子孫後代保護我們的自然資源非常重要。"
+   },
+   {
+    "n": 11,
+    "word": "rage",
+    "pos": "v.",
+    "zh": "發怒；怒斥；迅速蔓延",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 1,
+      "form": "raging",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Forest fires were raging out of control.",
+    "example_zh": "森林火災正在失控。"
+   },
+   {
+    "n": 12,
+    "word": "revise",
+    "pos": "v.",
+    "zh": "校訂；更改",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "revised",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He needed to revise his essay before submitting it.",
+    "example_zh": "他需要在提交之前修改他的論文。"
+   },
+   {
+    "n": 13,
+    "word": "slight",
+    "pos": "v.",
+    "zh": "輕視；藐視",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 15,
+      "form": "slighting",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She couldn't help but feel slighted when her ideas were dismissed in the meeting.",
+    "example_zh": "她的想法在會議上被駁回時，她不禁感到受到了輕視。"
+   },
+   {
+    "n": 14,
+    "word": "withdraw",
+    "pos": "v.",
+    "zh": "提取；撤離",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 14,
+      "form": "withdraw",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He decided to withdraw from the competition due to personal reasons.",
+    "example_zh": "由於個人原因，他決定退出比賽。"
+   },
+   {
+    "n": 15,
+    "word": "yearly",
+    "pos": "adv.",
+    "zh": "一年一度",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 4,
+      "form": "yearly",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The company holds a conference yearly to discuss its progress.",
+    "example_zh": "公司每年召開一次會議來討論其進展。"
+   },
+   {
+    "n": 16,
+    "word": "acceptance",
+    "pos": "n.",
+    "zh": "接受；領受；（票據等的）承兌；認付",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 1,
+      "form": "acceptance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The acceptance of his proposal was met with enthusiasm.",
+    "example_zh": "他的建議得到了熱烈的接受。"
+   },
+   {
+    "n": 17,
+    "word": "championship",
+    "pos": "n.",
+    "zh": "冠軍的地位",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 8,
+      "form": "championship",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The team celebrated their championship victory with great joy.",
+    "example_zh": "球隊以極大的喜悅慶祝他們的冠軍勝利。"
+   },
+   {
+    "n": 18,
+    "word": "civilian",
+    "pos": "n.",
+    "zh": "平民；百姓",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 17,
+      "form": "civilians",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The civilians were evacuated from the war-torn area.",
+    "example_zh": "平民從戰亂地區撤離。"
+   },
+   {
+    "n": 19,
+    "word": "cliff",
+    "pos": "n.",
+    "zh": "懸崖；峭壁",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "cliff",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The hiker stood at the edge of the cliff, admiring the view.",
+    "example_zh": "徒步旅行者站在懸崖邊上，欣賞著景色。"
+   },
+   {
+    "n": 20,
+    "word": "collapse",
+    "pos": "n.",
+    "zh": "倒塌；昏倒；崩潰；暴跌",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 23,
+      "form": "collapse",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The building's structure was compromised, leading to its collapse.",
+    "example_zh": "建築物的結構受損，導致倒塌。"
+   },
+   {
+    "n": 21,
+    "word": "detective",
+    "pos": "n.",
+    "zh": "偵探；私家偵探",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 12,
+      "form": "detective",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The detective was determined to solve the mystery.",
+    "example_zh": "偵探決心解開這個謎團。"
+   },
+   {
+    "n": 22,
+    "word": "examiner",
+    "pos": "n.",
+    "zh": "主考人；檢查人；審查員",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 19,
+      "form": "examiner",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The examiner carefully analyzed the evidence.",
+    "example_zh": "考官仔細分析了證據。"
+   },
+   {
+    "n": 23,
+    "word": "hostel",
+    "pos": "n.",
+    "zh": "旅舍",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 9,
+      "form": "hostel",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They stayed at a budget-friendly hostel during their trip.",
+    "example_zh": "他們在旅行期間住在一家經濟型旅館。"
+   },
+   {
+    "n": 24,
+    "word": "innocence",
+    "pos": "n.",
+    "zh": "天真無邪",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 11,
+      "form": "innocence",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He maintained his innocence throughout the trial.",
+    "example_zh": "在整個審判過程中，他一直保持清白。"
+   },
+   {
+    "n": 25,
+    "word": "intelligence",
+    "pos": "n.",
+    "zh": "智慧；理解力",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 15,
+      "form": "intelligence",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her intelligence and quick thinking impressed everyone.",
+    "example_zh": "她的聰明才智和敏捷的思維給每個人留下了深刻的印象。"
+   },
+   {
+    "n": 26,
+    "word": "maturity",
+    "pos": "n.",
+    "zh": "成熟；完善；（支票等的）到期",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 17,
+      "form": "maturity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "With age comes maturity and wisdom.",
+    "example_zh": "隨著年齡的增長，成熟和智慧隨之而來。"
+   },
+   {
+    "n": 27,
+    "word": "mustache",
+    "pos": "n.",
+    "zh": "髭；小鬍子",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 10,
+      "form": "mustache",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He had a thick mustache that he groomed with care.",
+    "example_zh": "他留著濃密的鬍鬚，精心修剪過。"
+   },
+   {
+    "n": 28,
+    "word": "objection",
+    "pos": "n.",
+    "zh": "反對；異議",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 8,
+      "form": "objections",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The objection raised valid concerns about the proposed plan.",
+    "example_zh": "反對意見引起了對擬議計畫的合理關注。"
+   },
+   {
+    "n": 29,
+    "word": "physician",
+    "pos": "n.",
+    "zh": "醫師",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 3,
+      "token": 11,
+      "form": "physician",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The physician examined the patient and prescribed medication.",
+    "example_zh": "醫生檢查了病人並開了藥。"
+   },
+   {
+    "n": 30,
+    "word": "sparrow",
+    "pos": "n.",
+    "zh": "麻雀",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 3,
+      "token": 7,
+      "form": "sparrow",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "A sparrow chirped happily in the tree.",
+    "example_zh": "一隻麻雀在樹上快樂地嘰嘰喳喳地叫著。"
+   },
+   {
+    "n": 31,
+    "word": "yogurt",
+    "pos": "n.",
+    "zh": "優格",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 4,
+      "form": "yogurt",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She enjoyed a bowl of creamy yogurt for breakfast.",
+    "example_zh": "她早餐吃了一碗奶油優格。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,587 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 15,
+  "code": "L4U15",
+  "title_en": "Shining Copper",
+  "title_zh": "閃閃發亮的銅",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Emma worked as an instructor in an intermediate school, giving lectures about economic reforms and predicting the economic supply and demand.",
+      "zh": "艾瑪在一所中級學校擔任講師，講授經濟改革，並預測經濟的供需。"
+     },
+     {
+      "en": "She enjoyed academic study and gained recognition in the field.",
+      "zh": "她喜歡學術研究，並在這個領域獲得了肯定。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Meanwhile, contrary to this serious academic setting, in her leisure time, Emma had a passion for copper sculptures and loved creating physical forms out of copper.",
+      "zh": "同時，與這種嚴肅的學術環境相反，在閒暇時間，艾瑪熱愛銅雕，喜歡用銅創造出實體的形狀。"
+     },
+     {
+      "en": "However, Emma kept this hobby personal and was reluctant to showcase her artwork to others.",
+      "zh": "然而，艾瑪把這個嗜好留給自己，不願意向別人展示自己的作品。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, Emma's friend Sam came to visit her lunar-shaped studio.",
+      "zh": "有一天，艾瑪的朋友山姆來拜訪她月亮形狀的工作室。"
+     },
+     {
+      "en": "Sam was a funny and outgoing person who always knew how to amuse Emma.",
+      "zh": "山姆是個有趣又外向的人，總知道如何逗艾瑪開心。"
+     },
+     {
+      "en": "He always had a sparkle in his eye that Emma knew meant he was thinking of another joke to tell.",
+      "zh": "他眼中總有一道閃光，艾瑪知道那表示他又在想另一個笑話要講了。"
+     },
+     {
+      "en": "Seeing Emma's new work---a copper monument named A Cigar in Blossom, Sam was so impressed by her talent that he decided to host an art exhibition to showcase Emma's artwork.",
+      "zh": "看到艾瑪的新作——一座名為《盛開的雪茄》的銅製紀念碑，山姆被她的才華深深打動，決定主辦一場藝術展，展示艾瑪的作品。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Emma was initially annoyed by the idea of having her artwork displayed.",
+      "zh": "一開始，艾瑪對於要展示自己的作品感到惱怒。"
+     },
+     {
+      "en": "The fear of discouragement from others caused a quake in her confidence.",
+      "zh": "害怕受到他人的打擊，讓她的信心產生了震動。"
+     },
+     {
+      "en": "Later, with Sam's constant encouragement and assistance, she agreed.",
+      "zh": "後來，在山姆不斷的鼓勵和協助下，她同意了。"
+     },
+     {
+      "en": "The art exhibition was a huge success, and Emma's copper sculptures became the talk of the school and even the whole town.",
+      "zh": "這場藝術展大獲成功，艾瑪的銅雕成了學校、甚至整個小鎮的話題。"
+     },
+     {
+      "en": "Emma couldn't believe how her artwork had gained recognition.",
+      "zh": "艾瑪不敢相信自己的作品獲得了肯定。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As years passed, Emma became a renowned artist, known for her unique style and the repetition of copper in her artwork, which she believed represented the essence of virtue.",
+      "zh": "多年過去，艾瑪成了知名的藝術家，以獨特的風格和作品中反覆出現的銅聞名，她相信銅代表美德的精髓。"
+     },
+     {
+      "en": "Emma's story became an inspiration to all artists, showing them that with determination and support, their dreams could become a reality as well.",
+      "zh": "艾瑪的故事成了所有藝術家的靈感，向他們展示：只要有決心和支持，他們的夢想也能成真。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "academic",
+    "pos": "adj.",
+    "zh": "學術的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 2,
+      "form": "academic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Academic pursuits require dedication and commitment to learning.",
+    "example_zh": "學術追求需要投入和對學習的承諾。"
+   },
+   {
+    "n": 2,
+    "word": "contrary",
+    "pos": "adj.",
+    "zh": "相反的；對立的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 1,
+      "form": "contrary",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Despite his contrary opinion, the team decided to proceed with the plan.",
+    "example_zh": "儘管他有相反的意見，團隊還是決定繼續執行這項計畫。"
+   },
+   {
+    "n": 3,
+    "word": "copper",
+    "pos": "n.",
+    "zh": "銅；紅銅色",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 16,
+      "form": "copper",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The statue was made of copper, giving it a unique and rustic appearance.",
+    "example_zh": "雕像由銅製成，外觀獨特而質樸。"
+   },
+   {
+    "n": 4,
+    "word": "intermediate",
+    "pos": "adj.",
+    "zh": "中等程度的；中級的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "intermediate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The intermediate level of difficulty posed a challenge for the students.",
+    "example_zh": "中等難度對學生提出了挑戰。"
+   },
+   {
+    "n": 5,
+    "word": "lunar",
+    "pos": "adj.",
+    "zh": "月的；陰曆的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 9,
+      "form": "lunar-shaped",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The astronauts explored the lunar surface during the space mission.",
+    "example_zh": "太空人在太空任務期間探索了月球表面。"
+   },
+   {
+    "n": 6,
+    "word": "physical",
+    "pos": "adj.",
+    "zh": "身體的；物理學的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 21,
+      "form": "physical",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Physical exercise is important for maintaining a healthy body.",
+    "example_zh": "運動對於保持健康的身體很重要。"
+   },
+   {
+    "n": 7,
+    "word": "reluctant",
+    "pos": "adj.",
+    "zh": "不情願的；勉強的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 8,
+      "form": "reluctant",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She was reluctant to try the new activity, but eventually gave it a chance.",
+    "example_zh": "她不願意嘗試這項新活動，但最終還是給了它機會。"
+   },
+   {
+    "n": 8,
+    "word": "amuse",
+    "pos": "v.",
+    "zh": "逗……高興",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 12,
+      "form": "amuse",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The comedian's jokes never failed to amuse the audience.",
+    "example_zh": "喜劇演員的笑話總能逗樂觀眾。"
+   },
+   {
+    "n": 9,
+    "word": "annoy",
+    "pos": "v.",
+    "zh": "惹惱；使生氣；使煩惱",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 3,
+      "form": "annoyed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "His constant interruptions started to annoy the speaker.",
+    "example_zh": "他不斷的打斷開始惹惱演講者。"
+   },
+   {
+    "n": 10,
+    "word": "host",
+    "pos": "v.",
+    "zh": "主辦；主持；以主人身分招待",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 23,
+      "form": "host",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Germany hosted the World Cup finals.",
+    "example_zh": "德國主辦了世界盃決賽。"
+   },
+   {
+    "n": 11,
+    "word": "predict",
+    "pos": "v.",
+    "zh": "預言；預料",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 15,
+      "form": "predicting",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The weather forecast predicted rain for the afternoon.",
+    "example_zh": "天氣預報說下午有雨。"
+   },
+   {
+    "n": 12,
+    "word": "assistance",
+    "pos": "n.",
+    "zh": "幫助；協助",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 6,
+      "form": "assistance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He sought assistance from his colleagues to complete the project.",
+    "example_zh": "他尋求同事的幫助，以完成這個專案。"
+   },
+   {
+    "n": 13,
+    "word": "blossom",
+    "pos": "n.",
+    "zh": "花；開花",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 11,
+      "form": "Blossom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The trees on campus are in blossom in June.",
+    "example_zh": "六月，校園裡的樹木都開花了。"
+   },
+   {
+    "n": 14,
+    "word": "cigar",
+    "pos": "n.",
+    "zh": "雪茄",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 9,
+      "form": "Cigar",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He enjoyed smoking a cigar on special occasions.",
+    "example_zh": "他喜歡在特殊場合抽雪茄。"
+   },
+   {
+    "n": 15,
+    "word": "demand",
+    "pos": "n.",
+    "zh": "要求；請求",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 20,
+      "form": "demand",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The high demand for the product led to increased production.",
+    "example_zh": "對這項產品的高需求導致產量增加。"
+   },
+   {
+    "n": 16,
+    "word": "discouragement",
+    "pos": "n.",
+    "zh": "沮喪；氣餒；洩氣；勸阻",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "discouragement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Despite the discouragement, she persisted in pursuing her dreams.",
+    "example_zh": "儘管心灰意冷，她仍堅持追求自己的夢想。"
+   },
+   {
+    "n": 17,
+    "word": "instructor",
+    "pos": "n.",
+    "zh": "教練；指導者",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "instructor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The instructor delivered an engaging lecture on the topic.",
+    "example_zh": "講師就這個主題發表了引人入勝的演講。"
+   },
+   {
+    "n": 18,
+    "word": "lecture",
+    "pos": "n.",
+    "zh": "授課；冗長的訓話",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "lectures",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I know I should stop smoking—don't give me a lecture about it.",
+    "example_zh": "我知道我應該戒菸了，別再對我說教了。"
+   },
+   {
+    "n": 19,
+    "word": "monument",
+    "pos": "n.",
+    "zh": "紀念碑；紀念塔；紀念館",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 6,
+      "form": "monument",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The historic monument stood tall as a symbol of the past.",
+    "example_zh": "這座歷史紀念碑高高聳立，成為過去的象徵。"
+   },
+   {
+    "n": 20,
+    "word": "quake",
+    "pos": "n.",
+    "zh": "地震；顫抖；搖晃",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 8,
+      "form": "quake",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The earthquake caused buildings to shake and people to panic.",
+    "example_zh": "地震使建築物搖晃，人們感到恐慌。"
+   },
+   {
+    "n": 21,
+    "word": "reform",
+    "pos": "n.",
+    "zh": "改革；改良",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 13,
+      "form": "reforms",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They worked together to bring about reform in the education system.",
+    "example_zh": "他們共同努力，促成了教育系統的改革。"
+   },
+   {
+    "n": 22,
+    "word": "repetition",
+    "pos": "n.",
+    "zh": "重複；反覆",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 15,
+      "form": "repetition",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The repetition of the chorus in the song created a catchy rhythm.",
+    "example_zh": "歌曲中副歌的重複創造了朗朗上口的節奏。"
+   },
+   {
+    "n": 23,
+    "word": "sparkle",
+    "pos": "n.",
+    "zh": "火花；閃耀；閃光",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 4,
+      "form": "sparkle",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There was a sparkle of excitement in her eyes.",
+    "example_zh": "她的眼中閃過一絲興奮的光芒。"
+   },
+   {
+    "n": 24,
+    "word": "virtue",
+    "pos": "n.",
+    "zh": "美德；優點",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 28,
+      "form": "virtue",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She possessed the virtue of kindness and always helped others.",
+    "example_zh": "她具有善良的美德，總是樂於助人。"
+   }
+  ]
+ }
+}

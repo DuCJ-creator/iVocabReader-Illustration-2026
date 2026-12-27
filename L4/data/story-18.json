@@ -1,0 +1,718 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 18,
+  "code": "L4U18",
+  "title_en": "A Journey of Determination",
+  "title_zh": "決心的旅程",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Ethan was a distinct individual.",
+      "zh": "伊森是個與眾不同的人。"
+     },
+     {
+      "en": "Doing manual labor by day and organic gardening by night, he was ambitious, with an absolute goal to accomplish great things and arouse a sense of inspiration in others.",
+      "zh": "他白天做體力勞動，晚上從事有機園藝；他雄心勃勃，有一個絕對的目標，要成就偉大的事，並喚起他人心中的靈感。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Ethan knew that in order to cope with life's challenges, he had to decrease his worries and defend his dreams, sometimes with cunning plans.",
+      "zh": "伊森知道，要應對人生的挑戰，他必須減少憂慮、捍衛夢想，有時還得用狡猾的計畫。"
+     },
+     {
+      "en": "He decided to invest his time and energy into obtaining new outcomes.",
+      "zh": "他決定投入時間和精力，獲得新的成果。"
+     },
+     {
+      "en": "Just like a parachute opening up to a whole new world, Ethan's mind began to plot a path towards personal growth and success.",
+      "zh": "就像降落傘打開、通往一個全新的世界，伊森的心智開始規劃一條通往個人成長和成功的道路。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As Ethan worked towards his goals, he faced various obstacles.",
+      "zh": "伊森朝目標努力時，面臨了各種障礙。"
+     },
+     {
+      "en": "One day, he injured his abdomen while working on a construction site.",
+      "zh": "有一天，他在建築工地工作時傷了下腹。"
+     },
+     {
+      "en": "However, he didn't let this setback deter him.",
+      "zh": "然而，他沒有讓這個挫折阻擋自己。"
+     },
+     {
+      "en": "He sought medical insurance and focused on his recovery.",
+      "zh": "他尋求醫療保險，並專注於康復。"
+     },
+     {
+      "en": "After that, he started to pay attention to his physical health as well.",
+      "zh": "之後，他也開始注意自己的身體健康。"
+     },
+     {
+      "en": "He enjoyed recreation because it allowed him to relax and recharge, while also maintaining better blood circulation21.",
+      "zh": "他喜歡休閒娛樂，因為那能讓他放鬆、充電，同時維持更好的血液循環。"
+     },
+     {
+      "en": "He would often retreat to his garden or his laboratory; both offered him a place of solace and shelter from the demands of everyday life.",
+      "zh": "他常退到自己的花園或實驗室；兩者都為他提供了慰藉和庇護，讓他遠離日常生活的壓力。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "With every setback he faced, Ethan's determination only grew stronger.",
+      "zh": "每面臨一次挫折，伊森的決心就更堅強。"
+     },
+     {
+      "en": "He knew that he had the power to restore his faith in himself and seek revenge against any atmosphere of doubts and fears.",
+      "zh": "他知道自己有能力恢復對自己的信心，並向任何懷疑和恐懼的氛圍報復。"
+     },
+     {
+      "en": "He believed that success was not just about the destination, but also about the journey.",
+      "zh": "他相信，成功不只是目的地，也是旅程本身。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Ethan's journey towards personal growth and success didn't just benefit him.",
+      "zh": "伊森邁向個人成長和成功的旅程，不只讓他自己受益。"
+     },
+     {
+      "en": "It also had a positive impact on his community.",
+      "zh": "它也對他的社區產生了正面影響。"
+     },
+     {
+      "en": "He started volunteering at a local publisher, where he helped with book calculation and distribution.",
+      "zh": "他開始在一家在地出版社擔任志工，協助書籍的計算和發行。"
+     },
+     {
+      "en": "He believed that a civilization thrives when its members support and uplift one another.",
+      "zh": "他相信，當一個文明的成員互相支持、彼此提升時，這個文明就會繁榮。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Years passed, and Ethan's hard work and perseverance paid off.",
+      "zh": "多年過去，伊森的努力和毅力得到了回報。"
+     },
+     {
+      "en": "He became a respected member of his community and was even recognized for his contributions.",
+      "zh": "他成了社區受尊敬的成員，甚至因貢獻而受到肯定。"
+     },
+     {
+      "en": "His name was engraved on a plaque at the local graveyard, symbolizing his legacy.",
+      "zh": "他的名字被刻在在地墓園的一塊牌匾上，象徵著他的傳承。"
+     },
+     {
+      "en": "From his grave, Ethan's spirit soared high, reaching beyond the horizon and inspiring others to follow their dreams.",
+      "zh": "從他的墳墓，伊森的精神高高飛翔，超越地平線，激勵他人追隨夢想。"
+     },
+     {
+      "en": "His story became an inspiration, and his success became a testament to the power of determination and hard work.",
+      "zh": "他的故事成了靈感，他的成功也證明了決心和努力的力量。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "absolute",
+    "pos": "adj.",
+    "zh": "絕對的；完全的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 15,
+      "form": "absolute",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The truth is absolute and cannot be changed.",
+    "example_zh": "真理是絕對的，無法改變。"
+   },
+   {
+    "n": 2,
+    "word": "ambitious",
+    "pos": "adj.",
+    "zh": "有野心的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 12,
+      "form": "ambitious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She has ambitious goals and works hard to achieve them.",
+    "example_zh": "她有雄心勃勃的目標，並為實現這些目標而努力工作。"
+   },
+   {
+    "n": 3,
+    "word": "cunning",
+    "pos": "adj.",
+    "zh": "狡猾的；奸詐的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 22,
+      "form": "cunning",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The cunning fox outsmarted the other animals in the forest.",
+    "example_zh": "狡猾的狐狸比森林裡的其他動物更聰明。"
+   },
+   {
+    "n": 4,
+    "word": "distinct",
+    "pos": "adj.",
+    "zh": "與其他不同的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "distinct",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "There is a distinct difference between the two concepts.",
+    "example_zh": "這兩個概念之間有明顯的區別。"
+   },
+   {
+    "n": 5,
+    "word": "manual",
+    "pos": "adj.",
+    "zh": "用手操作的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 1,
+      "form": "manual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "My camera has manual and automatic functions.",
+    "example_zh": "我的相機有手動和自動功能。"
+   },
+   {
+    "n": 6,
+    "word": "organic",
+    "pos": "adj.",
+    "zh": "有機的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 6,
+      "form": "organic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Organic food is grown without the use of synthetic chemicals.",
+    "example_zh": "有機食品是在不使用合成化學品的情況下種植的。"
+   },
+   {
+    "n": 7,
+    "word": "accomplish",
+    "pos": "v.",
+    "zh": "完成；實現；達到",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 18,
+      "form": "accomplish",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "With determination and perseverance, she was able to accomplish her goals.",
+    "example_zh": "憑藉決心和毅力，她能夠實現自己的目標。"
+   },
+   {
+    "n": 8,
+    "word": "arouse",
+    "pos": "v.",
+    "zh": "喚起；激動；叫醒",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 22,
+      "form": "arouse",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The thrilling movie plot aroused excitement among the viewers.",
+    "example_zh": "驚心動魄的電影情節引起了觀眾的熱議。"
+   },
+   {
+    "n": 9,
+    "word": "cope",
+    "pos": "v.",
+    "zh": "應對；處理",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 6,
+      "form": "cope",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He had to learn how to cope with the stress of his demanding job.",
+    "example_zh": "他必須學會如何應對要求苛刻的工作所帶來的壓力。"
+   },
+   {
+    "n": 10,
+    "word": "decrease",
+    "pos": "v.",
+    "zh": "減少",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 13,
+      "form": "decrease",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The price of the product decreased after the sale.",
+    "example_zh": "產品特賣後價格下降。"
+   },
+   {
+    "n": 11,
+    "word": "defend",
+    "pos": "v.",
+    "zh": "防禦；保衛；保護",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 17,
+      "form": "defend",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He defended his position during the debate with well-reasoned arguments.",
+    "example_zh": "他在辯論中以有充分理由的論據為自己的立場辯護。"
+   },
+   {
+    "n": 12,
+    "word": "invest",
+    "pos": "v.",
+    "zh": "投資",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 3,
+      "form": "invest",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She decided to invest her savings in the stock market.",
+    "example_zh": "她決定將積蓄投資於股票市場。"
+   },
+   {
+    "n": 13,
+    "word": "obtain",
+    "pos": "v.",
+    "zh": "得到；獲得",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 9,
+      "form": "obtaining",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He obtained the necessary permits for his construction project.",
+    "example_zh": "他為自己的建設專案獲得了必要的許可。"
+   },
+   {
+    "n": 14,
+    "word": "parachute",
+    "pos": "v.",
+    "zh": "傘降；跳傘",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "parachute",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She regularly goes parachuting.",
+    "example_zh": "她經常去跳傘。"
+   },
+   {
+    "n": 15,
+    "word": "plot",
+    "pos": "v.",
+    "zh": "密謀；策劃；標繪",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 15,
+      "form": "plot",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They were plotting to overthrow the government",
+    "example_zh": "他們密謀推翻政府。"
+   },
+   {
+    "n": 16,
+    "word": "restore",
+    "pos": "v.",
+    "zh": "恢復",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 8,
+      "form": "restore",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The team worked hard to restore the old building to its former glory.",
+    "example_zh": "團隊努力使舊建築恢復昔日的輝煌。"
+   },
+   {
+    "n": 17,
+    "word": "revenge",
+    "pos": "v.",
+    "zh": "替……報仇",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 15,
+      "form": "revenge",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "While harboring a deep sense of anger and betrayal, he vowed to revenge himself on those who had wronged him.",
+    "example_zh": "懷著深深的憤怒和被背叛感，他發誓要向那些冤枉過他的人報仇。"
+   },
+   {
+    "n": 18,
+    "word": "abdomen",
+    "pos": "n.",
+    "zh": "下腹",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "abdomen",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He felt a sharp pain in his abdomen and went to see a doctor.",
+    "example_zh": "他感到腹部劇痛，於是去看醫生。"
+   },
+   {
+    "n": 19,
+    "word": "atmosphere",
+    "pos": "n.",
+    "zh": "大氣；氣氛",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 18,
+      "form": "atmosphere",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The atmosphere was filled with excitement and anticipation.",
+    "example_zh": "現場氣氛充滿了激動和期待。"
+   },
+   {
+    "n": 20,
+    "word": "calculation",
+    "pos": "n.",
+    "zh": "計算；估計；推測；盤算",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 12,
+      "form": "calculation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The calculation of the equation required advanced mathematical skills.",
+    "example_zh": "方程式的計算需要高階的數學技能。"
+   },
+   {
+    "n": 21,
+    "word": "circulation",
+    "pos": "n.",
+    "zh": "循環；發行量",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 5,
+      "token": 16,
+      "form": "circulation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Blood circulation is vital for the body's functioning.",
+    "example_zh": "血液循環對身體的功能至關重要。"
+   },
+   {
+    "n": 22,
+    "word": "civilization",
+    "pos": "n.",
+    "zh": "文明（美式拼寫）",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 4,
+      "form": "civilization",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The invention of the wheel was a significant development in human civilization.",
+    "example_zh": "輪子的發明是人類文明的重大發展。"
+   },
+   {
+    "n": 23,
+    "word": "grave",
+    "pos": "n.",
+    "zh": "墓穴",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 2,
+      "form": "grave",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The soldiers honored their fallen comrade with a solemn grave.",
+    "example_zh": "士兵們用莊嚴的墳墓來紀念他們陣亡的戰友。"
+   },
+   {
+    "n": 24,
+    "word": "horizon",
+    "pos": "n.",
+    "zh": "地平線；（知識或興趣的）範圍、眼界",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 10,
+      "form": "horizon",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The sun was setting on the horizon, painting the sky with beautiful colors.",
+    "example_zh": "夕陽西下，把天空染上了美麗的色彩。"
+   },
+   {
+    "n": 25,
+    "word": "insurance",
+    "pos": "n.",
+    "zh": "保險；保險契約",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 3,
+      "form": "insurance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Having insurance provides financial protection in case of unexpected events.",
+    "example_zh": "擁有保險可以在發生意外事件時提供財務保護。"
+   },
+   {
+    "n": 26,
+    "word": "laboratory",
+    "pos": "n.",
+    "zh": "實驗室；研究室（=lab）",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 6,
+      "token": 9,
+      "form": "laboratory",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The laboratory (lab) was equipped with state-of-the-art equipment for scientific research.",
+    "example_zh": "這間實驗室配備了最先進的科學研究設備。"
+   },
+   {
+    "n": 27,
+    "word": "outcome",
+    "pos": "n.",
+    "zh": "結果；結局",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 11,
+      "form": "outcomes",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The outcome of the experiment was in line with their expectations.",
+    "example_zh": "實驗結果符合他們的預期。"
+   },
+   {
+    "n": 28,
+    "word": "recreation",
+    "pos": "n.",
+    "zh": "消遣；娛樂",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 5,
+      "token": 2,
+      "form": "recreation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Going for a hike in the mountains is a popular form of recreation.",
+    "example_zh": "去山裡健行是一種流行的休閒方式。"
+   },
+   {
+    "n": 29,
+    "word": "shelter",
+    "pos": "n.",
+    "zh": "遮蓋物；避難所",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 6,
+      "token": 18,
+      "form": "shelter",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The homeless shelter provided a safe place for those in need.",
+    "example_zh": "無家可歸者收容所為有需要的人提供了一個安全的地方。"
+   }
+  ]
+ }
+}

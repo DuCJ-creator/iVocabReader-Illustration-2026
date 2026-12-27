@@ -1,0 +1,665 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 22,
+  "code": "L4U22",
+  "title_en": "From Tragedy to Triumph",
+  "title_zh": "從悲劇到勝利",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Alex made a mistake in the past that he always felt ashamed of.",
+      "zh": "亞歷克斯過去犯了一個錯誤，他一直為此感到羞愧。"
+     },
+     {
+      "en": "A few years ago, an alert of acid rain and a mudslide in his village was announced, and all the villagers were required to leave the village immediately.",
+      "zh": "幾年前，他的村子發布了酸雨與土石流警報，所有村民都被要求立刻離開村子。"
+     },
+     {
+      "en": "However, Alex, as one of the new immigrants, considered it fiction and frowned upon the announcement of the local government.",
+      "zh": "然而，身為新移民之一的亞歷克斯認為這是虛構的，對地方政府的公告嗤之以鼻。"
+     },
+     {
+      "en": "Then, a tragedy happened.",
+      "zh": "接著，悲劇發生了。"
+     },
+     {
+      "en": "Although no one died, five firefighters were injured and almost lost their lives when trying to save Alex and some other villagers.",
+      "zh": "雖然沒有人死亡，但五名消防員在試圖拯救亞歷克斯和其他一些村民時受傷，差點喪命。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "This experience left a permanent scar on Alex’s heart although he had been forgiven by the villagers.",
+      "zh": "儘管村民已經原諒他，這段經歷仍在亞歷克斯心中留下永久的傷痕。"
+     },
+     {
+      "en": "He always tried to find a way to convey his inner turmoil.",
+      "zh": "他一直試著找到方法，傳達內心的動盪。"
+     },
+     {
+      "en": "He found that creating audio compositions allowed him to express his spiritual journey and emotions.",
+      "zh": "他發現創作聲音作品能讓他表達自己的心靈旅程與情感。"
+     },
+     {
+      "en": "He first started with imitation.",
+      "zh": "他一開始先從模仿做起。"
+     },
+     {
+      "en": "Gradually, he started to equip himself with new skills and techniques to further enhance his art.",
+      "zh": "漸漸地，他開始充實自己，學習新技能與技巧，以進一步提升自己的藝術。"
+     },
+     {
+      "en": "With each composition of new characteristics, Alex's confidence began to enlarge.",
+      "zh": "隨著每一首具有新特色的作品誕生，亞歷克斯的信心開始增強。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "His progress was evidenced in the positive feedback he received from his listeners.",
+      "zh": "他從聽眾那裡得到的正面回饋，證明了他的進步。"
+     },
+     {
+      "en": "His passion for music allowed him to interact with a diverse group of people.",
+      "zh": "他對音樂的熱情讓他能與形形色色的人互動。"
+     },
+     {
+      "en": "He found solace in the twinkle in their eyes as they listened to his melodies.",
+      "zh": "當他們聆聽他的旋律時，他在他們眼中的閃爍光芒裡找到慰藉。"
+     },
+     {
+      "en": "Driven by the encouragement and his desire to give back to the community, Alex decided to volunteer at a local music school.",
+      "zh": "在鼓勵與回饋社區的渴望驅使下，亞歷克斯決定到當地一所音樂學校擔任志工。"
+     },
+     {
+      "en": "He wanted to share his knowledge and passion with aspiring musicians.",
+      "zh": "他想與有志成為音樂家的人分享自己的知識與熱情。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "His talent was soon recognized and he was offered a promotion at the music school.",
+      "zh": "他的才華很快獲得肯定，音樂學校給了他晉升的機會。"
+     },
+     {
+      "en": "With resolution in his heart, Alex continued to create music that brought him satisfaction.",
+      "zh": "懷著堅定的決心，亞歷克斯繼續創作讓他感到滿足的音樂。"
+     },
+     {
+      "en": "He saw himself as a submarine, diving deep into the depths of human emotions and surfacing with melodies that touched people's hearts.",
+      "zh": "他把自己看作一艘潛艇，深深潛入人類情感的深處，再帶著觸動人心的旋律浮出水面。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In the end, Alex's story became an exhibit of resilience and triumph over tragedy.",
+      "zh": "最後，亞歷克斯的故事成為展現韌性、戰勝悲劇的典範。"
+     },
+     {
+      "en": "His volunteer work and musical talent had not only enriched his own life but also inspired others to believe in their own potential.",
+      "zh": "他的志工工作與音樂才華不僅豐富了自己的人生，也激勵他人相信自己的潛力。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "ashamed",
+    "pos": "adj.",
+    "zh": "羞愧的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 11,
+      "form": "ashamed",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He felt ashamed of his actions and apologized sincerely.",
+    "example_zh": "他為自己的行為感到羞愧，並真誠地道歉。"
+   },
+   {
+    "n": 2,
+    "word": "audio",
+    "pos": "adj.",
+    "zh": "聽覺的；聲音的；音訊的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 4,
+      "form": "audio",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The audio quality of the recording was excellent.",
+    "example_zh": "錄音的音質非常好。"
+   },
+   {
+    "n": 3,
+    "word": "permanent",
+    "pos": "adj.",
+    "zh": "永久的；永恆的；永遠的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 4,
+      "form": "permanent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The permanent marker left a stain on the whiteboard.",
+    "example_zh": "永久性記號筆在白板上留下了污漬。"
+   },
+   {
+    "n": 4,
+    "word": "spiritual",
+    "pos": "adj.",
+    "zh": "心靈的；崇高純潔的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 11,
+      "form": "spiritual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She sought spiritual guidance during a difficult time.",
+    "example_zh": "她在困難時期尋求精神指引。"
+   },
+   {
+    "n": 5,
+    "word": "convey",
+    "pos": "v.",
+    "zh": "運送；傳達",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 8,
+      "form": "convey",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He used words to convey his feelings and thoughts.",
+    "example_zh": "他用文字來表達他的感受和想法。"
+   },
+   {
+    "n": 6,
+    "word": "enlarge",
+    "pos": "v.",
+    "zh": "擴大；擴展",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 10,
+      "form": "enlarge",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They needed to enlarge the image to see the details clearly.",
+    "example_zh": "他們需要放大圖片才能清楚地看到細節。"
+   },
+   {
+    "n": 7,
+    "word": "equip",
+    "pos": "v.",
+    "zh": "裝備；配備",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 4,
+      "form": "equip",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The hiker was equipped with a backpack, hiking boots, and a map.",
+    "example_zh": "徒步旅行者配備了背包、登山靴和地圖。"
+   },
+   {
+    "n": 8,
+    "word": "evidence",
+    "pos": "v.",
+    "zh": "顯示；表明",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 3,
+      "form": "evidenced",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The legal profession is still a largely male world, as evidenced by the small number of women judges.",
+    "example_zh": "法律職業仍然是一個以男性為主的世界，女法官人數很少就證明了這一點。"
+   },
+   {
+    "n": 9,
+    "word": "frown",
+    "pos": "v.",
+    "zh": "皺眉；表示不滿",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 12,
+      "form": "frowned",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She frowned upon the disrespectful behavior.",
+    "example_zh": "她對這種無禮的行為皺眉。"
+   },
+   {
+    "n": 10,
+    "word": "interact",
+    "pos": "v.",
+    "zh": "互相作用",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 7,
+      "form": "interact",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They interacted with each other through social media.",
+    "example_zh": "他們透過社交媒體相互交流。"
+   },
+   {
+    "n": 11,
+    "word": "twinkle",
+    "pos": "v.",
+    "zh": "（星等）閃爍；閃耀",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 5,
+      "form": "twinkle",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The stars began to twinkle in the night sky.",
+    "example_zh": "星星開始在夜空中閃爍。"
+   },
+   {
+    "n": 12,
+    "word": "volunteer",
+    "pos": "v.",
+    "zh": "自願（做）",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 16,
+      "form": "volunteer",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She decided to volunteer at the local shelter to help those in need.",
+    "example_zh": "她決定在當地的收容所當志工，幫助有需要的人。"
+   },
+   {
+    "n": 13,
+    "word": "acid",
+    "pos": "n.",
+    "zh": "（化學）酸的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "acid",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The acid burned through the metal surface.",
+    "example_zh": "酸燒穿了金屬表面。"
+   },
+   {
+    "n": 14,
+    "word": "alert",
+    "pos": "n.",
+    "zh": "警戒；警報；警戒狀態",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 5,
+      "form": "alert",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The loud alert from the fire alarm jolted everyone in the building.",
+    "example_zh": "火警的響亮警報使大樓裡的每個人都震驚了。"
+   },
+   {
+    "n": 15,
+    "word": "characteristic",
+    "pos": "n.",
+    "zh": "特性；特徵",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 5,
+      "form": "characteristics",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Honesty is a characteristic valued in our society.",
+    "example_zh": "誠實是我們社會所重視的特徵。"
+   },
+   {
+    "n": 16,
+    "word": "convenience",
+    "pos": "n.",
+    "zh": "方便；合宜",
+    "marks": [],
+    "example_en": "The convenience of online shopping made it popular among consumers.",
+    "example_zh": "網路購物的便利性使其深受消費者歡迎。"
+   },
+   {
+    "n": 17,
+    "word": "drift",
+    "pos": "n.",
+    "zh": "漂流；漂移；（逐漸變壞的）趨勢",
+    "marks": [],
+    "example_en": "The government attempts to halt the drift toward war.",
+    "example_zh": "政府試圖阻止戰爭的傾向。"
+   },
+   {
+    "n": 18,
+    "word": "exhibit",
+    "pos": "n.",
+    "zh": "展示品；陳列品",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 7,
+      "form": "exhibit",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The art gallery featured a stunning exhibit of paintings by renowned artists from around the world.",
+    "example_zh": "該藝術畫廊展出了來自世界各地著名藝術家的令人驚嘆的畫作。"
+   },
+   {
+    "n": 19,
+    "word": "fiction",
+    "pos": "n.",
+    "zh": "小說",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 10,
+      "form": "fiction",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She enjoyed reading works of fiction in her free time.",
+    "example_zh": "她喜歡在空閒時間閱讀小說作品。"
+   },
+   {
+    "n": 20,
+    "word": "imitation",
+    "pos": "n.",
+    "zh": "模仿；模擬；仿造；偽造",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 4,
+      "form": "imitation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The counterfeit product was a poor imitation of the original.",
+    "example_zh": "假冒產品是對原件的劣質仿製品。"
+   },
+   {
+    "n": 21,
+    "word": "immigrant",
+    "pos": "n.",
+    "zh": "移民；僑民",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 7,
+      "form": "immigrants",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "An immigrant is a person who comes to live permanently in a foreign country.",
+    "example_zh": "移民是指在外國永久居住的人。"
+   },
+   {
+    "n": 22,
+    "word": "mudslide",
+    "pos": "n.",
+    "zh": "土石流；山崩",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 11,
+      "form": "mudslide",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The heavy rainfall caused a mudslide in the mountainous region.",
+    "example_zh": "強降雨導致山區發生土石流。"
+   },
+   {
+    "n": 23,
+    "word": "promotion",
+    "pos": "n.",
+    "zh": "提升；晉級",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 10,
+      "form": "promotion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her hard work and dedication earned her a promotion.",
+    "example_zh": "她的辛勤工作和奉獻精神為她贏得了晉升。"
+   },
+   {
+    "n": 24,
+    "word": "resolution",
+    "pos": "n.",
+    "zh": "決心；決定；解決",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "resolution",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He made a resolution to exercise regularly and lead a healthier lifestyle.",
+    "example_zh": "他下定決心定期鍛鍊身體，過上更健康的生活方式。"
+   },
+   {
+    "n": 25,
+    "word": "satisfaction",
+    "pos": "n.",
+    "zh": "滿意；滿足",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 13,
+      "form": "satisfaction",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The success of the project brought her great satisfaction.",
+    "example_zh": "專案的成功給她帶來了極大的滿足。"
+   },
+   {
+    "n": 26,
+    "word": "submarine",
+    "pos": "n.",
+    "zh": "潛艇",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 5,
+      "form": "submarine",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The submarine explored the depths of the ocean.",
+    "example_zh": "潛水艇探索了海洋的深處。"
+   },
+   {
+    "n": 27,
+    "word": "tragedy",
+    "pos": "n.",
+    "zh": "悲劇",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 2,
+      "form": "tragedy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The tragedy left the community in shock and mourning.",
+    "example_zh": "這場悲劇讓社區感到震驚和哀悼。"
+   },
+   {
+    "n": 28,
+    "word": "volunteer",
+    "pos": "n.",
+    "zh": "志工；義工",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 16,
+      "form": "volunteer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She now helps in a local school as a volunteer three days a week.",
+    "example_zh": "她現在每週三天在當地一所學校做志工。"
+   }
+  ]
+ }
+}

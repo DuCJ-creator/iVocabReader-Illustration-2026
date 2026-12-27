@@ -1,0 +1,789 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 2,
+  "code": "L4U2",
+  "title_en": "The Rise of AI",
+  "title_zh": "人工智慧的興起",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Artificial intelligence has become a blessing in our modern world.",
+      "zh": "人工智慧已成為我們現代世界的一大福音。"
+     },
+     {
+      "en": "It has the ability to analyze data and perform complex operations with ease.",
+      "zh": "它能輕鬆分析資料並執行複雜的運算。"
+     },
+     {
+      "en": "AI is not at all an overnight success, but is a concept that has been around for decades.",
+      "zh": "人工智慧絕非一夜成名，而是一個已存在數十年的概念。"
+     },
+     {
+      "en": "However, in recent years, with all different “breeds” 20 of AI within our gaze, we have seen its true potential.",
+      "zh": "然而，近年來，隨著我們眼前出現各種不同「品種」的人工智慧，我們已看見它真正的潛力。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One memorable example of AI in action is its use in the field of medicine.",
+      "zh": "人工智慧實際應用的一個難忘例子，是它在醫學領域的運用。"
+     },
+     {
+      "en": "AI can analyze medical images and accurately identify common health conditions (e.g. pregnancy) as well as potential health issues.",
+      "zh": "人工智慧能分析醫學影像，準確辨識常見的健康狀況（例如懷孕）以及潛在的健康問題。"
+     },
+     {
+      "en": "This has proven to be a valuable tool in the early detection and treatment of severe diseases.",
+      "zh": "事實證明，這是早期發現和治療嚴重疾病的寶貴工具。"
+     },
+     {
+      "en": "Many hospitals now have registrations for AI-assisted surgeries, which have a higher success rate and shorter recovery time.",
+      "zh": "許多醫院現在開放人工智慧輔助手術的掛號，這類手術成功率較高、復原時間較短。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Another area where AI has made a significant impact is in the transportation industry.",
+      "zh": "人工智慧帶來重大影響的另一個領域是交通運輸業。"
+     },
+     {
+      "en": "Self-driving cars, powered by AI, have the potential to revolutionize the way we travel.",
+      "zh": "由人工智慧驅動的自駕車，有潛力徹底改變我們的出行方式。"
+     },
+     {
+      "en": "These vehicles can glide smoothly on the roads, using sensors to navigate and cease driving when dangers are detected.",
+      "zh": "這些車輛能在道路上平順滑行，利用感測器導航，並在偵測到危險時停止行駛。"
+     },
+     {
+      "en": "With AI at the wheel, we can ensure a senior citizen's safe journey home.",
+      "zh": "有人工智慧掌控方向盤，我們就能確保年長者平安回家。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "AI can also play a crucial role in many emergency response operations and guarantee both safety and efficiency.",
+      "zh": "人工智慧也能在許多緊急應變行動中扮演關鍵角色，保證安全與效率兼具。"
+     },
+     {
+      "en": "Let’s imagine an area with radioactive minerals was wrecked by an earthquake.",
+      "zh": "讓我們想像一個有放射性礦物的地區被地震摧毀了。"
+     },
+     {
+      "en": "If people are unable to rescue possible survivors, AI robots can provide valuable assistance.",
+      "zh": "如果人們無法救援可能的生還者，人工智慧機器人可以提供寶貴的協助。"
+     },
+     {
+      "en": "For example, the AI-equipped robotic drill can create openings in thick concrete walls, in a delicate manner, similar to crafting a sculpture.",
+      "zh": "例如，配備人工智慧的機器鑽頭能以精細的方式在厚重的水泥牆上鑿出開口，就像雕刻一件雕塑品一樣。"
+     },
+     {
+      "en": "AI-controlled drones can spear through the debris, using their sensors to search for trapped survivors.",
+      "zh": "人工智慧控制的無人機能刺穿瓦礫，利用感測器搜尋受困的生還者。"
+     },
+     {
+      "en": "Also, AI can converse with people to stay connected.",
+      "zh": "此外，人工智慧還能與人交談，保持聯繫。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Despite all the merits of AI, there are some conservative individuals with hesitation towards AI.",
+      "zh": "儘管人工智慧有種種優點，仍有一些保守人士對人工智慧心存猶豫。"
+     },
+     {
+      "en": "Due to the potential for AI to replace human workers, they worry about the loss of jobs and thus the increase of needy families.",
+      "zh": "由於人工智慧可能取代人類勞工，他們擔心工作流失，進而使貧困家庭增加。"
+     },
+     {
+      "en": "While it is true that AI can perform certain tasks more efficiently, it is important to remember that it is meant to assist, not replace, humans.",
+      "zh": "雖然人工智慧確實能更有效率地執行某些工作，但重要的是要記住，它的目的是協助人類，而不是取代人類。"
+     },
+     {
+      "en": "The faithful messenger who delivers telegrams may be replaced by AI, but new job opportunities will arise in the field of AI development and maintenance.",
+      "zh": "傳送電報的忠誠信使可能會被人工智慧取代，但人工智慧開發與維護領域將出現新的就業機會。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In conclusion, AI is a gigantic leap forward in technology.",
+      "zh": "總而言之，人工智慧是科技的一大飛躍。"
+     },
+     {
+      "en": "It has the potential to revolutionize various industries and improve our lives in many ways.",
+      "zh": "它有潛力徹底改變各行各業，並在許多方面改善我們的生活。"
+     },
+     {
+      "en": "While there are valid concerns, it is essential to embrace its benefits and make AI a preferable tool in society.",
+      "zh": "雖然確實存在合理的疑慮，但擁抱它的好處、讓人工智慧成為社會中更受青睞的工具，是至關重要的。"
+     },
+     {
+      "en": "With proper regulations, the scenery of AI in the future will be a dynamic landscape of progress and transformation.",
+      "zh": "在適當的規範之下，未來人工智慧的景象將是一片充滿進步與轉變的動態風景。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "artificial",
+    "pos": "adj.",
+    "zh": "人工的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 0,
+      "form": "Artificial",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The artificial intelligence system was designed to mimic human behavior.",
+    "example_zh": "人工智慧系統旨在模仿人類行為。"
+   },
+   {
+    "n": 2,
+    "word": "conservative",
+    "pos": "adj.",
+    "zh": "保守的;守舊的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 9,
+      "form": "conservative",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He held conservative views on social and political issues.",
+    "example_zh": "他在社會和政治問題上持保守觀點。"
+   },
+   {
+    "n": 3,
+    "word": "faithful",
+    "pos": "adj.",
+    "zh": "忠實的;忠誠的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 1,
+      "form": "faithful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The dog remained faithful to its owner throughout their life.",
+    "example_zh": "這隻狗一生都忠於主人。"
+   },
+   {
+    "n": 4,
+    "word": "gigantic",
+    "pos": "adj.",
+    "zh": "巨大的;龐大的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 5,
+      "form": "gigantic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The building was a gigantic structure that stood tall in the city skyline.",
+    "example_zh": "這是一座巨大的建築，高聳在城市的天際線上。"
+   },
+   {
+    "n": 5,
+    "word": "memorable",
+    "pos": "adj.",
+    "zh": "值得懷念的;難忘的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 1,
+      "form": "memorable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The trip to the amusement park was a memorable experience for the children.",
+    "example_zh": "遊樂園之旅對孩子們來說是一次難忘的經歷。"
+   },
+   {
+    "n": 6,
+    "word": "needy",
+    "pos": "adj.",
+    "zh": "貧窮的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 22,
+      "form": "needy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The organization provided assistance to needy families in the community.",
+    "example_zh": "該組織為社區中有需要的家庭提供援助。"
+   },
+   {
+    "n": 7,
+    "word": "overnight",
+    "pos": "adj.",
+    "zh": "一夜之間的;夜間的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 6,
+      "form": "overnight",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The film is an overnight success.",
+    "example_zh": "這個電影一夜成名。"
+   },
+   {
+    "n": 8,
+    "word": "preferable",
+    "pos": "adj.",
+    "zh": "更可取的;更合意的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 16,
+      "form": "preferable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Taking a direct flight was preferable to a layover for many travelers.",
+    "example_zh": "對於許多旅客來說，乘坐直飛航班比中途停留更可取。"
+   },
+   {
+    "n": 9,
+    "word": "senior",
+    "pos": "adj.",
+    "zh": "年資較深的;四年級生的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 9,
+      "form": "senior",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She was the senior member of the team with years of experience.",
+    "example_zh": "她是團隊中的資深成員，擁有多年的經驗。"
+   },
+   {
+    "n": 10,
+    "word": "severe",
+    "pos": "adj.",
+    "zh": "嚴重的;劇烈的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 15,
+      "form": "severe",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The storm caused severe damage to the coastal town.",
+    "example_zh": "風暴給沿海城鎮造成了嚴重破壞。"
+   },
+   {
+    "n": 11,
+    "word": "analyze",
+    "pos": "v.",
+    "zh": "分析 (美式拼寫)",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 5,
+      "form": "analyze",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He needed to analyze the data before drawing any conclusions.",
+    "example_zh": "在得出任何結論之前，他需要分析資料。"
+   },
+   {
+    "n": 12,
+    "word": "cease",
+    "pos": "v.",
+    "zh": "停止;終止",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 13,
+      "form": "cease",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The negotiations between the two parties ceased after reaching an agreement.",
+    "example_zh": "雙方談判在達成協議後停止。"
+   },
+   {
+    "n": 13,
+    "word": "converse",
+    "pos": "v.",
+    "zh": "交談;談話",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 5,
+      "token": 3,
+      "form": "converse",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They sat on the park bench and began to converse about their shared interests.",
+    "example_zh": "他們坐在公園的長椅上，開始談論他們的共同興趣。"
+   },
+   {
+    "n": 14,
+    "word": "glide",
+    "pos": "v.",
+    "zh": "滑動;滑行",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 3,
+      "form": "glide",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The skater effortlessly glided across the ice rink.",
+    "example_zh": "溜冰者毫不費力地滑過溜冰場。"
+   },
+   {
+    "n": 15,
+    "word": "guarantee",
+    "pos": "v.",
+    "zh": "保證;擔保",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 13,
+      "form": "guarantee",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company guaranteed a full refund if the product was defective.",
+    "example_zh": "如果產品有缺陷，該公司保證全額退款。"
+   },
+   {
+    "n": 16,
+    "word": "rescue",
+    "pos": "v.",
+    "zh": "援救;營救",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 5,
+      "form": "rescue",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The firefighter rushed to the scene to rescue people from the burning building.",
+    "example_zh": "消防隊員迅速趕到現場，從著火的大樓中救出人員。"
+   },
+   {
+    "n": 17,
+    "word": "spear",
+    "pos": "v.",
+    "zh": "刺;戳",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 3,
+      "form": "spear",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "With precision and skill, the skilled hunter prepared to spear the fish in the shallow waters.",
+    "example_zh": "熟練的獵人以精準和技巧準備在淺水中用矛刺魚。"
+   },
+   {
+    "n": 18,
+    "word": "wreck",
+    "pos": "v.",
+    "zh": "遇難;受到破壞",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 8,
+      "form": "wrecked",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The storm wrecked several houses along the coast.",
+    "example_zh": "暴風雨摧毀了沿海的幾座房屋。"
+   },
+   {
+    "n": 19,
+    "word": "blessing",
+    "pos": "n.",
+    "zh": "祈神賜福;祝福",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "blessing",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Finding a job that matched her skills was a blessing.",
+    "example_zh": "找到一份與她的技能相匹配的工作是一件幸事。"
+   },
+   {
+    "n": 20,
+    "word": "breed",
+    "pos": "n.",
+    "zh": "品種",
+    "marks": [],
+    "example_en": "The Labrador Retriever is a popular breed of dog.",
+    "example_zh": "拉布拉多獵犬是一種受歡迎的狗品種。"
+   },
+   {
+    "n": 21,
+    "word": "concept",
+    "pos": "n.",
+    "zh": "概念;觀念",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 11,
+      "form": "concept",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The concept of time is a complex topic in physics.",
+    "example_zh": "時間的概念是物理學中一個複雜的話題。"
+   },
+   {
+    "n": 22,
+    "word": "drill",
+    "pos": "n.",
+    "zh": "鑽;鑽頭;鑽床",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 5,
+      "form": "drill",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used a drill to make holes in the wooden board.",
+    "example_zh": "他用鑽頭在木板上鑽孔。"
+   },
+   {
+    "n": 23,
+    "word": "gaze",
+    "pos": "n.",
+    "zh": "凝視;注視",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 12,
+      "form": "gaze",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His gaze wandered out the window, lost in thought.",
+    "example_zh": "他的目光飄向窗外，陷入了沉思。"
+   },
+   {
+    "n": 24,
+    "word": "hesitation",
+    "pos": "n.",
+    "zh": "躊躇;猶豫",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 12,
+      "form": "hesitation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "After a moment of hesitation, she made up her mind and took the leap.",
+    "example_zh": "猶豫片刻後，她下定決心，縱身一躍。"
+   },
+   {
+    "n": 25,
+    "word": "merit",
+    "pos": "n.",
+    "zh": "長處;優點;法律依據",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 3,
+      "form": "merits",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The project was recognized for its merit and awarded a grant.",
+    "example_zh": "該專案因其優點而獲得認可並獲得了贈款。"
+   },
+   {
+    "n": 26,
+    "word": "messenger",
+    "pos": "n.",
+    "zh": "送信人",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 2,
+      "form": "messenger",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The messenger delivered an urgent message to the CEO.",
+    "example_zh": "信使向執行長傳達了緊急資訊。"
+   },
+   {
+    "n": 27,
+    "word": "mineral",
+    "pos": "n.",
+    "zh": "礦物",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 6,
+      "form": "minerals",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The rock formation was composed of various minerals.",
+    "example_zh": "岩層由各種礦物組成。"
+   },
+   {
+    "n": 28,
+    "word": "operation",
+    "pos": "n.",
+    "zh": "手術;操作",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 10,
+      "form": "operations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The surgeon performed a delicate operation on the patient.",
+    "example_zh": "外科醫生對病人進行了精細的手術。"
+   },
+   {
+    "n": 29,
+    "word": "pregnancy",
+    "pos": "n.",
+    "zh": "懷孕",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 13,
+      "form": "pregnancy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She was excited about her pregnancy and eagerly awaited the arrival of her baby.",
+    "example_zh": "她對自己的懷孕感到興奮，並熱切地等待著孩子的到來。"
+   },
+   {
+    "n": 30,
+    "word": "registration",
+    "pos": "n.",
+    "zh": "登記;註冊;掛號",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 4,
+      "form": "registrations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The registration process was simple and required basic information.",
+    "example_zh": "註冊過程很簡單，需要基本資訊。"
+   },
+   {
+    "n": 31,
+    "word": "scenery",
+    "pos": "n.",
+    "zh": "風景",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 4,
+      "form": "scenery",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The picturesque scenery of the mountains left them in awe.",
+    "example_zh": "山上如畫的景色讓他們驚嘆不已。"
+   },
+   {
+    "n": 32,
+    "word": "sculpture",
+    "pos": "n.",
+    "zh": "雕刻品;雕塑品;雕",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 21,
+      "form": "sculpture",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The artist created a stunning sculpture out of marble.",
+    "example_zh": "這位藝術家用大理石創造了一個令人驚嘆的雕塑。"
+   },
+   {
+    "n": 33,
+    "word": "telegram",
+    "pos": "n.",
+    "zh": "電報",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 5,
+      "form": "telegrams",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He received an important message via telegram.",
+    "example_zh": "他透過電報收到了一條重要消息。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,767 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 1,
+  "code": "L4U1",
+  "title_en": "Rising Above the Storm",
+  "title_zh": "超越風暴",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small coastal town, there was a brutal storm that hit unexpectedly.",
+      "zh": "在一座海邊小鎮，一場殘酷的暴風雨出乎意料地襲來。"
+     },
+     {
+      "en": "Without any cues, the intense wind and rain began, causing damage to many buildings and homes.",
+      "zh": "毫無徵兆之下，狂風暴雨就開始了，損壞了許多建築物和住家。"
+     },
+     {
+      "en": "Despite the horrifying storm, the civilians in the town made courageous efforts and came together to help one another.",
+      "zh": "儘管暴風雨令人恐懼，鎮上的平民仍勇敢地付出努力，團結起來互相幫助。"
+     },
+     {
+      "en": "Regardless of their differing background and beliefs, the assistance they received from each other lightened their load.",
+      "zh": "不論背景和信仰有何不同，他們從彼此身上得到的協助減輕了各自的負擔。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One particularly keen young man named Alex, decided to commit his time and energy to assist the civilians of the coastal town.",
+      "zh": "一位特別熱心的年輕人，名叫亞歷克斯，決定投入自己的時間和精力，協助這座海邊小鎮的平民。"
+     },
+     {
+      "en": "He went door to door to check on his neighbors and see if anyone needed help until his fatigue reached its maximum.",
+      "zh": "他挨家挨戶探望鄰居，看看有沒有人需要幫助，直到疲憊達到極限。"
+     },
+     {
+      "en": "Alex's selflessness did not go unnoticed, and his actions inspired others to join him in his mission.",
+      "zh": "亞歷克斯的無私並沒有被忽視，他的行動鼓舞了其他人加入他的行列。"
+     },
+     {
+      "en": "They all worked tirelessly as if they had all signed a code of compassion.",
+      "zh": "他們全都孜孜不倦地工作，彷彿都簽下了一份慈悲的守則。"
+     },
+     {
+      "en": "No one idled, ensuring that aid reached those who needed it most.",
+      "zh": "沒有人偷閒，確保援助送到最需要的人手中。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Among the people Alex encountered, there was an elderly woman who had been crippled during the storm.",
+      "zh": "在亞歷克斯遇到的人當中，有一位在暴風雨中受傷致殘的老婦人。"
+     },
+     {
+      "en": "She had injured her leg and was unable to walk.",
+      "zh": "她的腿受了傷，無法走路。"
+     },
+     {
+      "en": "Without hesitation, Alex called for help and carefully carried her to a school dormitory that was temporarily being used as a hospital.",
+      "zh": "亞歷克斯毫不猶豫，立刻求援，小心翼翼地把她抱到一間暫時用作醫院的學校宿舍。"
+     },
+     {
+      "en": "He also found her a quilt and some pain relieving lotion before he left to help others.",
+      "zh": "離開去幫助其他人之前，他還替她找來一床被子和一些止痛乳液。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "On his way back from the makeshift hospital, Alex walked along the tightly curved road that led into the small town.",
+      "zh": "從臨時醫院回來的路上，亞歷克斯走在通往小鎮的那條急彎的路上。"
+     },
+     {
+      "en": "At the bend in the road, Alex found a large broken wreck of home appliances that had been washed away by the intense rain.",
+      "zh": "在路的轉彎處，亞歷克斯發現一大堆被暴雨沖走的家電殘骸。"
+     },
+     {
+      "en": "Alex knew the penalty of leaving the pile of trash would be that no rescue cars would be able to drive in or out of the town.",
+      "zh": "亞歷克斯知道，若把這堆垃圾留在那裡，代價將是救援車輛無法進出小鎮。"
+     },
+     {
+      "en": "Determined to fix it, Alex gathered a group of volunteer applicants and they worked tirelessly to clean the road with accuracy.",
+      "zh": "決心解決這個問題的亞歷克斯，召集了一群自願報名的志工，他們孜孜不倦、精確地清理道路。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "News of Alex's courageous acts spread beyond the town's borders, reaching the capital city.",
+      "zh": "亞歷克斯勇敢事蹟的消息傳到了小鎮之外，傳進了首都。"
+     },
+     {
+      "en": "The mayor of the city, impressed by Alex's bravery, invited him to the embassy to receive a medal of honor, which Alex deserved.",
+      "zh": "市長對亞歷克斯的勇氣印象深刻，邀請他到大使館接受一枚榮譽獎章，這是亞歷克斯應得的。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In the following months, the town slowly recovered from the storm.",
+      "zh": "接下來的幾個月，小鎮慢慢從暴風雨中復原。"
+     },
+     {
+      "en": "The scars left behind were gradually polished away, and life returned to normal.",
+      "zh": "留下的傷痕逐漸被磨平，生活恢復了正常。"
+     },
+     {
+      "en": "To better remember the philosophy of unity and compassion the townspeople showed after the storm, they made a craft--- a seagull statue with a twig in its beak which symbolized the strength and resilience within them.",
+      "zh": "為了更好地記住鎮民在暴風雨後展現的團結與慈悲之道，他們做了一件工藝品——一座嘴裡銜著小樹枝的海鷗雕像，象徵他們內在的力量與韌性。"
+     },
+     {
+      "en": "The statue was placed in the middle of the town where everyone could see it.",
+      "zh": "雕像被放在小鎮中央，人人都看得見的地方。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Although the storm had caused devastation, it had also brought the community closer together.",
+      "zh": "雖然暴風雨造成了毀滅，它也讓這個社區更加緊密團結。"
+     },
+     {
+      "en": "It served as a reminder that when faced with adversity, grace and compassion can triumph over any challenge.",
+      "zh": "它提醒人們：面對逆境時，優雅與慈悲能戰勝任何挑戰。"
+     },
+     {
+      "en": "Alex and the other townspeople learned that a place of despair could be transformed to a place of hope and inspiration for others.",
+      "zh": "亞歷克斯和其他鎮民學到，一個絕望之地可以轉變成帶給他人希望與啟發的地方。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "brutal",
+    "pos": "adj.",
+    "zh": "野蠻的;粗暴的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 8,
+      "form": "brutal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The brutal attack left him with severe injuries.",
+    "example_zh": "殘酷的襲擊使他受了重傷。"
+   },
+   {
+    "n": 2,
+    "word": "civilian",
+    "pos": "adj.",
+    "zh": "百姓的;民用的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 5,
+      "form": "civilians",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The civilian population was affected by the ongoing conflict.",
+    "example_zh": "平民受到持續衝突的影響。"
+   },
+   {
+    "n": 3,
+    "word": "courageous",
+    "pos": "adj.",
+    "zh": "英勇的;勇敢的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 10,
+      "form": "courageous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She showed courageous determination in the face of adversity.",
+    "example_zh": "面對逆境，她表現出勇敢的決心。"
+   },
+   {
+    "n": 4,
+    "word": "intense",
+    "pos": "adj.",
+    "zh": "強烈的;劇烈的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 4,
+      "form": "intense",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The intense competition pushed them to give their best.",
+    "example_zh": "激烈的競爭促使他們全力以赴。"
+   },
+   {
+    "n": 5,
+    "word": "keen",
+    "pos": "adj.",
+    "zh": "熱心的;敏銳的;渴望的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "keen",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He had a keen interest in learning about different cultures.",
+    "example_zh": "他對了解不同的文化有著濃厚的興趣。"
+   },
+   {
+    "n": 6,
+    "word": "commit",
+    "pos": "v.",
+    "zh": "使做出保證;犯(罪);做(錯事等)",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "commit",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The President is committed to reforming health care.",
+    "example_zh": "總統承諾要改革衛生健保制度。"
+   },
+   {
+    "n": 7,
+    "word": "cripple",
+    "pos": "v.",
+    "zh": "使成跛子;使殘廢",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 13,
+      "form": "crippled",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The accident left him permanently crippled.",
+    "example_zh": "那次事故使他永久殘廢。"
+   },
+   {
+    "n": 8,
+    "word": "curve",
+    "pos": "v.",
+    "zh": "使彎曲;使成曲線",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 13,
+      "form": "curved",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The road curved sharply to the left, leading us into the forest.",
+    "example_zh": "道路向左急轉，引導我們進入森林。"
+   },
+   {
+    "n": 9,
+    "word": "deserve",
+    "pos": "v.",
+    "zh": "應受;該得",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 22,
+      "form": "deserved",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He worked hard and deserved the recognition he received.",
+    "example_zh": "他工作努力，理應得到認可。"
+   },
+   {
+    "n": 10,
+    "word": "differ",
+    "pos": "v.",
+    "zh": "不同;相異",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 3,
+      "form": "differing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They had differing opinions on the matter.",
+    "example_zh": "他們對此事有不同意見。"
+   },
+   {
+    "n": 11,
+    "word": "grace",
+    "pos": "v.",
+    "zh": "使優美;為...增色/錦上添花",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 10,
+      "form": "grace",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The ballroom was graced with stunning chandeliers and exquisite floral arrangements.",
+    "example_zh": "宴會廳配有令人驚嘆的吊燈和精美的花卉佈置。"
+   },
+   {
+    "n": 12,
+    "word": "horrify",
+    "pos": "v.",
+    "zh": "使恐懼;使驚懼",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "horrifying",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The horrifying scene in the movie made them cover their eyes.",
+    "example_zh": "電影中恐怖的一幕讓他們摀住了眼睛。"
+   },
+   {
+    "n": 13,
+    "word": "idle",
+    "pos": "v.",
+    "zh": "空轉;混時間;無所事事",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 2,
+      "form": "idled",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He idled away the afternoon, sitting on the porch and watching the clouds",
+    "example_zh": "他坐在門廊上看雲消磨了一個下午。"
+   },
+   {
+    "n": 14,
+    "word": "lighten",
+    "pos": "v.",
+    "zh": "使光明;照亮",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 14,
+      "form": "lightened",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Her positive attitude helped lighten the mood in the room.",
+    "example_zh": "她積極的態度有助於緩和房間裡的氣氛。"
+   },
+   {
+    "n": 15,
+    "word": "polish",
+    "pos": "v.",
+    "zh": "磨光;擦亮",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 6,
+      "form": "polished",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He polished the wooden surface until it shone.",
+    "example_zh": "他把木頭表面打磨得發亮。"
+   },
+   {
+    "n": 16,
+    "word": "accuracy",
+    "pos": "n.",
+    "zh": "正確(性);準確(性)",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 20,
+      "form": "accuracy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The accuracy of the measurements was crucial for the experiment.",
+    "example_zh": "測量的準確性對實驗至關重要。"
+   },
+   {
+    "n": 17,
+    "word": "appliance",
+    "pos": "n.",
+    "zh": "用具;裝置;設備",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 14,
+      "form": "appliances",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The new appliance made household chores easier.",
+    "example_zh": "新家電使家務變得更容易。"
+   },
+   {
+    "n": 18,
+    "word": "applicant",
+    "pos": "n.",
+    "zh": "申請人",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 10,
+      "form": "applicants",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The job applicant had impressive qualifications and experience.",
+    "example_zh": "求職者具有令人印象深刻的資歷和經驗。"
+   },
+   {
+    "n": 19,
+    "word": "beak",
+    "pos": "n.",
+    "zh": "鳥嘴",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 27,
+      "form": "beak",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The bird's beak was long and sharp.",
+    "example_zh": "這隻鳥的嘴又長又尖。"
+   },
+   {
+    "n": 20,
+    "word": "code",
+    "pos": "n.",
+    "zh": "法規;代碼;電碼",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 11,
+      "form": "code",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used a secret code to encrypt his messages.",
+    "example_zh": "他使用密碼來加密他的資訊。"
+   },
+   {
+    "n": 21,
+    "word": "craft",
+    "pos": "n.",
+    "zh": "工藝;手藝",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 18,
+      "form": "craft",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She displayed great skill in her craft as an artist.",
+    "example_zh": "作為一名藝術家，她展現了高超的技藝。"
+   },
+   {
+    "n": 22,
+    "word": "cue",
+    "pos": "n.",
+    "zh": "暗示;訊號",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 2,
+      "form": "cues",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He took the cue from his coach and made the necessary adjustments.",
+    "example_zh": "他從教練那裡得到了提示，並做出了必要的調整。"
+   },
+   {
+    "n": 23,
+    "word": "dormitory",
+    "pos": "n.",
+    "zh": "宿舍(=dorm)",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 13,
+      "form": "dormitory",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The dormitory provided housing for college students.",
+    "example_zh": "宿舍為大學生提供住宿。"
+   },
+   {
+    "n": 24,
+    "word": "embassy",
+    "pos": "n.",
+    "zh": "大使館",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 13,
+      "form": "embassy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The embassy served as a diplomatic outpost for their country.",
+    "example_zh": "大使館是他們國家的外交前哨。"
+   },
+   {
+    "n": 25,
+    "word": "lotion",
+    "pos": "n.",
+    "zh": "(化妝等用的)乳液;塗劑",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 10,
+      "form": "lotion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She applied the lotion to her dry skin.",
+    "example_zh": "她將乳液塗在乾燥的皮膚上。"
+   },
+   {
+    "n": 26,
+    "word": "maximum",
+    "pos": "n.",
+    "zh": "最高極限",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 21,
+      "form": "maximum",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The temperature reached its maximum point during the heatwave.",
+    "example_zh": "在熱浪期間，溫度達到了最高點。"
+   },
+   {
+    "n": 27,
+    "word": "penalty",
+    "pos": "n.",
+    "zh": "處罰;刑罰;罰款",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 3,
+      "form": "penalty",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The penalty for the offense was severe.",
+    "example_zh": "對罪行的懲罰是嚴厲的。"
+   },
+   {
+    "n": 28,
+    "word": "philosophy",
+    "pos": "n.",
+    "zh": "哲學",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 4,
+      "form": "philosophy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He pondered the meaning of life and delved into philosophy.",
+    "example_zh": "他思考生命的意義，鑽研哲學。"
+   },
+   {
+    "n": 29,
+    "word": "quilt",
+    "pos": "n.",
+    "zh": "被(子);被褥",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 5,
+      "form": "quilt",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She snuggled under the warm quilt on the cold winter night.",
+    "example_zh": "寒冷的冬夜，她依偎在溫暖的被子裡。"
+   },
+   {
+    "n": 30,
+    "word": "seagull",
+    "pos": "n.",
+    "zh": "海鷗",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 20,
+      "form": "seagull",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The seagull soared above the ocean, searching for food.",
+    "example_zh": "海鷗翱翔在海洋之上，尋找食物。"
+   },
+   {
+    "n": 31,
+    "word": "wreck",
+    "pos": "n.",
+    "zh": "(船等的)失事;遇難;(車)遭嚴重毀壞",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 11,
+      "form": "wreck",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The car crash left behind a mangled wreck of twisted metal.",
+    "example_zh": "車禍留下了扭曲的金屬殘骸。"
+   }
+  ]
+ }
+}

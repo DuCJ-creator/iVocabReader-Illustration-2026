@@ -1,0 +1,762 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 17,
+  "code": "L4U17",
+  "title_en": "A Fantastic Day at the Experimental Zoo",
+  "title_zh": "在實驗動物園的奇妙一天",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Last weekend, I had a fantastic time at the city's experimental zoo.",
+      "zh": "上週末，我在市立實驗動物園度過了奇妙的時光。"
+     },
+     {
+      "en": "It was unlike any zoo I'd visited before, with a focus on engaging visitors with biology and environmental conservation.",
+      "zh": "它和我以前參觀過的動物園都不一樣，重點是讓遊客接觸生物學和環境保育。"
+     },
+     {
+      "en": "The zoo had a consistent theme of educating the public about different species and their natural behaviors.",
+      "zh": "這座動物園有一個一貫的主題：教育大眾認識不同的物種和牠們的自然行為。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Upon arriving, we were immediately acquainted with the zoo's layout by a friendly guide who handed us a manual.",
+      "zh": "一抵達，一位友善的導覽員就立刻讓我們熟悉動物園的布局，並遞給我們一本手冊。"
+     },
+     {
+      "en": "The zoo's slogan, \"Where Nature Meets Nurture,\" perfectly summarized the logic of its mission.",
+      "zh": "動物園的口號「自然與養育相遇之處」，完美總結了它使命的邏輯。"
+     },
+     {
+      "en": "As we walked around, we heard the cheerful chirps of birds and saw many animals thriving in environments that closely mimicked their natural habitats.",
+      "zh": "我們四處走動時，聽見鳥兒歡快的啁啾聲，也看到許多動物在非常接近自然棲地的環境中茁壯成長。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One of the highlights was the aviary.",
+      "zh": "其中一個亮點是鳥舍。"
+     },
+     {
+      "en": "It was a large, open space confining various bird species that flew freely around us.",
+      "zh": "那是一個寬敞開放的空間，圈養著各種鳥類，牠們在我們周圍自由飛翔。"
+     },
+     {
+      "en": "The sight of colorful feathers and the sound of birds chirping sparked a deep appreciation for birds.",
+      "zh": "五彩繽紛的羽毛和鳥鳴聲，激起了我們對鳥類深深的欣賞。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The zoo also had a section dedicated to experimental biology, where researchers studied animal behavior.",
+      "zh": "動物園也有一個專門研究實驗生物學的區域，研究人員在那裡研究動物行為。"
+     },
+     {
+      "en": "We saw a fantastic display on animal instincts, showing how different species adapt to their environments.",
+      "zh": "我們看到一個關於動物本能的奇妙展示，說明不同物種如何適應環境。"
+     },
+     {
+      "en": "The exhibits were both educational and engaging, providing a great contribution to our understanding of the animal kingdom.",
+      "zh": "這些展覽既有教育意義又引人入勝，對我們理解動物王國有很大的貢獻。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Next, we visited the reptile house, where we were content to see the reptiles in a warm, controlled environment.",
+      "zh": "接著，我們參觀了爬蟲館，很滿足地看到爬蟲類待在溫暖、受控制的環境中。"
+     },
+     {
+      "en": "The keepers explained how they grind specific foods for the reptiles and even let us feed cucumbers dipped in vinegar to the tortoises.",
+      "zh": "飼育員解釋他們如何為爬蟲類研磨特定的食物，甚至讓我們餵陸龜吃沾了醋的小黃瓜。"
+     },
+     {
+      "en": "It was fascinating to learn about their diets and behaviors up close.",
+      "zh": "近距離了解牠們的飲食和行為，真是太迷人了。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "We then shuttled to the aquarium section, where we observed marine life in huge basins.",
+      "zh": "然後我們搭接駁前往水族區，在那裡觀察巨大水池中的海洋生物。"
+     },
+     {
+      "en": "The vibrant fish and jellyfish moved gracefully through the water, offering a tolerable respite from the busy zoo paths.",
+      "zh": "充滿活力的魚和水母在水中優雅移動，讓我們從繁忙的動物園步道中得到尚可忍受的喘息。"
+     },
+     {
+      "en": "This area was quieter and provided a more peaceful experience, which we appreciated.",
+      "zh": "這個區域比較安靜，提供了更平和的體驗，我們很欣賞。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "One particularly interesting exhibit evaluated the impact of human behavior on wildlife.",
+      "zh": "一個特別有趣的展覽評估了人類行為對野生動物的影響。"
+     },
+     {
+      "en": "This section included interactive displays that allowed us to see the extent of pollution and how we can contribute to conservation efforts.",
+      "zh": "這個區域包括互動展示，讓我們看到汙染的程度，以及我們如何為保育工作做出貢獻。"
+     },
+     {
+      "en": "The exhibit left us with a sense of responsibility and sympathy for the animals affected by environmental changes.",
+      "zh": "這個展覽讓我們對受環境變化影響的動物產生了責任感和同情心。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "As we wandered through the zoo, we noticed someone like an institution agent or a critic taking notes, likely evaluating the exhibits for a review.",
+      "zh": "我們在動物園裡漫步時，注意到某個像是機構代理人或評論家的人在做筆記，很可能是在評估展覽以便撰寫評論。"
+     },
+     {
+      "en": "It was clear that the zoo's innovative approach had caught the attention of many visitors and experts alike.",
+      "zh": "很明顯，動物園創新的做法吸引了許多遊客和專家的注意。"
+     },
+     {
+      "en": "Towards the end of our visit, we were welcomed by a symphony of sounds in the amphibian house.",
+      "zh": "參觀接近尾聲時，兩棲動物館的聲音交響曲迎接了我們。"
+     },
+     {
+      "en": "The coordinated croaks and calls created a natural symphony that was both fascinating and relaxing.",
+      "zh": "協調一致的蛙鳴和叫聲創造了自然的交響樂，既迷人又令人放鬆。"
+     },
+     {
+      "en": "It was a fantastic way to end our day at the zoo.",
+      "zh": "這是結束我們動物園之日的奇妙方式。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "On our way out, we stopped by the gift shop and bought a few souvenirs to remember our visit.",
+      "zh": "離開的路上，我們在禮品店停下來，買了幾件紀念品來紀念這次參觀。"
+     },
+     {
+      "en": "The entire experience had been both educational and enjoyable, and I felt grateful for the zoo's consistent effort to make biology and conservation accessible to everyone, even babies wearing diapers.",
+      "zh": "整個體驗既有教育意義又令人愉快，我很感激動物園一貫努力，讓每個人都能接觸生物學和保育，甚至包括穿著尿布的寶寶。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "This visit to the experimental zoo was not just about seeing animals but understanding them and their needs.",
+      "zh": "這次參觀實驗動物園，不只是看動物，而是理解牠們和牠們的需求。"
+     },
+     {
+      "en": "It was a day well spent, filled with learning, wonder, and a deepened connection to the natural world.",
+      "zh": "這是充實的一天，充滿學習、驚奇，以及與自然世界更深的連結。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "consistent",
+    "pos": "adj.",
+    "zh": "始終如一的；前後一致的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 4,
+      "form": "consistent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Consistent effort is key to achieving success.",
+    "example_zh": "堅持不懈的努力是取得成功的關鍵。"
+   },
+   {
+    "n": 2,
+    "word": "content",
+    "pos": "adj.",
+    "zh": "滿意的；甘願的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 9,
+      "form": "content",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She felt content and at peace as she sat by the fireplace.",
+    "example_zh": "當她坐在壁爐旁時，她感到滿足和平靜。"
+   },
+   {
+    "n": 3,
+    "word": "experimental",
+    "pos": "adj.",
+    "zh": "實驗性的；試驗性的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "experimental",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The scientists conducted experimental research to test their hypothesis.",
+    "example_zh": "科學家們進行了實驗研究，來檢驗他們的假設。"
+   },
+   {
+    "n": 4,
+    "word": "fantastic",
+    "pos": "adj.",
+    "zh": "奇妙的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "fantastic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The performance was fantastic, receiving standing ovations from the audience.",
+    "example_zh": "表演非常精彩，贏得了觀眾的起立鼓掌。"
+   },
+   {
+    "n": 5,
+    "word": "tolerable",
+    "pos": "adj.",
+    "zh": "可忍受的；可容忍的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 12,
+      "form": "tolerable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The noise from the construction site was tolerable with earplugs.",
+    "example_zh": "戴著耳塞，工地的噪音還可以忍受。"
+   },
+   {
+    "n": 6,
+    "word": "acquaint",
+    "pos": "v.",
+    "zh": "使認識；使熟悉",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "acquainted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I'm pleased to acquaint you with my colleague, who will be joining us.",
+    "example_zh": "很高興向你介紹我的同事，他將加入我們。"
+   },
+   {
+    "n": 7,
+    "word": "chirp",
+    "pos": "v.",
+    "zh": "鳥發啾聲；蟲發唧聲；人嘁喳說話",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 8,
+      "form": "chirps",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The birds chirp cheerfully in the morning.",
+    "example_zh": "清晨，鳥兒歡快地鳴叫。"
+   },
+   {
+    "n": 8,
+    "word": "confine",
+    "pos": "v.",
+    "zh": "限制；使局限",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 6,
+      "form": "confining",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please confine your pets to the designated area.",
+    "example_zh": "請將你的寵物限制在指定區域。"
+   },
+   {
+    "n": 9,
+    "word": "evaluate",
+    "pos": "v.",
+    "zh": "對……評價",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 4,
+      "form": "evaluated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It's important to evaluate the pros and cons before making a decision.",
+    "example_zh": "在做出決定之前評估利弊很重要。"
+   },
+   {
+    "n": 10,
+    "word": "grind",
+    "pos": "v.",
+    "zh": "磨（碎）",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 5,
+      "form": "grind",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She had to grind the coffee beans before brewing a fresh cup.",
+    "example_zh": "在沖泡一杯新咖啡之前，她必須研磨咖啡豆。"
+   },
+   {
+    "n": 11,
+    "word": "shuttle",
+    "pos": "v.",
+    "zh": "短程穿梭般運送",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 2,
+      "form": "shuttled",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "A bus shuttles passengers back and forth from the station to the terminal.",
+    "example_zh": "巴士往返於車站和航廈之間接送旅客。"
+   },
+   {
+    "n": 12,
+    "word": "spark",
+    "pos": "v.",
+    "zh": "發動；點燃",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 11,
+      "form": "sparked",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The proposal would spark a storm of protest around the country.",
+    "example_zh": "這項提議將引發全國各地的抗議風暴。"
+   },
+   {
+    "n": 13,
+    "word": "agent",
+    "pos": "n.",
+    "zh": "代理人；代理商",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 12,
+      "form": "agent",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The agent represented the actor in negotiating the contract.",
+    "example_zh": "代理人代表演員談判合約。"
+   },
+   {
+    "n": 14,
+    "word": "basin",
+    "pos": "n.",
+    "zh": "臉盆；盆地",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 14,
+      "form": "basins",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The water dripped into the basin as she washed her hands.",
+    "example_zh": "她洗手時，水滴進了臉盆。"
+   },
+   {
+    "n": 15,
+    "word": "behavior",
+    "pos": "n.",
+    "zh": "行為（美式拼寫）",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 16,
+      "form": "behaviors",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The child's behavior was well-mannered and polite.",
+    "example_zh": "孩子的舉止彬彬有禮。"
+   },
+   {
+    "n": 16,
+    "word": "biology",
+    "pos": "n.",
+    "zh": "生物學",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 15,
+      "form": "biology",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Biology is the study of living organisms.",
+    "example_zh": "生物學是對生物體的研究。"
+   },
+   {
+    "n": 17,
+    "word": "contribution",
+    "pos": "n.",
+    "zh": "貢獻",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 10,
+      "form": "contribution",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His contribution to the project was significant and greatly appreciated.",
+    "example_zh": "他對這個專案的貢獻很大，並受到高度讚賞。"
+   },
+   {
+    "n": 18,
+    "word": "critic",
+    "pos": "n.",
+    "zh": "批評家；評論家",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 15,
+      "form": "critic",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The critic gave a scathing review of the play.",
+    "example_zh": "評論家對這部劇作了嚴厲的評論。"
+   },
+   {
+    "n": 19,
+    "word": "cucumber",
+    "pos": "n.",
+    "zh": "小黃瓜；胡瓜",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 16,
+      "form": "cucumbers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The fresh salad included slices of cucumber.",
+    "example_zh": "新鮮沙拉包括小黃瓜片。"
+   },
+   {
+    "n": 20,
+    "word": "diaper",
+    "pos": "n.",
+    "zh": "尿布",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 1,
+      "token": 29,
+      "form": "diapers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She changed the baby's diaper with care and efficiency.",
+    "example_zh": "她小心而有效率地給嬰兒換尿布。"
+   },
+   {
+    "n": 21,
+    "word": "extent",
+    "pos": "n.",
+    "zh": "程度；限度；範圍",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 11,
+      "form": "extent",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The extent of the damage caused by the storm was immense.",
+    "example_zh": "風暴造成的破壞程度是巨大的。"
+   },
+   {
+    "n": 22,
+    "word": "instinct",
+    "pos": "n.",
+    "zh": "本能；天性；直覺",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 7,
+      "form": "instincts",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Animals have natural instincts for survival and reproduction.",
+    "example_zh": "動物具有生存和繁殖的本能。"
+   },
+   {
+    "n": 23,
+    "word": "logic",
+    "pos": "n.",
+    "zh": "邏輯；邏輯學",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 10,
+      "form": "logic",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His argument was based on sound logic and reasoning.",
+    "example_zh": "他的論點是基於合理的邏輯和推理。"
+   },
+   {
+    "n": 24,
+    "word": "manual",
+    "pos": "n.",
+    "zh": "手冊",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 18,
+      "form": "manual",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The manual provides step-by-step instructions for operating the device.",
+    "example_zh": "這本手冊提供了操作裝置的逐步說明。"
+   },
+   {
+    "n": 25,
+    "word": "slogan",
+    "pos": "n.",
+    "zh": "口號；標語",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 2,
+      "form": "slogan",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The slogan of the campaign was catchy and memorable.",
+    "example_zh": "這項活動的口號朗朗上口，令人難忘。"
+   },
+   {
+    "n": 26,
+    "word": "species",
+    "pos": "n.",
+    "zh": "種類；種",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 12,
+      "form": "species",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There are various species of birds found in the region.",
+    "example_zh": "這個地區發現了各種鳥類。"
+   },
+   {
+    "n": 27,
+    "word": "sympathy",
+    "pos": "n.",
+    "zh": "同情；同情心；弔唁",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 2,
+      "token": 10,
+      "form": "sympathy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She offered her sympathy to those affected by the tragedy.",
+    "example_zh": "她對受悲劇影響的人表示同情。"
+   },
+   {
+    "n": 28,
+    "word": "symphony",
+    "pos": "n.",
+    "zh": "交響樂；交響曲",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 2,
+      "token": 11,
+      "form": "symphony",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The symphony orchestra performed a beautiful rendition of the classical piece.",
+    "example_zh": "交響樂團演奏了優美的古典樂曲。"
+   },
+   {
+    "n": 29,
+    "word": "vinegar",
+    "pos": "n.",
+    "zh": "醋",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 19,
+      "form": "vinegar",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She added a splash of vinegar to enhance the flavor of the dish.",
+    "example_zh": "她加了一點醋，來增加這道菜的味道。"
+   }
+  ]
+ }
+}

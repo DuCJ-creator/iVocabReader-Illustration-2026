@@ -1,0 +1,659 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 11,
+  "code": "L4U11",
+  "title_en": "A Journey of Passion and Perseverance in Art",
+  "title_zh": "藝術中熱情與毅力的旅程",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Emma was an artistic painter known for her competitive spirit and her attention to details, especially in capturing vivid facial expressions in her paintings.",
+      "zh": "艾瑪是一位富有藝術氣息的畫家，以好勝心和注重細節聞名，尤其擅長在畫作中捕捉生動的臉部表情。"
+     },
+     {
+      "en": "She was grateful for the talent she possessed and always took the time to appreciate it.",
+      "zh": "她很感激自己擁有的天賦，也總是花時間欣賞這份天賦。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "In the initial stage of her career, Emma faced occasional setbacks, among which was a critical health issue that required surgery.",
+      "zh": "在事業的最初階段，艾瑪遇到了偶爾的挫折，其中包括一個需要動手術的危急健康問題。"
+     },
+     {
+      "en": "Also, while many admirers appreciated her unique artistic style, there were a few who tried to insult her work and protested against its being published.",
+      "zh": "此外，雖然許多仰慕者欣賞她獨特的藝術風格，卻也有少數人試圖侮辱她的作品，並抗議不讓作品出版。"
+     },
+     {
+      "en": "Despite these setbacks Emma remained strong-hearted and retained her positive attitude and gracious personality.",
+      "zh": "儘管遭遇這些挫折，艾瑪依然堅強，保有積極的態度和親切的個性。"
+     },
+     {
+      "en": "She was firmly opposed to the split in their opinions and continued to create beautiful art.",
+      "zh": "她堅決反對他們意見上的分裂，繼續創作美麗的藝術。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Accessing various art galleries, Emma was able to cement her place in the art world and fulfill her lifelong dream of showcasing her work to a wider audience.",
+      "zh": "透過接觸各家藝廊，艾瑪得以鞏固自己在藝術界的地位，並實現把作品展現給更多觀眾的畢生夢想。"
+     },
+     {
+      "en": "Emma's dedication and determination had hardened her resolve to succeed.",
+      "zh": "艾瑪的投入與決心，堅定了她成功的決意。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Emma's fame grew, and she was invited to attend an art convention.",
+      "zh": "艾瑪的名聲越來越響，她受邀參加一場藝術大會。"
+     },
+     {
+      "en": "To make a statement as an emerging artist she decided to wear a cape.",
+      "zh": "為了以新銳藝術家的身分表明態度，她決定披上一件斗篷。"
+     },
+     {
+      "en": "On the ferry to the venue she met the founder of an art gallery and they inspired each other.",
+      "zh": "在前往會場的渡輪上，她遇見了一家藝廊的創辦人，兩人互相啟發。"
+     },
+     {
+      "en": "The convention became a reunion of like-minded individuals who shared a deep attachment to the arts.",
+      "zh": "這場大會成了志同道合者的重聚，他們都對藝術有著深厚的情感。"
+     },
+     {
+      "en": "Emma’s painting, Herding on the Grassland, became the focus of the convention and reached a wider audience.",
+      "zh": "艾瑪的畫作《草原放牧》成了大會的焦點，也觸及了更廣大的觀眾。"
+     },
+     {
+      "en": "Gaining popularity and with the help of a salesperson, Emma’s artwork eventually climaxed.",
+      "zh": "隨著人氣上升，再加上銷售員的協助，艾瑪的藝術事業最終達到了頂點。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Emma's journey as an artistic painter serves as an inspiration to all aspiring artists, reminding them that with passion and perseverance, dreams can be turned into reality.",
+      "zh": "艾瑪身為藝術畫家的旅程，成了所有懷抱夢想的藝術家的靈感，提醒他們：只要有熱情和毅力，夢想就能成真。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "artistic",
+    "pos": "adj.",
+    "zh": "藝術的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "artistic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She had a natural artistic talent and created beautiful paintings.",
+    "example_zh": "她具有與生俱來的藝術天賦，創作出美麗的畫作。"
+   },
+   {
+    "n": 2,
+    "word": "competitive",
+    "pos": "adj.",
+    "zh": "競爭的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 8,
+      "form": "competitive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Graduates have to fight for jobs in a highly competitive market.",
+    "example_zh": "畢業生必須在競爭激烈的市場中爭取工作。"
+   },
+   {
+    "n": 3,
+    "word": "critical",
+    "pos": "adj.",
+    "zh": "緊要的；關鍵性的；危急的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 15,
+      "form": "critical",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The book received critical acclaim for its unique storytelling.",
+    "example_zh": "這本書因其獨特的說故事方式而獲得評論界的好評。"
+   },
+   {
+    "n": 4,
+    "word": "facial",
+    "pos": "adj.",
+    "zh": "臉的；面部的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 19,
+      "form": "facial",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She applied facial cream to keep her skin moisturized.",
+    "example_zh": "她塗了面霜，讓皮膚保持濕潤。"
+   },
+   {
+    "n": 5,
+    "word": "gracious",
+    "pos": "adj.",
+    "zh": "親切的；和藹的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 12,
+      "form": "gracious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was known for his gracious manners and polite demeanor.",
+    "example_zh": "他以彬彬有禮、舉止和善而聞名。"
+   },
+   {
+    "n": 6,
+    "word": "grateful",
+    "pos": "adj.",
+    "zh": "感謝的；感激的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 2,
+      "form": "grateful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "I am grateful for all the support I have received.",
+    "example_zh": "我很感激我得到的所有支持。"
+   },
+   {
+    "n": 7,
+    "word": "initial",
+    "pos": "adj.",
+    "zh": "開始的；最初的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "initial",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The initial phase of the project involved planning and research.",
+    "example_zh": "這個專案的最初階段包括規劃和研究。"
+   },
+   {
+    "n": 8,
+    "word": "occasional",
+    "pos": "adj.",
+    "zh": "偶爾的；非經常的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "occasional",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "We only meet on occasional weekends due to our busy schedules.",
+    "example_zh": "由於行程很忙，我們只是偶爾在週末見面。"
+   },
+   {
+    "n": 9,
+    "word": "access",
+    "pos": "v.",
+    "zh": "存取（資料）；使用；接近；到達",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 0,
+      "form": "Accessing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The software enables you to access the Internet in seconds.",
+    "example_zh": "這套軟體能讓你在幾秒內連上網路。"
+   },
+   {
+    "n": 10,
+    "word": "cement",
+    "pos": "v.",
+    "zh": "黏緊；黏牢",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 8,
+      "form": "cement",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The team worked together to cement their friendship, building a strong bond through shared experiences and mutual trust.",
+    "example_zh": "團隊共同努力鞏固友誼，透過分享經驗和互相信任，建立了牢固的連結。"
+   },
+   {
+    "n": 11,
+    "word": "climax",
+    "pos": "v.",
+    "zh": "使達到頂點（或高潮）",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 5,
+      "token": 12,
+      "form": "climaxed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The festival will climax on Sunday with a gala concert.",
+    "example_zh": "週日，音樂節將在一場盛大的音樂會中達到高潮。"
+   },
+   {
+    "n": 12,
+    "word": "fulfill",
+    "pos": "v.",
+    "zh": "履行（諾言等）",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 16,
+      "form": "fulfill",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He worked hard to fulfill his dreams and aspirations.",
+    "example_zh": "他努力工作，以實現自己的夢想和抱負。"
+   },
+   {
+    "n": 13,
+    "word": "harden",
+    "pos": "v.",
+    "zh": "使變硬；使變堅固",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "hardened",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The clay pottery hardened after being fired in the kiln.",
+    "example_zh": "陶器在窯裡燒製後變硬了。"
+   },
+   {
+    "n": 14,
+    "word": "herd",
+    "pos": "v.",
+    "zh": "放牧；向……移動",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 2,
+      "form": "Herding",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The shepherd skillfully herded the sheep toward the desired destination.",
+    "example_zh": "牧羊人熟練地把羊群趕向預定的目的地。"
+   },
+   {
+    "n": 15,
+    "word": "insult",
+    "pos": "v.",
+    "zh": "侮辱；羞辱",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 16,
+      "form": "insult",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It is not appropriate to insult others based on their appearance.",
+    "example_zh": "不宜以貌取人。"
+   },
+   {
+    "n": 16,
+    "word": "oppose",
+    "pos": "v.",
+    "zh": "反對",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 3,
+      "form": "opposed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They oppose the construction of the new highway due to environmental concerns.",
+    "example_zh": "出於對環境的擔憂，他們反對興建新的高速公路。"
+   },
+   {
+    "n": 17,
+    "word": "protest",
+    "pos": "v.",
+    "zh": "抗議；反對",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 20,
+      "form": "protested",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The citizens gathered to protest against government policies.",
+    "example_zh": "市民聚集起來，抗議政府的政策。"
+   },
+   {
+    "n": 18,
+    "word": "publish",
+    "pos": "v.",
+    "zh": "出版；發行；刊載",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 24,
+      "form": "published",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The author was excited to publish their first book.",
+    "example_zh": "作者很興奮能出版自己的第一本書。"
+   },
+   {
+    "n": 19,
+    "word": "retain",
+    "pos": "v.",
+    "zh": "保留；保持",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 7,
+      "form": "retained",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She tried to retain all the important information in her memory.",
+    "example_zh": "她盡量把重要的資訊都記在腦海裡。"
+   },
+   {
+    "n": 20,
+    "word": "attachment",
+    "pos": "n.",
+    "zh": "連接；安裝；附著；附屬物；附件；扣押；扣押令",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 12,
+      "form": "attachment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The email attachment contained an important document.",
+    "example_zh": "電子郵件附件裡有一份重要文件。"
+   },
+   {
+    "n": 21,
+    "word": "cape",
+    "pos": "n.",
+    "zh": "岬；海角；披肩；斗篷",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 13,
+      "form": "cape",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wore a cape to protect herself from the cold weather.",
+    "example_zh": "她披了一件斗篷，抵禦寒冷的天氣。"
+   },
+   {
+    "n": 22,
+    "word": "convention",
+    "pos": "n.",
+    "zh": "會議；大會",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 11,
+      "form": "convention",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The convention attracted participants from all over the world.",
+    "example_zh": "大會吸引了來自世界各地的與會者。"
+   },
+   {
+    "n": 23,
+    "word": "ferry",
+    "pos": "n.",
+    "zh": "渡輪",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 2,
+      "form": "ferry",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They took the ferry to cross the river.",
+    "example_zh": "他們搭渡輪過河。"
+   },
+   {
+    "n": 24,
+    "word": "founder",
+    "pos": "n.",
+    "zh": "創立者；奠基者",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 9,
+      "form": "founder",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He is the founder of a successful tech startup.",
+    "example_zh": "他是一家成功科技新創公司的創辦人。"
+   },
+   {
+    "n": 25,
+    "word": "reunion",
+    "pos": "n.",
+    "zh": "團聚；重聚",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 4,
+      "form": "reunion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The family had a joyful reunion after years of being apart.",
+    "example_zh": "分離多年後，一家人終於快樂重逢。"
+   },
+   {
+    "n": 26,
+    "word": "salesperson",
+    "pos": "n.",
+    "zh": "店員；售貨員",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 5,
+      "token": 8,
+      "form": "salesperson",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The salesperson provided excellent service to the customers.",
+    "example_zh": "銷售員為顧客提供了優良的服務。"
+   },
+   {
+    "n": 27,
+    "word": "split",
+    "pos": "n.",
+    "zh": "分裂；分割",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 6,
+      "form": "split",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There was a noticeable split in the group's opinion, with half of the members supporting one idea while the other half favored a different approach.",
+    "example_zh": "這個小組的意見有明顯分歧，一半成員支持一種想法，另一半則贊成另一種做法。"
+   },
+   {
+    "n": 28,
+    "word": "surgery",
+    "pos": "n.",
+    "zh": "（外科）手術",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 20,
+      "form": "surgery",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The patient underwent surgery to remove a tumor.",
+    "example_zh": "患者接受了切除腫瘤的手術。"
+   }
+  ]
+ }
+}

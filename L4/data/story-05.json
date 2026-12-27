@@ -1,0 +1,726 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 5,
+  "code": "L4U5",
+  "title_en": "Preserving Paradise",
+  "title_zh": "守護樂園",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Emily, a dependent and thorough person, had grown up in her village, which was known for its untouched and virgin landscapes.",
+      "zh": "艾蜜莉是一個依賴他人、做事徹底的人，她在自己的村莊長大，那裡以未受破壞、未經開發的景觀聞名。"
+     },
+     {
+      "en": "She particularly liked the golden hour when the sun would blink through the trees and cast a warm glow on everything it touched.",
+      "zh": "她特別喜歡黃金時刻，陽光穿過樹木閃爍，在它觸及的一切上灑下溫暖的光輝。"
+     },
+     {
+      "en": "Also, instead of mowing her backyard, Emily preferred to wander off into the wilderness, exploring the hidden paths and secret corners of the valley.",
+      "zh": "此外，艾蜜莉不修剪後院的草，反而喜歡漫步到荒野中，探索山谷裡隱藏的小徑和祕密角落。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "However, one day, as Emily was walking along the riverbank, she noticed that the water had started to foam, indicating some sort of pollution.",
+      "zh": "然而，有一天，艾蜜莉沿著河岸散步時，注意到河水開始起泡沫，顯示有某種污染。"
+     },
+     {
+      "en": "She soon realized that civilization seemed to have begun to endanger the natural beauty that surrounded her.",
+      "zh": "她很快意識到，文明似乎已開始危害她周遭的自然之美。"
+     },
+     {
+      "en": "Concerned, she hastened back to the village to inform the local authorities.",
+      "zh": "憂心忡忡的她匆匆趕回村莊，通知地方當局。"
+     },
+     {
+      "en": "The village council soon called for a meeting.",
+      "zh": "村議會很快召開了一場會議。"
+     },
+     {
+      "en": "Emily proposed organizing a community labor day, when everyone would come together to clean up the river and its surroundings.",
+      "zh": "艾蜜莉提議舉辦社區勞動日，讓大家齊聚一堂，清理河流及其周邊環境。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The plan was met with enthusiasm and support.",
+      "zh": "這個計畫獲得了熱烈的支持。"
+     },
+     {
+      "en": "After that, on each community labor day, the villagers gathered at the riverbank, armed with gloves, buckets, and determination.",
+      "zh": "從那以後，每個社區勞動日，村民們都帶著手套、水桶和決心聚集在河岸邊。"
+     },
+     {
+      "en": "They worked tirelessly, removing the debris and restoring the river to its former beauty.",
+      "zh": "他們孜孜不倦地工作，清除廢棄物，讓河流恢復昔日的美麗。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Inspired by the success of their labor, the villagers took a step further.",
+      "zh": "受到勞動成果的鼓舞，村民們又向前邁進了一步。"
+     },
+     {
+      "en": "They launched an educational campaign, teaching people about the importance of environmental conservation.",
+      "zh": "他們發起了一場教育宣導活動，教導人們環境保育的重要性。"
+     },
+     {
+      "en": "As the months went by, the village witnessed a remarkable change.",
+      "zh": "隨著幾個月過去，村莊見證了顯著的改變。"
+     },
+     {
+      "en": "The river, soggy with damp and stinking of pollution was now full with life, and the air smelled fresh and clean.",
+      "zh": "曾經因潮濕而泥濘、散發污染臭味的河流，如今充滿了生機，空氣聞起來清新乾淨。"
+     },
+     {
+      "en": "The villagers’ selfless actions were fueled by a sense of fulfillment and equality.",
+      "zh": "村民們的無私行動，源於成就感與平等感所驅動。"
+     },
+     {
+      "en": "Their hard work served as a guarantee for a better future for generations to come.",
+      "zh": "他們的辛勤付出，為子孫後代更美好的未來提供了保證。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Emily's dedication and hard work caught the attention of a renowned publisher, who not only shared her stories in the news digest section of the national paper but also offered her the opportunity to write a book about her experiences.",
+      "zh": "艾蜜莉的投入與努力引起了一位知名出版商的注意，他不僅在全國性報紙的新聞摘要專欄分享她的故事，還給她機會寫一本關於自己經歷的書。"
+     },
+     {
+      "en": "Emily accepted the offer as she knew that her words had the power to inspire others to take action.",
+      "zh": "艾蜜莉接受了這個機會，因為她知道自己的文字有力量鼓舞他人採取行動。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The book was an instant success and began to orbit through the literary world.",
+      "zh": "這本書立刻大獲成功，開始在文學界流傳開來。"
+     },
+     {
+      "en": "One of her secrets to success was using critical remarks about pollution as a hook.",
+      "zh": "她成功的祕訣之一，是利用對污染的批判言論作為吸引讀者的鉤子。"
+     },
+     {
+      "en": "With vivid descriptions of the natural beauty of her village, Emily attracted a vast number of readers.",
+      "zh": "憑藉對村莊自然之美的生動描寫，艾蜜莉吸引了大量的讀者。"
+     },
+     {
+      "en": "It even caught the attention of a filmmaker, who emailed Emily with the plan to turn her story into a cinema masterpiece.",
+      "zh": "它甚至引起了一位電影工作者的注意，他寄電子郵件給艾蜜莉，計畫把她的故事拍成電影傑作。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Emily's journey from a concerned villager to a celebrated author and environmental activist was an incident that changed her life forever.",
+      "zh": "艾蜜莉從一位憂心的村民，成為備受讚譽的作家與環保行動者，這段旅程是改變她一生的事件。"
+     },
+     {
+      "en": "She realized that even the smallest actions could have a profound impact.",
+      "zh": "她領悟到，即使是最微小的行動，也能帶來深遠的影響。"
+     },
+     {
+      "en": "With each step she took, she helped the world inch closer to a future where the pace of progress would be balanced with the preservation of nature.",
+      "zh": "她踏出的每一步，都幫助世界更接近一個進步步調與自然保育取得平衡的未來。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "As Emily reflected on her journey, she couldn't help but marvel at how a single refusal to accept the status quo had led to a chain reaction of positive change.",
+      "zh": "艾蜜莉回顧自己的旅程時，不禁驚嘆：單單一次拒絕接受現狀，竟引發了一連串正面的改變。"
+     },
+     {
+      "en": "Largely due to her determination and refusal of resignation in the face of difficulty, Emily helped create a future where every individual had the opportunity to witness the beauty of a world untouched by harm.",
+      "zh": "主要由於她的決心，以及面對困難時拒絕認輸，艾蜜莉幫助創造了一個未來，讓每個人都有機會見證一個未受傷害的世界之美。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "dependent",
+    "pos": "adj.",
+    "zh": "依靠的;依賴的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 2,
+      "form": "dependent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He is dependent on his parents for financial support.",
+    "example_zh": "他在經濟上依賴父母。"
+   },
+   {
+    "n": 2,
+    "word": "thorough",
+    "pos": "adj.",
+    "zh": "徹底的;完全的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "thorough",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She conducted a thorough investigation to gather all the necessary evidence.",
+    "example_zh": "她進行了徹底的調查以收集所有必要的證據。"
+   },
+   {
+    "n": 3,
+    "word": "virgin",
+    "pos": "adj.",
+    "zh": "未玷污的;未開發的;貞潔的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 19,
+      "form": "virgin",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The isolated island remained untouched, a virgin land waiting to be explored.",
+    "example_zh": "孤島完好無損，是一片等待探索的處女地。"
+   },
+   {
+    "n": 4,
+    "word": "blink",
+    "pos": "v.",
+    "zh": "眨眼睛;閃爍",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 10,
+      "form": "blink",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He blinked his eyes rapidly to clear his vision.",
+    "example_zh": "他飛快地眨了眨眼睛，好讓視線變得清晰。"
+   },
+   {
+    "n": 5,
+    "word": "email",
+    "pos": "v.n.",
+    "zh": "electronic mail (發)電子郵件",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 9,
+      "form": "emailed",
+      "occurrence": 1,
+      "pos": "v.n."
+     }
+    ],
+    "example_en": "She emailed her colleague to discuss the project.",
+    "example_zh": "她給她的同事發了一封電子郵件來討論這個專案。"
+   },
+   {
+    "n": 6,
+    "word": "endanger",
+    "pos": "v.",
+    "zh": "危及;使遭到危險",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 10,
+      "form": "endanger",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The construction work endangered the lives of nearby residents.",
+    "example_zh": "施工工作危及附近居民的生命安全。"
+   },
+   {
+    "n": 7,
+    "word": "foam",
+    "pos": "v.",
+    "zh": "起泡沫",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 18,
+      "form": "foam",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The waves crashed against the shore, foaming and splashing.",
+    "example_zh": "海浪拍打著海岸，濺起泡沫與水花。"
+   },
+   {
+    "n": 8,
+    "word": "hasten",
+    "pos": "v.",
+    "zh": "催促;加速;趕緊",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 2,
+      "form": "hastened",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He hastened to finish his work before the deadline.",
+    "example_zh": "他趕緊在截止日期前完成工作。"
+   },
+   {
+    "n": 9,
+    "word": "labor",
+    "pos": "v.",
+    "zh": "勞動;努力 (美式拼寫)",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 5,
+      "form": "labor",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She labored all night to finish her research paper.",
+    "example_zh": "她整夜努力完成她的研究論文。"
+   },
+   {
+    "n": 10,
+    "word": "launch",
+    "pos": "v.",
+    "zh": "發射;開始",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "launched",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company planned to launch its new product next month.",
+    "example_zh": "公司計畫下個月推出新產品。"
+   },
+   {
+    "n": 11,
+    "word": "mow",
+    "pos": "v.",
+    "zh": "刈(草坪等)上的草",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 3,
+      "form": "mowing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He mowed the grass in the backyard to keep it tidy.",
+    "example_zh": "他修剪後院的草以保持整潔。"
+   },
+   {
+    "n": 12,
+    "word": "orbit",
+    "pos": "v.",
+    "zh": "繞軌道運行",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 9,
+      "form": "orbit",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The satellite is designed to orbit the Earth.",
+    "example_zh": "這顆衛星被設計成繞地球運行。"
+   },
+   {
+    "n": 13,
+    "word": "witness",
+    "pos": "v.",
+    "zh": "目擊;為...作證",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 7,
+      "form": "witnessed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She witnessed the accident and provided a detailed account to the police.",
+    "example_zh": "她目睹了這起事故，並向警方提供了詳細的描述。"
+   },
+   {
+    "n": 14,
+    "word": "largely",
+    "pos": "adv.",
+    "zh": "大部分;主要地;大量地",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 1,
+      "token": 0,
+      "form": "Largely",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Largely, the event was a success, with positive feedback from attendees.",
+    "example_zh": "在很大程度上，活動取得了成功，得到了與會者的積極反饋。"
+   },
+   {
+    "n": 15,
+    "word": "cinema",
+    "pos": "n.",
+    "zh": "電影院;電影;電影業",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 20,
+      "form": "cinema",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They went to the cinema to watch the latest blockbuster movie.",
+    "example_zh": "他們去電影院看最新的賣座電影。"
+   },
+   {
+    "n": 16,
+    "word": "damp",
+    "pos": "n.",
+    "zh": "濕氣;潮濕",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 4,
+      "form": "damp",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The basement had a musty smell due to the damp caused by a water leak.",
+    "example_zh": "地下室因漏水而潮濕，散發著一股霉味。"
+   },
+   {
+    "n": 17,
+    "word": "digest",
+    "pos": "n.",
+    "zh": "摘要;文摘",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 21,
+      "form": "digest",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I read a daily news digest that summarizes the major headlines from around the world.",
+    "example_zh": "我讀了一份每日新聞摘要，其中總結了世界各地的主要頭條新聞。"
+   },
+   {
+    "n": 18,
+    "word": "equality",
+    "pos": "n.",
+    "zh": "相等;平等",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 12,
+      "form": "equality",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The organization advocates for equality and social justice.",
+    "example_zh": "該組織倡導平等和社會正義。"
+   },
+   {
+    "n": 19,
+    "word": "fulfillment",
+    "pos": "n.",
+    "zh": "完成;履行;實現;成就 (感) (美式拼寫)",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 10,
+      "form": "fulfillment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Finding fulfillment in her career was her ultimate goal.",
+    "example_zh": "在她的職業生涯中找到成就感是她的最終目標。"
+   },
+   {
+    "n": 20,
+    "word": "guarantee",
+    "pos": "n.",
+    "zh": "保證;保證書",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 5,
+      "token": 6,
+      "form": "guarantee",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The company provided a guarantee for their products' quality and performance.",
+    "example_zh": "該公司為其產品的品質和效能提供了保證。"
+   },
+   {
+    "n": 21,
+    "word": "hook",
+    "pos": "n.",
+    "zh": "鉤;掛鉤",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 14,
+      "form": "hook",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He caught a fish using a hook attached to his fishing rod.",
+    "example_zh": "他用釣竿上的魚鉤釣到了一條魚。"
+   },
+   {
+    "n": 22,
+    "word": "incident",
+    "pos": "n.",
+    "zh": "事件;事變",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 15,
+      "form": "incident",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The incident caused a stir and drew media attention.",
+    "example_zh": "事件引起轟動，引起媒體關注。"
+   },
+   {
+    "n": 23,
+    "word": "launch",
+    "pos": "n.",
+    "zh": "(船的)下水;發射",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "launched",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The rocket launch was a success, propelling the spacecraft into space.",
+    "example_zh": "火箭發射成功，將飛船送入太空。"
+   },
+   {
+    "n": 24,
+    "word": "pace",
+    "pos": "n.",
+    "zh": "步速;速度;進度",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 2,
+      "token": 16,
+      "form": "pace",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They walked at a brisk pace to reach their destination on time.",
+    "example_zh": "他們邁著輕快的步伐，準時到達目的地。"
+   },
+   {
+    "n": 25,
+    "word": "publisher",
+    "pos": "n.",
+    "zh": "出版商",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 11,
+      "form": "publisher",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The publisher rejected her manuscript, much to her disappointment.",
+    "example_zh": "出版商拒絕了她的手稿，這讓她非常失望。"
+   },
+   {
+    "n": 26,
+    "word": "refusal",
+    "pos": "n.",
+    "zh": "拒絕",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 15,
+      "form": "refusal",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His refusal to discuss the matter is very annoying.",
+    "example_zh": "他拒絕討論此事非常令人惱火。"
+   },
+   {
+    "n": 27,
+    "word": "remark",
+    "pos": "n.",
+    "zh": "言辭;談論;評論",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 9,
+      "form": "remarks",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His remark sparked a heated discussion among the group.",
+    "example_zh": "他的話引發了群組裡的熱烈討論。"
+   },
+   {
+    "n": 28,
+    "word": "resignation",
+    "pos": "n.",
+    "zh": "辭職;放棄",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 1,
+      "token": 8,
+      "form": "resignation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He submitted his resignation and left the company.",
+    "example_zh": "他遞交了辭呈，離開了公司。"
+   }
+  ]
+ }
+}

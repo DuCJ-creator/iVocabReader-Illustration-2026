@@ -1,0 +1,853 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 8,
+  "code": "L4U8",
+  "title_en": "The Accidental Doctor",
+  "title_zh": "意外的醫生",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "One day, a small village unexpectedly welcomed a distinguished doctor, a surgeon to be more specific, named Dr. Anderson.",
+      "zh": "有一天，一座小村莊意外迎來了一位傑出的醫生，更確切地說，是一位名叫安德森醫生的外科醫生。"
+     },
+     {
+      "en": "The village had been facing a dreadful outbreak of a contagious disease.",
+      "zh": "村莊一直面臨一場可怕的傳染病爆發。"
+     },
+     {
+      "en": "The disease was so horrible, villagers dreaded leaving their homes because they were afraid they would get it.",
+      "zh": "這種疾病非常恐怖，村民們害怕離開家門，因為擔心自己會染上。"
+     },
+     {
+      "en": "Despite his accidental arrival in the village, Dr. Anderson quickly became a magnetic figure in the community.",
+      "zh": "儘管安德森醫生是意外來到村莊，他很快就成了社區中極具吸引力的人物。"
+     },
+     {
+      "en": "He abandoned his own comfort to attend to the needs of his patients.",
+      "zh": "他放棄自己的舒適生活，照顧病人的需求。"
+     },
+     {
+      "en": "The villagers attached themselves to him, seeking his expert advice and care.",
+      "zh": "村民們依附著他，尋求他的專業建議與照護。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "To contain the disease, Dr. Anderson directed the villagers like a conductor direct’s their orchestra.",
+      "zh": "為了控制疾病，安德森醫生像指揮家指揮管弦樂團一樣指揮村民。"
+     },
+     {
+      "en": "When he saw villagers gathering around or dozing off in public from being exhausted by their daily chores, Dr. Anderson would instantly discipline them.",
+      "zh": "當他看到村民聚集在一起，或因日常雜務疲憊不堪而在公共場合打瞌睡時，安德森醫生會立刻管教他們。"
+     },
+     {
+      "en": "He forbid any unnecessary gatherings and forecasted the potential consequences if precautions were not taken seriously.",
+      "zh": "他禁止一切不必要的聚集，並預測如果不認真採取預防措施，將會有什麼後果。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The village had limited resources and a meager allowance for medical supplies.",
+      "zh": "村莊資源有限，醫療用品的經費也很微薄。"
+     },
+     {
+      "en": "Dr. Anderson, being a resourceful man, used his capacity to make the most of what was available.",
+      "zh": "安德森醫生是個足智多謀的人，運用自己的能力善用現有的一切。"
+     },
+     {
+      "en": "He even devised medical tools from old things like screwdrivers and sleighs, which became a primitive but effective part of his medical toolkit.",
+      "zh": "他甚至用螺絲起子和雪橇等舊東西設計出醫療工具，這些成了他醫療工具組中原始但有效的部分。"
+     },
+     {
+      "en": "His work was effective and the disease was being gradually crushed.",
+      "zh": "他的工作很有效，疾病正逐漸被擊退。"
+     },
+     {
+      "en": "The dread among the villagers also gradually disappeared.",
+      "zh": "村民們的恐懼也逐漸消失。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Dr. Anderson had only intended to temporarily help the village in its time of need.",
+      "zh": "安德森醫生原本只打算在村莊有需要時暫時幫忙。"
+     },
+     {
+      "en": "However, as time passed, his bond with the villagers intensified, and he had become an integral part of the community.",
+      "zh": "然而，隨著時間過去，他與村民的情感連結日益加深，他已成為社區不可或缺的一部分。"
+     },
+     {
+      "en": "With a heavy heart, Dr. Anderson decided to resign from his prestigious position at the city hospital and resolved to dedicate his life to serving the village with his learning.",
+      "zh": "安德森醫生懷著沉重的心情，決定辭去他在市立醫院的崇高職位，並下定決心用自己的學識終身服務這個村莊。"
+     },
+     {
+      "en": "After making up his mind, Dr. Anderson initialed his resignation letter and permanently moved to the village.",
+      "zh": "下定決心後，安德森醫生在辭職信上簽了姓名縮寫，永久搬到了村莊。"
+     },
+     {
+      "en": "The villagers expressed their gratitude with heartfelt greetings.",
+      "zh": "村民們以真摯的問候表達感激。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Years went by, and the village thrived under Dr. Anderson's care.",
+      "zh": "多年過去，村莊在安德森醫生的照護下蓬勃發展。"
+     },
+     {
+      "en": "The clash of illnesses was met with the doctor's unwavering determination to heal.",
+      "zh": "疾病的衝擊，遇上了醫生堅定不移的治癒決心。"
+     },
+     {
+      "en": "In his later years, Dr. Anderson would often sit outside with his telescope observing the stars and reflecting on his journey and the impact he had made.",
+      "zh": "晚年時，安德森醫生常坐在戶外，用望遠鏡觀察星星，反思自己的旅程和他所帶來的影響。"
+     },
+     {
+      "en": "He realized that love and compassion had been the driving forces behind his success.",
+      "zh": "他領悟到，愛與慈悲一直是他成功背後的驅動力。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As he shared his experiences in medical conferences, Dr. Anderson would end his speeches with a famous quotation as comments: \"No matter how distinguished or accomplished we may be, it is our ability to abandon selfish pursuits and attach ourselves to the needs of others that truly defines us.\" This served as a universal reminder that sometimes, the most extraordinary journeys began with selflessness.",
+      "zh": "安德森醫生在醫學會議上分享經驗時，常以一句名言作為結語：「無論我們多麼傑出或有成就，真正定義我們的，是我們放棄自私追求、投身他人需求的能力。」這成了一個普世的提醒：有時候，最非凡的旅程始於無私。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "accidental",
+    "pos": "adj.",
+    "zh": "偶然的;意外的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 2,
+      "form": "accidental",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The broken vase was an accidental result of their rough play.",
+    "example_zh": "破花瓶是他們粗暴玩弄的意外結果。"
+   },
+   {
+    "n": 2,
+    "word": "distinguished",
+    "pos": "adj.",
+    "zh": "卓越的;著名的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 23,
+      "form": "distinguished",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was a distinguished professor with many accomplishments.",
+    "example_zh": "他是一位傑出的教授，有許多成就。"
+   },
+   {
+    "n": 3,
+    "word": "magnetic",
+    "pos": "adj.",
+    "zh": "磁鐵的;磁性的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 12,
+      "form": "magnetic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The magnetic force pulled the metal object towards it.",
+    "example_zh": "磁力將金屬物體拉向它。"
+   },
+   {
+    "n": 4,
+    "word": "primitive",
+    "pos": "adj.",
+    "zh": "原始的;遠古的;早期的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 15,
+      "form": "primitive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The cave paintings revealed insights into primitive human culture.",
+    "example_zh": "洞穴壁畫揭示了對原始人類文化的洞察力。"
+   },
+   {
+    "n": 5,
+    "word": "universal",
+    "pos": "adj.",
+    "zh": "宇宙的;通用的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 53,
+      "form": "universal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The concept of time is considered universal across different cultures.",
+    "example_zh": "時間的概念在不同文化中被認為是普遍的。"
+   },
+   {
+    "n": 6,
+    "word": "abandon",
+    "pos": "v.",
+    "zh": "放棄",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 4,
+      "token": 1,
+      "form": "abandoned",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to abandon the old project and start fresh.",
+    "example_zh": "他們決定放棄舊專案，重新開始。"
+   },
+   {
+    "n": 7,
+    "word": "attach",
+    "pos": "v.",
+    "zh": "裝上;貼上;使附屬",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 5,
+      "token": 2,
+      "form": "attached",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please attach the document to your email before sending it.",
+    "example_zh": "請在發送前將文件附加到您的電子郵件中。"
+   },
+   {
+    "n": 8,
+    "word": "crush",
+    "pos": "v.",
+    "zh": "壓碎;壓壞",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 10,
+      "form": "crushed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The heavy object fell and crushed the fragile glass beneath it.",
+    "example_zh": "重物墜落，壓碎了下方易碎的玻璃。"
+   },
+   {
+    "n": 9,
+    "word": "devise",
+    "pos": "v.",
+    "zh": "設計;發明",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "devised",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She devised a clever plan to solve the problem.",
+    "example_zh": "她設計了一個聰明的計畫來解決這個問題。"
+   },
+   {
+    "n": 10,
+    "word": "discipline",
+    "pos": "v.",
+    "zh": "懲戒",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 22,
+      "form": "discipline",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The coach disciplined the team by implementing strict training routines.",
+    "example_zh": "教練透過嚴格的訓練程序來約束球隊。"
+   },
+   {
+    "n": 11,
+    "word": "doze",
+    "pos": "v.",
+    "zh": "打瞌睡;打盹",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 7,
+      "form": "dozing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "After a long day, he dozed off on the couch.",
+    "example_zh": "經過漫長的一天，他在沙發上打瞌睡。"
+   },
+   {
+    "n": 12,
+    "word": "dread",
+    "pos": "v.",
+    "zh": "懼怕;擔心",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 6,
+      "form": "dreadful",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She dreaded the upcoming exam, feeling a knot of anxiety in her stomach.",
+    "example_zh": "她對即將到來的考試感到恐懼，感到胃裡一陣焦慮。"
+   },
+   {
+    "n": 13,
+    "word": "exhaust",
+    "pos": "v.",
+    "zh": "使精疲力盡",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 13,
+      "form": "exhausted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The exhausting workout left him tired and drained.",
+    "example_zh": "令人筋疲力盡的鍛煉讓他疲憊不堪。"
+   },
+   {
+    "n": 14,
+    "word": "forbid",
+    "pos": "v.",
+    "zh": "禁止;不許",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 1,
+      "form": "forbid",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They forbid their children from watching too much TV.",
+    "example_zh": "他們禁止他們的孩子看太多電視。"
+   },
+   {
+    "n": 15,
+    "word": "forecast",
+    "pos": "v.",
+    "zh": "預測",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 6,
+      "form": "forecasted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The meteorologist carefully analyzed the data and forecasted that tomorrow's weather would be sunny.",
+    "example_zh": "氣象學家仔細分析了資料，預測明天天氣晴。"
+   },
+   {
+    "n": 16,
+    "word": "initial",
+    "pos": "v.",
+    "zh": "簽姓名的首字母於;草簽",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 7,
+      "form": "initialed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She initialed each page of the document to indicate her approval and acknowledgment of its contents.",
+    "example_zh": "她在文件的每一頁上簽了名字，以表明她批准並承認其內容。"
+   },
+   {
+    "n": 17,
+    "word": "intend",
+    "pos": "v.",
+    "zh": "想要;打算",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 4,
+      "form": "intended",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She intended to finish the book by the end of the week.",
+    "example_zh": "她打算在本週末完成這本書。"
+   },
+   {
+    "n": 18,
+    "word": "intensify",
+    "pos": "v.",
+    "zh": "加強;增強",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 9,
+      "form": "intensified",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The argument between the two friends intensified as they disagreed.",
+    "example_zh": "兩個朋友之間的爭論因意見不合而愈演愈烈。"
+   },
+   {
+    "n": 19,
+    "word": "reflect",
+    "pos": "v.",
+    "zh": "反射;照出;映出",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 17,
+      "form": "reflecting",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He took a moment to reflect on his past experiences.",
+    "example_zh": "他花了一點時間反思自己過去的經歷。"
+   },
+   {
+    "n": 20,
+    "word": "resign",
+    "pos": "v.",
+    "zh": "放棄;辭去",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 8,
+      "form": "resign",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He made the difficult decision to resign from his job.",
+    "example_zh": "他做出了辭去工作的艱難決定。"
+   },
+   {
+    "n": 21,
+    "word": "resolve",
+    "pos": "v.",
+    "zh": "解決;解答;使分解",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 18,
+      "form": "resolved",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She resolved to work harder and achieve her goals.",
+    "example_zh": "她決心更加努力地工作並實現她的目標。"
+   },
+   {
+    "n": 22,
+    "word": "despite",
+    "pos": "prep.",
+    "zh": "不管;儘管;任憑",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 0,
+      "form": "Despite",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "Despite the rain, they went ahead with their outdoor plans.",
+    "example_zh": "儘管下雨，他們還是繼續進行戶外活動。"
+   },
+   {
+    "n": 23,
+    "word": "allowance",
+    "pos": "n.",
+    "zh": "津貼;零用錢",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 8,
+      "form": "allowance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He received a monthly allowance from his parents.",
+    "example_zh": "他每月從父母那裡領取零用錢。"
+   },
+   {
+    "n": 24,
+    "word": "capacity",
+    "pos": "n.",
+    "zh": "容量;容積",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 8,
+      "form": "capacity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The stadium has a seating capacity of 50,000 spectators.",
+    "example_zh": "該體育場可容納 50,000 名觀眾。"
+   },
+   {
+    "n": 25,
+    "word": "clash",
+    "pos": "n.",
+    "zh": "碰撞聲;鏗鏘聲",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 1,
+      "form": "clash",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The clash between the two teams resulted in a heated argument.",
+    "example_zh": "兩支球隊之間的衝突導致了激烈的爭論。"
+   },
+   {
+    "n": 26,
+    "word": "comment",
+    "pos": "n.",
+    "zh": "評論",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 19,
+      "form": "comments",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She made a comment about the situation during the meeting.",
+    "example_zh": "她在會議期間對情況發表了評論。"
+   },
+   {
+    "n": 27,
+    "word": "conductor",
+    "pos": "n.",
+    "zh": "指揮;列車長;檢票員;導體",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 11,
+      "form": "conductor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The conductor led the orchestra with great skill.",
+    "example_zh": "指揮以高超的技巧帶領樂團。"
+   },
+   {
+    "n": 28,
+    "word": "doctor",
+    "pos": "n.",
+    "zh": "醫生",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "doctor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He visited the doctor to get a check-up on his health.",
+    "example_zh": "他去看醫生檢查他的健康狀況。"
+   },
+   {
+    "n": 29,
+    "word": "dread",
+    "pos": "n.",
+    "zh": "畏懼;恐怖",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 1,
+      "form": "dread",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The feeling of dread washed over him as he opened the email.",
+    "example_zh": "當他打開郵件時，恐懼的感覺湧上心頭。"
+   },
+   {
+    "n": 30,
+    "word": "greeting",
+    "pos": "n.",
+    "zh": "問候;迎接;招呼;賀詞;問候語",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 7,
+      "form": "greetings",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They exchanged warm greetings upon meeting each other.",
+    "example_zh": "他們一見面就熱情地問候。"
+   },
+   {
+    "n": 31,
+    "word": "learning",
+    "pos": "n.",
+    "zh": "學習;學問;學識",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 29,
+      "form": "learning",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Continuous learning is essential for personal growth.",
+    "example_zh": "持續學習對個人成長至關重要。"
+   },
+   {
+    "n": 32,
+    "word": "quotation",
+    "pos": "n.",
+    "zh": "引用;引證;引文",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 17,
+      "form": "quotation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She included a famous quotation in her presentation.",
+    "example_zh": "她在演講中引用了一句名言。"
+   },
+   {
+    "n": 33,
+    "word": "screwdriver",
+    "pos": "n.",
+    "zh": "螺絲刀;螺絲起子",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 9,
+      "form": "screwdrivers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used a screwdriver to tighten the loose screw.",
+    "example_zh": "他用螺絲刀擰緊鬆動的螺絲。"
+   },
+   {
+    "n": 34,
+    "word": "sleigh",
+    "pos": "n.",
+    "zh": "(輕便) 雪橇",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 11,
+      "form": "sleighs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They rode in a sleigh through the snowy landscape.",
+    "example_zh": "他們乘坐雪橇穿過白雪皚皚的風景。"
+   },
+   {
+    "n": 35,
+    "word": "surgeon",
+    "pos": "n.",
+    "zh": "外科醫生",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 11,
+      "form": "surgeon",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The surgeon performed a delicate operation on the patient.",
+    "example_zh": "外科醫生對病人進行了精細的手術。"
+   },
+   {
+    "n": 36,
+    "word": "telescope",
+    "pos": "n.",
+    "zh": "望遠鏡",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 12,
+      "form": "telescope",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used a telescope to observe the stars in the night sky.",
+    "example_zh": "他用望遠鏡觀察夜空中的星星。"
+   },
+   {
+    "n": 37,
+    "word": "usage",
+    "pos": "n.",
+    "zh": "使用;用法",
+    "marks": [],
+    "example_en": "The proper usage of language is important for effective communication.",
+    "example_zh": "正確使用語言對於有效的溝通很重要。"
+   }
+  ]
+ }
+}

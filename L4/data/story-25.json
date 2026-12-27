@@ -1,0 +1,722 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 25,
+  "code": "L4U25",
+  "title_en": "Passion, Determination, and Innovation",
+  "title_zh": "熱情、決心與創新",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Emily was an outstanding economist.",
+      "zh": "艾蜜莉是一位傑出的經濟學者。"
+     },
+     {
+      "en": "At the same time, she also had a vital passion for the world of electronics.",
+      "zh": "同時，她對電子學的世界也有著強烈的熱情。"
+     },
+     {
+      "en": "Her emotional attachment to both economy and technology was something to behold, as she believed that the combination of these two fields held the key to a hopeful future.",
+      "zh": "她對經濟與科技兩者的情感依附令人驚嘆，因為她相信這兩個領域的結合，掌握著充滿希望的未來的關鍵。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Emily's most prized possession was her portable computer, filled with all her imaginative ideas.",
+      "zh": "艾蜜莉最珍貴的財產是她的攜帶式電腦，裡面裝滿了她富有想像力的點子。"
+     },
+     {
+      "en": "She also had everything, from cords to gadgets, to conquer any obstacle that came her way.",
+      "zh": "她也擁有一切裝備，從電線到小裝置，應有盡有，足以克服路上遇到的任何障礙。"
+     },
+     {
+      "en": "Her website showcased her vast knowledge and expertise in the field.",
+      "zh": "她的網站展現了她在這個領域廣博的知識與專業。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, Emily had a glimpse into her future.",
+      "zh": "有一天，艾蜜莉瞥見了自己的未來。"
+     },
+     {
+      "en": "She stumbled upon an opportunity to bond with a group of like-minded individuals who shared her passion for electronics.",
+      "zh": "她偶然得到一個機會，與一群和她一樣熱愛電子學的志同道合者建立連結。"
+     },
+     {
+      "en": "Together, they planned to create an online platform geared toward technology lovers that would revolutionize the industry.",
+      "zh": "他們一起計畫打造一個專為科技愛好者設計的線上平台，徹底改變這個產業。"
+     },
+     {
+      "en": "The prospect of such a venture filled her with excitement and motivation.",
+      "zh": "這個事業的前景讓她充滿興奮與動力。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The path to success was not without its challenges.",
+      "zh": "通往成功的道路並非沒有挑戰。"
+     },
+     {
+      "en": "The team faced numerous obstacles and setbacks, including financial struggles that threatened to bankrupt their dreams.",
+      "zh": "團隊面臨許多障礙與挫折，包括威脅要讓他們的夢想破產的財務困境。"
+     },
+     {
+      "en": "But Emily was not one to give up easily.",
+      "zh": "但艾蜜莉不是輕易放棄的人。"
+     },
+     {
+      "en": "She, together with her team, got back on track and shifted their pace whenever necessary.",
+      "zh": "她和團隊一起重回正軌，在必要時調整步調。"
+     },
+     {
+      "en": "Emily knew that with enough determination and perseverance, they could overcome any hurdle.",
+      "zh": "艾蜜莉知道，只要有足夠的決心與毅力，他們就能克服任何難關。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Working leisurely, the team overcame a series of flunks, but slowly began to make progress.",
+      "zh": "團隊從容不迫地工作，克服了一連串的失敗，慢慢開始取得進展。"
+     },
+     {
+      "en": "They sought the advice of experts, enlisted the help of enforcement agencies to protect their intellectual property, and leveraged their network to secure funding.",
+      "zh": "他們尋求專家的建議，請執法機關協助保護他們的智慧財產，並運用人脈取得資金。"
+     },
+     {
+      "en": "Each step was precise and calculated, ensuring they were on the right track.",
+      "zh": "每一步都精確而經過計算，確保他們走在正確的軌道上。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As the project neared completion, Emily couldn't help but feel a sense of pride and accomplishment.",
+      "zh": "當計畫接近完成時，艾蜜莉忍不住感到自豪與成就感。"
+     },
+     {
+      "en": "To reward herself, counter to her teams suggestions, Emily went on a singular backpacking trip, which would finally provide her a chance to live without haste.",
+      "zh": "為了獎勵自己，艾蜜莉不顧團隊的建議，獨自踏上了一趟背包旅行，這終於讓她有機會過一段不匆忙的生活。"
+     },
+     {
+      "en": "During her trip, her accent amused the locals, and the locals’ entertained her as well.",
+      "zh": "旅途中，她的口音逗樂了當地人，當地人的口音也讓她覺得有趣。"
+     },
+     {
+      "en": "She had a very good time.",
+      "zh": "她玩得非常開心。"
+     },
+     {
+      "en": "On her trip back, she bought back some souvenirs for all of her team members.",
+      "zh": "回程時，她買了一些紀念品帶回來給所有團隊成員。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the end, Emily and her team proved that with passion, determination, and an imaginative spirit, anything is possible.",
+      "zh": "最後，艾蜜莉和她的團隊證明，只要有熱情、決心與富有想像力的精神，任何事都有可能。"
+     },
+     {
+      "en": "They had conquered their fears and turned their dreams into reality.",
+      "zh": "他們克服了恐懼，把夢想變成現實。"
+     },
+     {
+      "en": "Their story was not just of success, but also a testament to the power of innovation and the human spirit.",
+      "zh": "他們的故事不只是成功的故事，也是創新與人類精神力量的證明。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "emotional",
+    "pos": "adj.",
+    "zh": "易動情的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 1,
+      "form": "emotional",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The movie was very emotional and brought tears to my eyes.",
+    "example_zh": "這部電影非常情緒化，讓我熱淚盈眶。"
+   },
+   {
+    "n": 2,
+    "word": "hopeful",
+    "pos": "adj.",
+    "zh": "抱有希望的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 27,
+      "form": "hopeful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Despite the challenges, she remained hopeful for a better future.",
+    "example_zh": "儘管面臨挑戰，她仍然對美好的未來充滿希望。"
+   },
+   {
+    "n": 3,
+    "word": "imaginative",
+    "pos": "adj.",
+    "zh": "虛構的；幻想的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 12,
+      "form": "imaginative",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His imaginative mind allowed him to create fascinating stories.",
+    "example_zh": "他富有想像力的頭腦使他能夠創作出引人入勝的故事。"
+   },
+   {
+    "n": 4,
+    "word": "outstanding",
+    "pos": "adj.",
+    "zh": "傑出的；未償付的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "outstanding",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Her performance was outstanding and received a standing ovation.",
+    "example_zh": "她的表演非常出色，贏得了全場起立鼓掌。"
+   },
+   {
+    "n": 5,
+    "word": "portable",
+    "pos": "adj.",
+    "zh": "手提式的；輕便的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 6,
+      "form": "portable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The portable device allowed him to work on the go.",
+    "example_zh": "攜帶式設備讓他可以隨時隨地工作。"
+   },
+   {
+    "n": 6,
+    "word": "precise",
+    "pos": "adj.",
+    "zh": "精確的；準確的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 3,
+      "form": "precise",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His precise instructions ensured that the task was completed accurately.",
+    "example_zh": "他精確的指示確保了任務的準確完成。"
+   },
+   {
+    "n": 7,
+    "word": "singular",
+    "pos": "adj.",
+    "zh": "單數的；獨個的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 12,
+      "form": "singular",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The singer had a singular talent that captivated the audience.",
+    "example_zh": "這位歌手以獨特的才華吸引了觀眾。"
+   },
+   {
+    "n": 8,
+    "word": "vast",
+    "pos": "adj.",
+    "zh": "廣闊的；浩瀚的；非常的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 4,
+      "form": "vast",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The desert stretched out in vast expanse before them.",
+    "example_zh": "沙漠在他們面前廣闊無垠。"
+   },
+   {
+    "n": 9,
+    "word": "vital",
+    "pos": "adj.",
+    "zh": "充滿活力的；致命的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 8,
+      "form": "vital",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Good sleep is vital for overall health and well-being.",
+    "example_zh": "良好的睡眠對整體健康和幸福至關重要。"
+   },
+   {
+    "n": 10,
+    "word": "backpack",
+    "pos": "v.",
+    "zh": "把……放入背包；背負簡便行李旅行",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 13,
+      "form": "backpacking",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They went backpacking in Spain last year.",
+    "example_zh": "去年他們去西班牙背包旅行。"
+   },
+   {
+    "n": 11,
+    "word": "bankrupt",
+    "pos": "v.",
+    "zh": "使破產；使赤貧",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 13,
+      "form": "bankrupt",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company was almost bankrupted by legal costs.",
+    "example_zh": "該公司幾乎因法律費用而破產。"
+   },
+   {
+    "n": 12,
+    "word": "bond",
+    "pos": "v.",
+    "zh": "以……作抵押；使……黏合",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 6,
+      "form": "bond",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The atoms bond together to form a molecule.",
+    "example_zh": "原子結合在一起形成分子。"
+   },
+   {
+    "n": 13,
+    "word": "conquer",
+    "pos": "v.",
+    "zh": "克服；征服",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 9,
+      "form": "conquer",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "With determination and perseverance, she managed to conquer her fears.",
+    "example_zh": "憑藉決心和毅力，她設法克服了恐懼。"
+   },
+   {
+    "n": 14,
+    "word": "gear",
+    "pos": "v.",
+    "zh": "使適應；使適合",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 8,
+      "form": "geared",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The course had been geared towards the specific needs of its members.",
+    "example_zh": "課程已根據學員的具體需要作出調整。"
+   },
+   {
+    "n": 15,
+    "word": "shift",
+    "pos": "v.",
+    "zh": "轉移；移動",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 10,
+      "form": "shifted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She shifted her focus to a new project.",
+    "example_zh": "她將注意力轉移到一個新專案上。"
+   },
+   {
+    "n": 16,
+    "word": "counter",
+    "pos": "adv.",
+    "zh": "反方向地；相反地",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 3,
+      "form": "counter",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The government's current plans run counter to the agreed policy on this issue.",
+    "example_zh": "政府目前的計畫與在此問題上商定的政策背道而馳。"
+   },
+   {
+    "n": 17,
+    "word": "leisurely",
+    "pos": "adv.",
+    "zh": "從容不迫地；慢慢地",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 1,
+      "form": "leisurely",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "They stroll leisurely along the beach.",
+    "example_zh": "他們在海灘上悠閒地散步。"
+   },
+   {
+    "n": 18,
+    "word": "accent",
+    "pos": "n.",
+    "zh": "重音；腔調",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 4,
+      "form": "accent",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her accent revealed her foreign origin.",
+    "example_zh": "她的口音暴露了她的外國血統。"
+   },
+   {
+    "n": 19,
+    "word": "cord",
+    "pos": "n.",
+    "zh": "細繩；粗線；索",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 5,
+      "form": "cords",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The cord connected the computer to the power outlet.",
+    "example_zh": "電源線將電腦連接到電源插座。"
+   },
+   {
+    "n": 20,
+    "word": "economist",
+    "pos": "n.",
+    "zh": "經濟學者",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "economist",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The economist analyzed the current market trends.",
+    "example_zh": "經濟學家分析了當前的市場趨勢。"
+   },
+   {
+    "n": 21,
+    "word": "electronics",
+    "pos": "n.",
+    "zh": "電子學；電子元件",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 14,
+      "form": "electronics",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The store specialized in selling electronics.",
+    "example_zh": "這家商店專門銷售電子產品。"
+   },
+   {
+    "n": 22,
+    "word": "enforcement",
+    "pos": "n.",
+    "zh": "執行；強制",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 10,
+      "form": "enforcement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The enforcement of laws is crucial for maintaining order in society.",
+    "example_zh": "執法對於維持社會秩序至關重要。"
+   },
+   {
+    "n": 23,
+    "word": "flunk",
+    "pos": "n.",
+    "zh": "失敗；不及格",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 8,
+      "form": "flunks",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His repeated failure to complete assignments and study for exams resulted in a series of flunks.",
+    "example_zh": "他屢次未能完成作業和複習考試，導致一系列不及格。"
+   },
+   {
+    "n": 24,
+    "word": "glimpse",
+    "pos": "n.",
+    "zh": "瞥見；一瞥",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 5,
+      "form": "glimpse",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I caught a glimpse of her in the crowd.",
+    "example_zh": "我在人群中瞥見了她。"
+   },
+   {
+    "n": 25,
+    "word": "haste",
+    "pos": "n.",
+    "zh": "急忙；慌忙；性急",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 25,
+      "form": "haste",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Hurry! We need to finish this task with haste.",
+    "example_zh": "匆忙！我們需要盡快完成這項任務。"
+   },
+   {
+    "n": 26,
+    "word": "motivation",
+    "pos": "n.",
+    "zh": "刺激；推動",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 11,
+      "form": "motivation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His motivation and dedication led him to achieve great success.",
+    "example_zh": "他的積極性和奉獻精神使他取得了巨大的成功。"
+   },
+   {
+    "n": 27,
+    "word": "souvenir",
+    "pos": "n.",
+    "zh": "紀念品；紀念物",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 4,
+      "token": 8,
+      "form": "souvenirs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He bought a souvenir to remember his trip.",
+    "example_zh": "他買了一個紀念品來紀念這次旅行。"
+   },
+   {
+    "n": 28,
+    "word": "website",
+    "pos": "n.",
+    "zh": "網站",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 1,
+      "form": "website",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The website provided valuable information on the topic.",
+    "example_zh": "該網站提供了有關該主題的寶貴資訊。"
+   },
+   {
+    "n": 29,
+    "word": "welfare",
+    "pos": "n.",
+    "zh": "福利；社會救濟",
+    "marks": [],
+    "example_en": "The government implemented welfare programs to support the disadvantaged.",
+    "example_zh": "政府實施福利計畫以支持弱勢群體。"
+   }
+  ]
+ }
+}

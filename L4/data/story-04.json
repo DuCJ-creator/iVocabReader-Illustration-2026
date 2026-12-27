@@ -1,0 +1,765 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 4,
+  "code": "L4U4",
+  "title_en": "Emily’s Fragrant Journey",
+  "title_zh": "艾蜜莉的芬芳之旅",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Emily was a highly learned saleswoman.",
+      "zh": "艾蜜莉是一位學識淵博的女業務員。"
+     },
+     {
+      "en": "She was known for her dependable and trustworthy nature in work.",
+      "zh": "她在工作上以可靠、值得信賴的性格著稱。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "In her idle time, however, Emily had a guilty secret that she kept hidden from everyone--- her leisurely hobby of and contentment in collecting fragrances.",
+      "zh": "然而，在閒暇時間，艾蜜莉有一個對所有人保密的罪惡小秘密——她悠閒的嗜好，以及收藏香氛所帶來的滿足感。"
+     },
+     {
+      "en": "The idiom “eat, sleep, and breathe fragrances” was a perfect reflection for Emily’s love for fragrances.",
+      "zh": "「吃香氛、睡香氛、呼吸香氛」這句慣用語，完美映照了艾蜜莉對香氛的熱愛。"
+     },
+     {
+      "en": "For Emily, the fragrances had the power to transport her to different places and evoke a range of emotions.",
+      "zh": "對艾蜜莉來說，香氛有力量把她帶到不同的地方，喚起各種情緒。"
+     },
+     {
+      "en": "It was like a journey of self-discovery and recovery every time she opened a bottle.",
+      "zh": "每當她打開一瓶香氛，就像一趟自我探索與療癒的旅程。"
+     },
+     {
+      "en": "Her collection was vast and varied, and she took great pride in it.",
+      "zh": "她的收藏豐富而多樣，她對此深感自豪。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, while on a sales assignment in a neighboring town, Emily stumbled upon a little boutique.",
+      "zh": "有一天，艾蜜莉到鄰近小鎮出差做銷售工作時，偶然發現了一間小精品店。"
+     },
+     {
+      "en": "The shop had a reputation for selling unique and rare fragrances of luxury.",
+      "zh": "這間店以販售獨特稀有的奢華香氛而聞名。"
+     },
+     {
+      "en": "As she entered the boutique, the sweet fragrance of flowers filled the air, starkly contrasting to the bustling city streets outside, and instantly bringing her a joyful bounce of the heart.",
+      "zh": "她一走進精品店，花朵的甜美芬芳就充滿了空氣，與外面熙熙攘攘的城市街道形成強烈對比，立刻讓她的心愉悅地跳動起來。"
+     },
+     {
+      "en": "The shop assistant behind the counter welcomed Emily with a twinkle in her eye and a voice filled with warmth and gratitude.",
+      "zh": "櫃檯後的店員眼裡閃著光芒，以充滿溫暖與感激的聲音歡迎艾蜜莉。"
+     },
+     {
+      "en": "Unable to resist, Emily decided to purchase a few bottles to add to her collection.",
+      "zh": "艾蜜莉無法抗拒，決定買幾瓶加入自己的收藏。"
+     },
+     {
+      "en": "While the shop assistant waited patiently for Emily to pull out her wallet, she carefully wrapped each one in delicate paper.",
+      "zh": "店員耐心等艾蜜莉拿出皮夾的同時，小心翼翼地用精緻的紙把每一瓶包好。"
+     },
+     {
+      "en": "She even framed them with ribbons for safekeeping.",
+      "zh": "她甚至用緞帶把它們裝飾起來，妥善保管。"
+     },
+     {
+      "en": "As Emily searched her bag she realized she didn’t have enough money to pay for more than one bottle.",
+      "zh": "艾蜜莉翻找包包時，才發現自己的錢不夠買超過一瓶。"
+     },
+     {
+      "en": "She found it so embarrassing to have to explain to the kind assistant she couldn’t pay for all of them.",
+      "zh": "她覺得要向這位親切的店員解釋自己付不起全部的錢，實在太尷尬了。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Days turned into weeks, and Emily's collection continued to grow.",
+      "zh": "日子變成星期，艾蜜莉的收藏持續增加。"
+     },
+     {
+      "en": "Her possession of rare fragrances became the talk of the town.",
+      "zh": "她擁有稀有香氛的事成了全鎮熱議的話題。"
+     },
+     {
+      "en": "One day, a stranger approached Emily.",
+      "zh": "有一天，一個陌生人向艾蜜莉走來。"
+     },
+     {
+      "en": "He introduced himself as a commander of a prestigious fragrance facility.",
+      "zh": "他自我介紹，說自己是一間知名香氛機構的負責人。"
+     },
+     {
+      "en": "The facility was known for its intensive research and development in the world of perfumery.",
+      "zh": "這間機構以在香水界密集的研究與開發而聞名。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "\"I've heard of your incredible collection, Emily,\" the commander said.",
+      "zh": "「我聽說了你驚人的收藏，艾蜜莉，」負責人說。"
+     },
+     {
+      "en": "\"Would you consider becoming a fragrance consultant for our facility with your knowledge and information?\" Emily couldn't help but feel a surge of excitement.",
+      "zh": "「你願意憑藉你的知識與資訊，成為我們機構的香氛顧問嗎？」艾蜜莉忍不住感到一陣興奮。"
+     },
+     {
+      "en": "This was an opportunity to combine her passion and profession, to delve deeper into the world of fragrances and share her expertise with others.",
+      "zh": "這是一個把她的熱情與職業結合的機會，能更深入香氛的世界，並與他人分享她的專業。"
+     },
+     {
+      "en": "After careful consideration, Emily accepted the offer.",
+      "zh": "經過仔細考慮，艾蜜莉接受了這份邀約。"
+     },
+     {
+      "en": "She knew it would be challenging, but she was ready to embrace the new chapter in her life.",
+      "zh": "她知道這會充滿挑戰，但她已準備好迎接人生新篇章。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Thus, the way was routed for Emily to enter a career of fragrance research and development.",
+      "zh": "就這樣，艾蜜莉進入香氛研究與開發事業的道路被鋪好了。"
+     },
+     {
+      "en": "With graceful glides she moved up in her new world.",
+      "zh": "她以優雅的滑行姿態，在新世界裡步步高升。"
+     },
+     {
+      "en": "She not only became a respected peer in the industry but also found a sense of purpose and fulfillment she had never experienced before.",
+      "zh": "她不僅成為業界受敬重的同儕，也找到了一種前所未有的使命感與成就感。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "dependable",
+    "pos": "adj.",
+    "zh": "可靠的;可信任的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 5,
+      "form": "dependable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She is a dependable employee who always completes her tasks on time.",
+    "example_zh": "她是一位可靠的員工，總是按時完成任務。"
+   },
+   {
+    "n": 2,
+    "word": "guilty",
+    "pos": "adj.",
+    "zh": "有罪的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "guilty",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He felt guilty for breaking the vase and tried to fix it.",
+    "example_zh": "他因為打碎了花瓶而感到內疚，並試圖把它修好。"
+   },
+   {
+    "n": 3,
+    "word": "idle",
+    "pos": "adj.",
+    "zh": "無所事事的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "idle",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He spent his idle hours watching TV instead of being productive.",
+    "example_zh": "他把閒暇時間花在看電視上，而不是提高工作效率。"
+   },
+   {
+    "n": 4,
+    "word": "intensive",
+    "pos": "adj.",
+    "zh": "加強的;密集的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 6,
+      "form": "intensive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The intensive training program pushed them to their limits.",
+    "example_zh": "強化訓練計畫將他們推向了極限。"
+   },
+   {
+    "n": 5,
+    "word": "learned",
+    "pos": "adj.",
+    "zh": "有學問的;博學的;精通的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "learned",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She is a learned scholar with a vast knowledge of literature.",
+    "example_zh": "她是一位學識淵博的學者，具有廣博的文學知識。"
+   },
+   {
+    "n": 6,
+    "word": "leisurely",
+    "pos": "adj.",
+    "zh": "從容不迫的;悠閒的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 17,
+      "form": "leisurely",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They took a leisurely stroll along the beach, enjoying the sunset.",
+    "example_zh": "他們悠閒地漫步在沙灘上，欣賞著落日餘暉。"
+   },
+   {
+    "n": 7,
+    "word": "contrast",
+    "pos": "v.",
+    "zh": "使對比;使對照",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 14,
+      "form": "contrasting",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The artist contrasted the bright colors with dark shades to create a visually striking painting.",
+    "example_zh": "藝術家將明亮的色彩與深色形成對比，創作出一幅視覺上引人注目的畫作。"
+   },
+   {
+    "n": 8,
+    "word": "embarrass",
+    "pos": "v.",
+    "zh": "使困窘",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 8,
+      "token": 4,
+      "form": "embarrassing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She felt embarrassed when she tripped and fell in front of everyone.",
+    "example_zh": "當著眾人的面摔倒時，她感到很尷尬。"
+   },
+   {
+    "n": 9,
+    "word": "frame",
+    "pos": "v.",
+    "zh": "給...裝框子;制定;擬定",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 6,
+      "token": 2,
+      "form": "framed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The photograph had been framed.",
+    "example_zh": "照片已經裝框了。"
+   },
+   {
+    "n": 10,
+    "word": "route",
+    "pos": "v.",
+    "zh": "給...定路線",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 4,
+      "form": "routed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "During rush hour, the police officer routed traffic away from the accident site.",
+    "example_zh": "高峰時段，警察疏導交通，遠離事故現場。"
+   },
+   {
+    "n": 11,
+    "word": "highly",
+    "pos": "adv.",
+    "zh": "非常;很;高度地",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "highly",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The highly skilled surgeon performed a successful operation.",
+    "example_zh": "技術精湛的外科醫生進行了一次成功的手術。"
+   },
+   {
+    "n": 12,
+    "word": "assignment",
+    "pos": "n.",
+    "zh": "(分派的)任務;工作;(課外)作業",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 6,
+      "form": "assignment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The teacher gave them a challenging assignment to test their knowledge.",
+    "example_zh": "老師給了他們一個具有挑戰性的作業來測試他們的知識。"
+   },
+   {
+    "n": 13,
+    "word": "bounce",
+    "pos": "n.",
+    "zh": "彈;反彈",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 27,
+      "form": "bounce",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Players complained about the uneven bounce of the tennis court.",
+    "example_zh": "球員們抱怨網球場的彈跳不均勻。"
+   },
+   {
+    "n": 14,
+    "word": "commander",
+    "pos": "n.",
+    "zh": "指揮官;司令官",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 5,
+      "form": "commander",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The commander led his troops with authority and determination.",
+    "example_zh": "指揮官以權威和決心帶領他的部隊。"
+   },
+   {
+    "n": 15,
+    "word": "conscience",
+    "pos": "n.",
+    "zh": "良心;道義心",
+    "marks": [],
+    "example_en": "His conscience troubled him after he lied to his friend.",
+    "example_zh": "在他對朋友撒謊後，他的良心感到不安。"
+   },
+   {
+    "n": 16,
+    "word": "contentment",
+    "pos": "n.",
+    "zh": "知足;滿意",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 21,
+      "form": "contentment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She found contentment in simple pleasures like reading and spending time with loved ones.",
+    "example_zh": "她在閱讀和與親人共度時光等簡單的樂趣中找到了滿足感。"
+   },
+   {
+    "n": 17,
+    "word": "facility",
+    "pos": "n.",
+    "zh": "能力;技能;設備;設施;工具;(供特定用途的)場所",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 10,
+      "form": "facility",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The facility provided state-of-the-art equipment for athletes to train.",
+    "example_zh": "該設施為運動員訓練提供了最先進的設備。"
+   },
+   {
+    "n": 18,
+    "word": "fragrance",
+    "pos": "n.",
+    "zh": "芬芳;香味",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 24,
+      "form": "fragrances",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The fragrance of fresh flowers filled the room.",
+    "example_zh": "房間裡瀰漫著鮮花的芬芳。"
+   },
+   {
+    "n": 19,
+    "word": "glide",
+    "pos": "n.",
+    "zh": "滑翔;下滑",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 2,
+      "form": "glides",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The ice skater executed a flawless glide across the rink.",
+    "example_zh": "滑冰運動員在溜冰場上完美地滑行。"
+   },
+   {
+    "n": 20,
+    "word": "gratitude",
+    "pos": "n.",
+    "zh": "感激之情;感恩;感謝",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 21,
+      "form": "gratitude",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He expressed his gratitude for their support and help.",
+    "example_zh": "他對他們的支持和幫助表示感謝。"
+   },
+   {
+    "n": 21,
+    "word": "idiom",
+    "pos": "n.",
+    "zh": "成語",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 1,
+      "form": "idiom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Break a leg is an idiom often used to wish someone good luck. “Break a leg”",
+    "example_zh": "「Break a leg」是一個常用來祝別人好運的成語。"
+   },
+   {
+    "n": 22,
+    "word": "information",
+    "pos": "n.",
+    "zh": "資訊",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 14,
+      "form": "information",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She gathered information from various sources to complete her research.",
+    "example_zh": "她從各種來源收集資訊以完成她的研究。"
+   },
+   {
+    "n": 23,
+    "word": "luxury",
+    "pos": "n.",
+    "zh": "奢侈品;奢華;享受;樂趣",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 12,
+      "form": "luxury",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They indulged in the luxury of a five-star hotel during their vacation.",
+    "example_zh": "他們在假期裡盡情享受五星級酒店的奢華。"
+   },
+   {
+    "n": 24,
+    "word": "peer",
+    "pos": "n.",
+    "zh": "同輩;同事",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 6,
+      "form": "peer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He sought advice from his peers before making a decision.",
+    "example_zh": "在做出決定之前，他徵求了同行的意見。"
+   },
+   {
+    "n": 25,
+    "word": "possession",
+    "pos": "n.",
+    "zh": "擁有;佔有;所有物",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "possession",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her possessions included a collection of rare books and artwork.",
+    "example_zh": "她的財產包括珍本書籍和藝術品。"
+   },
+   {
+    "n": 26,
+    "word": "profession",
+    "pos": "n.",
+    "zh": "職業同行",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 9,
+      "form": "profession",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He pursued his passion and turned it into a successful profession.",
+    "example_zh": "他追求自己的熱情，並將其變成了一份成功的職業。"
+   },
+   {
+    "n": 27,
+    "word": "recovery",
+    "pos": "n.",
+    "zh": "恢復;復甦;復元;痊癒",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 8,
+      "form": "recovery",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "After the accident, she focused on her recovery and rehabilitation.",
+    "example_zh": "事故發生後，她專注於康復與復健。"
+   },
+   {
+    "n": 28,
+    "word": "reflection",
+    "pos": "n.",
+    "zh": "反射;回響",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 10,
+      "form": "reflection",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The calm lake provided a reflection of the surrounding mountains.",
+    "example_zh": "平靜的湖面倒映著周圍的群山。"
+   },
+   {
+    "n": 29,
+    "word": "reputation",
+    "pos": "n.",
+    "zh": "名譽;名聲",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 4,
+      "form": "reputation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He had a reputation for being honest and reliable.",
+    "example_zh": "他以誠實可靠著稱。"
+   },
+   {
+    "n": 30,
+    "word": "saleswoman",
+    "pos": "n.",
+    "zh": "女店員;售貨員",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "saleswoman",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The saleswoman convinced the customer to purchase the product with her persuasive skills.",
+    "example_zh": "女售貨員用她的說服技巧說服顧客購買了產品。"
+   },
+   {
+    "n": 31,
+    "word": "twinkle",
+    "pos": "n.",
+    "zh": "閃爍;閃耀",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 10,
+      "form": "twinkle",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He looked at me with a twinkle in his eye .",
+    "example_zh": "他看著我，眼睛裡閃爍著光芒。"
+   }
+  ]
+ }
+}

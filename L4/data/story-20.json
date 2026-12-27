@@ -1,0 +1,614 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 20,
+  "code": "L4U20",
+  "title_en": "Embracing Adjustment",
+  "title_zh": "欣然接受調整",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small village, there lived a wise philosopher who confessed to devote his life to the pursuit of knowledge.",
+      "zh": "在一個小村莊裡，住著一位睿智的哲學家，他坦承自己把一生奉獻給追求知識。"
+     },
+     {
+      "en": "He assured and concreted his devotion in various ways.",
+      "zh": "他以各種方式保證並具體落實這份奉獻。"
+     },
+     {
+      "en": "He had a small but functional library; enclosed within the walls were all his thoughts.",
+      "zh": "他有一間小而實用的圖書館；牆內收藏著他所有的思想。"
+     },
+     {
+      "en": "By reading extensively, the philosopher would explore the depths of his mind, from scratching the surface of great ideas to delving into the mysteries of the world.",
+      "zh": "透過廣泛閱讀，哲學家會探索自己心智的深處，從觸及偉大思想的表面，到深入世界的奧祕。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, a young examinee approached the philosopher with frustration in his eyes.",
+      "zh": "有一天，一位年輕的考生帶著眼中的挫折來找哲學家。"
+     },
+     {
+      "en": "He wanted to seek guidance on the adjustment he needed to make in his study.",
+      "zh": "他想就自己在學習上需要做的調整尋求指導。"
+     },
+     {
+      "en": "His major was economics, and he was struggling with the identification of capitalism and the creation of wealth.",
+      "zh": "他的主修是經濟學，他正為辨識資本主義和創造財富而苦惱。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The philosopher, in his wisdom, took the young man to an old locker where he kept his most treasured presentations.",
+      "zh": "哲學家憑著智慧，把年輕人帶到一個舊儲物櫃前，他在那裡保存自己最珍貴的呈現之物。"
+     },
+     {
+      "en": "He presented him with a rhythm of thoughts and ideas that would lead him to a surrender of his preconceived notions.",
+      "zh": "他向他呈現了一種思想和觀念的節奏，會引導他放棄先入為主的觀念。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "With the philosopher's guidance, the young examinee learned to adjust his perspective on economics.",
+      "zh": "在哲學家的指導下，年輕的考生學會調整自己對經濟學的看法。"
+     },
+     {
+      "en": "He understood that there was much to explore elsewhere beyond the confines of traditional thinking.",
+      "zh": "他理解到，在傳統思維的界限之外，還有許多值得在別處探索的東西。"
+     },
+     {
+      "en": "He was no longer terrified of the unknown but rather excited to embrace the possibilities that lay ahead.",
+      "zh": "他不再害怕未知，反而興奮地擁抱前方種種的可能性。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "And so, the young man left the philosopher's house with a fertile mind ready to make an impact on the world.",
+      "zh": "就這樣，年輕人帶著肥沃的心智離開了哲學家的家，準備對世界產生影響。"
+     },
+     {
+      "en": "The village watched as he embarked on his errand, ready to shape a future.",
+      "zh": "村莊看著他踏上自己的差事，準備塑造未來。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In this tale, the power of knowledge and the willingness to embrace change were brought to life.",
+      "zh": "在這個故事中，知識的力量和擁抱改變的意願被賦予了生命。"
+     },
+     {
+      "en": "It served as a reminder that in a world of identical thoughts, it is the individuals who dare to challenge the status quo that leave a lasting legacy.",
+      "zh": "它提醒我們，在一個思想千篇一律的世界裡，正是那些敢於挑戰現狀的人，留下了長久的傳承。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "fertile",
+    "pos": "adj.",
+    "zh": "（土地）肥沃的；富饒的；受精的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 11,
+      "form": "fertile",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The fertile soil was perfect for growing crops.",
+    "example_zh": "肥沃的土壤非常適合種植莊稼。"
+   },
+   {
+    "n": 2,
+    "word": "functional",
+    "pos": "adj.",
+    "zh": "機能的；實用的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 5,
+      "form": "functional",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The functional design of the new gadget made it easy to use.",
+    "example_zh": "新小工具的功能設計使其易於使用。"
+   },
+   {
+    "n": 3,
+    "word": "identical",
+    "pos": "adj.",
+    "zh": "完全相同的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 10,
+      "form": "identical",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The twins looked nearly identical, making it difficult to tell them apart.",
+    "example_zh": "這對雙胞胎長得幾乎一模一樣，很難區分。"
+   },
+   {
+    "n": 4,
+    "word": "assure",
+    "pos": "v.",
+    "zh": "向……保證；擔保",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 1,
+      "form": "assured",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He reassured her that everything would be fine.",
+    "example_zh": "他向她保證一切都會好起來的。"
+   },
+   {
+    "n": 5,
+    "word": "concrete",
+    "pos": "v.",
+    "zh": "使凝固；使結合",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "concreted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The construction workers began to concrete the foundation of the building.",
+    "example_zh": "建築工人開始為大樓打地基。"
+   },
+   {
+    "n": 6,
+    "word": "confess",
+    "pos": "v.",
+    "zh": "坦白；供認；承認",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "confessed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She had to confess her mistake to clear her conscience.",
+    "example_zh": "她不得不認錯，以洗清自己的良心。"
+   },
+   {
+    "n": 7,
+    "word": "devote",
+    "pos": "v.",
+    "zh": "將……奉獻",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 12,
+      "form": "devote",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He decided to devote his time and energy to helping others.",
+    "example_zh": "他決定將自己的時間和精力用於幫助他人。"
+   },
+   {
+    "n": 8,
+    "word": "enclose",
+    "pos": "v.",
+    "zh": "圍住；圈起；（隨函）附上",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 7,
+      "form": "enclosed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please enclose the required documents with your application.",
+    "example_zh": "請在你的申請中附上所需文件。"
+   },
+   {
+    "n": 9,
+    "word": "explore",
+    "pos": "v.",
+    "zh": "探測；探勘",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 6,
+      "form": "explore",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They set out to explore the uncharted wilderness.",
+    "example_zh": "他們開始探索未知的荒野。"
+   },
+   {
+    "n": 10,
+    "word": "scratch",
+    "pos": "v.",
+    "zh": "抓；搔",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 13,
+      "form": "scratching",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The cat scratched the furniture, leaving marks behind.",
+    "example_zh": "貓抓破了家具，留下了痕跡。"
+   },
+   {
+    "n": 11,
+    "word": "terrify",
+    "pos": "v.",
+    "zh": "使害怕；使恐怖",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 4,
+      "form": "terrified",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The horror movie was so intense that it terrified the audience.",
+    "example_zh": "恐怖片太過激烈，把觀眾嚇壞了。"
+   },
+   {
+    "n": 12,
+    "word": "elsewhere",
+    "pos": "adv.",
+    "zh": "在別處；往別處",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 8,
+      "form": "elsewhere",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Our favorite restaurant was closed, so we had to go elsewhere.",
+    "example_zh": "我們最喜歡的餐廳關門了，所以我們不得不去其他地方。"
+   },
+   {
+    "n": 13,
+    "word": "adjustment",
+    "pos": "n.",
+    "zh": "調節；調整",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 7,
+      "form": "adjustment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The adjustment of the chair made it more comfortable to sit in.",
+    "example_zh": "椅子的調整讓坐起來更舒服。"
+   },
+   {
+    "n": 14,
+    "word": "capitalism",
+    "pos": "n.",
+    "zh": "資本主義",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 12,
+      "form": "capitalism",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Capitalism is an economic system based on private ownership and free markets.",
+    "example_zh": "資本主義是建立在私有制和自由市場基礎上的經濟體制。"
+   },
+   {
+    "n": 15,
+    "word": "creation",
+    "pos": "n.",
+    "zh": "創造；創作；創立",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 15,
+      "form": "creation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The artist's creation was a beautiful sculpture made of marble.",
+    "example_zh": "這位藝術家的創作是一座美麗的大理石雕塑。"
+   },
+   {
+    "n": 16,
+    "word": "economics",
+    "pos": "n.",
+    "zh": "經濟學",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "economics",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He studied economics in college to understand how markets work.",
+    "example_zh": "他在大學學習經濟學，以了解市場的運作方式。"
+   },
+   {
+    "n": 17,
+    "word": "errand",
+    "pos": "n.",
+    "zh": "差事；差使",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 8,
+      "form": "errand",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She ran errands for her elderly neighbor, helping with groceries and other tasks.",
+    "example_zh": "她為年邁的鄰居跑腿，幫忙買雜貨和做其他事情。"
+   },
+   {
+    "n": 18,
+    "word": "examinee",
+    "pos": "n.",
+    "zh": "應試者；受檢查者",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 4,
+      "form": "examinee",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The examinee prepared for the exam by reviewing past papers.",
+    "example_zh": "考生透過複習以往的試卷來準備考試。"
+   },
+   {
+    "n": 19,
+    "word": "frustration",
+    "pos": "n.",
+    "zh": "失望；挫折",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "frustration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The constant delays and setbacks caused frustration among the team.",
+    "example_zh": "不斷的延誤和挫折使團隊感到沮喪。"
+   },
+   {
+    "n": 20,
+    "word": "identification",
+    "pos": "n.",
+    "zh": "認出；識別",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 10,
+      "form": "identification",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The identification of the suspect was made through fingerprint analysis.",
+    "example_zh": "嫌疑人的身分是透過指紋分析確定的。"
+   },
+   {
+    "n": 21,
+    "word": "locker",
+    "pos": "n.",
+    "zh": "（公共場所的）儲物櫃；寄存櫃",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 12,
+      "form": "locker",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He stored his belongings in a locker at the train station.",
+    "example_zh": "他將自己的物品存放在火車站的儲物櫃中。"
+   },
+   {
+    "n": 22,
+    "word": "philosopher",
+    "pos": "n.",
+    "zh": "哲學家",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 8,
+      "form": "philosopher",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The philosopher pondered the meaning of life and existence.",
+    "example_zh": "哲學家思考生命和存在的意義。"
+   },
+   {
+    "n": 23,
+    "word": "presentation",
+    "pos": "n.",
+    "zh": "贈送；呈現；介紹；引見",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 19,
+      "form": "presentations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The presenter delivered an engaging and informative presentation.",
+    "example_zh": "主持人發表了引人入勝且內容豐富的演講。"
+   },
+   {
+    "n": 24,
+    "word": "rhythm",
+    "pos": "n.",
+    "zh": "節奏；韻律",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "rhythm",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "A basic sense of rhythm and pitch is essential in a music teacher.",
+    "example_zh": "基本的節奏感和音高感對於音樂老師來說是必不可少的。"
+   },
+   {
+    "n": 25,
+    "word": "surrender",
+    "pos": "n.",
+    "zh": "投降；自首",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 16,
+      "form": "surrender",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They demanded (an) unconditional surrender.",
+    "example_zh": "他們要求無條件投降。"
+   }
+  ]
+ }
+}

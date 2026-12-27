@@ -1,0 +1,667 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 19,
+  "code": "L4U19",
+  "title_en": "The Influential Dr.’s Legacy",
+  "title_zh": "具影響力的博士留下的傳承",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Dr. James was a professor teaching psychology at a local university.",
+      "zh": "詹姆斯博士是在地一所大學教授心理學的教授。"
+     },
+     {
+      "en": "He had a luxurious lifestyle, living in a grand mansion and driving expensive cars.",
+      "zh": "他過著奢華的生活，住在宏偉的宅邸，開著昂貴的汽車。"
+     },
+     {
+      "en": "He liked shopping and could not resist buying things, sometimes even with loans from the bank.",
+      "zh": "他喜歡購物，忍不住買東西，有時甚至向銀行貸款來買。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, at the local flea market, when he had only planned to buy some grapefruits, Dr. James came across a rare antique bracelet with good preservation.",
+      "zh": "有一天，在在地的跳蚤市場，他原本只打算買些葡萄柚，詹姆斯博士卻偶然發現一只保存良好的稀有古董手鐲。"
+     },
+     {
+      "en": "After bargaining with the owner, he bought it.",
+      "zh": "和主人討價還價後，他買下了它。"
+     },
+     {
+      "en": "Just like so many other items, the bracelet naturally blended into Dr. James’ life.",
+      "zh": "就像許多其他物品一樣，這只手鐲自然地融入了詹姆斯博士的生活。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Except for this not-so-good habit, however, Dr. James was influential in academia and was known for his productive research and innovative teaching methods.",
+      "zh": "然而，除了這個不太好的習慣，詹姆斯博士在學術界很有影響力，以富有成果的研究和創新的教學方法聞名。"
+     },
+     {
+      "en": "Although sometimes in class, he would say “damn”, which was not appropriate, his lectures were both interesting and informative.",
+      "zh": "雖然他有時在課堂上會說「該死」，那並不恰當，但他的演講既有趣又富有資訊。"
+     },
+     {
+      "en": "His students would listen attentively and were easily convinced by his words.",
+      "zh": "他的學生會專心聆聽，很容易被他的話說服。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Dr. James believed in the power of education to reform society and summarized his teachings in a book titled \"The Power of Words: A Guide to Success.\" His book became a great resource for aspiring individuals looking to make a difference.",
+      "zh": "詹姆斯博士相信教育能改革社會，並把他的教導總結在一本名為《話語的力量：成功指南》的書中。他的書成了懷抱夢想、希望帶來改變的人的寶貴資源。"
+     },
+     {
+      "en": "The content of his book spread like an erupting volcano, and soon, Dr. James became an idol for many.",
+      "zh": "他書中的內容像噴發的火山一樣傳播開來，很快，詹姆斯博士成了許多人的偶像。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "He used his own power to not only endure the challenges of academia but also inspire his students.",
+      "zh": "他運用自己的力量，不僅忍受學術界的挑戰，也激勵他的學生。"
+     },
+     {
+      "en": "The consequence of Dr. James' influence was widespread.",
+      "zh": "詹姆斯博士影響力的後果非常廣泛。"
+     },
+     {
+      "en": "The university where he worked experienced a surge in enrollment.",
+      "zh": "他任教的大學入學人數激增。"
+     },
+     {
+      "en": "His students went on to become pioneers in their respective fields, believing the tendency to strive for greatness.",
+      "zh": "他的學生後來成了各自領域的先驅，相信追求卓越的傾向。"
+     },
+     {
+      "en": "Only one adjective can be used to describe Dr. James, groundbreaking.",
+      "zh": "只有一個形容詞能用來形容詹姆斯博士：開創性的。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Dr. James' legacy continued to halt the flood of ignorance.",
+      "zh": "詹姆斯博士的傳承繼續阻擋無知的洪流。"
+     },
+     {
+      "en": "He proved that one person, with the right intention and knowledge, could be the key ingredient to make an influential change in the world.",
+      "zh": "他證明了，一個人只要有正確的意圖和知識，就能成為在世界上帶來有影響力改變的關鍵要素。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "influential",
+    "pos": "adj.",
+    "zh": "有影響的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 9,
+      "form": "influential",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She is an influential figure in the field of politics.",
+    "example_zh": "她是政界頗具影響力的人物。"
+   },
+   {
+    "n": 2,
+    "word": "luxurious",
+    "pos": "adj.",
+    "zh": "奢侈的；驕奢淫逸的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "luxurious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The luxurious hotel offered its guests top-notch amenities and services.",
+    "example_zh": "這家豪華飯店為客人提供一流的設施和服務。"
+   },
+   {
+    "n": 3,
+    "word": "productive",
+    "pos": "adj.",
+    "zh": "生產的；生產性的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 17,
+      "form": "productive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He had a highly productive day and accomplished all his tasks.",
+    "example_zh": "他度過了高產的一天，完成了所有任務。"
+   },
+   {
+    "n": 4,
+    "word": "bargain",
+    "pos": "v.",
+    "zh": "討價還價",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 1,
+      "form": "bargaining",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "In the market, dealers were bargaining with growers over the price of coffee.",
+    "example_zh": "在市場上，經銷商正在與種植者就咖啡價格討價還價。"
+   },
+   {
+    "n": 5,
+    "word": "blend",
+    "pos": "v.",
+    "zh": "使混和；融合",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 9,
+      "form": "blended",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Their music blends traditional and modern styles.",
+    "example_zh": "他們的音樂融合了傳統和現代風格。"
+   },
+   {
+    "n": 6,
+    "word": "convince",
+    "pos": "v.",
+    "zh": "使信服；說服",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 8,
+      "form": "convinced",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She was able to convince her colleagues to support her proposal.",
+    "example_zh": "她能夠說服同事支持她的提議。"
+   },
+   {
+    "n": 7,
+    "word": "endure",
+    "pos": "v.",
+    "zh": "忍耐；忍受",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 8,
+      "form": "endure",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Despite facing challenges, he managed to endure and achieve his goals.",
+    "example_zh": "儘管面臨挑戰，他還是堅持下來並實現了自己的目標。"
+   },
+   {
+    "n": 8,
+    "word": "inspire",
+    "pos": "v.",
+    "zh": "鼓舞",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 15,
+      "form": "inspire",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The motivational speaker inspired the audience with his powerful words.",
+    "example_zh": "勵志演講者用他有力的話語鼓舞了聽眾。"
+   },
+   {
+    "n": 9,
+    "word": "reform",
+    "pos": "v.",
+    "zh": "改革；革新",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 9,
+      "form": "reform",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The government aimed to reform the education system, implementing new policies and strategies to improve the quality of education.",
+    "example_zh": "政府旨在改革教育體系，實施新政策和策略，以提高教育品質。"
+   },
+   {
+    "n": 10,
+    "word": "summarize",
+    "pos": "v.",
+    "zh": "總結；概述；概括（美式拼寫）",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 12,
+      "form": "summarized",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Can you summarize the main points of the article for me?",
+    "example_zh": "你能為我總結一下這篇文章的要點嗎？"
+   },
+   {
+    "n": 11,
+    "word": "adjective",
+    "pos": "n.",
+    "zh": "形容詞",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 2,
+      "form": "adjective",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Adjective is a word used to describe or modify a noun. “",
+    "example_zh": "「形容詞」是用來描述或修飾名詞的詞。"
+   },
+   {
+    "n": 12,
+    "word": "bracelet",
+    "pos": "n.",
+    "zh": "手鐲；臂鐲",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 23,
+      "form": "bracelet",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She received a beautiful bracelet as a gift from her friend.",
+    "example_zh": "她從朋友那裡收到了一個漂亮的手鐲作為禮物。"
+   },
+   {
+    "n": 13,
+    "word": "congress",
+    "pos": "n.",
+    "zh": "立法機關",
+    "marks": [],
+    "example_en": "The congress was attended by delegates from different countries.",
+    "example_zh": "來自不同國家的代表出席了大會。"
+   },
+   {
+    "n": 14,
+    "word": "consequence",
+    "pos": "n.",
+    "zh": "結果；後果",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 1,
+      "form": "consequence",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Every action has consequences, so it's important to think before you act.",
+    "example_zh": "每一個行動都會產生後果，所以在行動之前三思而後行很重要。"
+   },
+   {
+    "n": 15,
+    "word": "content",
+    "pos": "n.",
+    "zh": "內容；要旨",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "content",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The content of the book was informative and engaging.",
+    "example_zh": "這本書的內容豐富，引人入勝。"
+   },
+   {
+    "n": 16,
+    "word": "damn",
+    "pos": "n.",
+    "zh": "詛咒",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 7,
+      "form": "damn",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Damn is considered a profanity and should be used sparingly. “",
+    "example_zh": "「該死的」被認為是一種褻瀆，應該謹慎使用。"
+   },
+   {
+    "n": 17,
+    "word": "grapefruit",
+    "pos": "n.",
+    "zh": "葡萄柚",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 15,
+      "form": "grapefruits",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She enjoyed a refreshing grapefruit for breakfast.",
+    "example_zh": "她早餐享用了清爽的葡萄柚。"
+   },
+   {
+    "n": 18,
+    "word": "halt",
+    "pos": "n.",
+    "zh": "暫停；停止；終止",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 5,
+      "form": "halt",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The sudden halt of the train startled the passengers.",
+    "example_zh": "火車突然停下來，把乘客嚇了一跳。"
+   },
+   {
+    "n": 19,
+    "word": "idol",
+    "pos": "n.",
+    "zh": "偶像",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 16,
+      "form": "idol",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "A great cheer went up from the crowd as they caught sight of their idol.",
+    "example_zh": "當人們看到他們的偶像時，人群中爆發出一陣歡呼。"
+   },
+   {
+    "n": 20,
+    "word": "ingredient",
+    "pos": "n.",
+    "zh": "要素；因素",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 15,
+      "form": "ingredient",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The secret ingredient in the recipe added a unique flavor to the dish.",
+    "example_zh": "配方中的秘密成分為這道菜增添了獨特的風味。"
+   },
+   {
+    "n": 21,
+    "word": "intention",
+    "pos": "n.",
+    "zh": "意圖",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 8,
+      "form": "intention",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She had good intentions when she started the project, but it didn't go as planned.",
+    "example_zh": "當她開始這個專案時，她的初衷是好的，但事情並沒有按計畫進行。"
+   },
+   {
+    "n": 22,
+    "word": "loan",
+    "pos": "n.",
+    "zh": "貸款",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 12,
+      "form": "loans",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He took out a loan from the bank to buy a new car.",
+    "example_zh": "他從銀行貸款買了一輛新車。"
+   },
+   {
+    "n": 23,
+    "word": "pioneer",
+    "pos": "n.",
+    "zh": "拓荒者",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 6,
+      "form": "pioneers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The pioneer explored uncharted territories and discovered new lands.",
+    "example_zh": "先驅探索了未知的領域，並發現了新的土地。"
+   },
+   {
+    "n": 24,
+    "word": "preservation",
+    "pos": "n.",
+    "zh": "維護；維持；保存；保藏；防腐",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 26,
+      "form": "preservation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The preservation of historical artifacts is essential for future generations.",
+    "example_zh": "保護歷史文物對子孫後代至關重要。"
+   },
+   {
+    "n": 25,
+    "word": "psychology",
+    "pos": "n.",
+    "zh": "心理學",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 6,
+      "form": "psychology",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Psychology is the scientific study of the human mind and behavior.",
+    "example_zh": "心理學是對人類思想和行為的科學研究。"
+   },
+   {
+    "n": 26,
+    "word": "tendency",
+    "pos": "n.",
+    "zh": "傾向；癖性",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 13,
+      "form": "tendency",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There is a tendency for people to procrastinate when faced with difficult tasks.",
+    "example_zh": "面對困難的任務時，人們有拖延的傾向。"
+   },
+   {
+    "n": 27,
+    "word": "university",
+    "pos": "n.",
+    "zh": "大學",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "university",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He graduated from a prestigious university with a degree in engineering.",
+    "example_zh": "他畢業於一所著名大學，獲得工程學位。"
+   },
+   {
+    "n": 28,
+    "word": "volcano",
+    "pos": "n.",
+    "zh": "火山",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 9,
+      "form": "volcano",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The eruption of the volcano caused widespread destruction and ashfall.",
+    "example_zh": "火山噴發造成了大範圍的破壞和火山灰落下。"
+   }
+  ]
+ }
+}

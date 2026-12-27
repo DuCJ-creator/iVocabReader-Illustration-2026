@@ -1,0 +1,611 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 3,
+  "code": "L4U3",
+  "title_en": "Stepping into the Unknown",
+  "title_zh": "踏入未知",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Aggressive by nature, Mark always loved to contest with others.",
+      "zh": "馬克天性好鬥，總愛與人競爭。"
+     },
+     {
+      "en": "He believed that being passive would lead to neglect and isolation, so he always tried to negotiate his way through conflicts.",
+      "zh": "他相信被動只會招致忽視與孤立，所以總是試著透過協商化解衝突。"
+     },
+     {
+      "en": "Mark's pessimistic outlook on life often caused him to disconnect from others, so he cherished the connections he made with the characters in literature and history.",
+      "zh": "馬克悲觀的人生觀常使他與他人疏離，因此他珍惜自己與文學和歷史人物建立的連結。"
+     },
+     {
+      "en": "He developed the hobby of memorizing all the nouns (people and places) in the books he read.",
+      "zh": "他養成了背下書中所有名詞（人名和地名）的嗜好。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, Mark stumbled upon a mysterious tomb site while exploring an ancient village he read about, leaving him an odd impression.",
+      "zh": "有一天，馬克在探索一座他讀過的古老村莊時，偶然發現了一處神秘的古墓遺址，給他留下奇特的印象。"
+     },
+     {
+      "en": "Mark's curiosity got the better of him, and he decided to investigate further.",
+      "zh": "好奇心佔了上風，馬克決定進一步調查。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As he entered the site, he was greeted by darkness and a musty smell.",
+      "zh": "一進入遺址，迎接他的是黑暗和一股霉味。"
+     },
+     {
+      "en": "Mark cautiously used his flashlight to lighten the surroundings.",
+      "zh": "馬克小心翼翼地用手電筒照亮四周。"
+     },
+     {
+      "en": "To his surprise, he discovered a hidden chamber filled with ancient artifacts and documents.",
+      "zh": "令他驚訝的是，他發現了一間隱藏的密室，裡面裝滿了古代文物和文件。"
+     },
+     {
+      "en": "The chamber was a treasure box of knowledge and history.",
+      "zh": "這間密室是一只知識與歷史的寶箱。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Then, Mark found an irregularly-shaped gap in the wall that looked like a square keyhole.",
+      "zh": "接著，馬克發現牆上有一個形狀不規則的缺口，看起來像一個方形的鑰匙孔。"
+     },
+     {
+      "en": "With great care, he constructed a key by cubing a piece of wood, then inserted it into the hole, and twisted it.",
+      "zh": "他非常小心地把一塊木頭削成立方體做成鑰匙，然後插進洞裡，轉動它。"
+     },
+     {
+      "en": "Suddenly, the walls of the tomb split open, revealing a passage to another world.",
+      "zh": "突然，古墓的牆壁裂開，露出了一條通往另一個世界的通道。"
+     },
+     {
+      "en": "Mark's heart raced with excitement as he stepped through the portal.",
+      "zh": "馬克的心因興奮而狂跳，他踏進了那道傳送門。"
+     },
+     {
+      "en": "He found himself in a land of enchantment and grace, where everything seemed different.",
+      "zh": "他發現自己身處一個充滿魔法與優雅的國度，那裡的一切似乎都不一樣。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In this new world, Mark learned to appreciate the beauty of nature.",
+      "zh": "在這個新世界裡，馬克學會欣賞大自然之美。"
+     },
+     {
+      "en": "The people he encountered were kind and welcoming, offering him sweet syrup, and he no longer felt the need to contest for status or prestige.",
+      "zh": "他遇到的人們友善而熱情，招待他甜甜的糖漿，他再也不覺得需要為地位或聲望而競爭。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Mark's journey taught him the value of optimism and the power of cherishing every moment.",
+      "zh": "馬克的旅程教會了他樂觀的價值，以及珍惜每一刻的力量。"
+     },
+     {
+      "en": "He realized that life is not about success and failure, but about growth and enlargement.",
+      "zh": "他領悟到，人生不在於成功與失敗，而在於成長與擴展。"
+     },
+     {
+      "en": "With a newfound perspective and resolve to put a cease to his selfishness, Mark returned to his own world, determined to share and illustrate his experiences with others instead of disconnecting from others.",
+      "zh": "帶著全新的視角，以及決心為自己的自私畫下句點，馬克回到了自己的世界，決心與他人分享並闡述自己的經歷，而不是與他人疏離。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "From that day forward, Mark's life was filled with joy.",
+      "zh": "從那天起，馬克的生活充滿了喜悅。"
+     },
+     {
+      "en": "He decided to write his own book to promote the transfer of knowledge from him to future generations.",
+      "zh": "他決定寫一本自己的書，促進知識從他傳遞給後代子孫。"
+     },
+     {
+      "en": "Mark's story serves as a reminder that sometimes, it takes stepping out of our comfort zones and exploring the unknown to truly discover ourselves.",
+      "zh": "馬克的故事提醒我們，有時候，必須踏出舒適圈、探索未知，才能真正發現自己。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "aggressive",
+    "pos": "adj.",
+    "zh": "好鬥的;挑釁的;有進取精神的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 0,
+      "form": "Aggressive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He had an aggressive personality and often got into arguments.",
+    "example_zh": "他性格好鬥，經常爭吵。"
+   },
+   {
+    "n": 2,
+    "word": "passive",
+    "pos": "adj.",
+    "zh": "被動的;消極的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 4,
+      "form": "passive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She was a passive observer, rarely expressing her opinions.",
+    "example_zh": "她是一個被動的觀察者，很少發表自己的意見。"
+   },
+   {
+    "n": 3,
+    "word": "pessimistic",
+    "pos": "adj.",
+    "zh": "悲觀的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 1,
+      "form": "pessimistic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His pessimistic outlook often colored his perception of events.",
+    "example_zh": "他的悲觀觀點常常影響他對事件的看法。"
+   },
+   {
+    "n": 4,
+    "word": "cherish",
+    "pos": "v.",
+    "zh": "撫育;愛護",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 14,
+      "form": "cherished",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She cherished the memories of her childhood.",
+    "example_zh": "她珍藏著童年的回憶。"
+   },
+   {
+    "n": 5,
+    "word": "construct",
+    "pos": "v.",
+    "zh": "建造;構成",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "constructed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "You must learn how to construct a logical argument.",
+    "example_zh": "您必須學習如何建構邏輯論證。"
+   },
+   {
+    "n": 6,
+    "word": "contest",
+    "pos": "v.",
+    "zh": "競爭;角逐;爭辯",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "contest",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The two teams will contest each other in the championship match.",
+    "example_zh": "兩隊將在冠軍賽中展開對決。"
+   },
+   {
+    "n": 7,
+    "word": "cube",
+    "pos": "v.",
+    "zh": "使成立方形;切成小方塊",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 8,
+      "form": "cubing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Please cube the potatoes before adding them to the stew.",
+    "example_zh": "在將馬鈴薯加入燉菜之前，請先將其切塊。"
+   },
+   {
+    "n": 8,
+    "word": "disconnect",
+    "pos": "v.",
+    "zh": "切斷(電話電源等)",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 9,
+      "form": "disconnect",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The technician disconnected the power supply for safety.",
+    "example_zh": "為了安全起見，技術人員斷開了電源。"
+   },
+   {
+    "n": 9,
+    "word": "illustrate",
+    "pos": "v.",
+    "zh": "(用圖;實例等)說明",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 23,
+      "form": "illustrate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The illustrator used vivid colors to illustrate the children's book.",
+    "example_zh": "插畫家使用鮮豔的色彩為這本兒童讀物配圖。"
+   },
+   {
+    "n": 10,
+    "word": "negotiate",
+    "pos": "v.",
+    "zh": "談判;協商",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 16,
+      "form": "negotiate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The two parties sat down to negotiate a settlement.",
+    "example_zh": "雙方坐下來協商解決。"
+   },
+   {
+    "n": 11,
+    "word": "site",
+    "pos": "v.",
+    "zh": "為...選址;設置",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "site",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company plans to site their new headquarters in the downtown area.",
+    "example_zh": "該公司計畫將新總部設在市中心。"
+   },
+   {
+    "n": 12,
+    "word": "split",
+    "pos": "v.",
+    "zh": "劈開;切開",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 6,
+      "form": "split",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He split the wood logs with an axe for firewood.",
+    "example_zh": "他用斧頭劈柴。"
+   },
+   {
+    "n": 13,
+    "word": "cease",
+    "pos": "n.",
+    "zh": "停息",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 9,
+      "form": "cease",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The ceasefire brought a temporary cease to the hostilities between the two nations.",
+    "example_zh": "停火使兩國之間的敵對行動暫時停止。"
+   },
+   {
+    "n": 14,
+    "word": "enlargement",
+    "pos": "n.",
+    "zh": "放大",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 14,
+      "form": "enlargement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The enlargement of the photograph revealed more details.",
+    "example_zh": "照片的放大顯示了更多細節。"
+   },
+   {
+    "n": 15,
+    "word": "grace",
+    "pos": "n.",
+    "zh": "優雅;(票據等到期後的)寬限",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 9,
+      "form": "grace",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She danced with grace and elegance.",
+    "example_zh": "她優雅地跳舞。"
+   },
+   {
+    "n": 16,
+    "word": "impression",
+    "pos": "n.",
+    "zh": "印象",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 21,
+      "form": "impression",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His impressive performance left a lasting impression on the audience.",
+    "example_zh": "他出色的表演給觀眾留下了深刻的印象。"
+   },
+   {
+    "n": 17,
+    "word": "isolation",
+    "pos": "n.",
+    "zh": "隔離",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 10,
+      "form": "isolation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The hermit lived in isolation in a remote cabin in the woods.",
+    "example_zh": "這位隱士與世隔絕地住在樹林裡一個偏僻的小屋裡。"
+   },
+   {
+    "n": 18,
+    "word": "literature",
+    "pos": "n.",
+    "zh": "文學;文學作品",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 23,
+      "form": "literature",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She studied English literature in college.",
+    "example_zh": "她在大學學習英國文學。"
+   },
+   {
+    "n": 19,
+    "word": "neglect",
+    "pos": "n.",
+    "zh": "忽略;疏忽;疏漏",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 8,
+      "form": "neglect",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The neglect of the garden resulted in overgrown weeds and dying plants.",
+    "example_zh": "忽視花園導致雜草叢生和植物枯死。"
+   },
+   {
+    "n": 20,
+    "word": "noun",
+    "pos": "n.",
+    "zh": "名詞",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 8,
+      "form": "nouns",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Dog is a noun that refers to a domesticated carnivorous mammal. “",
+    "example_zh": "「狗」是一個名詞，指的是馴化的食肉哺乳動物。"
+   },
+   {
+    "n": 21,
+    "word": "syrup",
+    "pos": "n.",
+    "zh": "糖漿",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 11,
+      "form": "syrup",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They poured syrup over their pancakes for a sweet and sticky breakfast.",
+    "example_zh": "他們把糖漿倒在煎餅上，做成又甜又黏的早餐。"
+   },
+   {
+    "n": 22,
+    "word": "tomb",
+    "pos": "n.",
+    "zh": "墓;墓碑",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 7,
+      "form": "tomb",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The ancient tomb was discovered during an archaeological excavation.",
+    "example_zh": "古墓是在一次考古發掘中發現的。"
+   },
+   {
+    "n": 23,
+    "word": "transfer",
+    "pos": "n.",
+    "zh": "移交;轉讓",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 10,
+      "form": "transfer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They arranged for the transfer of funds from one account to another.",
+    "example_zh": "他們安排將資金從一個帳戶轉移到另一個帳戶。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 7,
+  "code": "L4U7",
+  "title_en": "A Memorable Honeymoon",
+  "title_zh": "難忘的蜜月",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Sarah and John recently got married, and they were planning to honeymoon in a place as good as imaginable.",
+      "zh": "莎拉和約翰最近結婚了，他們計畫到一個好得難以想像的地方度蜜月。"
+     },
+     {
+      "en": "They had adequate money and the necessary outdoor gear to travel to a small remote island spanning about 500 acres.",
+      "zh": "他們有足夠的錢和必要的戶外裝備，可以前往一座面積約500英畝的偏遠小島。"
+     },
+     {
+      "en": "They knew it would be the perfect place to relax and enjoy each other's company.",
+      "zh": "他們知道那將是放鬆身心、享受彼此陪伴的完美地點。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Upon arrival, Sarah couldn't help but feel a peculiar mix of curiosity and urge to explore.",
+      "zh": "一抵達，莎拉就忍不住感到一種奇特的好奇心與探索欲望交織的感覺。"
+     },
+     {
+      "en": "After all, this would be their first trip after getting married.",
+      "zh": "畢竟，這將是他們結婚後的第一次旅行。"
+     },
+     {
+      "en": "Before departure, they had already consulted a travel catalogue to plan their activities on the island.",
+      "zh": "出發前，他們已經查閱了旅遊目錄，規畫島上的活動。"
+     },
+     {
+      "en": "They wanted to make sure they would not miss out on any fundamental experiences like snorkeling, hiking, and water-gliding.",
+      "zh": "他們想確保不會錯過任何基本的體驗，像是浮潛、健行和水上滑行。"
+     },
+     {
+      "en": "The first couple days of the trip they had to adapt to the island's time zone.",
+      "zh": "旅行的頭幾天，他們必須適應島上的時區。"
+     },
+     {
+      "en": "Trying to stay awake when they would normally be sleeping had a big impact on their energy levels, so they searched the Internet for ways to recover from jet lag.",
+      "zh": "在平常應該睡覺的時候硬撐著保持清醒，對他們的精力影響很大，所以他們上網搜尋從時差中恢復的方法。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As the days went by, Sarah and John immersed themselves in various activities.",
+      "zh": "隨著日子過去，莎拉和約翰沉浸在各種活動中。"
+     },
+     {
+      "en": "Every day, they took the shuttle, the only transportation on the island.",
+      "zh": "每天，他們搭乘接駁車，那是島上唯一的交通工具。"
+     },
+     {
+      "en": "They went snorkeling to see the amazing coral reefs.",
+      "zh": "他們去浮潛，看驚人的珊瑚礁。"
+     },
+     {
+      "en": "They hiked to the top of a hill for an overnight camping trip.",
+      "zh": "他們健行到山頂，進行一趟過夜露營之旅。"
+     },
+     {
+      "en": "Although the long uphill journey left them tired and with blushed faces, the beautiful formation of trees and the crystal-clear water were worth the effort it took to hike to them.",
+      "zh": "雖然漫長的上坡路程讓他們疲憊不堪、臉頰泛紅，但樹木美麗的形態和清澈見底的水，值得他們健行至此所付出的努力。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "They also had days when they chose not to go out but rather socialized with other tourists at the hotel.",
+      "zh": "他們也有不出門的日子，而是選擇在飯店與其他旅客社交。"
+     },
+     {
+      "en": "For their amusement, they even took part in a general knowledge contest.",
+      "zh": "為了娛樂，他們甚至參加了一場常識競賽。"
+     },
+     {
+      "en": "John excelled in atomic chemistry, while Sarah had a strong grasp of grammar.",
+      "zh": "約翰擅長原子化學，莎拉則對文法有深入的掌握。"
+     },
+     {
+      "en": "The contest was intense indeed.",
+      "zh": "競賽確實很激烈。"
+     },
+     {
+      "en": "Despite facing shrugs, scolds, and even protests from other contestants, they ended up winning the first prize and thoroughly enjoyed themselves.",
+      "zh": "儘管面對其他參賽者的聳肩、責罵，甚至抗議，他們最後還是贏得了第一名，玩得非常盡興。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As the end of their trip came closer and closer, the thought of going home started to depress them.",
+      "zh": "隨著旅程尾聲越來越近，回家的念頭開始讓他們沮喪。"
+     },
+     {
+      "en": "They enjoyed each other's company, explored the island, and made beautiful memories together.",
+      "zh": "他們享受彼此的陪伴，探索了小島，一起創造了美好的回憶。"
+     },
+     {
+      "en": "This memorable honeymoon was not just a trip, but a representation of their love and commitment to each other.",
+      "zh": "這趟難忘的蜜月不只是一次旅行，更是他們對彼此的愛與承諾的展現。"
+     },
+     {
+      "en": "It was a time when they discovered new things about themselves and their relationship.",
+      "zh": "這是一段他們發現關於自己和彼此關係新事物的時光。"
+     },
+     {
+      "en": "It was a time of growth and joy, and they were grateful for every moment.",
+      "zh": "這是一段成長與喜悅的時光，他們對每一刻都心懷感激。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As they settled back into their daily routine, Sarah and John knew that their honeymoon had marked a new chapter in their lives.",
+      "zh": "當他們回到日常生活作息時，莎拉和約翰知道，他們的蜜月已為人生揭開了新篇章。"
+     },
+     {
+      "en": "It was a reminder that life is full of adventures, big and small, and that together, they could overcome any challenge that came their way.",
+      "zh": "它提醒他們，人生充滿大大小小的冒險，而只要在一起，他們就能克服迎面而來的任何挑戰。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "adequate",
+    "pos": "adj.",
+    "zh": "足夠的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 2,
+      "form": "adequate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He had an adequate amount of time to complete the task.",
+    "example_zh": "他有足夠的時間來完成任務。"
+   },
+   {
+    "n": 2,
+    "word": "atomic",
+    "pos": "adj.",
+    "zh": "原子的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 3,
+      "form": "atomic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The atomic bomb brought devastating destruction to the city.",
+    "example_zh": "原子彈給這座城市帶來了毀滅性的破壞。"
+   },
+   {
+    "n": 3,
+    "word": "fundamental",
+    "pos": "adj.",
+    "zh": "基礎的;根本的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 12,
+      "form": "fundamental",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Understanding fundamental principles is crucial in learning any subject.",
+    "example_zh": "了解基本原理對於學習任何學科都至關重要。"
+   },
+   {
+    "n": 4,
+    "word": "imaginable",
+    "pos": "adj.",
+    "zh": "能想像的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 18,
+      "form": "imaginable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The story had an imaginable plot with unexpected twists.",
+    "example_zh": "這個故事有一個可以想像的情節和意想不到的曲折。"
+   },
+   {
+    "n": 5,
+    "word": "peculiar",
+    "pos": "adj.",
+    "zh": "奇怪的;乖癖的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "peculiar",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She had a peculiar way of speaking that made her stand out.",
+    "example_zh": "她有一種獨特的說話方式，使她脫穎而出。"
+   },
+   {
+    "n": 6,
+    "word": "adapt",
+    "pos": "v.",
+    "zh": "使適應;使適合;改編;改寫",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 10,
+      "form": "adapt",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He needed to adapt to the new environment after moving to a different country.",
+    "example_zh": "搬到不同的國家後，他需要適應新的環境。"
+   },
+   {
+    "n": 7,
+    "word": "blush",
+    "pos": "v.",
+    "zh": "臉紅",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 10,
+      "form": "blushed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Her cheeks turned red and she couldn't help but blush.",
+    "example_zh": "她的臉頰漲紅了，忍不住臉紅了。"
+   },
+   {
+    "n": 8,
+    "word": "consult",
+    "pos": "v.",
+    "zh": "與...商量",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 5,
+      "form": "consulted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He decided to consult with an expert before making a decision.",
+    "example_zh": "他決定先諮詢專家再做決定。"
+   },
+   {
+    "n": 9,
+    "word": "depress",
+    "pos": "v.",
+    "zh": "使沮喪",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 17,
+      "form": "depress",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The loss of his job depressed him and affected his mood.",
+    "example_zh": "失業使他沮喪，影響了他的情緒。"
+   },
+   {
+    "n": 10,
+    "word": "honeymoon",
+    "pos": "v.",
+    "zh": "度蜜月",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 11,
+      "form": "honeymoon",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They went on a romantic honeymoon to a tropical paradise.",
+    "example_zh": "他們去熱帶天堂度了浪漫的蜜月。"
+   },
+   {
+    "n": 11,
+    "word": "overcome",
+    "pos": "v.",
+    "zh": "戰勝;克服",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 18,
+      "form": "overcome",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Despite the challenges, they managed to overcome their obstacles.",
+    "example_zh": "儘管困難重重，他們還是設法克服了障礙。"
+   },
+   {
+    "n": 12,
+    "word": "acre",
+    "pos": "n.",
+    "zh": "英畝",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 18,
+      "form": "acres",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The farm covered several acres of land.",
+    "example_zh": "農場佔地數英畝。"
+   },
+   {
+    "n": 13,
+    "word": "amusement",
+    "pos": "n.",
+    "zh": "樂趣;消遣",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 2,
+      "form": "amusement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The amusement park provided entertainment for all ages.",
+    "example_zh": "遊樂園為所有年齡段的人提供娛樂活動。"
+   },
+   {
+    "n": 14,
+    "word": "catalogue",
+    "pos": "n.",
+    "zh": "目錄;大學概況一覽;登記;記載 (英式拼寫)",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 8,
+      "form": "catalogue",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She flipped through the catalogue to browse the available products.",
+    "example_zh": "她翻閱目錄，瀏覽可用的產品。"
+   },
+   {
+    "n": 15,
+    "word": "chemistry",
+    "pos": "n.",
+    "zh": "化學",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 4,
+      "form": "chemistry",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He studied chemistry to understand the composition of matter.",
+    "example_zh": "他學習化學以了解物質的組成。"
+   },
+   {
+    "n": 16,
+    "word": "contest",
+    "pos": "n.",
+    "zh": "爭奪;競爭",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 11,
+      "form": "contest",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The spelling bee was a fierce contest among the participants.",
+    "example_zh": "拼字比賽是參賽者之間的一場激烈較量。"
+   },
+   {
+    "n": 17,
+    "word": "curiosity",
+    "pos": "n.",
+    "zh": "好奇心",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 11,
+      "form": "curiosity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His curiosity drove him to explore new ideas and concepts.",
+    "example_zh": "他的好奇心驅使他去探索新的想法和概念。"
+   },
+   {
+    "n": 18,
+    "word": "departure",
+    "pos": "n.",
+    "zh": "離開;出發;起程",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 1,
+      "form": "departure",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The departure of the train was delayed by 30 minutes.",
+    "example_zh": "火車出發晚了30分鐘。"
+   },
+   {
+    "n": 19,
+    "word": "formation",
+    "pos": "n.",
+    "zh": "形成;構成物;形態;結構",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 14,
+      "form": "formation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The formation of the team took careful planning and organization.",
+    "example_zh": "團隊的組建經過精心策劃和組織。"
+   },
+   {
+    "n": 20,
+    "word": "gear",
+    "pos": "n.",
+    "zh": "齒輪;工具;設備",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 8,
+      "form": "gear",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He adjusted the gears on his bicycle for a smoother ride.",
+    "example_zh": "他調整了腳踏車的檔位，使騎行更平穩。"
+   },
+   {
+    "n": 21,
+    "word": "grammar",
+    "pos": "n.",
+    "zh": "文法",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 12,
+      "form": "grammar",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She studied grammar to improve her writing skills.",
+    "example_zh": "她學習文法以提高她的寫作技巧。"
+   },
+   {
+    "n": 22,
+    "word": "impact",
+    "pos": "n.",
+    "zh": "衝擊;撞擊;影響",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 13,
+      "form": "impact",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The impact of the car crash was severe, causing extensive damage.",
+    "example_zh": "車禍的影響很嚴重，造成了廣泛的破壞。"
+   },
+   {
+    "n": 23,
+    "word": "Internet",
+    "pos": "n.",
+    "zh": "網際網路",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 22,
+      "form": "Internet",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The Internet has revolutionized communication and access to information.",
+    "example_zh": "網際網路徹底改變了通訊和取得資訊的方式。"
+   },
+   {
+    "n": 24,
+    "word": "protest",
+    "pos": "n.",
+    "zh": "抗議;異議",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 6,
+      "form": "protests",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The announcement raised a storm of protest.",
+    "example_zh": "這一宣布引發了強烈抗議。"
+   },
+   {
+    "n": 25,
+    "word": "representation",
+    "pos": "n.",
+    "zh": "代表;代理",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 10,
+      "form": "representation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The painting was a representation of the artist's emotions.",
+    "example_zh": "這幅畫是藝術家情感的表現。"
+   },
+   {
+    "n": 26,
+    "word": "scold",
+    "pos": "n.",
+    "zh": "責罵",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 3,
+      "form": "scolds",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her scold was stern and filled with disappointment.",
+    "example_zh": "她的斥責很嚴厲，充滿了失望。"
+   },
+   {
+    "n": 27,
+    "word": "shrug",
+    "pos": "n.",
+    "zh": "聳肩",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 2,
+      "form": "shrugs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "With a nonchalant shrug, he expressed his indifference to the outcome",
+    "example_zh": "他若無其事地聳聳肩，表達了對結果的漠不關心。"
+   },
+   {
+    "n": 28,
+    "word": "shuttle",
+    "pos": "n.",
+    "zh": "(織機的)梭;短程運行的車輛",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "shuttle",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They took a shuttle bus to the airport for their flight.",
+    "example_zh": "他們乘坐接駁巴士前往機場搭乘航班。"
+   },
+   {
+    "n": 29,
+    "word": "urge",
+    "pos": "n.",
+    "zh": "強烈的慾望",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 13,
+      "form": "urge",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She felt a sudden urge to explore the unknown, a strong inner pull pushing her to step outside her comfort zone and embark on new adventures.",
+    "example_zh": "她突然感到一種探索未知的衝動，一股強大的內在力量推動她走出舒適圈，開始新的冒險。"
+   }
+  ]
+ }
+}

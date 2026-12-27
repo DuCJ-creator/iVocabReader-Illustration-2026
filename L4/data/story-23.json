@@ -1,0 +1,540 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 23,
+  "code": "L4U23",
+  "title_en": "The Rise of A Costume Salesman",
+  "title_zh": "一位服裝銷售員的崛起",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Justin was a unique costume salesman in a small community.",
+      "zh": "賈斯汀是小社區裡一位獨特的服裝銷售員。"
+     },
+     {
+      "en": "He was always ready to assist his customers with a suggestion for the perfect costume.",
+      "zh": "他總是準備好協助顧客，為他們建議最完美的服裝。"
+     },
+     {
+      "en": "He never found his job tiresome.",
+      "zh": "他從不覺得自己的工作令人厭倦。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, amidst the hustle and bustle of the Halloween season, one customer visited Justin’s store.",
+      "zh": "有一天，在萬聖節旺季的喧鬧忙碌之中，一位顧客來到賈斯汀的店裡。"
+     },
+     {
+      "en": "While trying on the costumes, he accidentally ripped one of them, leaving it in ruins.",
+      "zh": "試穿服裝時，他不小心扯破了其中一套，把它弄得破爛不堪。"
+     },
+     {
+      "en": "Instead of an apology, the customer complained and attributed it to the poor quality of the costume.",
+      "zh": "顧客不但沒有道歉，反而抱怨起來，把原因歸咎於服裝品質不好。"
+     },
+     {
+      "en": "Justin, with the confidence in his products and the belief that customer satisfaction was his top priority, offered to perform an inspection of his costumes.",
+      "zh": "賈斯汀對自己的產品有信心，也相信顧客滿意是他的首要任務，於是主動提出檢查他的服裝。"
+     },
+     {
+      "en": "He randomly chose one and crammed himself into it.",
+      "zh": "他隨機挑了一套，把自己硬塞進去。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "To everyone's surprise, Justin emerged from the dressing room with the costume intact.",
+      "zh": "出乎所有人意料，賈斯汀從試衣間走出來時，服裝完好無損。"
+     },
+     {
+      "en": "The customer, impressed by Justin’s dedication and willingness to go above and beyond, decided to purchase the costume and spread the word about Justin’s excellent service.",
+      "zh": "顧客被賈斯汀的投入與願意付出更多心力的態度打動，決定買下那套服裝，並把賈斯汀優良服務的消息傳出去。"
+     },
+     {
+      "en": "Justin thanked the customer for his understanding and offered him a discount.",
+      "zh": "賈斯汀感謝顧客的體諒，並給了他折扣。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Word of Justin unique approach to costume sales quickly spread throughout the community.",
+      "zh": "賈斯汀獨特的服裝銷售方式很快傳遍整個社區。"
+     },
+     {
+      "en": "People began flocking to his store, eager to experience the same level of customer care and attention.",
+      "zh": "人們開始湧入他的店，渴望體驗同樣水準的顧客服務與關照。"
+     },
+     {
+      "en": "Justin became a local legend, prompting his business and building his own empire in the costume industry.",
+      "zh": "賈斯汀成為當地的傳奇人物，推動他的事業，在服裝業建立起自己的王國。"
+     },
+     {
+      "en": "He even started giving away free ginger cookies in his store!",
+      "zh": "他甚至開始在店裡免費贈送薑餅！"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As his business grew, Justin never lost sight of the thing that made him successful – his commitment to customer satisfaction.",
+      "zh": "隨著事業成長，賈斯汀從未忘記讓他成功的關鍵——他對顧客滿意的承諾。"
+     },
+     {
+      "en": "He created a foundation of loyal customers who relied on him for “ferrying” them from what they needed to what they wore.",
+      "zh": "他建立了一個忠誠顧客的基礎，他們仰賴他把自己從「需要的東西」「載送」到「穿上的東西」。"
+     },
+     {
+      "en": "His sales were beating the local hardware store and even the famous fire-arms store.",
+      "zh": "他的銷售額勝過當地的五金行，甚至勝過有名的槍械店。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Justin’s success story serves as a reminder that even amidst a bustling sales environment, it is possible to provide a unique and memorable experience for customers.",
+      "zh": "賈斯汀的成功故事提醒我們，即使在忙碌的銷售環境中，也有可能為顧客提供獨特而難忘的體驗。"
+     },
+     {
+      "en": "Being a bit alert and dedicated, plus some relaxation in between, anyone can turn a simple suggestion into a thriving business.",
+      "zh": "只要保持一點警覺與投入，再加上適時的放鬆，任何人都能把一個簡單的建議變成蓬勃發展的事業。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "alert",
+    "pos": "adj.",
+    "zh": "警惕的；機敏的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 3,
+      "form": "alert",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Be alert and watchful for any signs of danger.",
+    "example_zh": "保持警惕，注意任何危險跡象。"
+   },
+   {
+    "n": 2,
+    "word": "tiresome",
+    "pos": "adj.",
+    "zh": "令人厭倦的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 5,
+      "form": "tiresome",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The repetitive task became tiresome after a while.",
+    "example_zh": "一段時間後，重複性任務變得令人厭煩。"
+   },
+   {
+    "n": 3,
+    "word": "unique",
+    "pos": "adj.",
+    "zh": "獨特的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "unique",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She has a unique sense of style that sets her apart from others.",
+    "example_zh": "她有一種獨特的時尚感，使她與眾不同。"
+   },
+   {
+    "n": 4,
+    "word": "cram",
+    "pos": "v.",
+    "zh": "把……塞滿；死記硬背",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 5,
+      "form": "crammed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He had to cram for the exam because he didn't study earlier.",
+    "example_zh": "他不得不為考試補習，因為他沒有早點學習。"
+   },
+   {
+    "n": 5,
+    "word": "ferry",
+    "pos": "v.",
+    "zh": "用渡船運送",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 12,
+      "form": "ferrying",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The children need to be ferried to and from school.",
+    "example_zh": "孩子們上下學需要擺渡。"
+   },
+   {
+    "n": 6,
+    "word": "prompt",
+    "pos": "v.",
+    "zh": "提示；促使；激起",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 5,
+      "form": "prompting",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She was too nervous to speak and had to be prompted.",
+    "example_zh": "她太緊張了，說不出話來，必須有人提示。"
+   },
+   {
+    "n": 7,
+    "word": "amidst",
+    "pos": "prep.",
+    "zh": "在……之中；在……中間",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "amidst",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "Amidst the chaos, she remained calm and focused.",
+    "example_zh": "在混亂中，她保持冷靜和專注。"
+   },
+   {
+    "n": 8,
+    "word": "apology",
+    "pos": "n.",
+    "zh": "道歉",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "apology",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He offered a sincere apology for his mistake.",
+    "example_zh": "他真誠地為自己的錯誤道歉。"
+   },
+   {
+    "n": 9,
+    "word": "arms",
+    "pos": "n.",
+    "zh": "武器；戰爭；戰鬥；兵役",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 12,
+      "form": "fire-arms",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The soldier carried his arms as he marched.",
+    "example_zh": "士兵行軍時背著他的手臂。"
+   },
+   {
+    "n": 10,
+    "word": "community",
+    "pos": "n.",
+    "zh": "社區",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "community",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The community came together to support each other during the crisis.",
+    "example_zh": "在危機期間，社區團結起來互相支持。"
+   },
+   {
+    "n": 11,
+    "word": "confidence",
+    "pos": "n.",
+    "zh": "自信；信心；把握",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 3,
+      "form": "confidence",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She spoke with confidence and conviction.",
+    "example_zh": "她說話充滿信心和信念。"
+   },
+   {
+    "n": 12,
+    "word": "costume",
+    "pos": "n.",
+    "zh": "服裝；裝束",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "costume",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wore a stunning costume to the masquerade ball.",
+    "example_zh": "她穿著漂亮的服裝參加化妝舞會。"
+   },
+   {
+    "n": 13,
+    "word": "empire",
+    "pos": "n.",
+    "zh": "帝國",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 12,
+      "form": "empire",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The empire was known for its vast territory and power.",
+    "example_zh": "帝國以其廣闊的領土和力量而聞名。"
+   },
+   {
+    "n": 14,
+    "word": "ginger",
+    "pos": "n.",
+    "zh": "生薑；薑",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 6,
+      "form": "ginger",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He added a pinch of ginger to the recipe for extra flavor.",
+    "example_zh": "他在食譜中加入了少許生薑以增加風味。"
+   },
+   {
+    "n": 15,
+    "word": "hardware",
+    "pos": "n.",
+    "zh": "金屬器件；硬體",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 6,
+      "form": "hardware",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The hardware store sells tools and building materials.",
+    "example_zh": "五金店出售工具和建築材料。"
+   },
+   {
+    "n": 16,
+    "word": "inspection",
+    "pos": "n.",
+    "zh": "檢查；檢閱；視察",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 21,
+      "form": "inspection",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The inspection revealed some minor issues that needed to be addressed.",
+    "example_zh": "檢查發現了一些需要解決的小問題。"
+   },
+   {
+    "n": 17,
+    "word": "relaxation",
+    "pos": "n.",
+    "zh": "緩和；放寬；減輕",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 8,
+      "form": "relaxation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He found relaxation by taking long walks in nature.",
+    "example_zh": "他透過在大自然中長時間散步來放鬆身心。"
+   },
+   {
+    "n": 18,
+    "word": "ruin",
+    "pos": "n.",
+    "zh": "毀滅；崩潰；廢墟；傾家蕩產",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 14,
+      "form": "ruins",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The fire completely destroyed the old building, leaving only ruins.",
+    "example_zh": "大火將老建築完全燒毀，只留下一片廢墟。"
+   },
+   {
+    "n": 19,
+    "word": "salesman",
+    "pos": "n.",
+    "zh": "銷售員",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "salesman",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The enthusiastic salesman pitched his product to potential customers.",
+    "example_zh": "這位熱情的推銷員向潛在客戶推銷他的產品。"
+   },
+   {
+    "n": 20,
+    "word": "suggestion",
+    "pos": "n.",
+    "zh": "建議；提議",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 10,
+      "form": "suggestion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She made a helpful suggestion to improve the project.",
+    "example_zh": "她提出了改進該專案的有益建議。"
+   }
+  ]
+ }
+}

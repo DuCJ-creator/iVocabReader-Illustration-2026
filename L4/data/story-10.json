@@ -1,0 +1,628 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 10,
+  "code": "L4U10",
+  "title_en": "The Remarkable Transformation",
+  "title_zh": "非凡的蛻變",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "There was an enormous house in a small town.",
+      "zh": "一座小鎮裡有一棟巨大的房子。"
+     },
+     {
+      "en": "It was a remarkable sight, standing out among the other houses like a fantasy from another era.",
+      "zh": "它是一道非凡的景象，在其他房子之間脫穎而出，宛如來自另一個時代的幻想。"
+     },
+     {
+      "en": "People passing by couldn't help but comment on its magnificence.",
+      "zh": "路過的人忍不住評論它的宏偉。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, a group of historians came to interpret the history behind the house.",
+      "zh": "有一天，一群歷史學家前來詮釋這棟房子背後的歷史。"
+     },
+     {
+      "en": "They were fascinated by its origins and the stories it held within its cement walls.",
+      "zh": "他們被它的起源和水泥牆內蘊藏的故事深深吸引。"
+     },
+     {
+      "en": "However, their research seemed to offend the owner, who was fiercely protective of the house's secrets.",
+      "zh": "然而，他們的研究似乎冒犯了屋主，他極力保護這棟房子的祕密。"
+     },
+     {
+      "en": "Although he agreed, he urged them to be more careful and gave them a deadline for their research.",
+      "zh": "雖然他同意了，但他敦促他們更小心，並給了他們一個研究期限。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "In the moldy, damp basement, just when the historians were about to go, one of them suddenly sneezed loudly, and the sound echoed through the halls, violating the silence.",
+      "zh": "在發霉潮濕的地下室裡，就在歷史學家們正要離開時，其中一人突然大聲打了個噴嚏，聲音在廳堂中迴盪，打破了寂靜。"
+     },
+     {
+      "en": "Then, a door on one of the walls was opened.",
+      "zh": "接著，牆上的一扇門被打開了。"
+     },
+     {
+      "en": "Walking through the door, the historians discovered a hidden cabinet, in which a secret document was found.",
+      "zh": "歷史學家們走進門裡，發現了一個隱藏的櫃子，裡面有一份祕密文件。"
+     },
+     {
+      "en": "The document was wrapped with nylon strings.",
+      "zh": "文件用尼龍繩綁著。"
+     },
+     {
+      "en": "The historians couldn't contain their curiosity and opened the document.",
+      "zh": "歷史學家們按捺不住好奇心，打開了文件。"
+     },
+     {
+      "en": "The document was full of many secret syllables, which looked like some notes for an old opera.",
+      "zh": "文件裡滿是許多祕密音節，看起來像是某齣古老歌劇的樂譜筆記。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "With other findings discovered by the historians, the house was no longer just a house but a living museum and a symbol of the town’s rich history.",
+      "zh": "隨著歷史學家們發現更多成果，這棟房子不再只是一棟房子，而是一座活生生的博物館，也是小鎮豐富歷史的象徵。"
+     },
+     {
+      "en": "After some persuasion, the local government made the owner agree to open the house to the public in an act of generosity.",
+      "zh": "經過一番說服，地方政府讓屋主同意以慷慨之舉向公眾開放這棟房子。"
+     },
+     {
+      "en": "The local forecast predicted an influx of tourists eager to explore the house's history as visitors could immerse themselves in the stories of the past.",
+      "zh": "當地預測，隨著訪客能沉浸在過去的故事中，將湧入大批渴望探索這棟房子歷史的遊客。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "However, not everyone was happy with this newfound invasion of their quiet town.",
+      "zh": "然而，並非人人都對這種新出現的、對他們寧靜小鎮的侵擾感到高興。"
+     },
+     {
+      "en": "The local manufacturer raised concerns about the impact on the town's economy.",
+      "zh": "當地製造商對小鎮經濟受到的影響表示憂慮。"
+     },
+     {
+      "en": "Meanwhile, some residents voiced that they wanted to preserve their modesty and worried about the violation of their privacy.",
+      "zh": "同時，一些居民表示他們想保有自己的低調生活，並擔心隱私遭到侵犯。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Despite the opposition, the house continued to thrive as a popular tourist attraction.",
+      "zh": "儘管有反對聲浪，這棟房子仍持續蓬勃發展，成為熱門的旅遊景點。"
+     },
+     {
+      "en": "People from all over the world came to witness its beauty and unravel its mysteries.",
+      "zh": "來自世界各地的人們前來見證它的美，解開它的謎團。"
+     },
+     {
+      "en": "And so, the house stood tall as a unique, surrounded by the buzzing energy of the town.",
+      "zh": "就這樣，這棟房子高高矗立，獨一無二，周圍環繞著小鎮熙攘的活力。"
+     },
+     {
+      "en": "It had transformed from a damp and enormous structure into a remarkable symbol of history and resilience.",
+      "zh": "它已從一棟潮濕巨大的建築，蛻變成歷史與韌性的非凡象徵。"
+     },
+     {
+      "en": "Just like the old opera, the house played its own melody, captivating all those who stepped through its doors.",
+      "zh": "就像那齣古老歌劇一樣，這棟房子奏著自己的旋律，吸引所有踏進它大門的人。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "damp",
+    "pos": "adj.",
+    "zh": "有濕氣的;潮濕的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 3,
+      "form": "damp",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The damp weather made everything feel wet and clammy.",
+    "example_zh": "潮濕的天氣讓一切都變得濕漉漉的。"
+   },
+   {
+    "n": 2,
+    "word": "enormous",
+    "pos": "adj.",
+    "zh": "巨大的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "enormous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They were amazed by the enormous size of the ancient monument.",
+    "example_zh": "他們對這座古老紀念碑的巨大規模感到驚訝。"
+   },
+   {
+    "n": 3,
+    "word": "remarkable",
+    "pos": "adj.",
+    "zh": "非凡的;卓越的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "remarkable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Her remarkable talent for singing captivated the audience.",
+    "example_zh": "她非凡的歌唱天賦令聽眾為之傾倒。"
+   },
+   {
+    "n": 4,
+    "word": "comment",
+    "pos": "v.",
+    "zh": "評論",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 6,
+      "form": "comment",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "A spokesperson commented that levels of carbon dioxide were very high.",
+    "example_zh": "一位發言人評論說，二氧化碳含量非常高。"
+   },
+   {
+    "n": 5,
+    "word": "interpret",
+    "pos": "v.",
+    "zh": "解釋",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "interpret",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It can be challenging to interpret someone's true intentions.",
+    "example_zh": "解讀某人的真實意圖可能具有挑戰性。"
+   },
+   {
+    "n": 6,
+    "word": "offend",
+    "pos": "v.",
+    "zh": "冒犯;觸怒",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 5,
+      "form": "offend",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I didn't mean to offend you with my words; it was unintentional.",
+    "example_zh": "我不是有意用我的話冒犯你;這是無意的。"
+   },
+   {
+    "n": 7,
+    "word": "sneeze",
+    "pos": "v.",
+    "zh": "n. (打) 噴嚏",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 17,
+      "form": "sneezed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He couldn't control the sudden urge to sneeze.",
+    "example_zh": "他無法控制突然想打噴嚏的衝動。"
+   },
+   {
+    "n": 8,
+    "word": "urge",
+    "pos": "v.",
+    "zh": "催促;力勸",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 4,
+      "form": "urged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company urged its employees to work harder to meet the deadline.",
+    "example_zh": "該公司敦促其員工更加努力地工作，以在最後期限前完成任務。"
+   },
+   {
+    "n": 9,
+    "word": "violate",
+    "pos": "v.",
+    "zh": "違犯;擾亂",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 26,
+      "form": "violating",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The act violated the rules and regulations set by the organization.",
+    "example_zh": "該行為違反了組織制定的規章制度。"
+   },
+   {
+    "n": 10,
+    "word": "cabinet",
+    "pos": "n.",
+    "zh": "櫥;櫃;內閣",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 9,
+      "form": "cabinet",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She stored her belongings in the cabinet for safekeeping.",
+    "example_zh": "她把自己的東西放在櫃子裡妥善保管。"
+   },
+   {
+    "n": 11,
+    "word": "cement",
+    "pos": "n.",
+    "zh": "水泥",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 13,
+      "form": "cement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They used cement to build a strong foundation for the house.",
+    "example_zh": "他們用水泥為房子打下堅固的地基。"
+   },
+   {
+    "n": 12,
+    "word": "deadline",
+    "pos": "n.",
+    "zh": "最後限期",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 14,
+      "form": "deadline",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The project must be completed by the deadline.",
+    "example_zh": "該專案必須在截止日期前完成。"
+   },
+   {
+    "n": 13,
+    "word": "fantasy",
+    "pos": "n.",
+    "zh": "空想;幻想",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 13,
+      "form": "fantasy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He had a vivid fantasy of traveling to distant galaxies.",
+    "example_zh": "他有一個前往遙遠星系旅行的生動幻想。"
+   },
+   {
+    "n": 14,
+    "word": "forecast",
+    "pos": "n.",
+    "zh": "預測",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 2,
+      "form": "forecast",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The weather forecast predicted rain for the weekend.",
+    "example_zh": "天氣預報預測週末有雨。"
+   },
+   {
+    "n": 15,
+    "word": "generosity",
+    "pos": "n.",
+    "zh": "寬宏大量;慷慨",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 21,
+      "form": "generosity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her generosity knew no bounds; she was always willing to help others.",
+    "example_zh": "她的慷慨是無止境的。她總是願意幫助別人。"
+   },
+   {
+    "n": 16,
+    "word": "invasion",
+    "pos": "n.",
+    "zh": "入侵;侵略",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 8,
+      "form": "invasion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The invasion of privacy is a serious violation of one's rights.",
+    "example_zh": "侵犯隱私是對個人權利的嚴重侵犯。"
+   },
+   {
+    "n": 17,
+    "word": "manufacturer",
+    "pos": "n.",
+    "zh": "製造業者;廠商",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 2,
+      "form": "manufacturer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The manufacturer produced high-quality products with precision.",
+    "example_zh": "製造商精確地生產出高品質的產品。"
+   },
+   {
+    "n": 18,
+    "word": "modesty",
+    "pos": "n.",
+    "zh": "謙遜;虛心",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 10,
+      "form": "modesty",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He showed great modesty despite his achievements.",
+    "example_zh": "儘管他取得了成就，但他表現出極大的謙虛。"
+   },
+   {
+    "n": 19,
+    "word": "nylon",
+    "pos": "n.",
+    "zh": "尼龍",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 5,
+      "form": "nylon",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The fabric of her dress was made of nylon.",
+    "example_zh": "她裙子的面料是尼龍的。"
+   },
+   {
+    "n": 20,
+    "word": "opera",
+    "pos": "n.",
+    "zh": "歌劇",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 5,
+      "token": 16,
+      "form": "opera",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They went to see a breathtaking opera performance.",
+    "example_zh": "他們去看了一場驚心動魄的歌劇表演。"
+   },
+   {
+    "n": 21,
+    "word": "persuasion",
+    "pos": "n.",
+    "zh": "說服;勸說",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 2,
+      "form": "persuasion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her persuasion skills were influential in convincing others.",
+    "example_zh": "她的說服技巧對說服他人很有影響。"
+   },
+   {
+    "n": 22,
+    "word": "syllable",
+    "pos": "n.",
+    "zh": "音節",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 5,
+      "token": 7,
+      "form": "syllables",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The word “cat“ has one syllable.“",
+    "example_zh": "「貓」這個詞只有一個音節。"
+   },
+   {
+    "n": 23,
+    "word": "unique",
+    "pos": "n.",
+    "zh": "獨一無二的人(或事物)",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 8,
+      "form": "unique",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She is a true unique among the artists of her generation.",
+    "example_zh": "她是這一代藝術家中真正的獨一無二。"
+   },
+   {
+    "n": 24,
+    "word": "violation",
+    "pos": "n.",
+    "zh": "違反;違背",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 15,
+      "form": "violation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The violation of the law resulted in serious consequences.",
+    "example_zh": "違法行為造成了嚴重的後果。"
+   }
+  ]
+ }
+}

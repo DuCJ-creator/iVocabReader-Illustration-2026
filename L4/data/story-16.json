@@ -1,0 +1,601 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 16,
+  "code": "L4U16",
+  "title_en": "The Words that United",
+  "title_zh": "團結人心的話語",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small village, there was a madam named Emily.",
+      "zh": "在一個小村莊裡，有一位名叫艾蜜莉的夫人。"
+     },
+     {
+      "en": "Emily was a housewife and she was very good at cooking, especially pasta.",
+      "zh": "艾蜜莉是家庭主婦，很擅長烹飪，尤其是義大利麵。"
+     },
+     {
+      "en": "However, it was not known to many that Emily also had a talent for writing.",
+      "zh": "然而，許多人不知道的是，艾蜜莉也有寫作的才華。"
+     },
+     {
+      "en": "She was very good at choosing the appropriate words and making her sentences flow.",
+      "zh": "她很擅長選擇適當的詞語，讓句子流暢。"
+     },
+     {
+      "en": "She usually wrote her stories by hand, and her handwriting was very delicate.",
+      "zh": "她通常用手寫故事，字跡非常細膩。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, as Emily was walking through the village, she noticed a furious argument between two neighbors during a football match; each of them had boasts about their own team.",
+      "zh": "有一天，艾蜜莉走過村莊時，注意到兩個鄰居在一場足球比賽中激烈爭吵；他們各自誇耀自己的球隊。"
+     },
+     {
+      "en": "In the face of a big audience, both of them arched their backs and argued fiercely.",
+      "zh": "在眾多觀眾面前，兩人都拱起背，激烈地爭論。"
+     },
+     {
+      "en": "One of them even got hit in the eye socket, which made the air between them more tense.",
+      "zh": "其中一人甚至眼窩被打中，這讓他們之間的氣氛更加緊張。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Emily sensed that the situation needed to be calmed, but she decided to deal with it skillfully.",
+      "zh": "艾蜜莉感覺到情況需要平息，但她決定巧妙地處理。"
+     },
+     {
+      "en": "Disguising her true intentions, Emily talked about the importance of sportsmanship, which successfully occupied the attention of all the people present.",
+      "zh": "她掩飾真正的意圖，談起運動家精神的重要性，成功佔據了在場所有人的注意力。"
+     },
+     {
+      "en": "Then, Emily wrote a calligraphy work for each of the two neighbors.",
+      "zh": "接著，艾蜜莉為兩個鄰居各寫了一幅書法作品。"
+     },
+     {
+      "en": "In short, Emily sacrificed her own time and energy to mediate the dispute, sparing no effort to find a resolution that would satisfy both parties.",
+      "zh": "簡而言之，艾蜜莉犧牲自己的時間和精力來調解這場爭執，不遺餘力地尋找能讓雙方都滿意的解決辦法。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The villagers admired her ability to break down barriers and bring people together.",
+      "zh": "村民們佩服她打破障礙、把人們凝聚在一起的能力。"
+     },
+     {
+      "en": "They realized that her words were taking the lead in calming the situation.",
+      "zh": "他們意識到，她的話語正在帶頭平息局勢。"
+     },
+     {
+      "en": "Soon, she received a request to write an article for the local newspaper about the importance of sportsmanship in society.",
+      "zh": "不久，她收到一項請求，要為在地報紙寫一篇文章，談運動家精神在社會中的重要性。"
+     },
+     {
+      "en": "Emily gladly accepted the opportunity to spread her message to a wider audience.",
+      "zh": "艾蜜莉欣然接受這個機會，把她的訊息傳播給更廣大的讀者。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "With her plentiful vocabulary and skillful use of rhymes, Emily crafted an article that captured the essence of good sportsmanship.",
+      "zh": "憑著豐富的詞彙和巧妙運用押韻，艾蜜莉寫出了一篇文章，捕捉了良好運動家精神的精髓。"
+     },
+     {
+      "en": "She highlighted the role it played in society, including in unity among people and even in the economy15.",
+      "zh": "她強調它在社會中扮演的角色，包括促進人們團結，甚至對經濟的影響。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Emily's article was published and received widespread acclaim.",
+      "zh": "艾蜜莉的文章出版了，獲得廣泛好評。"
+     },
+     {
+      "en": "Her words were praised for their clarity and beauty.",
+      "zh": "她的文字因清晰和優美而受到讚揚。"
+     },
+     {
+      "en": "Her writing was as smooth as well-oiled machinery.",
+      "zh": "她的寫作像上好油的機器一樣順暢。"
+     },
+     {
+      "en": "The readers were inspired by her message.",
+      "zh": "讀者被她的訊息所激勵。"
+     },
+     {
+      "en": "From that day forward, Emily's talent as a writer started to shine.",
+      "zh": "從那天起，艾蜜莉身為作家的才華開始閃耀。"
+     },
+     {
+      "en": "She became a beacon of inspiration for aspiring writers and a role model for those seeking to make a positive impact through their words.",
+      "zh": "她成了懷抱夢想的作家的靈感燈塔，也是那些希望透過文字帶來正面影響的人的榜樣。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "appropriate",
+    "pos": "adj.",
+    "zh": "適當的；恰當的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 7,
+      "form": "appropriate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The dress she wore to the wedding was appropriate for the occasion.",
+    "example_zh": "她參加婚禮時穿的禮服很適合這個場合。"
+   },
+   {
+    "n": 2,
+    "word": "delicate",
+    "pos": "adj.",
+    "zh": "易碎的；嬌貴的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 4,
+      "token": 12,
+      "form": "delicate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Handle the fragile items with delicate care.",
+    "example_zh": "小心處理易碎物品。"
+   },
+   {
+    "n": 3,
+    "word": "furious",
+    "pos": "adj.",
+    "zh": "狂怒的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 12,
+      "form": "furious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was furious when he discovered the damage to his car.",
+    "example_zh": "當他發現自己的汽車損壞時，他非常生氣。"
+   },
+   {
+    "n": 4,
+    "word": "plentiful",
+    "pos": "adj.",
+    "zh": "豐富的；充足的；多的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 2,
+      "form": "plentiful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The garden was filled with plentiful fruits and vegetables.",
+    "example_zh": "花園裡種滿了豐富的水果和蔬菜。"
+   },
+   {
+    "n": 5,
+    "word": "tense",
+    "pos": "adj.",
+    "zh": "繃緊的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 17,
+      "form": "tense",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The atmosphere in the room was tense as they awaited the results.",
+    "example_zh": "屋子裡氣氛緊張，大家等待著結果。"
+   },
+   {
+    "n": 6,
+    "word": "arch",
+    "pos": "v.",
+    "zh": "使成弧形；拱起",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 10,
+      "form": "arched",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The gymnast gracefully arched her back, demonstrating her flexibility and strength.",
+    "example_zh": "體操選手優雅地拱起背部，展示了她的靈活性和力量。"
+   },
+   {
+    "n": 7,
+    "word": "disguise",
+    "pos": "v.",
+    "zh": "掩飾；隱瞞",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 0,
+      "form": "Disguising",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He disguised himself as a janitor to gain access to the restricted area.",
+    "example_zh": "他偽裝成工友，以進入禁區。"
+   },
+   {
+    "n": 8,
+    "word": "occupy",
+    "pos": "v.",
+    "zh": "佔領；佔據",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 13,
+      "form": "occupied",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The army was sent to occupy the disputed territory.",
+    "example_zh": "軍隊被派去佔領有爭議的領土。"
+   },
+   {
+    "n": 9,
+    "word": "sacrifice",
+    "pos": "v.",
+    "zh": "犧牲；獻出",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 3,
+      "form": "sacrificed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The designers have sacrificed speed for fuel economy.",
+    "example_zh": "設計師為了節省燃油，犧牲了速度。"
+   },
+   {
+    "n": 10,
+    "word": "spare",
+    "pos": "v.",
+    "zh": "分出；騰出（時間、人手）",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 13,
+      "form": "sparing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "We can only spare one room for you.",
+    "example_zh": "我們只能為你騰出一間房間。"
+   },
+   {
+    "n": 11,
+    "word": "accomplishment",
+    "pos": "n.",
+    "zh": "成就；成績；造詣；實現",
+    "marks": [],
+    "example_en": "Winning the award was a great accomplishment for her.",
+    "example_zh": "獲獎對她來說是一個巨大的成就。"
+   },
+   {
+    "n": 12,
+    "word": "article",
+    "pos": "n.",
+    "zh": "文章；條款",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 8,
+      "form": "article",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wrote an interesting article about the latest scientific discovery.",
+    "example_zh": "她寫了一篇關於最新科學發現的有趣文章。"
+   },
+   {
+    "n": 13,
+    "word": "barrier",
+    "pos": "n.",
+    "zh": "障礙物；路障",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 8,
+      "form": "barriers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The barrier prevented access to the construction site.",
+    "example_zh": "障礙物阻止了人們進入建築工地。"
+   },
+   {
+    "n": 14,
+    "word": "boast",
+    "pos": "n.",
+    "zh": "吹牛；大話",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 25,
+      "form": "boasts",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Despite his boasts that his children were brilliant, neither of them went to college.",
+    "example_zh": "儘管他吹噓自己的孩子都很聰明，但他們都沒有上大學。"
+   },
+   {
+    "n": 15,
+    "word": "economy",
+    "pos": "n.",
+    "zh": "節約；節省；經濟",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 17,
+      "form": "economy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The economy of the country experienced a downturn.",
+    "example_zh": "這個國家的經濟經歷了衰退。"
+   },
+   {
+    "n": 16,
+    "word": "handwriting",
+    "pos": "n.",
+    "zh": "書寫；手寫",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 4,
+      "token": 9,
+      "form": "handwriting",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her handwriting was neat and legible.",
+    "example_zh": "她的字跡工整清晰。"
+   },
+   {
+    "n": 17,
+    "word": "lead",
+    "pos": "n.",
+    "zh": "指導；領先地位；線索；鉛筆心",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 8,
+      "form": "lead",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He took the lead in organizing the event.",
+    "example_zh": "他帶頭組織了這次活動。"
+   },
+   {
+    "n": 18,
+    "word": "machinery",
+    "pos": "n.",
+    "zh": "機器；機械",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 7,
+      "form": "machinery",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The factory was equipped with advanced machinery.",
+    "example_zh": "工廠配備了先進的機器。"
+   },
+   {
+    "n": 19,
+    "word": "madam",
+    "pos": "n.",
+    "zh": "夫人；太太",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "madam",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Madam, how may I assist you today?",
+    "example_zh": "女士，今天有什麼可以幫你的嗎？"
+   },
+   {
+    "n": 20,
+    "word": "pasta",
+    "pos": "n.",
+    "zh": "麵糰",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 12,
+      "form": "pasta",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He cooked a delicious pasta dish for dinner.",
+    "example_zh": "他做了一道美味的義大利麵作為晚餐。"
+   },
+   {
+    "n": 21,
+    "word": "rhyme",
+    "pos": "n.",
+    "zh": "韻；韻腳",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 8,
+      "form": "rhymes",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The words in the poem were arranged in perfect rhyme.",
+    "example_zh": "這首詩中的詞被安排在完美的韻律中。"
+   },
+   {
+    "n": 22,
+    "word": "socket",
+    "pos": "n.",
+    "zh": "插座；插口",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 9,
+      "form": "socket",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Plug the charger into the socket to charge your device.",
+    "example_zh": "將充電器插入插座，為你的裝置充電。"
+   },
+   {
+    "n": 23,
+    "word": "sportsmanship",
+    "pos": "n.",
+    "zh": "運動員精神；運動道德",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 10,
+      "form": "sportsmanship",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Good sportsmanship is important in any competition.",
+    "example_zh": "良好的運動家精神在任何比賽中都很重要。"
+   }
+  ]
+ }
+}

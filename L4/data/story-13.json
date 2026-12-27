@@ -1,0 +1,609 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 13,
+  "code": "L4U13",
+  "title_en": "A Junior Student's Honorable Pursuit of Knowledge",
+  "title_zh": "一位三年級學生可敬的求知之旅",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Alex, an honorable junior student, was known for his mild demeanor, always being obedient to the rules and regulations set by the authority figures in his school.",
+      "zh": "亞歷克斯是一位可敬的三年級學生，以溫和的舉止聞名，總是服從學校權威人士制定的規章制度。"
+     },
+     {
+      "en": "It seemed that he had every part of his life in order.",
+      "zh": "他似乎把生活的每個部分都安排得井井有條。"
+     },
+     {
+      "en": "He kept his dark curls in perfect ringlets and tracked his daily calorie intake to maintain his strong physique.",
+      "zh": "他把深色的捲髮整理成完美的髮捲，並記錄每天的卡路里攝取量，以維持強健的體格。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Alex did very well in his academic study, mainly due to his being a book lover.",
+      "zh": "亞歷克斯的學業表現非常好，主要是因為他是個愛書的人。"
+     },
+     {
+      "en": "He read for both knowledge and entertainment.",
+      "zh": "他讀書既為了求知，也為了娛樂。"
+     },
+     {
+      "en": "In addition to paper books, he also liked to download books and articles from the Internet.",
+      "zh": "除了紙本書，他也喜歡從網路下載書籍和文章。"
+     },
+     {
+      "en": "He read books on various topics, such as building a prosperous society, telegraphing, or downloading software.",
+      "zh": "他讀各種主題的書，例如建立繁榮的社會、發電報，或下載軟體。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Alex might sometimes encounter criticism from his classmates and teachers.",
+      "zh": "亞歷克斯有時可能會遇到同學和老師的批評。"
+     },
+     {
+      "en": "They believed that his excessive reading was a mere distraction from his occupation as a full time student.",
+      "zh": "他們認為，他過度的閱讀只是讓他分心，偏離他身為全職學生的工作。"
+     },
+     {
+      "en": "However, Alex remained steadfast in his pursuit of knowledge because he believed that some day that knowledge would come to his defense in a desperate situation.",
+      "zh": "然而，亞歷克斯依然堅定地追求知識，因為他相信，總有一天，這些知識會在絕望的處境中為他辯護。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Over time, Alex's dedication and hard work began to bear fruit.",
+      "zh": "隨著時間過去，亞歷克斯的投入和努力開始有了成果。"
+     },
+     {
+      "en": "When he became a freshman, he started to outshine his peers.",
+      "zh": "當他成為一年級新生時，他開始超越同儕。"
+     },
+     {
+      "en": "His understanding of various subjects expanded like a beam of light, illuminating the limitations of his classmates' knowledge.",
+      "zh": "他對各種學科的理解像一道光束般擴展，照亮了同學知識上的局限。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Despite facing occasional itch of self-doubt, Alex continued to push himself to new limits, even though he might have to start from scratch.",
+      "zh": "儘管偶爾會有自我懷疑的渴望（原文用 itch），亞歷克斯仍繼續把自己推向新的極限，即使他可能必須從頭開始。"
+     },
+     {
+      "en": "His achievements gained significance in the eyes of his teachers and classmates for his honorable pursuit of knowledge.",
+      "zh": "他的成就在老師和同學眼中變得重要，因為他可敬地追求知識。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In the end, Alex's story serves as a reminder that success can be achieved through the systematic pursuit of education.",
+      "zh": "最後，亞歷克斯的故事提醒我們，成功可以透過有系統地追求教育來達成。"
+     },
+     {
+      "en": "It is not the foam of popularity that defines one's path, but rather the measure of one's determination and dedication.",
+      "zh": "定義一個人道路的，不是人氣的泡沫，而是他的決心和投入的程度。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "honorable",
+    "pos": "adj.",
+    "zh": "可尊敬的（美式拼寫）",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 2,
+      "form": "honorable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was known for his honorable behavior and integrity.",
+    "example_zh": "他以高尚的行為和正直著稱。"
+   },
+   {
+    "n": 2,
+    "word": "mere",
+    "pos": "adj.",
+    "zh": "僅僅的；只不過的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 8,
+      "form": "mere",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The amount of money he donated was a mere fraction of his wealth.",
+    "example_zh": "他捐出的錢只是他財富的九牛一毛。"
+   },
+   {
+    "n": 3,
+    "word": "mild",
+    "pos": "adj.",
+    "zh": "溫和的；溫柔的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "mild",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The weather was mild and pleasant, with a gentle breeze.",
+    "example_zh": "天氣溫和宜人，微風輕拂。"
+   },
+   {
+    "n": 4,
+    "word": "obedient",
+    "pos": "adj.",
+    "zh": "服從的；順從的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 13,
+      "form": "obedient",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The obedient dog followed every command without hesitation.",
+    "example_zh": "聽話的狗毫不猶豫地執行每一個命令。"
+   },
+   {
+    "n": 5,
+    "word": "prosperous",
+    "pos": "adj.",
+    "zh": "興旺的；繁榮的；昌盛的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 10,
+      "form": "prosperous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The business grew rapidly and became prosperous.",
+    "example_zh": "生意迅速發展，生意興隆。"
+   },
+   {
+    "n": 6,
+    "word": "systematic",
+    "pos": "adj.",
+    "zh": "有系統的；成體系的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 16,
+      "form": "systematic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The systematic approach to problem-solving improved efficiency.",
+    "example_zh": "有系統地解決問題的方法提高了效率。"
+   },
+   {
+    "n": 7,
+    "word": "download",
+    "pos": "v.",
+    "zh": "下載",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 9,
+      "form": "download",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She downloaded the latest album from her favorite artist, excited to listen to the new songs and add them to her music library.",
+    "example_zh": "她下載了最喜歡的歌手的新專輯，很高興能聽到新歌，並把它們加入自己的音樂庫。"
+   },
+   {
+    "n": 8,
+    "word": "telegraph",
+    "pos": "v.",
+    "zh": "用電報發送；電匯；電購",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 12,
+      "form": "telegraphing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Before the invention of telephones, people would telegraph messages across long distances using Morse code.",
+    "example_zh": "在電話發明之前，人們會使用摩斯電碼，遠距離用電報傳送訊息。"
+   },
+   {
+    "n": 9,
+    "word": "furthermore",
+    "pos": "adv.",
+    "zh": "而且；此外；再者",
+    "marks": [],
+    "example_en": "Furthermore, he added that the project would require additional funding.",
+    "example_zh": "此外，他補充說，這個專案將需要額外資金。"
+   },
+   {
+    "n": 10,
+    "word": "authority",
+    "pos": "n.",
+    "zh": "職權；官方",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 22,
+      "form": "authority",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The authority figure in the organization made important decisions.",
+    "example_zh": "組織中的權威人物做出了重要的決定。"
+   },
+   {
+    "n": 11,
+    "word": "beam",
+    "pos": "n.",
+    "zh": "橫樑；光束",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 8,
+      "form": "beam",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The beam of light illuminated the dark room.",
+    "example_zh": "光柱照亮了漆黑的房間。"
+   },
+   {
+    "n": 12,
+    "word": "calorie",
+    "pos": "n.",
+    "zh": "卡路里",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 12,
+      "form": "calorie",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She watched her calorie intake to maintain a healthy diet.",
+    "example_zh": "她注意自己的卡路里攝取量，以保持健康的飲食。"
+   },
+   {
+    "n": 13,
+    "word": "criticism",
+    "pos": "n.",
+    "zh": "批評；評論",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 4,
+      "form": "criticism",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Constructive criticism can help individuals improve their skills.",
+    "example_zh": "建設性的批評可以幫助個人提高技能。"
+   },
+   {
+    "n": 14,
+    "word": "curl",
+    "pos": "n.",
+    "zh": "捲毛；捲髮",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 4,
+      "form": "curls",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The baby had dark eyes and dark curls.",
+    "example_zh": "嬰兒有黑色的眼睛和黑色的捲髮。"
+   },
+   {
+    "n": 15,
+    "word": "defense",
+    "pos": "n.",
+    "zh": "防禦；保衛；防護",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 21,
+      "form": "defense",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The defense attorney presented a strong case in court.",
+    "example_zh": "辯護律師在法庭上提出了有力的論據。"
+   },
+   {
+    "n": 16,
+    "word": "entertainment",
+    "pos": "n.",
+    "zh": "招待；款待；演藝界",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 6,
+      "form": "entertainment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The concert provided entertainment for the audience.",
+    "example_zh": "音樂會為觀眾提供了娛樂。"
+   },
+   {
+    "n": 17,
+    "word": "foam",
+    "pos": "n.",
+    "zh": "泡沫",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 4,
+      "form": "foam",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He poured the soap into the water, creating a layer of foam.",
+    "example_zh": "他將肥皂倒入水中，形成一層泡沫。"
+   },
+   {
+    "n": 18,
+    "word": "freshman",
+    "pos": "n.",
+    "zh": "一年級生；新生",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "freshman",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "As a freshman in college, he was excited to start his academic journey.",
+    "example_zh": "作為一名大學新生，他很高興開始自己的學術之旅。"
+   },
+   {
+    "n": 19,
+    "word": "itch",
+    "pos": "n.",
+    "zh": "癢；渴望",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 3,
+      "form": "itch",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She has an itch to travel.",
+    "example_zh": "她渴望旅行。"
+   },
+   {
+    "n": 20,
+    "word": "junior",
+    "pos": "n.",
+    "zh": "較年少者；三年級生；職位較低者",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "junior",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She has coached many of our leading juniors.",
+    "example_zh": "她指導過我們許多成績優異的青少年球員。"
+   },
+   {
+    "n": 21,
+    "word": "limitation",
+    "pos": "n.",
+    "zh": "極限；限度",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 13,
+      "form": "limitations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There were certain limitations that hindered the progress of the project.",
+    "example_zh": "某些限制阻礙了這個專案的進展。"
+   },
+   {
+    "n": 22,
+    "word": "measure",
+    "pos": "n.",
+    "zh": "尺寸；丈量；方法",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 14,
+      "form": "measure",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He took a measure of the room to determine its dimensions.",
+    "example_zh": "他量了量房間，以確定它的尺寸。"
+   },
+   {
+    "n": 23,
+    "word": "occupation",
+    "pos": "n.",
+    "zh": "工作；職業；佔領；佔用",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 12,
+      "form": "occupation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Teaching is her chosen occupation, and she finds joy in it.",
+    "example_zh": "教學是她選擇的職業，她從中找到了樂趣。"
+   },
+   {
+    "n": 24,
+    "word": "scratch",
+    "pos": "n.",
+    "zh": "抓痕；擦傷",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 22,
+      "form": "scratch",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "German from scratch in six months.",
+    "example_zh": "我在六個月內從頭開始學習德語。"
+   },
+   {
+    "n": 25,
+    "word": "significance",
+    "pos": "n.",
+    "zh": "重要性；重要",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "significance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The significance of the discovery was recognized by the scientific community.",
+    "example_zh": "這項發現的重要性得到了科學界的認可。"
+   }
+  ]
+ }
+}

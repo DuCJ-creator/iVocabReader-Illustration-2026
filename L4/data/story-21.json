@@ -1,0 +1,848 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 21,
+  "code": "L4U21",
+  "title_en": "Sparkling Shadows",
+  "title_zh": "閃爍的陰影",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Alice was a timid young girl.",
+      "zh": "愛麗絲是個膽小的年輕女孩。"
+     },
+     {
+      "en": "Her life was miserable and filled with anxiety and confusion, as she struggled to find her place in the world.",
+      "zh": "她的生活悽慘，充滿焦慮與困惑，她努力想在世界上找到自己的位置。"
+     },
+     {
+      "en": "Ever since a young age, she had always been scolded by her parents for being too quiet and not participating enough in social situations.",
+      "zh": "從小到大，她總是因為太安靜、在社交場合參與不夠而被父母責罵。"
+     },
+     {
+      "en": "She had always wanted to transform but failed.",
+      "zh": "她一直想改變自己，卻總是失敗。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, Alice's lecturer in university required the students to assemble  in groups and contribute to a research project.",
+      "zh": "有一天，愛麗絲大學裡的講師要求學生分組集合，共同完成一項研究計畫。"
+     },
+     {
+      "en": "This news brought both excitement and fear to Alice's heart.",
+      "zh": "這個消息讓愛麗絲心中既興奮又害怕。"
+     },
+     {
+      "en": "She knew she had the capacity to excel, but her timid nature held her back.",
+      "zh": "她知道自己有能力表現出色，但膽小的個性讓她裹足不前。"
+     },
+     {
+      "en": "As Alice pondered her disadvantage, she noticed a small group of fellow students who seemed to share her same spark of curiosity.",
+      "zh": "當愛麗絲思考自己的不利條件時，她注意到一小群同學，他們似乎和她一樣懷著好奇的火花。"
+     },
+     {
+      "en": "She finally gathered courage and offered to join their team.",
+      "zh": "她終於鼓起勇氣，主動提出加入他們的團隊。"
+     },
+     {
+      "en": "As always, she expected some sort of insult, but to her surprise, they welcomed her with open arms and soon became acquaintances.",
+      "zh": "一如往常，她預期會受到某種侮辱，但出乎意料的是，他們張開雙臂歡迎她，很快就成了相識的朋友。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Together, they brainstormed ideas and sketched out a plan for their project.",
+      "zh": "他們一起腦力激盪，勾勒出計畫的草案。"
+     },
+     {
+      "en": "The group's leader guided them through the process.",
+      "zh": "團隊的組長引導他們完成整個過程。"
+     },
+     {
+      "en": "Each member of the team brought their own unique equipment and expertise to the table, and their ideas were flowing like the sound of a harmonica.",
+      "zh": "團隊的每位成員都帶來自己獨特的設備與專業，他們的想法如口琴聲般流暢湧現。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The group did face various obstacles and even moments of mischief, but they handled their challenges with tolerance.",
+      "zh": "這個團隊確實面臨各種障礙，甚至有惡作劇的時刻，但他們以寬容的態度應對挑戰。"
+     },
+     {
+      "en": "Their hard work and dedication paid off when they presented their research findings to a panel of physicists.",
+      "zh": "當他們向一組物理學家發表研究成果時，他們的努力與付出得到了回報。"
+     },
+     {
+      "en": "The room erupted in applause like a landslide, and the chorus of praise filled Alice's ears.",
+      "zh": "房間裡爆發出如山崩般的掌聲，齊聲的讚美充滿了愛麗絲的耳朵。"
+     },
+     {
+      "en": "After the event, they even celebrated their success over some alcohol, reaching a climax of excitement.",
+      "zh": "活動之後，他們甚至喝了些酒慶祝成功，興奮之情達到最高點。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "The research establishment took notice of the group's success and offered to finance them to further their research.",
+      "zh": "研究機構注意到這個團隊的成功，主動提出資助他們進一步研究。"
+     },
+     {
+      "en": "This allowed them, as intellectuals, to continue their exploration and contribute to the scientific community.",
+      "zh": "這讓身為知識分子的他們能繼續探索，為科學界做出貢獻。"
+     },
+     {
+      "en": "Alice was so happy about this achievement.",
+      "zh": "愛麗絲對這項成就感到非常開心。"
+     },
+     {
+      "en": "To reward herself, she decided to go to the counter of a department store to buy herself a backpack.",
+      "zh": "為了獎勵自己，她決定去百貨公司的櫃檯買一個背包給自己。"
+     },
+     {
+      "en": "While taking the escalator, she reflected on the journey of rebelling against societal expectations.",
+      "zh": "搭乘電扶梯時，她回想起自己反抗社會期待的這段旅程。"
+     },
+     {
+      "en": "She had learned to sway the opinions of others through her hard work and dedication.",
+      "zh": "她學會了透過努力與付出，影響他人的看法。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "From that day forward, she became a legend in her field and a wizard in her own right, inspiring future generations of young scientists to follow their dreams and never let their fears hold them back.",
+      "zh": "從那天起，她成為自己領域的傳奇人物，也是名副其實的高手，激勵未來一代代的年輕科學家追逐夢想，永遠不要讓恐懼阻擋自己。"
+     },
+     {
+      "en": "She showed them that in the face of cruelty and obstacles, one can always find a way to sparkle.",
+      "zh": "她向他們證明，面對殘酷與障礙，人總能找到閃耀的方法。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "miserable",
+    "pos": "adj.",
+    "zh": "悽慘的；悲哀的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "miserable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He felt miserable after losing his job.",
+    "example_zh": "失去工作後，他感到很痛苦。"
+   },
+   {
+    "n": 2,
+    "word": "timid",
+    "pos": "adj.",
+    "zh": "膽小的；羞怯的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "timid",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The timid cat hid under the bed whenever guests came over.",
+    "example_zh": "每當有客人來時，這隻膽小的貓就躲在床底下。"
+   },
+   {
+    "n": 3,
+    "word": "assemble",
+    "pos": "v.",
+    "zh": "集合；召集；組裝",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 10,
+      "form": "assemble",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They had to assemble the furniture following the provided instructions.",
+    "example_zh": "他們必須按照提供的說明組裝家具。"
+   },
+   {
+    "n": 4,
+    "word": "contribute",
+    "pos": "v.",
+    "zh": "捐獻；捐助；貢獻；出力",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 14,
+      "form": "contribute",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She wanted to contribute to the community by volunteering at the local shelter.",
+    "example_zh": "她想透過在當地收容所做志工來為社區做出貢獻。"
+   },
+   {
+    "n": 5,
+    "word": "finance",
+    "pos": "v.",
+    "zh": "籌措資金",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 12,
+      "form": "finance",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The building project will be financed by the government.",
+    "example_zh": "該建築專案將由政府資助。"
+   },
+   {
+    "n": 6,
+    "word": "rebel",
+    "pos": "v.",
+    "zh": "造反；反叛",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 10,
+      "form": "rebelling",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The young artist rebelled against conventional norms.",
+    "example_zh": "這位年輕的藝術家反抗傳統規範。"
+   },
+   {
+    "n": 7,
+    "word": "scold",
+    "pos": "v.",
+    "zh": "罵；責罵",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 9,
+      "form": "scolded",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She scolded her children for not doing their homework.",
+    "example_zh": "她責備孩子們不做作業。"
+   },
+   {
+    "n": 8,
+    "word": "sketch",
+    "pos": "v.",
+    "zh": "寫生；速寫；為……繪草圖",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 5,
+      "form": "sketched",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He sketched a beautiful landscape in his notebook.",
+    "example_zh": "他在筆記本上畫了一幅美麗的風景。"
+   },
+   {
+    "n": 9,
+    "word": "sparkle",
+    "pos": "v.",
+    "zh": "發火花；閃耀；煥發",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 18,
+      "form": "sparkle",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The sunlight made the ocean water sparkle.",
+    "example_zh": "陽光使海水閃閃發光。"
+   },
+   {
+    "n": 10,
+    "word": "sway",
+    "pos": "v.",
+    "zh": "搖動；搖擺；影響",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 5,
+      "token": 4,
+      "form": "sway",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The trees swayed in the gentle breeze.",
+    "example_zh": "樹木在微風中搖曳。"
+   },
+   {
+    "n": 11,
+    "word": "transform",
+    "pos": "v.",
+    "zh": "使改變；使轉化",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 5,
+      "form": "transform",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The caterpillar transformed into a butterfly.",
+    "example_zh": "毛毛蟲變成了蝴蝶。"
+   },
+   {
+    "n": 12,
+    "word": "acquaintance",
+    "pos": "n.",
+    "zh": "相識的人",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 21,
+      "form": "acquaintances",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She made a new acquaintance at the conference.",
+    "example_zh": "她在會議上結識了一位新朋友。"
+   },
+   {
+    "n": 13,
+    "word": "alcohol",
+    "pos": "n.",
+    "zh": "酒精；酒",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 10,
+      "form": "alcohol",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He enjoyed a glass of alcohol at the end of a long day.",
+    "example_zh": "在漫長的一天結束時，他享受了一杯酒。"
+   },
+   {
+    "n": 14,
+    "word": "anxiety",
+    "pos": "n.",
+    "zh": "焦慮；掛念",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "anxiety",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The pressure and stress caused her anxiety.",
+    "example_zh": "壓力使她焦慮不安。"
+   },
+   {
+    "n": 15,
+    "word": "backpack",
+    "pos": "n.",
+    "zh": "背包",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 18,
+      "form": "backpack",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She packed her backpack with books and supplies for the trip.",
+    "example_zh": "她在背包裡裝滿了旅行所需的書籍和用品。"
+   },
+   {
+    "n": 16,
+    "word": "chorus",
+    "pos": "n.",
+    "zh": "合唱隊；副歌；齊聲",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 10,
+      "form": "chorus",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The teacher asked the students to read in chorus.",
+    "example_zh": "老師讓學生齊聲朗讀。"
+   },
+   {
+    "n": 17,
+    "word": "climax",
+    "pos": "n.",
+    "zh": "頂點；最高點",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 13,
+      "form": "climax",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The story reached its climax with a thrilling twist.",
+    "example_zh": "故事以驚心動魄的轉折達到了高潮。"
+   },
+   {
+    "n": 18,
+    "word": "confusion",
+    "pos": "n.",
+    "zh": "困惑；慌亂",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 9,
+      "form": "confusion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The complex instructions caused confusion among the participants.",
+    "example_zh": "複雜的指令引起了參與者的困惑。"
+   },
+   {
+    "n": 19,
+    "word": "counter",
+    "pos": "n.",
+    "zh": "櫃檯",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 9,
+      "form": "counter",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used the counter to prepare meals in the kitchen.",
+    "example_zh": "他在廚房用櫃檯準備飯菜。"
+   },
+   {
+    "n": 20,
+    "word": "cruelty",
+    "pos": "n.",
+    "zh": "殘酷；殘忍",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 8,
+      "form": "cruelty",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The cruelty towards animals shocked everyone.",
+    "example_zh": "對動物的殘忍震驚了所有人。"
+   },
+   {
+    "n": 21,
+    "word": "disadvantage",
+    "pos": "n.",
+    "zh": "不利條件",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 4,
+      "form": "disadvantage",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The lack of experience was a disadvantage in the competition.",
+    "example_zh": "缺乏經驗是比賽中的劣勢。"
+   },
+   {
+    "n": 22,
+    "word": "equipment",
+    "pos": "n.",
+    "zh": "配備；裝備",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 9,
+      "form": "equipment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used the latest equipment to capture stunning photographs.",
+    "example_zh": "他使用最新的設備拍攝了令人驚嘆的照片。"
+   },
+   {
+    "n": 23,
+    "word": "escalator",
+    "pos": "n.",
+    "zh": "電扶梯",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 3,
+      "form": "escalator",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The escalator carried them effortlessly to the next floor.",
+    "example_zh": "電扶梯毫不費力地將他們帶到了下一層。"
+   },
+   {
+    "n": 24,
+    "word": "establishment",
+    "pos": "n.",
+    "zh": "建立；創立；建立的機構",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 2,
+      "form": "establishment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The establishment of the new company created job opportunities.",
+    "example_zh": "新公司的成立創造了就業機會。"
+   },
+   {
+    "n": 25,
+    "word": "generation",
+    "pos": "n.",
+    "zh": "世代；產生",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 20,
+      "form": "generations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The younger generation is more tech-savvy than their parents.",
+    "example_zh": "年輕一代比他們的父母更精通技術。"
+   },
+   {
+    "n": 26,
+    "word": "harmonica",
+    "pos": "n.",
+    "zh": "口琴；口風琴",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 25,
+      "form": "harmonica",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He played the harmonica at the street corner, entertaining passersby.",
+    "example_zh": "他在街角吹口琴，娛樂路人。"
+   },
+   {
+    "n": 27,
+    "word": "insult",
+    "pos": "n.",
+    "zh": "侮辱；羞辱",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 7,
+      "form": "insult",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His comments were seen as an insult to the president.",
+    "example_zh": "他的言論被視為對總統的侮辱。"
+   },
+   {
+    "n": 28,
+    "word": "intellectual",
+    "pos": "n.",
+    "zh": "知識分子",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 4,
+      "form": "intellectuals",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The conference brought together some of the brightest intellectuals from various fields.",
+    "example_zh": "這次會議彙集了來自各個領域的一些最聰明的知識分子。"
+   },
+   {
+    "n": 29,
+    "word": "landslide",
+    "pos": "n.",
+    "zh": "山崩；（選舉中的）壓倒性大勝利",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 7,
+      "form": "landslide",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The landslide blocked the road, causing traffic delays.",
+    "example_zh": "山崩阻塞了道路，造成交通延誤。"
+   },
+   {
+    "n": 30,
+    "word": "lecturer",
+    "pos": "n.",
+    "zh": "講師",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "lecturer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The lecturer gave an engaging presentation on the topic.",
+    "example_zh": "講師就該主題進行了引人入勝的演講。"
+   },
+   {
+    "n": 31,
+    "word": "legend",
+    "pos": "n.",
+    "zh": "傳說；傳奇故事",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 7,
+      "form": "legend",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The legend of King Arthur has been passed down through generations.",
+    "example_zh": "亞瑟王的傳說代代相傳。"
+   },
+   {
+    "n": 32,
+    "word": "mischief",
+    "pos": "n.",
+    "zh": "頑皮；淘氣",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 10,
+      "form": "mischief",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The children's mischief resulted in a mess in the living room.",
+    "example_zh": "孩子們的惡作劇把客廳弄得一團糟。"
+   },
+   {
+    "n": 33,
+    "word": "obstacle",
+    "pos": "n.",
+    "zh": "障礙（物）；妨礙",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 5,
+      "form": "obstacles",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She overcame every obstacle to achieve her goals.",
+    "example_zh": "她克服了所有障礙來實現自己的目標。"
+   },
+   {
+    "n": 34,
+    "word": "physicist",
+    "pos": "n.",
+    "zh": "物理學家",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 17,
+      "form": "physicists",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The physicist conducted groundbreaking research in quantum mechanics.",
+    "example_zh": "這位物理學家在量子力學方面進行了開創性的研究。"
+   },
+   {
+    "n": 35,
+    "word": "tolerance",
+    "pos": "n.",
+    "zh": "寬容；寬大",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 17,
+      "form": "tolerance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The community embraced tolerance and diversity.",
+    "example_zh": "社區擁抱寬容和多樣性。"
+   },
+   {
+    "n": 36,
+    "word": "wizard",
+    "pos": "n.",
+    "zh": "奇才；高手；男巫",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 13,
+      "form": "wizard",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The wizard performed magic tricks that amazed the audience.",
+    "example_zh": "魔術師表演了令觀眾驚嘆的魔術。"
+   }
+  ]
+ }
+}

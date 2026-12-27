@@ -1,0 +1,823 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 12,
+  "code": "L4U12",
+  "title_en": "From Bankruptcy to Success",
+  "title_zh": "從破產到成功",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "A cooperative bank was struggling to survive.",
+      "zh": "一家合作銀行正努力求生。"
+     },
+     {
+      "en": "The bank had been hit hard by the economic downturn and was on the brink of bankruptcy.",
+      "zh": "這家銀行受到經濟衰退的嚴重衝擊，瀕臨破產。"
+     },
+     {
+      "en": "The dynamic and muddy financial situation had left the bank with seemingly no choice but to be bankrupt.",
+      "zh": "動盪而混亂的財務狀況，讓這家銀行似乎別無選擇，只能破產。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "However, the bank's employees and customers came together in a voluntary effort to save the bank.",
+      "zh": "然而，銀行的員工和顧客團結起來，自願努力拯救這家銀行。"
+     },
+     {
+      "en": "They decided to digest the disadvantages they were facing and find a way to overcome them.",
+      "zh": "他們決定好好消化自己面臨的不利處境，找出克服的方法。"
+     },
+     {
+      "en": "They refused to exaggerate the challenges and instead focused on finding solutions.",
+      "zh": "他們拒絕誇大挑戰，而是專注於尋找解決辦法。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The first step they took was to halt any unnecessary expenses and isolate the root causes of their financial troubles.",
+      "zh": "他們採取的第一步，是停止一切不必要的開支，並找出財務困境的根本原因。"
+     },
+     {
+      "en": "They realized that they needed to license new strategies and relieve the burden of bad loans.",
+      "zh": "他們意識到，自己需要核准新的策略，並減輕壞帳的負擔。"
+     },
+     {
+      "en": "The bank also decided to diversify its services and offer financial counseling for clients (like couples during divorce), which proved to be a successful venture.",
+      "zh": "銀行也決定讓服務多元化，為客戶（例如正在離婚的夫妻）提供財務諮詢，結果證明這是一項成功的事業。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The bank's success story became the biography of a community that refused to give up.",
+      "zh": "這家銀行的成功故事，成了一個拒絕放棄的社區的傳記。"
+     },
+     {
+      "en": "The bank started supporting local charities and became an examplechirp of hope in the midst of economic uncertainty.",
+      "zh": "銀行開始支持在地慈善機構，成了經濟不確定時期中的希望象徵。"
+     },
+     {
+      "en": "The sound of the bank’s morning bell was like the joyful chirp of a morning bird in the ears of the community.",
+      "zh": "銀行清晨的鐘聲，在社區居民耳中就像清晨鳥兒歡快的啁啾聲。"
+     },
+     {
+      "en": "The bank's cooperative spirit and dedication to its customers served as a cushion for the impact of the financial crisis on the community.",
+      "zh": "銀行的合作精神和對顧客的投入，成了緩衝金融危機對社區衝擊的墊子。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As the bank gained fame for its resilience, it became fuel for inspiration to other struggling businesses of trading goods.",
+      "zh": "隨著銀行因韌性而聲名遠播，它成了激勵其他苦苦掙扎的商品貿易企業的燃料。"
+     },
+     {
+      "en": "The bank's makeup of dedicated employees and visionary ministers turned it into a ministry of finance and support.",
+      "zh": "這家銀行由投入的員工和有遠見的部長組成，使它成了一個財務與支援的部門。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The bank's success story was shared on a national panel, where its participation in the local economy was recognized.",
+      "zh": "銀行的成功故事在全國性的專門小組上分享，它對在地經濟的參與獲得了肯定。"
+     },
+     {
+      "en": "The bank became a reference for other financial institutions on how to overcome challenges and make sacrifices for the greater good.",
+      "zh": "這家銀行成了其他金融機構的參考，讓它們知道如何克服挑戰、為更大的利益犧牲。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the end, the bank's journey was not without embarrassment, or wrinkles.",
+      "zh": "最後，銀行的旅程並非沒有難堪或波折。"
+     },
+     {
+      "en": "Some of the bank's employees were rebels to the bank’s efforts.",
+      "zh": "銀行的一些員工是銀行努力的反抗者。"
+     },
+     {
+      "en": "They were like harmful germs to the bank’s body system.",
+      "zh": "他們就像對銀行身體系統有害的細菌。"
+     },
+     {
+      "en": "Pushing through the setbacks, the bank proved that with determination and conjunction of efforts, even the most challenging situations can be overcome.",
+      "zh": "克服了這些挫折，銀行證明了：只要有決心，並結合眾人的努力，即使是最艱難的情況也能克服。"
+     },
+     {
+      "en": "The bank went from the brink of bankruptcy to a thriving institution, all because of the community's unwavering support and the bank's commitment to serving its customers.",
+      "zh": "這家銀行從瀕臨破產變成一家蓬勃發展的機構，全靠社區堅定不移的支持，以及銀行服務顧客的承諾。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "bankrupt",
+    "pos": "adj.",
+    "zh": "破產的；已完全失敗的；破產者",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 17,
+      "form": "bankrupt",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The company went bankrupt and had to close its doors.",
+    "example_zh": "公司破產，不得不關門大吉。"
+   },
+   {
+    "n": 2,
+    "word": "bankruptcy",
+    "pos": "n.",
+    "zh": "破產；完全喪失",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 16,
+      "form": "bankruptcy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "After years of financial mismanagement, the company faced bankruptcy, leaving its employees uncertain about their future and the stability of their jobs.",
+    "example_zh": "經過多年的財務管理不善，這家公司面臨破產，員工對自己的未來和工作的穩定性感到不確定。"
+   },
+   {
+    "n": 3,
+    "word": "cooperative",
+    "pos": "adj.",
+    "zh": "合作的；合作社的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 1,
+      "form": "cooperative",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The cooperative effort of the team led to their success.",
+    "example_zh": "團隊的合作努力帶來了成功。"
+   },
+   {
+    "n": 4,
+    "word": "dynamic",
+    "pos": "adj.",
+    "zh": "動態的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 1,
+      "form": "dynamic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She had a dynamic personality and was full of energy.",
+    "example_zh": "她性格活潑，充滿活力。"
+   },
+   {
+    "n": 5,
+    "word": "muddy",
+    "pos": "adj.",
+    "zh": "多爛泥的；泥濘的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 3,
+      "form": "muddy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The heavy rain turned the ground muddy and slippery.",
+    "example_zh": "大雨把地面弄得又泥又滑。"
+   },
+   {
+    "n": 6,
+    "word": "voluntary",
+    "pos": "adj.",
+    "zh": "自願的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 10,
+      "form": "voluntary",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Her volunteer work at the shelter was entirely voluntary.",
+    "example_zh": "她在庇護所的志工工作完全是自願的。"
+   },
+   {
+    "n": 7,
+    "word": "digest",
+    "pos": "v.",
+    "zh": "消化（食物）",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 3,
+      "form": "digest",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "After eating a large meal, it takes time for the body to digest the food.",
+    "example_zh": "吃了一頓大餐後，身體需要時間消化食物。"
+   },
+   {
+    "n": 8,
+    "word": "disadvantage",
+    "pos": "v.",
+    "zh": "使處於不利地位",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 5,
+      "form": "disadvantages",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He disadvantaged himself by arriving late to the job interview.",
+    "example_zh": "他因面試遲到而讓自己處於不利地位。"
+   },
+   {
+    "n": 9,
+    "word": "exaggerate",
+    "pos": "v.",
+    "zh": "誇張；誇大；對……言過其實",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "exaggerate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He tends to exaggerate his achievements to impress others.",
+    "example_zh": "他傾向於誇大自己的成就，以給別人留下深刻印象。"
+   },
+   {
+    "n": 10,
+    "word": "halt",
+    "pos": "v.",
+    "zh": "停止；終止",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 7,
+      "form": "halt",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The construction work had to halt due to bad weather conditions.",
+    "example_zh": "由於惡劣的天氣條件，施工工作不得不停止。"
+   },
+   {
+    "n": 11,
+    "word": "isolate",
+    "pos": "v.",
+    "zh": "使孤立；使隔離；使分離",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 12,
+      "form": "isolate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Patients with the disease should be isolated.",
+    "example_zh": "患有這種疾病的患者應該被隔離。"
+   },
+   {
+    "n": 12,
+    "word": "license",
+    "pos": "v.",
+    "zh": "許可；准許；發許可證給（美式拼寫）",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 6,
+      "form": "license",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The new drug has not yet been licensed in the US.",
+    "example_zh": "這種新藥尚未在美國獲得許可。"
+   },
+   {
+    "n": 13,
+    "word": "relieve",
+    "pos": "v.",
+    "zh": "緩和；減輕；解除",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 10,
+      "form": "relieve",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Taking a break from work helped to relieve her stress.",
+    "example_zh": "休息一下有助於緩解她的壓力。"
+   },
+   {
+    "n": 14,
+    "word": "biography",
+    "pos": "n.",
+    "zh": "傳記",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 6,
+      "form": "biography",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The biography detailed the life of a famous historical figure.",
+    "example_zh": "這本傳記詳述了一位著名歷史人物的生平。"
+   },
+   {
+    "n": 15,
+    "word": "charity",
+    "pos": "n.",
+    "zh": "施捨；善舉",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 5,
+      "form": "charities",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The charity organization raised funds to support those in need.",
+    "example_zh": "這個慈善組織籌集資金，以支持有需要的人。"
+   },
+   {
+    "n": 16,
+    "word": "chirp",
+    "pos": "n.",
+    "zh": "啁啾聲；唧唧聲",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 9,
+      "form": "examplechirp",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The cheerful chirp of the birds in the morning created a delightful symphony",
+    "example_zh": "清晨，歡快的鳥兒鳴叫，奏響了一曲令人愉悅的交響樂。"
+   },
+   {
+    "n": 17,
+    "word": "conjunction",
+    "pos": "n.",
+    "zh": "連接詞；結合；關聯",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 3,
+      "token": 11,
+      "form": "conjunction",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The conjunction “and“connects two ideas in a sentence.",
+    "example_zh": "連接詞「and」連接句子中的兩個意思。"
+   },
+   {
+    "n": 18,
+    "word": "cooperative",
+    "pos": "n.",
+    "zh": "合作社；合作商店",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 2,
+      "form": "cooperative",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The factory is now a workers' cooperative.",
+    "example_zh": "這家工廠現在是工人合作社。"
+   },
+   {
+    "n": 19,
+    "word": "cushion",
+    "pos": "n.",
+    "zh": "墊子；坐墊；起緩衝作用的事物",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 12,
+      "form": "cushion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His savings were a comfortable cushion against financial problems.",
+    "example_zh": "他的積蓄可以作為應對財務問題的緩衝。"
+   },
+   {
+    "n": 20,
+    "word": "divorce",
+    "pos": "n.",
+    "zh": "離婚",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 17,
+      "form": "divorce",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They decided to get a divorce after years of unhappiness in their marriage.",
+    "example_zh": "在經歷了多年的婚姻不幸之後，他們決定離婚。"
+   },
+   {
+    "n": 21,
+    "word": "embarrassment",
+    "pos": "n.",
+    "zh": "窘；難堪；使人為難的人（或事物）",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 9,
+      "form": "embarrassment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She felt a deep sense of embarrassment when she tripped and fell in public.",
+    "example_zh": "當她在公共場合絆倒時，她感到很尷尬。"
+   },
+   {
+    "n": 22,
+    "word": "fame",
+    "pos": "n.",
+    "zh": "聲譽；名望",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 4,
+      "form": "fame",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His talent brought him fame and recognition in the industry.",
+    "example_zh": "他的才華為他帶來了名聲和業界的肯定。"
+   },
+   {
+    "n": 23,
+    "word": "fuel",
+    "pos": "n.",
+    "zh": "燃料",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 10,
+      "form": "fuel",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The car runs on fuel, such as gasoline or diesel.",
+    "example_zh": "汽車使用汽油或柴油等燃料運行。"
+   },
+   {
+    "n": 24,
+    "word": "germ",
+    "pos": "n.",
+    "zh": "微生物；細菌；病菌",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 2,
+      "token": 4,
+      "form": "germs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Germs can spread easily through contact or contaminated surfaces.",
+    "example_zh": "細菌很容易透過接觸或受汙染的表面傳播。"
+   },
+   {
+    "n": 25,
+    "word": "goods",
+    "pos": "n.",
+    "zh": "商品；貨物",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 19,
+      "form": "goods",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The store sells various goods, including clothing and electronics.",
+    "example_zh": "這家商店出售各種商品，包括服裝和電子產品。"
+   },
+   {
+    "n": 26,
+    "word": "inspiration",
+    "pos": "n.",
+    "zh": "靈感",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 12,
+      "form": "inspiration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The breathtaking scenery served as inspiration for her paintings.",
+    "example_zh": "令人嘆為觀止的風景為她的繪畫提供了靈感。"
+   },
+   {
+    "n": 27,
+    "word": "makeup",
+    "pos": "n.",
+    "zh": "構造；性格；化妝；補考；排版",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 2,
+      "form": "makeup",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She applied makeup to enhance her features.",
+    "example_zh": "她化妝來凸顯自己的特色。"
+   },
+   {
+    "n": 28,
+    "word": "minister",
+    "pos": "n.",
+    "zh": "部長；大臣",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 8,
+      "form": "ministers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The minister delivered a powerful sermon at the church.",
+    "example_zh": "牧師在教堂發表了一篇有力的布道。"
+   },
+   {
+    "n": 29,
+    "word": "ministry",
+    "pos": "n.",
+    "zh": "（常大寫）（政府的）部",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 13,
+      "form": "ministry",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The Ministry of Health provides healthcare services to the population.",
+    "example_zh": "衛生部為民眾提供醫療保健服務。"
+   },
+   {
+    "n": 30,
+    "word": "panel",
+    "pos": "n.",
+    "zh": "鑲板；壁板；專門小組",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 9,
+      "form": "panel",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The panel of experts discussed the topic in great detail.",
+    "example_zh": "專家小組就這個主題進行了非常詳細的討論。"
+   },
+   {
+    "n": 31,
+    "word": "participation",
+    "pos": "n.",
+    "zh": "參加",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 12,
+      "form": "participation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Active participation in class helps students to learn effectively.",
+    "example_zh": "積極參與課堂有助於學生有效地學習。"
+   },
+   {
+    "n": 32,
+    "word": "rebel",
+    "pos": "n.",
+    "zh": "造反者；反抗者",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 6,
+      "form": "rebels",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He was known as a rebel for challenging the established norms.",
+    "example_zh": "他因挑戰既定規範而被稱為叛逆者。"
+   },
+   {
+    "n": 33,
+    "word": "reference",
+    "pos": "n.",
+    "zh": "參考文獻；出處；提及",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 4,
+      "form": "reference",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He referred to a book for additional information.",
+    "example_zh": "他參考了一本書，以獲取更多資訊。"
+   },
+   {
+    "n": 34,
+    "word": "sacrifice",
+    "pos": "n.",
+    "zh": "牲禮；祭品",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 16,
+      "form": "sacrifices",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He made great sacrifices to support his family.",
+    "example_zh": "他為養家餬口做出了巨大的犧牲。"
+   },
+   {
+    "n": 35,
+    "word": "wrinkle",
+    "pos": "n.",
+    "zh": "皺；皺紋",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 11,
+      "form": "wrinkles",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "As she grew older, wrinkles appeared on her face.",
+    "example_zh": "隨著年齡增長，她的臉上出現了皺紋。"
+   }
+  ]
+ }
+}

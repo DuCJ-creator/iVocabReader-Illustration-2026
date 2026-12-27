@@ -1,0 +1,519 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 14,
+  "code": "L4U14",
+  "title_en": "From a Lousy Comic to a Masterpiece",
+  "title_zh": "從糟糕的漫畫到傑作",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "There was a lousy (or partially lousy) comic book that no one seemed to enjoy.",
+      "zh": "有一本糟糕（或部分糟糕）的漫畫書，似乎沒有人喜歡。"
+     },
+     {
+      "en": "The illustrations were moderate, the jokes were not at all funny, and the storyline was in disorder.",
+      "zh": "插圖普普通通，笑話一點也不好笑，故事線也亂成一團。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, a divine artist stumbled upon this lousy comic and decided to transform it into something spectacular.",
+      "zh": "有一天，一位神乎其技的藝術家偶然發現這本糟糕的漫畫，決定把它變成非凡的作品。"
+     },
+     {
+      "en": "With his skills, he began to redraw the characters and rewrite the storylines.",
+      "zh": "憑著自己的技巧，他開始重畫角色、重寫故事線。"
+     },
+     {
+      "en": "His persuasive techniques allowed him to convince the readers that this once lousy comic was now a masterpiece.",
+      "zh": "他有說服力的技巧讓他能說服讀者，這本曾經糟糕的漫畫如今已是傑作。"
+     },
+     {
+      "en": "The artist composed each panel with care and attention to detail, creating a visual experience that was truly divine.",
+      "zh": "這位藝術家用心並注重細節地構圖每一個畫格，創造出真正神乎其技的視覺體驗。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As the comic, and it’s inserts inside of the book, gained popularity, the artist's confidence grew.",
+      "zh": "隨著這本漫畫和書中的插頁越來越受歡迎，藝術家的信心也增強了。"
+     },
+     {
+      "en": "Although there were some disputes over the quality of his work, including the use of prepositions, the illustrations, and the use of photography.",
+      "zh": "雖然對於他作品的品質有一些爭論，包括介系詞的使用、插圖和攝影的運用。"
+     },
+     {
+      "en": "When necessary, Alex had the power to defeat the negative opinions of others and turn their doubts into admiration.",
+      "zh": "必要時，亞歷克斯有能力擊敗他人的負面意見，把他們的懷疑變成讚賞。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Gradually, people began to flatter him, praising his talent and dedication to his craft.",
+      "zh": "漸漸地，人們開始奉承他，讚美他的才華和對技藝的投入。"
+     },
+     {
+      "en": "Meanwhile, flushed with success, the artist realized that he had been privileged to create something special.",
+      "zh": "同時，因成功而滿面紅光的藝術家意識到，自己有幸能創造出特別的東西。"
+     },
+     {
+      "en": "Therefore, he no longer saw his work as a chore but as a way to bring joy and inspiration to others.",
+      "zh": "因此，他不再把自己的作品看作家務雜事，而是看作帶給他人喜悅和靈感的方式。"
+     },
+     {
+      "en": "He thought of his art like a perfume that filled the air with creativity and imagination.",
+      "zh": "他把自己的藝術想像成香水，讓空氣中充滿創意和想像力。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Amidst all the fame and success, the artist remained humble.",
+      "zh": "在所有的名聲和成功之中，這位藝術家依然謙遜。"
+     },
+     {
+      "en": "He knew that his talent was not just a result of his own efforts but just as proteins nourish the muscles of the body, the support and encouragement he received from his fans and loved ones built up his success.",
+      "zh": "他知道，自己的才華不只是自己努力的結果；正如蛋白質滋養身體的肌肉，他從粉絲和所愛的人那裡得到的支持和鼓勵，也築起了他的成功。"
+     },
+     {
+      "en": "He saw himself as a satellite, orbiting around the world of creativity and bringing inspiration wherever he went.",
+      "zh": "他把自己看作一顆衛星，環繞著創意的世界運行，無論走到哪裡都帶來靈感。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "comic",
+    "pos": "adj.",
+    "zh": "滑稽的；喜劇的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "comic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The comic book made her laugh with its funny illustrations and witty dialogue.",
+    "example_zh": "這本漫畫書以有趣的插圖和機智的對話，讓她開懷大笑。"
+   },
+   {
+    "n": 2,
+    "word": "divine",
+    "pos": "adj.",
+    "zh": "神授的；天賜的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "divine",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The sunset painted the sky with divine colors.",
+    "example_zh": "夕陽把天空染上了神聖的色彩。"
+   },
+   {
+    "n": 3,
+    "word": "lousy",
+    "pos": "adj.",
+    "zh": "不潔的；卑鄙的；討厭的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "lousy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The service at the restaurant was lousy, with slow and inattentive staff.",
+    "example_zh": "餐廳的服務很糟糕，工作人員又慢又不專心。"
+   },
+   {
+    "n": 4,
+    "word": "moderate",
+    "pos": "adj.",
+    "zh": "中等的；適度的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "moderate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The weather was moderate, neither too hot nor too cold.",
+    "example_zh": "天氣適中，不太熱也不太冷。"
+   },
+   {
+    "n": 5,
+    "word": "partial",
+    "pos": "adj.",
+    "zh": "部分的；局部的；不完全的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "partially",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She only had a partial understanding of the topic and needed to learn more.",
+    "example_zh": "她對這個主題只有部分了解，需要了解更多。"
+   },
+   {
+    "n": 6,
+    "word": "persuasive",
+    "pos": "adj.",
+    "zh": "有說服力的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 1,
+      "form": "persuasive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The speaker delivered a persuasive speech that convinced the audience.",
+    "example_zh": "演講者發表了有說服力的演講，使聽眾信服。"
+   },
+   {
+    "n": 7,
+    "word": "compose",
+    "pos": "v.",
+    "zh": "作（詩、曲等）；構（圖）",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 2,
+      "form": "composed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He loved to compose music and spent hours at his piano.",
+    "example_zh": "他喜歡作曲，並在鋼琴前度過了數小時。"
+   },
+   {
+    "n": 8,
+    "word": "defeat",
+    "pos": "v.",
+    "zh": "戰勝；擊敗",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 7,
+      "form": "defeat",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The underdog team worked tirelessly to defeat their powerful opponents.",
+    "example_zh": "處於劣勢的球隊堅持不懈地努力，擊敗了強大的對手。"
+   },
+   {
+    "n": 9,
+    "word": "flatter",
+    "pos": "v.",
+    "zh": "諂媚；奉承",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 4,
+      "form": "flatter",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She flattered her boss to gain favor and improve her chances of promotion.",
+    "example_zh": "她奉承老闆，以獲得青睞並增加晉升的機會。"
+   },
+   {
+    "n": 10,
+    "word": "flush",
+    "pos": "v.",
+    "zh": "湧；湧流；用水沖洗",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 1,
+      "form": "flushed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She flushed the toilet after using the bathroom.",
+    "example_zh": "她上完廁所就沖了馬桶。"
+   },
+   {
+    "n": 11,
+    "word": "privilege",
+    "pos": "v.",
+    "zh": "給予……特權",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 11,
+      "form": "privileged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The new education policy privileges the children of wealthy families.",
+    "example_zh": "新的教育政策給予富裕家庭的孩子特權。"
+   },
+   {
+    "n": 12,
+    "word": "chore",
+    "pos": "n.",
+    "zh": "家庭雜務",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 9,
+      "form": "chore",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Cleaning the house was always a chore that she disliked.",
+    "example_zh": "打掃房子一直是她不喜歡的家務活。"
+   },
+   {
+    "n": 13,
+    "word": "disorder",
+    "pos": "n.",
+    "zh": "混亂；無秩序；不適；小病",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 16,
+      "form": "disorder",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The disorder in his room made it difficult to find anything.",
+    "example_zh": "他房間裡亂七八糟，很難找到任何東西。"
+   },
+   {
+    "n": 14,
+    "word": "dispute",
+    "pos": "n.",
+    "zh": "爭論；爭執；爭端",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 4,
+      "form": "disputes",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They had a dispute over the ownership of the land.",
+    "example_zh": "他們為土地的所有權發生了爭執。"
+   },
+   {
+    "n": 15,
+    "word": "insert",
+    "pos": "n.",
+    "zh": "插入物；夾在報刊中的散頁廣告",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 5,
+      "form": "inserts",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He carefully made an insert into the document, adding a relevant and informative section.",
+    "example_zh": "他在文件裡仔細插入了內容，添加了相關且內容豐富的部分。"
+   },
+   {
+    "n": 16,
+    "word": "perfume",
+    "pos": "n.",
+    "zh": "香水；香料",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 7,
+      "form": "perfume",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The perfume had a pleasant and captivating scent.",
+    "example_zh": "香水散發出宜人而迷人的香味。"
+   },
+   {
+    "n": 17,
+    "word": "photography",
+    "pos": "n.",
+    "zh": "照相術；攝影術",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 22,
+      "form": "photography",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He had a passion for photography and enjoyed capturing moments with his camera.",
+    "example_zh": "他對攝影充滿熱情，喜歡用相機捕捉瞬間。"
+   },
+   {
+    "n": 18,
+    "word": "preposition",
+    "pos": "n.",
+    "zh": "介系詞；前置詞",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 15,
+      "form": "prepositions",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The preposition “in“indicates location or position.",
+    "example_zh": "介系詞「in」表示位置。"
+   },
+   {
+    "n": 19,
+    "word": "protein",
+    "pos": "n.",
+    "zh": "蛋白質",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 17,
+      "form": "proteins",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Protein is an essential nutrient for muscle growth and repair.",
+    "example_zh": "蛋白質是肌肉生長和修復的必需營養素。"
+   },
+   {
+    "n": 20,
+    "word": "satellite",
+    "pos": "n.",
+    "zh": "衛星",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 5,
+      "form": "satellite",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The satellite transmitted signals to communicate across long distances.",
+    "example_zh": "衛星傳送訊號，以進行遠距離通訊。"
+   }
+  ]
+ }
+}
