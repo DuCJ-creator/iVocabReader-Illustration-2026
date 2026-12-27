@@ -1,0 +1,711 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 34,
+  "code": "L4U34",
+  "title_en": "The Adventures of Travelers",
+  "title_zh": "旅行者的冒險",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "There was a group of habitual travelers who enjoyed seeking out the most informative and promising destinations to explore.",
+      "zh": "有一群習慣旅行的旅行者，喜歡尋找最能增長見聞、最有前景的目的地去探索。"
+     },
+     {
+      "en": "However, some people in the town thought that these travelers were shortsighted because they always boasted about their adventures without truly understanding the cultures they encountered.",
+      "zh": "然而，鎮上有些人認為這些旅行者目光短淺，因為他們總是誇耀自己的冒險，卻沒有真正了解他們遇到的文化。"
+     },
+     {
+      "en": "Furthermore, they thought that when the travelers visited a place, they consumed too much money and interfered with the local community.",
+      "zh": "此外，他們認為旅行者到訪一個地方時，花太多錢，還干擾當地社區。"
+     },
+     {
+      "en": "Even worse, some travelers were found to have pirated the traditional artwork of the local artists.",
+      "zh": "更糟的是，有些旅行者被發現盜用了當地藝術家的傳統藝術作品。"
+     },
+     {
+      "en": "This artwork was prized among the townspeople because the unique style of this painting required each stroke of the paintbrush to be distinguishable.",
+      "zh": "這件藝術作品受到鎮民珍視，因為這種繪畫的獨特風格要求畫筆的每一筆都清晰可辨。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Despite all the complaints and rumors circulating, the travelers were not discouraged and knew that they never neglected their responsibilities.",
+      "zh": "儘管有各種抱怨和謠言流傳，旅行者並不氣餒，也知道自己從未忽視責任。"
+     },
+     {
+      "en": "They always made sure to respect the laws and customs of each place they visited.",
+      "zh": "他們總是確保尊重每個到訪地方的法律和習俗。"
+     },
+     {
+      "en": "The travelers seized every opportunity to translate their curiosity into a deeper understanding of the world.",
+      "zh": "旅行者把握每一個機會，把好奇心轉化為對世界更深的理解。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Regarding the travelers’ favorite aspect of their adventures, it was undoubtedly the cultural attractions they discovered along the way.",
+      "zh": "至於旅行者在冒險中最喜歡的方面，無疑是他們沿途發現的文化景點。"
+     },
+     {
+      "en": "Each new discovery was like a bargain; all they had to do is pay for a plane ticket and in turn, a treasure trove of insights into the human condition was gifted to them.",
+      "zh": "每一個新發現都像一筆划算的交易；他們只需付一張機票錢，換來的是一座寶庫，裡面滿是對人類處境的深刻見解。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The travelers saw themselves as capitalists of experiences, investing in memories and connections rather than material possessions.",
+      "zh": "旅行者把自己看作經驗的資本家，投資的是回憶和連結，而不是物質財產。"
+     },
+     {
+      "en": "They believed that the constitution of a well-rounded individual could only be built through the construction of meaningful relationships with diverse people and places.",
+      "zh": "他們相信，一個全面發展的人的素質，只能透過與不同的人和地方建立有意義的關係來培養。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In contrast to their constant movement, the travelers' home base was at an elegant sanctuary.",
+      "zh": "與他們不斷的移動形成對比的是，旅行者的家 base 位於一處優雅的庇護所。"
+     },
+     {
+      "en": "It was a demonstration of their commitment to privacy and a reminder of the moments they had experienced.",
+      "zh": "那是他們致力於保護隱私的展現，也提醒著他們經歷過的時刻。"
+     },
+     {
+      "en": "Every frame on the wall told a story, and every pebble on the shelf held a memory.",
+      "zh": "牆上的每一個畫框都講述一個故事，架子上的每一顆小卵石都承載一段回憶。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The travelers’ surroundings were a reflection of their journey, filled with artifacts from around the world.",
+      "zh": "旅行者的周遭環境是他們旅程的反映，擺滿來自世界各地的文物。"
+     },
+     {
+      "en": "Every artifact was truly singular, none resembling another.",
+      "zh": "每一件文物都真正獨一無二，沒有一件與另一件相似。"
+     },
+     {
+      "en": "Each item carried a piece of the traveler's heart, a reminder of the oxygen they had breathed in different lands.",
+      "zh": "每件物品都承載著旅行者心的一部分，提醒他們曾在不同土地上呼吸過的氧氣。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "And so, the travelers continued their explorations, always seeking new adventures and connections.",
+      "zh": "於是，旅行者繼續他們的探索，總是尋找新的冒險和連結。"
+     },
+     {
+      "en": "They knew that the world was vast, with endless possibilities waiting to be discovered.",
+      "zh": "他們知道世界廣闊，有無盡的可能性等待被發現。"
+     },
+     {
+      "en": "With each step, they embraced the unknown, ready to uncover the hidden treasures that awaited them.",
+      "zh": "他們踏出每一步，都擁抱未知，準備揭開等待著他們的隱藏寶藏。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "elegant",
+    "pos": "adj.",
+    "zh": "優美的；漂亮的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 13,
+      "form": "elegant",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She wore an elegant dress that caught everyone's attention at the party.",
+    "example_zh": "她穿著一件優雅的洋裝，在聚會上引起了所有人的注意。"
+   },
+   {
+    "n": 2,
+    "word": "habitual",
+    "pos": "adj.",
+    "zh": "習以為常的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "habitual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Regular exercise had become a habitual part of his daily routine.",
+    "example_zh": "有規律的鍛鍊已經成為他日常生活的一部分。"
+   },
+   {
+    "n": 3,
+    "word": "informative",
+    "pos": "adj.",
+    "zh": "教育性的；有益的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 13,
+      "form": "informative",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The documentary provided informative insights into the history of the region.",
+    "example_zh": "這部紀錄片提供了對該地區歷史的翔實見解。"
+   },
+   {
+    "n": 4,
+    "word": "promising",
+    "pos": "adj.",
+    "zh": "有希望的；有前途的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 15,
+      "form": "promising",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The new project shows promising potential for success and growth.",
+    "example_zh": "新專案顯示出巨大的成功和增長潛力。"
+   },
+   {
+    "n": 5,
+    "word": "shortsighted",
+    "pos": "adj.",
+    "zh": "近視的；目光短淺的；缺乏遠見的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 11,
+      "form": "shortsighted",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His shortsighted approach to problem-solving often led to unnecessary complications.",
+    "example_zh": "他解決問題的短視方法常常導致不必要的併發症。"
+   },
+   {
+    "n": 6,
+    "word": "boast",
+    "pos": "v.",
+    "zh": "吹牛；誇耀",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 15,
+      "form": "boasted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He liked to boast about his achievements and exaggerate his accomplishments.",
+    "example_zh": "他喜歡吹噓自己的成就，誇大自己的成就。"
+   },
+   {
+    "n": 7,
+    "word": "circulate",
+    "pos": "v.",
+    "zh": "流通；發行",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 6,
+      "form": "circulating",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The news article started to circulate widely on social media.",
+    "example_zh": "這篇新聞文章開始在社群媒體上廣為流傳。"
+   },
+   {
+    "n": 8,
+    "word": "consume",
+    "pos": "v.",
+    "zh": "消耗；花費；耗盡",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 11,
+      "form": "consumed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It's important to consume a balanced diet for overall health and well-being.",
+    "example_zh": "均衡飲食對於整體健康和福祉非常重要。"
+   },
+   {
+    "n": 9,
+    "word": "discourage",
+    "pos": "v.",
+    "zh": "使洩氣；使沮喪",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 11,
+      "form": "discouraged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Negative comments can discourage individuals from pursuing their goals.",
+    "example_zh": "負面評論會阻礙個人追求自己的目標。"
+   },
+   {
+    "n": 10,
+    "word": "interfere",
+    "pos": "v.",
+    "zh": "介入；干涉；干預",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 16,
+      "form": "interfered",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I wish my mother would stop interfering and let me make my own decisions.",
+    "example_zh": "我希望媽媽不要再干涉，讓我自己做決定。"
+   },
+   {
+    "n": 11,
+    "word": "neglect",
+    "pos": "v.",
+    "zh": "忽視；忽略",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 17,
+      "form": "neglected",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She regretted neglecting her studies and realized the importance of education.",
+    "example_zh": "她對自己的學業感到遺憾，並意識到教育的重要性。"
+   },
+   {
+    "n": 12,
+    "word": "pirate",
+    "pos": "v.",
+    "zh": "掠奪；剽竊",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 8,
+      "form": "pirated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The computer game is pirated.",
+    "example_zh": "這個遊戲是盜版的。"
+   },
+   {
+    "n": 13,
+    "word": "stroke",
+    "pos": "v.",
+    "zh": "畫短線於；輕撫",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 4,
+      "token": 16,
+      "form": "stroke",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Can I stroke your dog?",
+    "example_zh": "我可以摸摸你的狗嗎？"
+   },
+   {
+    "n": 14,
+    "word": "translate",
+    "pos": "v.",
+    "zh": "翻譯",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 6,
+      "form": "translate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It's important to translate the document accurately to maintain its meaning.",
+    "example_zh": "準確翻譯文件以保持其含義非常重要。"
+   },
+   {
+    "n": 15,
+    "word": "regarding",
+    "pos": "prep.",
+    "zh": "關於；就...而論",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 0,
+      "form": "Regarding",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "Regarding your question, I would suggest seeking advice from an expert.",
+    "example_zh": "關於你的問題，我建議你尋求專家的建議。"
+   },
+   {
+    "n": 16,
+    "word": "aspect",
+    "pos": "n.",
+    "zh": "方面；觀點",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 4,
+      "form": "aspect",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The book aims to cover all aspects of city life.",
+    "example_zh": "本書旨在涵蓋城市生活的各個方面。"
+   },
+   {
+    "n": 17,
+    "word": "attraction",
+    "pos": "n.",
+    "zh": "吸引；吸引力；景點",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 13,
+      "form": "attractions",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The scenic beauty of the countryside was a major attraction for tourists.",
+    "example_zh": "美麗的鄉村風光成為吸引遊客的一大亮點。"
+   },
+   {
+    "n": 18,
+    "word": "bargain",
+    "pos": "n.",
+    "zh": "交易；廉價",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 6,
+      "form": "bargain",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They managed to strike a bargain and agreed on a favorable price.",
+    "example_zh": "他們設法討價還價並同意了一個優惠的價格。"
+   },
+   {
+    "n": 19,
+    "word": "capitalist",
+    "pos": "n.",
+    "zh": "資本主義者；資本家",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 5,
+      "form": "capitalists",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The billionaire entrepreneur is a prominent capitalist who has built a successful business empire.",
+    "example_zh": "這位億萬富翁企業家是一位著名的資本家，他建立了一個成功的商業帝國。"
+   },
+   {
+    "n": 20,
+    "word": "constitution",
+    "pos": "n.",
+    "zh": "憲法；章程；法規",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "constitution",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The constitution defines the fundamental laws and principles of a nation.",
+    "example_zh": "憲法規定了一個國家的基本法律和原則。"
+   },
+   {
+    "n": 21,
+    "word": "construction",
+    "pos": "n.",
+    "zh": "建造；建設",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 15,
+      "form": "construction",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The construction of the new building is expected to be completed by next year.",
+    "example_zh": "新大樓的建設預計將於明年完成。"
+   },
+   {
+    "n": 22,
+    "word": "contrast",
+    "pos": "n.",
+    "zh": "對比；對照",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 1,
+      "form": "contrast",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The contrast between the two paintings was striking.",
+    "example_zh": "兩幅畫對比鮮明。"
+   },
+   {
+    "n": 23,
+    "word": "demonstration",
+    "pos": "n.",
+    "zh": "實地示範",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "demonstration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The demonstration attracted a large crowd and garnered media attention.",
+    "example_zh": "示威活動吸引了大量群眾，並引起了媒體的關注。"
+   },
+   {
+    "n": 24,
+    "word": "frame",
+    "pos": "n.",
+    "zh": "骨架；結構；邊框",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 1,
+      "form": "frame",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She placed the photo in a beautiful frame and displayed it on the wall.",
+    "example_zh": "她把照片放在一個漂亮的相框裡，掛在牆上。"
+   },
+   {
+    "n": 25,
+    "word": "oxygen",
+    "pos": "n.",
+    "zh": "氧；氧氣",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 13,
+      "form": "oxygen",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Oxygen is essential for the survival of all living organisms.",
+    "example_zh": "氧氣對於所有生物體的生存都是必不可少的。"
+   },
+   {
+    "n": 26,
+    "word": "pebble",
+    "pos": "n.",
+    "zh": "小卵石",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 10,
+      "form": "pebble",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The pebble skipped across the water, creating ripples.",
+    "example_zh": "鵝卵石在水面上跳躍，激起漣漪。"
+   },
+   {
+    "n": 27,
+    "word": "privacy",
+    "pos": "n.",
+    "zh": "秘密；私下",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 8,
+      "form": "privacy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He valued his privacy and preferred to keep his personal life private.",
+    "example_zh": "他重視自己的隱私， 更願意將自己的個人生活保密。"
+   },
+   {
+    "n": 28,
+    "word": "singular",
+    "pos": "n.",
+    "zh": "單數",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 4,
+      "form": "singular",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The singular of “bacteria“is “bacterium“. bacteria",
+    "example_zh": "bacteria 的單數是 bacterium。"
+   },
+   {
+    "n": 29,
+    "word": "surroundings",
+    "pos": "n.",
+    "zh": "周圍的事物；周圍的情況",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 2,
+      "form": "surroundings",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She loved the peaceful surroundings of the countryside.",
+    "example_zh": "她喜歡鄉村寧靜的環境。"
+   }
+  ]
+ }
+}

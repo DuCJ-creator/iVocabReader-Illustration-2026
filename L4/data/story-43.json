@@ -1,0 +1,648 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 43,
+  "code": "L4U43",
+  "title_en": "From Consultant to Star",
+  "title_zh": "從顧問到明星",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Henry worked as a consultant for a prestigious company.",
+      "zh": "亨利在一家聲望卓著的公司擔任顧問。"
+     },
+     {
+      "en": "His job mainly consisted of data analysis so as to provide valuable insights to help improve the company's performance on a monthly basis.",
+      "zh": "他的工作主要是資料分析，以便提供有價值的見解，幫助改善公司每月的績效。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Henry’s honesty was his most characteristic trait.",
+      "zh": "亨利的誠實是他最具特色的特質。"
+     },
+     {
+      "en": "He was not afraid to counter anyone he thought wasn’t telling the truth.",
+      "zh": "他不怕反駁任何他認為沒有說實話的人。"
+     },
+     {
+      "en": "He was very serious with his work and known for his ability to criticize constructively and expose areas that needed improvement.",
+      "zh": "他對工作非常認真，以能建設性地批評、揭露需要改進之處而聞名。"
+     },
+     {
+      "en": "At the same time, he was easy-going with friends.",
+      "zh": "同時，他與朋友相處隨和。"
+     },
+     {
+      "en": "He never got annoyed when his friends joked about his bald head or called him a typist just because he had to type a lot daily.",
+      "zh": "朋友拿他的禿頭開玩笑，或因為他每天要打很多字就叫他打字員，他從不生氣。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "In his free time, Henry had a hobby that hooked him from a young age - he loved playing the piano.",
+      "zh": "閒暇時，亨利有一個從小就著迷的嗜好——他喜歡彈鋼琴。"
+     },
+     {
+      "en": "He would tolerate no interruptions and would spend hours practicing his favorite pieces.",
+      "zh": "他不容許任何打擾，會花好幾個小時練習自己最喜歡的曲子。"
+     },
+     {
+      "en": "His dedication paid off, and soon he was invited to perform weekly with the local orchestra.",
+      "zh": "他的投入得到回報，很快他就受邀每週與當地管弦樂團一起演出。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One winter, amid the frost and snow, Henry's career took a new turn.",
+      "zh": "有一年冬天，在霜雪之中，亨利的生涯出現了新轉折。"
+     },
+     {
+      "en": "He was appointed a major role in a live comedy play.",
+      "zh": "他被指派在一齣現場喜劇中擔任重要角色。"
+     },
+     {
+      "en": "Initially hesitant, he decided to give it a try and discovered he had a hidden talent for making people laugh.",
+      "zh": "起初他有些猶豫，但決定試一試，發現自己有逗人發笑的隱藏天賦。"
+     },
+     {
+      "en": "The audience's laughter became his reward, and he realized that he had found a new spark in his life.",
+      "zh": "觀眾的笑聲成為他的獎賞，他意識到自己找到了人生新的火花。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As the years went by, Henry’s career was in bloom, and his popularity grew like a virus, sucking in every person who heard his music.",
+      "zh": "隨著歲月流逝，亨利的生涯如花盛開，他的人氣像病毒一樣增長，把每個聽過他音樂的人都吸了進來。"
+     },
+     {
+      "en": "However, he didn’t get popular in the blink of an eye.",
+      "zh": "然而，他並不是一眨眼就走紅的。"
+     },
+     {
+      "en": "It took a lot of time and hard work for his name to get out there.",
+      "zh": "他的名字要傳開，花了很多時間和努力。"
+     },
+     {
+      "en": "At the same time, fame came with its own challenges, and Henry had to learn how to navigate the freeway of stardom while staying true to himself.",
+      "zh": "同時，名氣也帶來自己的挑戰，亨利必須學會在星途的高速公路上前行，同時保持真我。"
+     },
+     {
+      "en": "People respected him for his genuine character and his straightforwardness.",
+      "zh": "人們尊敬他真誠的性格和直率。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "From a consultant to a famous star in the entertainment industry, Henry proved that staying true to one’s hobbies was essential to a fulfilling life.",
+      "zh": "從顧問到娛樂業的著名明星，亨利證明了忠於自己的嗜好，是充實人生的關鍵。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "bald",
+    "pos": "adj.",
+    "zh": "禿頭的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 10,
+      "form": "bald",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He had a bald head and always wore a hat to protect it from the sun.",
+    "example_zh": "他有一個禿頭，總是戴著一頂帽子來防曬。"
+   },
+   {
+    "n": 2,
+    "word": "characteristic",
+    "pos": "adj.",
+    "zh": "特有的；獨特的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "characteristic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Kindness is one of her most characteristic traits.",
+    "example_zh": "善良是她最典型的特徵之一。"
+   },
+   {
+    "n": 3,
+    "word": "counter",
+    "pos": "adj.",
+    "zh": "相反的；反對的；對立的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 5,
+      "form": "counter",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The counter argument presented by the opposing side shed new light on the issue.",
+    "example_zh": "反對方提出的反駁觀點為這個問題提供了新的線索。"
+   },
+   {
+    "n": 4,
+    "word": "genuine",
+    "pos": "adj.",
+    "zh": "真的；非偽造的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 5,
+      "form": "genuine",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He wore a genuine smile, showing his true happiness.",
+    "example_zh": "他臉上掛著真誠的笑容，顯示出他真正的幸福。"
+   },
+   {
+    "n": 5,
+    "word": "monthly",
+    "pos": "adj.",
+    "zh": "每月的；每月一次的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 21,
+      "form": "monthly",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The bill is due on a monthly basis.",
+    "example_zh": "該帳單按月到期。"
+   },
+   {
+    "n": 6,
+    "word": "appoint",
+    "pos": "v.",
+    "zh": "任命；指派",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 2,
+      "form": "appointed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She was appointed as the new CEO of the company.",
+    "example_zh": "她被任命為公司的新任執行長。"
+   },
+   {
+    "n": 7,
+    "word": "consist",
+    "pos": "v.",
+    "zh": "組成；構成",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "consisted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The novel consists of several interconnected stories.",
+    "example_zh": "這部小說由幾個相互關聯的故事組成。"
+   },
+   {
+    "n": 8,
+    "word": "criticize",
+    "pos": "v.",
+    "zh": "批評；批判；苛求（美式拼寫）",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 13,
+      "form": "criticize",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He criticized the government's handling of the situation.",
+    "example_zh": "他批評政府處理此事的方式。"
+   },
+   {
+    "n": 9,
+    "word": "expose",
+    "pos": "v.",
+    "zh": "使暴露於",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 16,
+      "form": "expose",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The journalist exposed the corruption scandal.",
+    "example_zh": "記者揭露了貪腐醜聞。"
+   },
+   {
+    "n": 10,
+    "word": "hook",
+    "pos": "v.",
+    "zh": "用鉤鉤住",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 9,
+      "form": "hooked",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He carefully hooked the fishing line to the bait.",
+    "example_zh": "他小心翼翼地將魚線掛在魚餌上。"
+   },
+   {
+    "n": 11,
+    "word": "tolerate",
+    "pos": "v.",
+    "zh": "忍受；寬恕；容許",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 2,
+      "form": "tolerate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She learned to tolerate different opinions and perspectives.",
+    "example_zh": "她學會了容忍不同的意見和觀點。"
+   },
+   {
+    "n": 12,
+    "word": "weekly",
+    "pos": "adv.",
+    "zh": "每週",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 11,
+      "form": "weekly",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The magazine is published weekly.",
+    "example_zh": "該雜誌每週出版一次。"
+   },
+   {
+    "n": 13,
+    "word": "amid",
+    "pos": "prep.",
+    "zh": "在……之間；在……之中",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 2,
+      "form": "amid",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "They met amid the bustling city streets.",
+    "example_zh": "他們在繁華的城市街道中相遇。"
+   },
+   {
+    "n": 14,
+    "word": "analysis",
+    "pos": "n.",
+    "zh": "分析",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 6,
+      "form": "analysis",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The analysis of the data revealed interesting trends.",
+    "example_zh": "資料分析揭示了有趣的趨勢。"
+   },
+   {
+    "n": 15,
+    "word": "blink",
+    "pos": "n.",
+    "zh": "眨眼睛；一瞬間",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 7,
+      "form": "blink",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He disappeared in the blink of an eye.",
+    "example_zh": "眨眼間他就消失了。"
+   },
+   {
+    "n": 16,
+    "word": "bloom",
+    "pos": "n.",
+    "zh": "開花",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 9,
+      "form": "bloom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The daffodils were in full bloom.",
+    "example_zh": "水仙花正盛開著。"
+   },
+   {
+    "n": 17,
+    "word": "career",
+    "pos": "n.",
+    "zh": "職業；生涯；歷程",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 8,
+      "form": "career",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He pursued a career in medicine.",
+    "example_zh": "他從事醫學事業。"
+   },
+   {
+    "n": 18,
+    "word": "comedy",
+    "pos": "n.",
+    "zh": "喜劇",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 9,
+      "form": "comedy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The comedy show had the audience laughing throughout.",
+    "example_zh": "整個喜劇節目讓觀眾笑個不停。"
+   },
+   {
+    "n": 19,
+    "word": "consultant",
+    "pos": "n.",
+    "zh": "顧問",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "consultant",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They hired a consultant to provide expert advice.",
+    "example_zh": "他們聘請了一名顧問來提供專家意見。"
+   },
+   {
+    "n": 20,
+    "word": "freeway",
+    "pos": "n.",
+    "zh": "高速公路",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 19,
+      "form": "freeway",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The car sped down the freeway at high speed.",
+    "example_zh": "汽車在高速公路上高速行駛。"
+   },
+   {
+    "n": 21,
+    "word": "frost",
+    "pos": "n.",
+    "zh": "霜",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 4,
+      "form": "frost",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The frost covered the ground, creating a beautiful winter scene.",
+    "example_zh": "冰霜覆蓋大地，營造出一幅美麗的冬日景象。"
+   },
+   {
+    "n": 22,
+    "word": "orchestra",
+    "pos": "n.",
+    "zh": "管弦樂隊",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 15,
+      "form": "orchestra",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The orchestra played a beautiful symphony.",
+    "example_zh": "管弦樂隊演奏了一首優美的交響樂。"
+   },
+   {
+    "n": 23,
+    "word": "reward",
+    "pos": "n.",
+    "zh": "報答；報償；獎賞",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 5,
+      "form": "reward",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He received a reward for his hard work and dedication.",
+    "example_zh": "他的辛勤工作和奉獻精神得到了回報。"
+   },
+   {
+    "n": 24,
+    "word": "spark",
+    "pos": "n.",
+    "zh": "火花；火星",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 15,
+      "form": "spark",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The spark ignited the fire.",
+    "example_zh": "火花點燃了火。"
+   },
+   {
+    "n": 25,
+    "word": "typist",
+    "pos": "n.",
+    "zh": "打字員",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 16,
+      "form": "typist",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She worked as a typist, typing up documents.",
+    "example_zh": "她是一名打字員，負責列印文件。"
+   },
+   {
+    "n": 26,
+    "word": "virus",
+    "pos": "n.",
+    "zh": "病毒",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 16,
+      "form": "virus",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The computer was infected with a virus and needed to be cleaned.",
+    "example_zh": "電腦感染了病毒，需要清理。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,661 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 28,
+  "code": "L4U28",
+  "title_en": "Defeat and Unity",
+  "title_zh": "挫敗與團結",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Once upon a time, in a small town, there was a unique elementary school.",
+      "zh": "從前，在一座小鎮上，有一所獨特的小學。"
+     },
+     {
+      "en": "The students followed lawful rules and always had spare time to explore their interests.",
+      "zh": "學生遵守合法的規則，總有空閒時間探索自己的興趣。"
+     },
+     {
+      "en": "The school library was cataloged with books that were dense with knowledge.",
+      "zh": "學校圖書館裡的書都編了目錄，內容充滿豐富的知識。"
+     },
+     {
+      "en": "Although the students sometimes lagged behind in certain subjects, they nevertheless strived to excel.",
+      "zh": "雖然學生有時在某些科目上落後，但他們仍然努力追求卓越。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, during a history lesson, the teacher asked the students to recall a significant event from the past.",
+      "zh": "有一天，上歷史課時，老師要學生回想過去一件重要的事件。"
+     },
+     {
+      "en": "Each student had to register their response and provide evidence to support their answer.",
+      "zh": "每位學生都要登記自己的回答，並提供證據支持自己的答案。"
+     },
+     {
+      "en": "One student, named Mark, raised his hand and confidently stated that the defeat of the enemy army was a crucial event.",
+      "zh": "一位名叫馬克的學生舉起手，自信地說，敵軍的戰敗是一件關鍵的事件。"
+     },
+     {
+      "en": "He presented constructive suggestions for his group and implied that they should have helped out more.",
+      "zh": "他為自己的小組提出建設性的建議，並暗示他們應該多幫點忙。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As the day progressed, dark clouds rolled in, and it started raining heavily.",
+      "zh": "隨著時間過去，烏雲籠罩，下起了大雨。"
+     },
+     {
+      "en": "The students were dismissed early, and they rushed to shelter from the storm, like a flock of gulls.",
+      "zh": "學生提早放學，像一群海鷗一樣衝去躲避暴風雨。"
+     },
+     {
+      "en": "Mark and his friends found a cozy underpass near the school where they waited for the storm to pass.",
+      "zh": "馬克和朋友們在學校附近找到一個舒適的地下通道，在那裡等暴風雨過去。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "As they waited, they began to discuss the importance of happy partnerships and their prevention of problems in childhood development concerning children.",
+      "zh": "等待的時候，他們開始討論幸福的夥伴關係的重要性，以及它如何預防兒童發展方面的問題。"
+     },
+     {
+      "en": "Mark used the pronouns “he” and “they” when talking about his own parents and his childhood.",
+      "zh": "馬克談到自己的父母和童年時，用了「他」和「他們」這兩個代名詞。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Suddenly, a loud rage echoed through the underpass, startling everyone.",
+      "zh": "突然，一聲巨大的怒吼在地下通道裡迴盪，嚇了大家一跳。"
+     },
+     {
+      "en": "It was the sound of thunder.",
+      "zh": "那是雷聲。"
+     },
+     {
+      "en": "Mark's friends had made a reservation at the nearby café, so they bid him farewell and left.",
+      "zh": "馬克的朋友們在附近的咖啡廳訂了位，於是向他道別離開了。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Mark, undeterred by the thunder, started his journey home.",
+      "zh": "馬克不畏雷聲，開始踏上回家的路。"
+     },
+     {
+      "en": "He walked against the resistance of the wind and rain, determined to reach his destination.",
+      "zh": "他迎著風雨的阻力前行，決心抵達目的地。"
+     },
+     {
+      "en": "Finally, he arrived at his house, a familiar site that brought warmth to his heart.",
+      "zh": "最後，他回到家，那個熟悉的地方讓他心中感到溫暖。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "As he entered, his mother greeted him with a smile and handed him a steaming cup of hot liquor.",
+      "zh": "他一進門，母親就微笑著迎接他，遞給他一杯冒著熱氣的熱酒。"
+     },
+     {
+      "en": "Mark sipped it slowly, feeling a sense of comfort and satisfaction.",
+      "zh": "馬克慢慢啜飲，感到一陣安慰與滿足。"
+     },
+     {
+      "en": "He realized that despite the challenges he faced, with determination serving as the stem of his success, he had the resilience and strength to overcome them.",
+      "zh": "他意識到，儘管面臨挑戰，但決心是他成功的根基，他有韌性與力量去克服它們。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "constructive",
+    "pos": "adj.",
+    "zh": "建設性的；積極的；有助益的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 2,
+      "form": "constructive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The feedback he received was constructive and helped him improve his work.",
+    "example_zh": "他收到的回饋很有建設性，幫助他改進了工作。"
+   },
+   {
+    "n": 2,
+    "word": "dense",
+    "pos": "adj.",
+    "zh": "密集的；稠密的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 9,
+      "form": "dense",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The dense fog made it difficult to see the road ahead.",
+    "example_zh": "濃霧讓人看不清前方的路。"
+   },
+   {
+    "n": 3,
+    "word": "elementary",
+    "pos": "adj.",
+    "zh": "基本的；初級的；基礎的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 12,
+      "form": "elementary",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The elementary school provides education to young children.",
+    "example_zh": "小學為幼兒提供教育。"
+   },
+   {
+    "n": 4,
+    "word": "lawful",
+    "pos": "adj.",
+    "zh": "合法的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "lawful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "It is important to follow lawful rules and regulations.",
+    "example_zh": "遵守合法的規章制度很重要。"
+   },
+   {
+    "n": 5,
+    "word": "spare",
+    "pos": "adj.",
+    "zh": "多餘的；剩下的；空閒的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 8,
+      "form": "spare",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He always carries a spare tire in case of a flat.",
+    "example_zh": "他總是帶著備胎以防爆胎。"
+   },
+   {
+    "n": 6,
+    "word": "catalog",
+    "pos": "v.",
+    "zh": "將……編入目錄（美式拼寫）",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 4,
+      "form": "cataloged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The librarian diligently cataloged each new book that arrived at the library.",
+    "example_zh": "圖書管理員認真地對到達圖書館的每本新書進行編目。"
+   },
+   {
+    "n": 7,
+    "word": "imply",
+    "pos": "v.",
+    "zh": "暗指；暗示；意味著",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 8,
+      "form": "implied",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "His statement seemed to imply that he knew more than he was saying.",
+    "example_zh": "他的話似乎暗示他知道的比他說的要多。"
+   },
+   {
+    "n": 8,
+    "word": "lag",
+    "pos": "v.",
+    "zh": "落後；延遲",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 4,
+      "form": "lagged",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "We still lag far behind many of our competitors in using modern technology.",
+    "example_zh": "在使用現代技術方面，我們仍然遠遠落後於許多競爭對手。"
+   },
+   {
+    "n": 9,
+    "word": "nevertheless",
+    "pos": "adv.",
+    "zh": "仍然；不過；然而",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 10,
+      "form": "nevertheless",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Nevertheless, she persisted and achieved her goals.",
+    "example_zh": "然而，她堅持並實現了自己的目標。"
+   },
+   {
+    "n": 10,
+    "word": "recall",
+    "pos": "v.",
+    "zh": "回憶；使想起；召回",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 12,
+      "form": "recall",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He tried to recall the details of the conversation.",
+    "example_zh": "他努力回憶談話的細節。"
+   },
+   {
+    "n": 11,
+    "word": "register",
+    "pos": "v.",
+    "zh": "註冊；申報",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 4,
+      "form": "register",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They asked everyone to register for the event in advance.",
+    "example_zh": "他們要求大家提前註冊參加活動。"
+   },
+   {
+    "n": 12,
+    "word": "shelter",
+    "pos": "v.",
+    "zh": "遮蔽；庇護",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 9,
+      "form": "shelter",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The kind-hearted woman decided to shelter the stray cat, providing it with food, water, and a warm place to stay.",
+    "example_zh": "這位善良的女士決定收留這隻流浪貓，為它提供食物、水和溫暖的住所。"
+   },
+   {
+    "n": 13,
+    "word": "concerning",
+    "pos": "prep.",
+    "zh": "關於",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 20,
+      "form": "concerning",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "Concerning the matter at hand, we need to gather more information.",
+    "example_zh": "關於手頭的事情，我們需要收集更多資訊。"
+   },
+   {
+    "n": 14,
+    "word": "defeat",
+    "pos": "n.",
+    "zh": "失敗；戰敗；挫折",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 12,
+      "form": "defeat",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The team accepted the bitter defeat with disappointment.",
+    "example_zh": "球隊失望地接受了慘痛的失敗。"
+   },
+   {
+    "n": 15,
+    "word": "evidence",
+    "pos": "n.",
+    "zh": "證據；證詞；證人；物證",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 9,
+      "form": "evidence",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The evidence presented in court proved his innocence.",
+    "example_zh": "法庭上出示的證據證明了他的清白。"
+   },
+   {
+    "n": 16,
+    "word": "gull",
+    "pos": "n.",
+    "zh": "鷗；海鷗；易受騙的人",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 17,
+      "form": "gulls",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The seagull soared above the beach, searching for food.",
+    "example_zh": "海鷗翱翔在海灘上空，尋找食物。"
+   },
+   {
+    "n": 17,
+    "word": "liquor",
+    "pos": "n.",
+    "zh": "酒；含酒精飲料",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 18,
+      "form": "liquor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He enjoyed a glass of fine liquor at the end of the day.",
+    "example_zh": "一天結束時，他享用了一杯美酒。"
+   },
+   {
+    "n": 18,
+    "word": "partnership",
+    "pos": "n.",
+    "zh": "合夥（或合作）關係",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 11,
+      "form": "partnerships",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They formed a partnership to start a new business venture.",
+    "example_zh": "他們建立了合夥關係，開始了一項新的商業冒險。"
+   },
+   {
+    "n": 19,
+    "word": "prevention",
+    "pos": "n.",
+    "zh": "預防；防止",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 14,
+      "form": "prevention",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Prevention is always better than cure when it comes to health.",
+    "example_zh": "就健康而言，預防永遠勝於治療。"
+   },
+   {
+    "n": 20,
+    "word": "pronoun",
+    "pos": "n.",
+    "zh": "代名詞",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "pronouns",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The pronoun “he“refers to a male person or object.",
+    "example_zh": "代名詞「他」指的是男性或物體。"
+   },
+   {
+    "n": 21,
+    "word": "rage",
+    "pos": "n.",
+    "zh": "狂怒；盛怒",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 3,
+      "form": "rage",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He flies into a rage if you even mention the subject.",
+    "example_zh": "只要你提到這個話題，他就會勃然大怒。"
+   },
+   {
+    "n": 22,
+    "word": "reservation",
+    "pos": "n.",
+    "zh": "保留（意見）；預訂的房間（或席座）",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 5,
+      "form": "reservation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She made a reservation at the hotel for her upcoming trip.",
+    "example_zh": "她為即將到來的旅行在飯店預訂了房間。"
+   },
+   {
+    "n": 23,
+    "word": "resistance",
+    "pos": "n.",
+    "zh": "抵抗；反抗",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 4,
+      "form": "resistance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They faced strong resistance in their fight for justice.",
+    "example_zh": "他們在為正義而戰的過程中遇到了強大的阻力。"
+   },
+   {
+    "n": 24,
+    "word": "site",
+    "pos": "n.",
+    "zh": "地點；場所",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 8,
+      "form": "site",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The construction site was busy with workers and machinery.",
+    "example_zh": "施工現場忙著工人和機器。"
+   },
+   {
+    "n": 25,
+    "word": "stem",
+    "pos": "n.",
+    "zh": "莖；（樹）幹；（葉）柄",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 2,
+      "token": 13,
+      "form": "stem",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The stem of the flower supported the beautiful blossom.",
+    "example_zh": "花的莖支撐著美麗的花朵。"
+   },
+   {
+    "n": 26,
+    "word": "underpass",
+    "pos": "n.",
+    "zh": "地下通道",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 7,
+      "form": "underpass",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They walked through the underpass to cross the busy road.",
+    "example_zh": "他們穿過地下通道，穿過繁忙的馬路。"
+   }
+  ]
+ }
+}

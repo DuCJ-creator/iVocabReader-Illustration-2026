@@ -1,0 +1,593 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 41,
+  "code": "L4U41",
+  "title_en": "From Accountant to Translator",
+  "title_zh": "從會計師到譯者",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "John was an accountant working for a local nursery.",
+      "zh": "約翰是一名會計師，在當地一家苗圃工作。"
+     },
+     {
+      "en": "The work was not challenging, so John delighted in expanding his knowledge.",
+      "zh": "這份工作並不具挑戰性，所以約翰樂於擴展自己的知識。"
+     },
+     {
+      "en": "He was scarcely seen without a book in his hand, always eager to broaden his mind.",
+      "zh": "他幾乎總是手不釋卷，渴望開拓自己的心智。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "As time passed, John's passion for learning expanded, and he desired a shift in his career.",
+      "zh": "隨著時間過去，約翰對學習的熱情不斷擴大，他渴望轉換跑道。"
+     },
+     {
+      "en": "He no longer wanted to be an accountant but instead, he wanted to become a translator.",
+      "zh": "他不想再當會計師，而是想成為一名譯者。"
+     },
+     {
+      "en": "John believed that through translation, he could bring harmony between different cultures and expand people's understanding of each other.",
+      "zh": "約翰相信，透過翻譯，他能促進不同文化之間的和諧，並擴大人們彼此的理解。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "John enrolled in a prestigious translation program at a renowned university, where he met a professor named Dr. Smith.",
+      "zh": "約翰進入一所知名大學聲望卓著的翻譯學程，在那裡認識了一位史密斯博士教授。"
+     },
+     {
+      "en": "Dr. Smith was a conservative, but his lectures were very informative, and John delighted in attending Dr. Smith’s lectures.",
+      "zh": "史密斯博士是個保守派，但他的講課資訊豐富，約翰很樂於去聽史密斯博士的課。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "John worked pretty hard.",
+      "zh": "約翰非常努力。"
+     },
+     {
+      "en": "Everyone in his orbit could see that he was motivated.",
+      "zh": "他身邊的每個人都看得出他很有動力。"
+     },
+     {
+      "en": "He kept reciting poems and articles, not only to himself but also in front of others.",
+      "zh": "他不斷背誦詩歌和文章，不只背給自己聽，也在別人面前背。"
+     },
+     {
+      "en": "Despite feeling a bit shameful, because he could always feel a warm blush rise to his cheeks when he recited things to other people, he never gave up.",
+      "zh": "儘管覺得有點丟臉——因為每當他對別人背誦時，總能感覺一股溫熱的紅暈爬上臉頰——他從未放棄。"
+     },
+     {
+      "en": "Overcoming some learning curves, he made significant progress in his translation skills and improved seemingly overnight.",
+      "zh": "克服了幾段學習曲線後，他的翻譯技巧有了顯著進步，彷彿一夜之間就進步了。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "After years of hard work and dedication, John finally became a certified translator.",
+      "zh": "經過多年的努力與投入，約翰終於成為一名合格的譯者。"
+     },
+     {
+      "en": "He secured a job as a carrier of information, bridging the gap between different languages and cultures.",
+      "zh": "他得到一份工作，成為資訊的傳遞者，架起不同語言與文化之間的橋樑。"
+     },
+     {
+      "en": "John's skill and cunning as a translator earned him a reputation for his ability to accurately convey the intended meaning of any text.",
+      "zh": "約翰作為譯者的技巧與靈巧，為他贏得了能準確傳達任何文本原意的名聲。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In his new role, John had the opportunity to work on various projects, ranging from legal documents, literary works, even to common social occasions like weddings and funerals.",
+      "zh": "在新的職位上，約翰有機會參與各種專案，從法律文件、文學作品，甚至到婚禮和葬禮等常見的社交場合。"
+     },
+     {
+      "en": "Each project expanded his knowledge and allowed him to further refine his translation skills.",
+      "zh": "每個專案都擴展了他的知識，也讓他進一步精進翻譯技巧。"
+     },
+     {
+      "en": "One of the very important projects assigned to him was to translate for a local aluminum company.",
+      "zh": "指派給他的一個非常重要的專案，是為當地一家鋁業公司做翻譯。"
+     },
+     {
+      "en": "The company needed their exhaust reduction report to be accurately translated into multiple languages.",
+      "zh": "該公司需要把他們的廢氣減量報告準確翻譯成多種語言。"
+     },
+     {
+      "en": "John's attention to detail and linguistic expertise ensured that the translations were flawless.",
+      "zh": "約翰對細節的關注和語言專業，確保了譯文完美無瑕。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "As John continued to excel in his career as a translator, he often reflected on how his love for learning and his willingness to expand his horizons had brought him to where he was today.",
+      "zh": "隨著約翰在譯者生涯中不斷表現出色，他常常回想自己對學習的熱愛，以及願意拓展視野的心，如何把他帶到今天的位置。"
+     },
+     {
+      "en": "His story serves as an inspiration to all those who dare to follow their dreams and embrace the opportunities that life presents.",
+      "zh": "他的故事激勵了所有敢於追隨夢想、擁抱人生所帶來機會的人。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "multiple",
+    "pos": "adj.",
+    "zh": "複合的；多樣的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 12,
+      "form": "multiple",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She had multiple tasks to complete before the deadline.",
+    "example_zh": "她有多項任務要在截止日期前完成。"
+   },
+   {
+    "n": 2,
+    "word": "shameful",
+    "pos": "adj.",
+    "zh": "可恥的；丟臉的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 4,
+      "form": "shameful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His behavior was shameful and caused embarrassment to everyone.",
+    "example_zh": "他的行為是可恥的，讓所有人都感到尷尬。"
+   },
+   {
+    "n": 3,
+    "word": "delight",
+    "pos": "v.",
+    "zh": "使高興",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "delighted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The news of their engagement delights their friends and family.",
+    "example_zh": "他們訂婚的消息讓他們的朋友和家人高興不已。"
+   },
+   {
+    "n": 4,
+    "word": "expand",
+    "pos": "v.",
+    "zh": "展開；張開",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 9,
+      "form": "expanding",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company planned to expand its operations into new markets.",
+    "example_zh": "該公司計畫將其業務擴展到新市場。"
+   },
+   {
+    "n": 5,
+    "word": "recite",
+    "pos": "v.",
+    "zh": "背誦；朗誦；詳述",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 2,
+      "form": "reciting",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The student confidently recited the poem in front of the class.",
+    "example_zh": "這位學生自信地在全班同學面前朗誦了這首詩。"
+   },
+   {
+    "n": 6,
+    "word": "overnight",
+    "pos": "adv.",
+    "zh": "一整夜的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 15,
+      "form": "overnight",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "The package arrived overnight, much to their surprise.",
+    "example_zh": "包裹連夜送達，令他們大吃一驚。"
+   },
+   {
+    "n": 7,
+    "word": "scarcely",
+    "pos": "adv.",
+    "zh": "幾乎不；幾乎沒有",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "scarcely",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "He had scarcely finished speaking when the phone rang.",
+    "example_zh": "他話音剛落，電話就響了。"
+   },
+   {
+    "n": 8,
+    "word": "accountant",
+    "pos": "n.",
+    "zh": "會計師",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "accountant",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She worked as an accountant, meticulously managing financial records.",
+    "example_zh": "她是一名會計師，一絲不苟地管理財務記錄。"
+   },
+   {
+    "n": 9,
+    "word": "aluminum",
+    "pos": "n.",
+    "zh": "鋁",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 15,
+      "form": "aluminum",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The kitchen utensils were made of lightweight aluminum.",
+    "example_zh": "廚房用具由輕質鋁製成。"
+   },
+   {
+    "n": 10,
+    "word": "blush",
+    "pos": "n.",
+    "zh": "臉紅",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 12,
+      "form": "blush",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She felt a warm blush rise to her cheeks.",
+    "example_zh": "她感覺臉頰泛起一抹溫暖的紅暈。"
+   },
+   {
+    "n": 11,
+    "word": "carrier",
+    "pos": "n.",
+    "zh": "運送人；從事運輸業公司；帶菌者",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 6,
+      "form": "carrier",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The carrier pigeon delivered the message to its destination.",
+    "example_zh": "信鴿將訊息送到了目的地。"
+   },
+   {
+    "n": 12,
+    "word": "conservative",
+    "pos": "n.",
+    "zh": "保守者；守舊者",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 4,
+      "form": "conservative",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "A conservative is someone who generally holds traditional values and beliefs.",
+    "example_zh": "保守派是指通常持有傳統價值觀和信仰的人。"
+   },
+   {
+    "n": 13,
+    "word": "cunning",
+    "pos": "n.",
+    "zh": "狡猾；奸詐；靈巧；熟練",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 3,
+      "form": "cunning",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "It took energy and cunning just to survive.",
+    "example_zh": "生存需要精力和心計。"
+   },
+   {
+    "n": 14,
+    "word": "curve",
+    "pos": "n.",
+    "zh": "曲線",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 3,
+      "form": "curves",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The driver lost control on a curve and the vehicle hit a tree.",
+    "example_zh": "司機在彎道上失去控制，車輛撞到了一棵樹上。"
+   },
+   {
+    "n": 15,
+    "word": "exhaust",
+    "pos": "n.",
+    "zh": "排出；排氣",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 4,
+      "form": "exhaust",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The air in the busy city was filled with the noxious fumes of car exhaust.",
+    "example_zh": "繁忙城市的空氣中充滿了汽車廢氣的有毒氣體。"
+   },
+   {
+    "n": 16,
+    "word": "funeral",
+    "pos": "n.",
+    "zh": "喪葬；葬儀",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 27,
+      "form": "funerals",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The funeral was a somber occasion as friends and family gathered to pay their respects.",
+    "example_zh": "葬禮是一個陰沉的場合，朋友和家人聚集在一起表達敬意。"
+   },
+   {
+    "n": 17,
+    "word": "harmony",
+    "pos": "n.",
+    "zh": "和諧；協調",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 8,
+      "form": "harmony",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The choir sang in perfect harmony, creating a beautiful melody.",
+    "example_zh": "合唱團的歌聲完美和諧，營造出優美的旋律。"
+   },
+   {
+    "n": 18,
+    "word": "nursery",
+    "pos": "n.",
+    "zh": "托兒所；兒童房；苗圃",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 8,
+      "form": "nursery",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The parents decorated the nursery in anticipation of their baby's arrival.",
+    "example_zh": "父母為寶寶的到來而佈置了兒童房。"
+   },
+   {
+    "n": 19,
+    "word": "orbit",
+    "pos": "n.",
+    "zh": "運行軌道",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "orbit",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "A new satellite has been put into orbit around the earth.",
+    "example_zh": "一顆新衛星已被送入繞地球軌道。"
+   },
+   {
+    "n": 20,
+    "word": "professor",
+    "pos": "n.",
+    "zh": "教授",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 15,
+      "form": "professor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The professor delivered an engaging lecture on the topic.",
+    "example_zh": "教授就該主題發表了引人入勝的演講。"
+   },
+   {
+    "n": 21,
+    "word": "shift",
+    "pos": "n.",
+    "zh": "移動；改變；轉換；輪班",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 12,
+      "form": "shift",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She worked the night shift at the hospital, caring for patients.",
+    "example_zh": "她在醫院上夜班，照顧病人。"
+   },
+   {
+    "n": 22,
+    "word": "translator",
+    "pos": "n.",
+    "zh": "譯者",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 15,
+      "form": "translator",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He worked as a translator, facilitating communication between different languages.",
+    "example_zh": "他擔任翻譯，促進不同語言之間的交流。"
+   }
+  ]
+ }
+}

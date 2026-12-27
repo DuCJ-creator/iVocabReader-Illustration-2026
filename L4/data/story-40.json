@@ -1,0 +1,652 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 40,
+  "code": "L4U40",
+  "title_en": "Revolutions of Respect: Embracing Change in a New Era",
+  "title_zh": "尊重的革命：在新時代擁抱改變",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In this revolutionary era, humanity is facing urgent and prominent challenges that require cooperation and intellectual solutions.",
+      "zh": "在這個革命性的時代，人類正面臨迫切而突出的挑戰，需要合作與智慧的解決方案。"
+     },
+     {
+      "en": "It is agreeable to witness the weekly interactions between individuals who are respectful and tolerant of each other's differences.",
+      "zh": "看到彼此尊重、包容差異的人們每週互動，令人欣慰。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One prominent aspect of this era is the revolutionary advancement in technology.",
+      "zh": "這個時代一個突出的方面，是科技的革命性進步。"
+     },
+     {
+      "en": "With new ideas and concepts being inserted into the lives of every new generation, new possibilities for human interaction has been cracked open.",
+      "zh": "隨著新想法和新概念被注入每一代新人的生活，人與人互動的新可能性已被打開。"
+     },
+     {
+      "en": "The intellectual minds behind these innovations have figuratively dyed the world with their creativity and have brought about a significant change in the way we live.",
+      "zh": "這些創新背後的智慧頭腦，形象地用他們的創造力染亮了世界，並為我們的生活方式帶來重大改變。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "However, every revolution is like broiling what exists now, subjecting it to intense heat and scrutiny.",
+      "zh": "然而，每一場革命都像在炙烤現有的事物，讓它承受高溫和審視。"
+     },
+     {
+      "en": "The urgent need for progress often stems from the dissatisfaction of the current state of affairs.",
+      "zh": "對進步的迫切需求，往往源於對現狀的不滿。"
+     },
+     {
+      "en": "There is a constant struggle to surf through the waves of change and find a balance between tradition and innovation.",
+      "zh": "人們不斷努力在改變的浪潮中衝浪，在傳統與創新之間找到平衡。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In this era, it is crucial to have a respectful and tolerant attitude towards others.",
+      "zh": "在這個時代，對他人抱持尊重和包容的態度至關重要。"
+     },
+     {
+      "en": "Each person is like an atom, with their own unique qualities and purposes.",
+      "zh": "每個人都像一個原子，有自己獨特的特質和目的。"
+     },
+     {
+      "en": "Each person is also like a relative is to their family—small yet vital for the whole.",
+      "zh": "每個人也像親戚之於家庭——雖小，卻對整體至關重要。"
+     },
+     {
+      "en": "It is through respectful interactions that we can learn from one another and grow as individuals and as a society.",
+      "zh": "正是透過互相尊重的互動，我們才能彼此學習，作為個人和社會一起成長。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "The margin for error is small in this fast-paced world.",
+      "zh": "在這個節奏快速的世界，犯錯的餘地很小。"
+     },
+     {
+      "en": "We must be vigilant and adaptable, ready to crack open new opportunities and insert ourselves into new situations.",
+      "zh": "我們必須保持警覺、適應力強，準備好打開新機會，把自己投入新情境。"
+     },
+     {
+      "en": "It is through this constant evolution that we can start to resemble the change we wish to see in the world.",
+      "zh": "正是透過這種不斷的演進，我們才能開始像我們希望在世界上看到的改變。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In conclusion, the revolutionary era we live in demands an intellectual approach to the challenges we face and requires people to cooperate.",
+      "zh": "總之，我們所處的革命性時代，要求以智慧的方法應對面臨的挑戰，也要求人們合作。"
+     },
+     {
+      "en": "We must be fortunate to have the opportunity to contribute to the betterment of humanity.",
+      "zh": "我們必須感到幸運，有機會為人類的進步貢獻心力。"
+     },
+     {
+      "en": "By being respectful, tolerant, and open-minded, we can make a significant impact and bring about a positive revolution.",
+      "zh": "透過尊重、包容和開放的心態，我們能產生重大影響，帶來正面的革命。"
+     },
+     {
+      "en": "When we face difficulties, idleness and sobs never fix the issue.",
+      "zh": "當我們面對困難時，怠惰和啜泣永遠解決不了問題。"
+     },
+     {
+      "en": "People can’t wait to be handed a license giving them permission to make changes.",
+      "zh": "人們不能等著別人發給他們一張允許改變的許可證。"
+     },
+     {
+      "en": "Instead, we need to embrace difficulties with immediate optimism and determination and commit to making a positive change now.",
+      "zh": "相反地，我們需要以即時的樂觀和決心擁抱困難，並承諾現在就做出正面的改變。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "agreeable",
+    "pos": "adj.",
+    "zh": "欣然贊同的；宜人的；適合的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 2,
+      "form": "agreeable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The weather was agreeable, with a gentle breeze and warm sunshine.",
+    "example_zh": "天氣宜人，微風輕拂，陽光溫暖。"
+   },
+   {
+    "n": 2,
+    "word": "fortunate",
+    "pos": "adj.",
+    "zh": "幸運的；僥倖的",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 3,
+      "form": "fortunate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She considered herself fortunate to have such loving and supportive friends and family.",
+    "example_zh": "她認為自己很幸運有這樣充滿愛心和支持的朋友和家人。"
+   },
+   {
+    "n": 3,
+    "word": "intellectual",
+    "pos": "adj.",
+    "zh": "智力的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 15,
+      "form": "intellectual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was known for his intellectual curiosity and love for learning.",
+    "example_zh": "他以求知慾和對學習的熱愛而聞名。"
+   },
+   {
+    "n": 4,
+    "word": "prominent",
+    "pos": "adj.",
+    "zh": "卓越的；著名的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "prominent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She was a prominent figure in the field of medicine, with many groundbreaking discoveries.",
+    "example_zh": "她是醫學界的傑出人物，有許多開創性的發現。"
+   },
+   {
+    "n": 5,
+    "word": "respectful",
+    "pos": "adj.",
+    "zh": "恭敬的；尊敬人的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 12,
+      "form": "respectful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was very respectful at home and obedient to his parents.",
+    "example_zh": "他在家裡非常尊敬父母，也很聽話。"
+   },
+   {
+    "n": 6,
+    "word": "revolutionary",
+    "pos": "adj.",
+    "zh": "革命的；革命者",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 2,
+      "form": "revolutionary",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The invention of the internet was a revolutionary development that changed the world.",
+    "example_zh": "網際網路的發明是改變世界的革命性發展。"
+   },
+   {
+    "n": 7,
+    "word": "tolerant",
+    "pos": "adj.",
+    "zh": "忍受的；容忍的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 14,
+      "form": "tolerant",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was known for his tolerant and inclusive views, accepting people from all walks of life.",
+    "example_zh": "他以寬容和包容的觀點著稱，接受各行各業的人。"
+   },
+   {
+    "n": 8,
+    "word": "urgent",
+    "pos": "adj.",
+    "zh": "緊急的；急迫的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "urgent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The situation required urgent attention and immediate action.",
+    "example_zh": "這種情況需要緊急關注並立即採取行動。"
+   },
+   {
+    "n": 9,
+    "word": "weekly",
+    "pos": "adj.",
+    "zh": "每週的；一週一次的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 6,
+      "form": "weekly",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They held weekly meetings to discuss progress and address any issues.",
+    "example_zh": "他們每週舉行一次會議，討論進展情況並解決任何問題。"
+   },
+   {
+    "n": 10,
+    "word": "broil",
+    "pos": "v.",
+    "zh": "烤；炙",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 5,
+      "form": "broiling",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to broil the steak for a delicious and flavorful meal.",
+    "example_zh": "他們決定把牛排烤成美味可口的一餐。"
+   },
+   {
+    "n": 11,
+    "word": "cooperate",
+    "pos": "v.",
+    "zh": "合作；協作；(事物)配合",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 21,
+      "form": "cooperate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The two teams agreed to cooperate and work together for a common goal.",
+    "example_zh": "兩個團隊同意合作並為共同的目標共同努力。"
+   },
+   {
+    "n": 12,
+    "word": "crack",
+    "pos": "v.",
+    "zh": "砸開",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 21,
+      "form": "cracked",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He used a nutcracker to crack open the shell and enjoy the tasty walnut inside.",
+    "example_zh": "他用胡桃夾子敲開外殼，享受裡面美味的胡桃。"
+   },
+   {
+    "n": 13,
+    "word": "dye",
+    "pos": "v.",
+    "zh": "把...染上顏色",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 8,
+      "form": "dyed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She dyed her hair a vibrant shade of blue for a bold and unique look.",
+    "example_zh": "她將頭髮染成充滿活力的藍色，打造大膽而獨特的造型。"
+   },
+   {
+    "n": 14,
+    "word": "insert",
+    "pos": "v.",
+    "zh": "插入；嵌入",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 6,
+      "form": "inserted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He carefully inserted the key into the lock and turned it to open the door.",
+    "example_zh": "他小心翼翼地將鑰匙插入鎖孔，轉動打開了門。"
+   },
+   {
+    "n": 15,
+    "word": "resemble",
+    "pos": "v.",
+    "zh": "像；類似",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 11,
+      "form": "resemble",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The twins resembled each other so closely that they often confused people.",
+    "example_zh": "這對雙胞胎長得很像，以至於經常讓人混淆。"
+   },
+   {
+    "n": 16,
+    "word": "stem",
+    "pos": "v.",
+    "zh": "起源於；由...而造成；阻止；遏制",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 6,
+      "form": "stems",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The disagreement between them stemmed from a fundamental difference in their perspectives and values.",
+    "example_zh": "他們之間的分歧源於他們的觀點和價值觀的根本差異。"
+   },
+   {
+    "n": 17,
+    "word": "surf",
+    "pos": "v.",
+    "zh": "衝浪；在網路或頻道上搜索資料",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 6,
+      "form": "surf",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They went to the beach to surf and catch some waves.",
+    "example_zh": "他們去海灘衝浪，趕浪。"
+   },
+   {
+    "n": 18,
+    "word": "atom",
+    "pos": "n.",
+    "zh": "原子",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 5,
+      "form": "atom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Atoms are the building blocks of matter, consisting of a nucleus and electrons.",
+    "example_zh": "原子是物質的基石，由原子核和電子組成。"
+   },
+   {
+    "n": 19,
+    "word": "era",
+    "pos": "n.",
+    "zh": "時代；年代",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "era",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The Renaissance era was a period of great artistic and intellectual flourishing.",
+    "example_zh": "文藝復興時期是一個偉大的藝術和知識鼎盛時期。"
+   },
+   {
+    "n": 20,
+    "word": "humanity",
+    "pos": "n.",
+    "zh": "人性；人道；慈愛",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "humanity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Humanity has made significant advancements in science and technology.",
+    "example_zh": "人類在科學技術方面取得了重大進步。"
+   },
+   {
+    "n": 21,
+    "word": "interaction",
+    "pos": "n.",
+    "zh": "互動",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "interactions",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Good interaction skills are important for effective communication and collaboration.",
+    "example_zh": "良好的互動技巧對於有效的溝通和協作很重要。"
+   },
+   {
+    "n": 22,
+    "word": "license",
+    "pos": "n.",
+    "zh": "許可；特許 (美式拼寫)",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 4,
+      "token": 7,
+      "form": "license",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He obtained a driver's license after passing the required tests.",
+    "example_zh": "通過規定的考試後，他獲得了駕駛執照。"
+   },
+   {
+    "n": 23,
+    "word": "margin",
+    "pos": "n.",
+    "zh": "邊緣；利潤",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 1,
+      "form": "margin",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He wrote notes in the margin of his textbook to highlight important information.",
+    "example_zh": "他在教科書的空白處寫下註解以標出重要資訊。"
+   },
+   {
+    "n": 24,
+    "word": "relative",
+    "pos": "n.",
+    "zh": "親戚",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 6,
+      "form": "relative",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She was my relative, a distant cousin I hadn't seen in years.",
+    "example_zh": "她是我的親戚，是我多年未見的遠房表妹。"
+   },
+   {
+    "n": 25,
+    "word": "revolution",
+    "pos": "n.",
+    "zh": "革命；循環",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 2,
+      "form": "revolution",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The revolution brought about significant changes in the social and political landscape.",
+    "example_zh": "革命帶來了社會和政治格局的重大變化。"
+   },
+   {
+    "n": 26,
+    "word": "sob",
+    "pos": "n.",
+    "zh": "嗚咽(聲)；啜泣(聲)",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 3,
+      "token": 6,
+      "form": "sobs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her uncontrollable sobs echoed through the room, as grief and sadness overwhelmed her.",
+    "example_zh": "房間裡迴盪著她無法控制的啜泣聲，悲痛和悲傷淹沒了她。"
+   }
+  ]
+ }
+}

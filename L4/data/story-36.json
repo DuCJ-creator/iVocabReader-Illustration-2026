@@ -1,0 +1,540 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 36,
+  "code": "L4U36",
+  "title_en": "Love Blossoms at the Library",
+  "title_zh": "愛在圖書館綻放",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Oliver worked as an electrician and a librarian at the local library.",
+      "zh": "奧利佛在當地圖書館擔任電工和圖書館員。"
+     },
+     {
+      "en": "Although the library had a modern oval-shaped design and a solar-powered system, the conventional rules were still in place to ensure everyone followed the quiet policy.",
+      "zh": "雖然圖書館有現代化的橢圓形設計和太陽能系統，傳統規則仍然存在，以確保每個人都遵守安靜的規定。"
+     },
+     {
+      "en": "Oliver’s main responsibility was to enforce the rules and to maintain the power supply.",
+      "zh": "奧利佛的主要責任是執行規則並維護電力供應。"
+     },
+     {
+      "en": "When Oliver wasn’t enforcing rules, he contented himself by reading one of the library books.",
+      "zh": "當奧利佛不執行規則時，他就讀一本圖書館的書來滿足自己。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, a young girl named Emily came into the library.",
+      "zh": "有一天，一個名叫艾蜜莉的年輕女孩走進圖書館。"
+     },
+     {
+      "en": "She had just received her test results and had flunked her math exam.",
+      "zh": "她剛收到考試結果，數學考試不及格。"
+     },
+     {
+      "en": "Emily was feeling down and wanted something to take her mind off of her disappointment.",
+      "zh": "艾蜜莉心情低落，想找點東西讓自己忘掉失望。"
+     },
+     {
+      "en": "Emily had monthly access to the latest novels, but she was not sure what to choose, so she asked Oliver for help.",
+      "zh": "艾蜜莉每個月都能借到最新的小說，但她不確定該選哪一本，於是向奧利佛求助。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Oliver showed Emily great courtesy, by recommending a book that would help distract Emily from her exam results.",
+      "zh": "奧利佛對艾蜜莉非常有禮貌，推薦了一本能幫助她轉移對考試結果注意力的書。"
+     },
+     {
+      "en": "As Emily started reading the book, she found herself engrossed in the plot and falling in love with the main character, imagining him as her bridegroom.",
+      "zh": "艾蜜莉開始讀這本書後，發現自己沉浸在情節中，愛上了主角，想像他是她的新郎。"
+     },
+     {
+      "en": "The story kept her entertained for hours on end and was like a spear piercing through her sadness, replacing it with joy and hope.",
+      "zh": "這個故事讓她連續好幾個小時都得到娛樂，像一支矛刺穿她的悲傷，取而代之的是喜悅與希望。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Days turned into weeks, and Emily's love for reading grew stronger.",
+      "zh": "日子變成幾週，艾蜜莉對閱讀的愛越來越強烈。"
+     },
+     {
+      "en": "She became a regular visitor to the library, eagerly awaiting Oliver's book recommendations.",
+      "zh": "她成為圖書館的常客，熱切期待奧利佛的書籍推薦。"
+     },
+     {
+      "en": "Oliver was thrilled to see Emily's enthusiasm and loyalty towards books.",
+      "zh": "奧利佛很高興看到艾蜜莉對書的熱情與忠誠。"
+     },
+     {
+      "en": "He gradually developed a crush on her.",
+      "zh": "他漸漸對她產生了好感。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "With obedience to his heart, Oliver mustered the courage to ask Emily out on a date.",
+      "zh": "順從自己的心，奧利佛鼓起勇氣約艾蜜莉出去約會。"
+     },
+     {
+      "en": "To his delight, she accepted.",
+      "zh": "令他高興的是，她答應了。"
+     },
+     {
+      "en": "Their first date was at a cozy café, where they sipped warm walnut lattes and shared stories about their favorite books.",
+      "zh": "他們的第一次約會在一間溫馨的咖啡館，他們啜飲溫熱的胡桃拿鐵，分享自己最喜歡的書的故事。"
+     },
+     {
+      "en": "Oliver bought a beautiful hair tie made of elastic for Emily as a gift for their first date.",
+      "zh": "奧利佛買了一條用鬆緊帶做成的漂亮髮帶，作為第一次約會送給艾蜜莉的禮物。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "And so, their love story began, shaped by the power of words and the magic of the library.",
+      "zh": "於是，他們的愛情故事開始了，由文字的力量和圖書館的魔力塑造而成 L evel Unit 37 海底電纜在世界各地傳輸大量資料，促進全"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "conventional",
+    "pos": "adj.",
+    "zh": "習慣的；慣例的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 13,
+      "form": "conventional",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The conventional method proved to be effective in solving the problem.",
+    "example_zh": "事實證明，傳統的方法可以有效地解決這個問題。"
+   },
+   {
+    "n": 2,
+    "word": "oval",
+    "pos": "n.",
+    "zh": "卵形(的)；橢圓形(的)",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 6,
+      "form": "oval-shaped",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The painting had an oval shape, giving it a unique appearance.",
+    "example_zh": "這幅畫呈橢圓形，外觀獨特。"
+   },
+   {
+    "n": 3,
+    "word": "solar",
+    "pos": "adj.",
+    "zh": "太陽的；日光的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 10,
+      "form": "solar-powered",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Solar energy is a renewable and clean source of power.",
+    "example_zh": "太陽能是一種可再生的清潔能源。"
+   },
+   {
+    "n": 4,
+    "word": "content",
+    "pos": "v.",
+    "zh": "使滿足",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 6,
+      "form": "contented",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She contented herself with the simple pleasures of life, finding joy and satisfaction in the small moments.",
+    "example_zh": "她滿足於生活中簡單的樂趣，在微小的時刻找到快樂和滿足。"
+   },
+   {
+    "n": 5,
+    "word": "enforce",
+    "pos": "v.",
+    "zh": "實施；執行",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 5,
+      "form": "enforce",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The police were determined to enforce the law and maintain order.",
+    "example_zh": "警方堅決執法，維持秩序。"
+   },
+   {
+    "n": 6,
+    "word": "entertain",
+    "pos": "v.",
+    "zh": "招待；款待",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 4,
+      "form": "entertained",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The magician's performance was entertaining and captivated the audience.",
+    "example_zh": "魔術師的表演很有趣，吸引了觀眾。"
+   },
+   {
+    "n": 7,
+    "word": "flunk",
+    "pos": "v.",
+    "zh": "失敗；不及格",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 9,
+      "form": "flunked",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Unfortunately, he flunked his exam and had to retake it.",
+    "example_zh": "不幸的是，他考試不及格，不得不重考。"
+   },
+   {
+    "n": 8,
+    "word": "monthly",
+    "pos": "adv.",
+    "zh": "每月；每月一次",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 2,
+      "form": "monthly",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "She received her paycheck monthly on the last day of each month.",
+    "example_zh": "她在每個月的最後一天收到月薪。"
+   },
+   {
+    "n": 9,
+    "word": "access",
+    "pos": "n.",
+    "zh": "通道；入口；門路",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 3,
+      "form": "access",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He was granted access to the restricted area after showing his identification.",
+    "example_zh": "在出示身份證件後，他獲准進入禁區。"
+   },
+   {
+    "n": 10,
+    "word": "bridegroom",
+    "pos": "n.",
+    "zh": "新郎",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 25,
+      "form": "bridegroom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The bridegroom was nervous but excited on his wedding day.",
+    "example_zh": "新郎在結婚那天很緊張，但很興奮。"
+   },
+   {
+    "n": 11,
+    "word": "courtesy",
+    "pos": "n.",
+    "zh": "禮貌",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 4,
+      "form": "courtesy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The waitress served the customers with courtesy and a smile.",
+    "example_zh": "女服務生禮貌而微笑地為顧客服務。"
+   },
+   {
+    "n": 12,
+    "word": "crush",
+    "pos": "n.",
+    "zh": "壓碎；毀壞；迷戀；迷戀的對象",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 4,
+      "form": "crush",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She had a crush on her classmate and blushed whenever he was around.",
+    "example_zh": "她暗戀她的同學，只要他在身邊，她就會臉紅。"
+   },
+   {
+    "n": 13,
+    "word": "elastic",
+    "pos": "n.",
+    "zh": "橡皮帶；鬆緊帶；橡皮圈",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 8,
+      "form": "elastic",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "This skirt needs some new elastic in the waist.",
+    "example_zh": "這條裙子的腰部需要一些新的鬆緊帶。"
+   },
+   {
+    "n": 14,
+    "word": "electrician",
+    "pos": "n.",
+    "zh": "電工；電氣技師",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "electrician",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The electrician fixed the wiring and restored power to the house.",
+    "example_zh": "電工修好了電線並恢復了房屋的供電。"
+   },
+   {
+    "n": 15,
+    "word": "loyalty",
+    "pos": "n.",
+    "zh": "忠誠；忠心",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 8,
+      "form": "loyalty",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His loyalty to his friends was unwavering, and he stood by them in difficult times.",
+    "example_zh": "他對朋友的忠誠毫不動搖，在困難時期他與他們站在一起。"
+   },
+   {
+    "n": 16,
+    "word": "monthly",
+    "pos": "n.",
+    "zh": "月刊",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 2,
+      "form": "monthly",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I enjoy reading that fashion monthly; it always has interesting articles.",
+    "example_zh": "我喜歡閱讀那本時尚月刊；它總是有有趣的文章。"
+   },
+   {
+    "n": 17,
+    "word": "obedience",
+    "pos": "n.",
+    "zh": "服從；順從",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 1,
+      "form": "obedience",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The dog's obedience was impressive; it followed commands without hesitation.",
+    "example_zh": "狗的服從令人印象深刻。它毫不猶豫地執行命令。"
+   },
+   {
+    "n": 18,
+    "word": "plot",
+    "pos": "n.",
+    "zh": "陰謀；標繪圖；情節",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 12,
+      "form": "plot",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The plot of the novel took unexpected twists and turns.",
+    "example_zh": "小說的情節一波三折。"
+   },
+   {
+    "n": 19,
+    "word": "spear",
+    "pos": "n.",
+    "zh": "矛；魚叉",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 13,
+      "form": "spear",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He threw the spear with great precision and hit the target.",
+    "example_zh": "他精準地擲出長矛，擊中了目標。"
+   },
+   {
+    "n": 20,
+    "word": "walnut",
+    "pos": "n.",
+    "zh": "胡桃；胡桃色",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 12,
+      "form": "walnut",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She cracked open the walnut to reveal the delicious nut inside.",
+    "example_zh": "她敲開胡桃，露出裡面美味的堅果。"
+   }
+  ]
+ }
+}

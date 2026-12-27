@@ -1,0 +1,535 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 50,
+  "code": "L4U50",
+  "title_en": "Willow Creek's Annual Fireworks Display",
+  "title_zh": "柳溪鎮的年度煙火秀",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Every year, the small town of Willow Creek held its annual fireworks display.",
+      "zh": "每年，柳溪小鎮都會舉辦年度煙火秀。"
+     },
+     {
+      "en": "The event was always a highlight for the community, with families and friends gathering together to witness the explosive bursts of color lighting up the night sky.",
+      "zh": "這場活動一直是社區的亮點，家人和朋友聚集在一起，見證爆炸的色彩照亮夜空。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "This year, the organizers wanted to make the display particularly special.",
+      "zh": "今年，主辦單位想讓煙火秀特別出色。"
+     },
+     {
+      "en": "They carefully drafted the show in a very thoughtful way, aiming to distinguish it from those of previous years.",
+      "zh": "他們以非常周到的方式仔細規劃這場秀，力求與往年有所區別。"
+     },
+     {
+      "en": "They wanted to portray a sense of grandeur and excitement that would leave a lasting impression on everyone in attendance.",
+      "zh": "他們想呈現一種宏偉與興奮感，在所有出席者心中留下持久印象。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The admission to the fireworks display was free, allowing people from all walks of life to enjoy the spectacle.",
+      "zh": "煙火秀免費入場，讓各行各業的人都能欣賞這場奇觀。"
+     },
+     {
+      "en": "As the sun began to set, the crowd grew larger, anxiously waiting for the first explosion of fireworks to light up the sky.",
+      "zh": "當太陽開始落下，人群越來越多，焦急等待第一發煙火照亮天空。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The show started with a dazzling display, as vibrant sparks illuminated the darkness.",
+      "zh": "表演以炫目的展示開始，鮮豔的火花照亮黑暗。"
+     },
+     {
+      "en": "Each firework burst with such intensity and beauty that it was impossible not to be in awe.",
+      "zh": "每發煙火都以如此強烈而美麗的方式綻放，讓人不可能不感到驚嘆。"
+     },
+     {
+      "en": "Children giggled with delight, and adults watched with wide eyes, marveling at the display before them.",
+      "zh": "孩子們開心地咯咯笑，大人們睜大眼睛看著，驚嘆眼前的展示。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In between each set of fireworks, a presenter would step forward and read a paragraph from a comic book, adding a touch of humor to the evening.",
+      "zh": "在每組煙火之間，一位主持人會上前朗讀漫畫書中的一段，為夜晚增添一絲幽默。"
+     },
+     {
+      "en": "The jokes provided a lighthearted break from the explosive display, allowing everyone to catch their breath and share a laugh.",
+      "zh": "笑話為爆炸性的展示提供了輕鬆的休息，讓每個人喘口氣、分享笑聲。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The event had a certain dignity and grace about it, as the organizers had put in a lot of effort to ensure everything ran smoothly.",
+      "zh": "這場活動有一種尊嚴與優雅，因為主辦單位付出了很多努力確保一切順利進行。"
+     },
+     {
+      "en": "There were restrictions in place to ensure the safety of the attendees, but these measures did not dampen the spirit of the evening.",
+      "zh": "現場有限制措施確保出席者安全，但這些措施並沒有減損夜晚的精神。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "As the final firework lit up the sky, the crowd erupted into applause, expressing their admiration for the spectacular show they had just witnessed.",
+      "zh": "當最後一發煙火照亮天空，人群爆發出掌聲，表達對剛目睹的精彩表演的讚賞。"
+     },
+     {
+      "en": "The annual fireworks display had once again brought the community together, creating a bond of shared joy and excitement.",
+      "zh": "年度煙火秀再次把社區凝聚在一起，創造了共享喜悅與興奮的紐帶。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "As people slowly made their way home, some with a slight headache from the loud explosions couldn't help but feel grateful for the aspirin waiting in their medicine cabinets.",
+      "zh": "當人們慢慢回家時，一些因巨大爆炸而輕微頭痛的人，忍不住感激藥櫃裡等待的阿斯匹靈。"
+     },
+     {
+      "en": "The night had been a success, and the memories created would last until the next annual display.",
+      "zh": "這個夜晚很成功，創造的回憶將持續到下一個年度煙火秀。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "The following day, the local newspaper published an article on its weekly, praising the organizers for their hard work and dedication.",
+      "zh": "隔天，當地報紙在週刊上發表了一篇文章，讚揚主辦單位的努力與投入。"
+     },
+     {
+      "en": "They highlighted the explosive display and the thoughtful comic book reading that made the event so memorable.",
+      "zh": "他們強調了爆炸性的展示和周到的漫畫書朗讀，使活動如此令人難忘。"
+     },
+     {
+      "en": "The article also mentioned the restrictions and revisions made to ensure the safety of the attendees.",
+      "zh": "文章也提到為確保出席者安全所做的限制與修訂。"
+     },
+     {
+      "en": "The news of the fireworks display spread quickly through social media.",
+      "zh": "煙火秀的消息透過社群媒體迅速傳播。"
+     },
+     {
+      "en": "Modern instant communication methods proved far more efficient than the traditional methods, such as telegraphs.",
+      "zh": "現代即時通訊方式證明比電報等傳統方式有效率得多。"
+     },
+     {
+      "en": "With people sharing photos and videos online, they relived the excitement and beauty of the event.",
+      "zh": "人們在網路上分享照片和影片，重溫活動的興奮與美麗。"
+     }
+    ]
+   },
+   {
+    "page": 10,
+    "sentences": [
+     {
+      "en": "The annual fireworks display in Willow Creek had once again brought people together, ignited a sense of wonder, and created memories that would be cherished for years to come.",
+      "zh": "柳溪鎮的年度煙火秀再次把人們凝聚在一起，點燃驚奇感，並創造將被珍藏多年的回憶。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "annual",
+    "pos": "adj.",
+    "zh": "一年一次的；每年的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "annual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They held their annual conference to discuss the latest research findings.",
+    "example_zh": "他們召開年度會議討論最新的研究成果。"
+   },
+   {
+    "n": 2,
+    "word": "explosive",
+    "pos": "adj.",
+    "zh": "爆炸（性）的；爆發性的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 18,
+      "form": "explosive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The explosive device was safely detonated by the bomb squad.",
+    "example_zh": "炸彈小組安全地引爆了爆炸裝置。"
+   },
+   {
+    "n": 3,
+    "word": "thoughtful",
+    "pos": "adj.",
+    "zh": "考慮周到的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 8,
+      "form": "thoughtful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She gave a thoughtful response to the question.",
+    "example_zh": "她對這個問題給出了深思熟慮的回答。"
+   },
+   {
+    "n": 4,
+    "word": "disgust",
+    "pos": "v.",
+    "zh": "使作嘔",
+    "marks": [],
+    "example_en": "The disgusting smell made her feel nauseous.",
+    "example_zh": "噁心的味道讓她覺得噁心。"
+   },
+   {
+    "n": 5,
+    "word": "distinguish",
+    "pos": "v.",
+    "zh": "區別；識別",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 12,
+      "form": "distinguish",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She could easily distinguish between the two types of birds.",
+    "example_zh": "她可以很容易地區分這兩種鳥類。"
+   },
+   {
+    "n": 6,
+    "word": "draft",
+    "pos": "v.",
+    "zh": "起草；設計",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 2,
+      "form": "drafted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He drafted his essay before revising it.",
+    "example_zh": "他在修改之前寫了論文的草稿。"
+   },
+   {
+    "n": 7,
+    "word": "portray",
+    "pos": "v.",
+    "zh": "畫；描寫",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "portray",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The painting beautifully portrayed the emotions of the subject.",
+    "example_zh": "這幅畫精美地描繪了主題的情感。"
+   },
+   {
+    "n": 8,
+    "word": "admission",
+    "pos": "n.",
+    "zh": "進入許可；入場費；承認",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 1,
+      "form": "admission",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The admission to the university was highly competitive.",
+    "example_zh": "大學的錄取競爭非常激烈。"
+   },
+   {
+    "n": 9,
+    "word": "aspirin",
+    "pos": "n.",
+    "zh": "阿斯匹靈（解熱鎮痛藥）",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 23,
+      "form": "aspirin",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He took an aspirin to relieve his headache.",
+    "example_zh": "他服用阿斯匹靈來緩解頭痛。"
+   },
+   {
+    "n": 10,
+    "word": "bond",
+    "pos": "n.",
+    "zh": "結合力；束縛",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 13,
+      "form": "bond",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The bond between the two friends grew stronger over time.",
+    "example_zh": "隨著時間的推移，這兩個朋友之間的紐帶變得更加牢固。"
+   },
+   {
+    "n": 11,
+    "word": "comic",
+    "pos": "n.",
+    "zh": "漫畫；戲劇演員",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 17,
+      "form": "comic",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I enjoy reading comics because they combine captivating visuals with engaging storytelling.",
+    "example_zh": "我喜歡閱讀漫畫，因為它們將迷人的視覺效果與引人入勝的故事講述結合起來。"
+   },
+   {
+    "n": 12,
+    "word": "dignity",
+    "pos": "n.",
+    "zh": "尊嚴",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 5,
+      "form": "dignity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He faced the difficult situation with dignity and grace.",
+    "example_zh": "他以尊嚴和優雅的態度面對困難的處境。"
+   },
+   {
+    "n": 13,
+    "word": "explosion",
+    "pos": "n.",
+    "zh": "爆發；爆炸",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 15,
+      "form": "explosion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The loud explosion startled everyone in the vicinity.",
+    "example_zh": "巨大的爆炸聲驚動了附近的所有人。"
+   },
+   {
+    "n": 14,
+    "word": "paragraph",
+    "pos": "n.",
+    "zh": "（文章的）段；節",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 14,
+      "form": "paragraph",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wrote a long paragraph explaining her point of view.",
+    "example_zh": "她寫了很長一段話來解釋她的觀點。"
+   },
+   {
+    "n": 15,
+    "word": "restriction",
+    "pos": "n.",
+    "zh": "限制；約束；限定；限制規定",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 2,
+      "form": "restrictions",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There was a restriction on the use of cell phones in the library.",
+    "example_zh": "在圖書館使用手機是有限制的。"
+   },
+   {
+    "n": 16,
+    "word": "revision",
+    "pos": "n.",
+    "zh": "修訂；校訂；修正",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 2,
+      "token": 7,
+      "form": "revisions",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He made several revisions to his essay before submitting it.",
+    "example_zh": "在提交之前，他對論文進行了多次修改。"
+   },
+   {
+    "n": 17,
+    "word": "telegraph",
+    "pos": "n.",
+    "zh": "電報；電信",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 4,
+      "token": 14,
+      "form": "telegraphs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The telegraph was an important means of communication in the past.",
+    "example_zh": "電報是過去重要的通訊工具。"
+   },
+   {
+    "n": 18,
+    "word": "weekly",
+    "pos": "n.",
+    "zh": "週刊；週報",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 0,
+      "token": 11,
+      "form": "weekly",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I look forward to reading that weekly; it always has interesting articles.",
+    "example_zh": "我期待著閱讀那本週刊；它總是有有趣的文章。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,563 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 48,
+  "code": "L4U48",
+  "title_en": "The Artistic Journey of a Wood Carver",
+  "title_zh": "木雕家的藝術之旅",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Lily, a courteous and visual artist, had the ability to carve intricate and mesmerizing designs into wood, which always left people in awe.",
+      "zh": "莉莉是一位彬彬有禮的視覺藝術家，能把複雜而迷人的設計雕刻進木頭裡，總是讓人驚嘆。"
+     },
+     {
+      "en": "However, one day, when Lily and a fellow artist were working together on the draft of a particular wood art piece, they disputed over the style and purpose of creating that piece.",
+      "zh": "然而有一天，當莉莉和一位藝術家同行一起為一件特定木藝作品的草稿工作時，他們為創作這件作品的風格和目的發生爭執。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Unable to come to an agreement, both artists decided to seek the help of a third person, who was an art researcher and a psychologist.",
+      "zh": "由於無法達成共識，兩位藝術家決定尋求第三人的幫助，對方是一位藝術研究員兼心理學家。"
+     },
+     {
+      "en": "The researcher first carefully examined the draft of the work and estimated the possible value of it, with the help of a calculator.",
+      "zh": "研究員先仔細檢查作品草稿，並藉助計算機估計它可能的價值。"
+     },
+     {
+      "en": "The psychologist focused on analyzing the emotional impact the work would have on people.",
+      "zh": "心理學家專注於分析作品會對人們產生的情感影響。"
+     },
+     {
+      "en": "Ultimately, both of them agreed that Lily’s designing style supported the purpose of mass production best.",
+      "zh": "最終，兩人都同意莉莉的設計風格最能支持量產的目的。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Both Lily and the other artist were satisfied with the decision.",
+      "zh": "莉莉和另一位藝術家都對這個決定感到滿意。"
+     },
+     {
+      "en": "They each surrendered part of their idea to work together.",
+      "zh": "他們各自放下部分想法，一起合作。"
+     },
+     {
+      "en": "They transferred their ideas from their brains to paper as they started sketching what the final creation would look like.",
+      "zh": "當他們開始素描最終作品的樣子時，他們把想法從腦海轉移到紙上。"
+     },
+     {
+      "en": "They worked very well together, an indication of teamwork like the relationship between hydrogen and oxygen.",
+      "zh": "他們合作得非常好，這是團隊合作的跡象，就像氫和氧之間的關係一樣。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One day, while working in their studio, located in a chamber of her old house that was passed down from her ancestors, Lily noticed an old arch that had been inherited from her great-grandfather.",
+      "zh": "有一天，在他們位於她祖先傳下來的老房子一間房間裡的工作室工作時，莉莉注意到一座從曾祖父那裡繼承下來的舊拱門。"
+     },
+     {
+      "en": "Inspired by this ancestral artifact, Lily decided to use it as a base for their visual masterpiece.",
+      "zh": "受這件祖傳文物的啟發，莉莉決定用它作為他們視覺傑作的底座。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Soon, their work was completed and entered the phase of manufacture.",
+      "zh": "很快，他們的作品完成了，進入製造階段。"
+     },
+     {
+      "en": "The artwork was successful, and many people wanted to buy it, leading to a surge in commerce in the area.",
+      "zh": "這件藝術品很成功，許多人想買它，導致該地區商業激增。"
+     },
+     {
+      "en": "As her popularity grew, Lily found herself busy and even did not have time for doing her housework.",
+      "zh": "隨著名氣增長，莉莉發現自己很忙，甚至沒有時間做家務。"
+     },
+     {
+      "en": "She received numerous orders from those who were intrigued by the emotional impact her artwork had on people.",
+      "zh": "她收到許多訂單，來自那些對她的藝術品對人們的情感影響感到好奇的人。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Among the many questions from customers, the most interesting one was: since a wood carving knife was dangerous, how could a wood-carving artist avoid him/herself from being a possible murderer?",
+      "zh": "在顧客的許多問題中，最有趣的一個是：既然木雕刀很危險，木雕藝術家如何避免自己成為可能的謀殺犯？"
+     },
+     {
+      "en": "Lily admitted that as an artist dedicated to wood carving whole-heartedly, she herself had never considered that issue.",
+      "zh": "莉莉承認，作為一位全心投入木雕的藝術家，她自己從未考慮過那個問題。"
+     },
+     {
+      "en": "However, she would be happy to collaborate with the researchers and psychologists to explore the depths of human emotions and the profound effects that art could have on one's mental well-being.",
+      "zh": "然而，她很樂意與研究員和心理學家合作，探索人類情感的深度，以及藝術對一個人心理健康可能產生的深遠影響。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the end, Lily carved her own path in the art world and left a mark on the hearts of all who witnessed her creations.",
+      "zh": "最後，莉莉在藝術界走出了自己的路，並在所有見證她作品的人心中留下了印記。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "courteous",
+    "pos": "adj.",
+    "zh": "有禮貌的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 2,
+      "form": "courteous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He always spoke in a courteous manner, showing respect to others.",
+    "example_zh": "他說話總是彬彬有禮，表現出對他人的尊重。"
+   },
+   {
+    "n": 2,
+    "word": "visual",
+    "pos": "adj.",
+    "zh": "視力的；光學的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "visual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The visual presentation helped to illustrate the key points.",
+    "example_zh": "視覺呈現有助於說明關鍵點。"
+   },
+   {
+    "n": 3,
+    "word": "carve",
+    "pos": "v.",
+    "zh": "刻；雕刻",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "carve",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He used a knife to carve intricate designs on the wood.",
+    "example_zh": "他用刀在木頭上雕刻出複雜的圖案。"
+   },
+   {
+    "n": 4,
+    "word": "dispute",
+    "pos": "v.",
+    "zh": "爭論；爭執",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 22,
+      "form": "disputed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The issue remains hotly disputed .",
+    "example_zh": "這個問題仍然存在激烈爭議。"
+   },
+   {
+    "n": 5,
+    "word": "estimate",
+    "pos": "v.",
+    "zh": "估計；估量",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 11,
+      "form": "estimated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The project's cost was estimated to be higher than anticipated.",
+    "example_zh": "對專案成本的估計高於預期。"
+   },
+   {
+    "n": 6,
+    "word": "surrender",
+    "pos": "v.",
+    "zh": "使投降；使自首",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 2,
+      "form": "surrendered",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The army was forced to surrender after days of fighting.",
+    "example_zh": "經過幾天的戰鬥，軍隊被迫投降。"
+   },
+   {
+    "n": 7,
+    "word": "transfer",
+    "pos": "v.",
+    "zh": "轉換；調動",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 1,
+      "form": "transferred",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to transfer the funds to a different account.",
+    "example_zh": "他們決定將資金轉移到另一個帳戶。"
+   },
+   {
+    "n": 8,
+    "word": "ancestor",
+    "pos": "n.",
+    "zh": "祖宗；祖先",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 21,
+      "form": "ancestors",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The genealogy research traced their ancestors back several generations.",
+    "example_zh": "家譜研究追溯了他們幾代人的祖先。"
+   },
+   {
+    "n": 9,
+    "word": "arch",
+    "pos": "n.",
+    "zh": "拱門；拱形",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 26,
+      "form": "arch",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The arch of the bridge was an impressive architectural feature.",
+    "example_zh": "橋拱是一個令人印象深刻的建築特色。"
+   },
+   {
+    "n": 10,
+    "word": "calculator",
+    "pos": "n.",
+    "zh": "計算機",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 22,
+      "form": "calculator",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used a calculator to perform complex mathematical calculations.",
+    "example_zh": "他使用計算機進行複雜的數學計算。"
+   },
+   {
+    "n": 11,
+    "word": "chamber",
+    "pos": "n.",
+    "zh": "室；房間；議院",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 10,
+      "form": "chamber",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The chamber was filled with the sound of music.",
+    "example_zh": "房間裡充滿了音樂聲。"
+   },
+   {
+    "n": 12,
+    "word": "commerce",
+    "pos": "n.",
+    "zh": "商業；貿易；交易",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 16,
+      "form": "commerce",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "International commerce played a key role in the economy.",
+    "example_zh": "國際貿易在經濟中發揮了關鍵作用。"
+   },
+   {
+    "n": 13,
+    "word": "draft",
+    "pos": "n.",
+    "zh": "草稿；徵兵；通風",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 14,
+      "form": "draft",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wrote a draft of her novel before finalizing it.",
+    "example_zh": "她在定稿前寫了小說草稿。"
+   },
+   {
+    "n": 14,
+    "word": "housework",
+    "pos": "n.",
+    "zh": "家務",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 17,
+      "form": "housework",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She divided the housework among the family members.",
+    "example_zh": "她把家務分攤給家庭成員。"
+   },
+   {
+    "n": 15,
+    "word": "hydrogen",
+    "pos": "n.",
+    "zh": "氫",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 13,
+      "form": "hydrogen",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Hydrogen is the lightest element on the periodic table.",
+    "example_zh": "氫是元素週期表中最輕的元素。"
+   },
+   {
+    "n": 16,
+    "word": "indication",
+    "pos": "n.",
+    "zh": "指示；指點",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 6,
+      "form": "indication",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The indication of his guilt was clear from the evidence.",
+    "example_zh": "從證據中可以清楚地看出他有罪。"
+   },
+   {
+    "n": 17,
+    "word": "manufacture",
+    "pos": "n.",
+    "zh": "製品；產品；製造",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 10,
+      "form": "manufacture",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The company specialized in the manufacture of electronic devices.",
+    "example_zh": "本公司專業從事電子裝置製造。"
+   },
+   {
+    "n": 18,
+    "word": "murderer",
+    "pos": "n.",
+    "zh": "謀殺犯；兇手",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 30,
+      "form": "murderer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The murderer was sentenced to life in prison.",
+    "example_zh": "兇手被判無期徒刑。"
+   },
+   {
+    "n": 19,
+    "word": "production",
+    "pos": "n.",
+    "zh": "製造；生產",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 14,
+      "form": "production",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The production of goods increased due to high demand.",
+    "example_zh": "由於需求旺盛，商品產量增加。"
+   },
+   {
+    "n": 20,
+    "word": "psychologist",
+    "pos": "n.",
+    "zh": "心理學家",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 24,
+      "form": "psychologist",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The psychologist conducted research on human behavior.",
+    "example_zh": "心理學家對人類行為進行了研究。"
+   },
+   {
+    "n": 21,
+    "word": "researcher",
+    "pos": "n.",
+    "zh": "研究員；調查者",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 21,
+      "form": "researcher",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The researcher conducted experiments to gather data for their study.",
+    "example_zh": "研究人員進行了實驗，為他們的研究收集資料。"
+   }
+  ]
+ }
+}

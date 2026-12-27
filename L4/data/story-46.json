@@ -1,0 +1,480 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 46,
+  "code": "L4U46",
+  "title_en": "Richard: A Spy's Tale",
+  "title_zh": "理查：間諜的故事",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Based upon a hard-to-believe and near-death experience, a man named Richard wrote an autobiography, which demonstrated his continual resolve when facing a grave challenge.",
+      "zh": "根據一段難以置信、瀕臨死亡的經歷，一名叫理查的男子寫了一本自傳，展現他在面對嚴峻挑戰時持續不斷的決心。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The story took place in a splendid government agency, where effective communication and confidentiality were essential.",
+      "zh": "故事發生在一個輝煌的政府機構，那裡有效的溝通和保密至關重要。"
+     },
+     {
+      "en": "The author Richard, who was a spy as well as the protagonist of the story, was a witness to a previous invasion into the neighboring country.",
+      "zh": "作者理查既是間諜，也是故事的主角，他曾目睹先前對鄰國的一次入侵。"
+     },
+     {
+      "en": "He was required to provide an objective evaluation regarding the situation.",
+      "zh": "他被要求對情勢提供客觀的評估。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Since Richard worked as a spy for quite a long time, he learned to be flexible when making his investigation and navigating the route to his goal.",
+      "zh": "由於理查當間諜很長一段時間，他學會在調查和前往目標的路線上保持靈活。"
+     },
+     {
+      "en": "He learned to adapt to the ever-changing circumstances.",
+      "zh": "他學會適應不斷變化的環境。"
+     },
+     {
+      "en": "He discovered that the whole situation of invading the other neighboring country was like an iceberg, with a significant portion of the truth hidden beneath the surface; apparently, he had been deceived.",
+      "zh": "他發現入侵另一個鄰國的整個情勢就像一座冰山，真相有很大一部分隱藏在表面之下；顯然，他被欺騙了。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Near the end of the story, Richard's goal becomes clear: revenge.",
+      "zh": "接近故事尾聲，理查的目標變得明確：復仇。"
+     },
+     {
+      "en": "He did not rest until justice was served.",
+      "zh": "他不休息，直到正義得到伸張。"
+     },
+     {
+      "en": "The truth began to bloom as he inched closer to his target.",
+      "zh": "當他一步步接近目標時，真相開始綻放。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In the end, the protagonist's perseverance paid off.",
+      "zh": "最後，主角的毅力得到回報。"
+     },
+     {
+      "en": "He got revenge, although he became a cripple for nearly half a year in the process.",
+      "zh": "他報了仇，儘管過程中他成了將近半年的跛腳者。"
+     },
+     {
+      "en": "Through his autobiography, Richard inspired others to never give up, no matter how challenging the journey may be.",
+      "zh": "透過自傳，理查激勵他人永不放棄，無論旅程多麼具挑戰性。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "continual",
+    "pos": "adj.",
+    "zh": "不間斷的；連續的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 17,
+      "form": "continual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The noise from the construction site was continual throughout the day.",
+    "example_zh": "建築工地的噪音持續了一整天。"
+   },
+   {
+    "n": 2,
+    "word": "flexible",
+    "pos": "adj.",
+    "zh": "可彎曲的；可變通的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 15,
+      "form": "flexible",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She was flexible and willing to adapt to new situations.",
+    "example_zh": "她很靈活，願意適應新情況。"
+   },
+   {
+    "n": 3,
+    "word": "grave",
+    "pos": "adj.",
+    "zh": "嚴重的；嚴肅的；認真的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 22,
+      "form": "grave",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The loss of a loved one left a grave impact on her.",
+    "example_zh": "失去親人給她留下了嚴重的影響。"
+   },
+   {
+    "n": 4,
+    "word": "objective",
+    "pos": "adj.",
+    "zh": "客觀的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 6,
+      "form": "objective",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "It's important to approach the situation with an objective perspective.",
+    "example_zh": "以客觀的眼光看待這種情況很重要。"
+   },
+   {
+    "n": 5,
+    "word": "splendid",
+    "pos": "adj.",
+    "zh": "燦爛的；傑出的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 6,
+      "form": "splendid",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The fireworks display was a splendid sight to behold.",
+    "example_zh": "煙火表演非常壯觀。"
+   },
+   {
+    "n": 6,
+    "word": "bloom",
+    "pos": "v.",
+    "zh": "開花；興盛",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 4,
+      "form": "bloom",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The flowers began to bloom in the springtime.",
+    "example_zh": "花朵在春天開始綻放。"
+   },
+   {
+    "n": 7,
+    "word": "demonstrate",
+    "pos": "v.",
+    "zh": "示範操作（產品）；展示",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 15,
+      "form": "demonstrated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He used a visual presentation to demonstrate his point.",
+    "example_zh": "他使用視覺演示來證明他的觀點。"
+   },
+   {
+    "n": 8,
+    "word": "invade",
+    "pos": "v.",
+    "zh": "侵入；侵略",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 7,
+      "form": "invading",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The army planned to invade the enemy territory.",
+    "example_zh": "軍隊計畫入侵敵人的領土。"
+   },
+   {
+    "n": 9,
+    "word": "proceed",
+    "pos": "v.",
+    "zh": "開始；著手",
+    "marks": [],
+    "example_en": "Let's proceed with caution and consider all options.",
+    "example_zh": "讓我們謹慎行事並考慮所有選項。"
+   },
+   {
+    "n": 10,
+    "word": "agency",
+    "pos": "n.",
+    "zh": "仲介；代理",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "agency",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The agency was responsible for coordinating the event.",
+    "example_zh": "該機構負責協調此次活動。"
+   },
+   {
+    "n": 11,
+    "word": "autobiography",
+    "pos": "n.",
+    "zh": "自傳",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 13,
+      "form": "autobiography",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wrote her autobiography to share her life story.",
+    "example_zh": "她寫了自傳來分享她的人生故事。"
+   },
+   {
+    "n": 12,
+    "word": "communication",
+    "pos": "n.",
+    "zh": "交往；通信",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 11,
+      "form": "communication",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Effective communication is key in any relationship.",
+    "example_zh": "有效的溝通是任何關係的關鍵。"
+   },
+   {
+    "n": 13,
+    "word": "cripple",
+    "pos": "n.",
+    "zh": "跛子；殘廢的人",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 7,
+      "form": "cripple",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "It's cruel to make fun of a cripple.",
+    "example_zh": "取笑一個跛腳的人是很殘忍的事。"
+   },
+   {
+    "n": 14,
+    "word": "evaluation",
+    "pos": "n.",
+    "zh": "評估；估價",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 7,
+      "form": "evaluation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The evaluation of the project revealed areas for improvement.",
+    "example_zh": "專案評估揭示了需要改進的地方。"
+   },
+   {
+    "n": 15,
+    "word": "iceberg",
+    "pos": "n.",
+    "zh": "浮在海洋上的巨大冰塊",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 15,
+      "form": "iceberg",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Only a small portion of the iceberg is visible above the water.",
+    "example_zh": "只有一小部分冰山露出水面。"
+   },
+   {
+    "n": 16,
+    "word": "resolve",
+    "pos": "n.",
+    "zh": "決心；決意；堅決；剛毅；果斷",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 18,
+      "form": "resolve",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He made a firm resolve to achieve his goals.",
+    "example_zh": "他下定決心要實現自己的目標。"
+   },
+   {
+    "n": 17,
+    "word": "revenge",
+    "pos": "n.",
+    "zh": "報仇；報復",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 10,
+      "form": "revenge",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He sought revenge on those who had wronged him.",
+    "example_zh": "他要報復那些冤枉他的人。"
+   },
+   {
+    "n": 18,
+    "word": "route",
+    "pos": "n.",
+    "zh": "路；路線；路程",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 23,
+      "form": "route",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The route to the destination was marked on the map.",
+    "example_zh": "去往目的地的路線已經在地圖上標註出來了。"
+   },
+   {
+    "n": 19,
+    "word": "witness",
+    "pos": "n.",
+    "zh": "目擊者；證詞；證據",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 17,
+      "form": "witness",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "As the witness of the accident, he provided a statement to the police.",
+    "example_zh": "他目睹了這起事故，並向警方提供了供述。"
+   }
+  ]
+ }
+}

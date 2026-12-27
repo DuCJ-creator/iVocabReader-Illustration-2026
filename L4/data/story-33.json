@@ -1,0 +1,684 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 33,
+  "code": "L4U33",
+  "title_en": "From Nursing Home to Literary Success",
+  "title_zh": "從安養院到文學上的成功",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "A group of intelligent individuals were living in a nursing home after their retirement.",
+      "zh": "一群聰明的人退休後住在一間安養院裡。"
+     },
+     {
+      "en": "Their living circumstances were good, with fully furnished rooms, weekend feasts, and the sound of surf being heard daily.",
+      "zh": "他們的生活環境很好，房間傢俱齊全、週末有盛宴，每天還能聽到海浪聲。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Each had his/her own area of expertise, ranging from literary analysis, financial investment, to research in the field of healthful living.",
+      "zh": "每個人都有自己的專業領域，從文學分析、金融投資，到健康生活領域的研究都有。"
+     },
+     {
+      "en": "Therefore, although getting older and living in a nursing home was tough, and sometimes their faces showed a frown, they lived peacefully and in harmony.",
+      "zh": "因此，雖然年紀漸長、住在安養院很辛苦，有時臉上會露出皺眉，他們仍過得平靜和諧。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, they received a prompt from a renowned magazine, which wanted them to exhibit their talent by writing an article on the importance of transportation in the modern world.",
+      "zh": "有一天，他們收到一家知名雜誌的邀稿，希望他們展現才華，寫一篇文章談現代世界中交通的重要性。"
+     },
+     {
+      "en": "This topic was particularly interesting to the group, as they believed that efficient transportation was a key factor in the healthful and prosperous functioning of any city.",
+      "zh": "這個主題對這群人特別有意思，因為他們相信，高效率的交通是任何城市健康繁榮運作的關鍵因素。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The group immediately began their research on the subject.",
+      "zh": "這群人立刻開始研究這個主題。"
+     },
+     {
+      "en": "They delved into the classification of different transportation modes and explored the benefits of each.",
+      "zh": "他們深入探討不同交通方式的分類，並探索每一種的好處。"
+     },
+     {
+      "en": "They found that proper transportation systems not only extended the reach of a city but also regulated the flow of people and goods, contributing to its overall economic growth.",
+      "zh": "他們發現，適當的交通系統不僅能擴展城市的觸及範圍，還能調節人與貨物的流動，促進城市整體的經濟成長。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Their research passion was never frosted over.",
+      "zh": "他們的研究熱情從未被澆熄。"
+     },
+     {
+      "en": "After days of research, the group gathered to discuss their findings.",
+      "zh": "經過幾天的研究，這群人聚在一起討論他們的發現。"
+     },
+     {
+      "en": "They exchanged corresponding thoughts on how to structure the article.",
+      "zh": "他們交換彼此對如何組織文章的想法。"
+     },
+     {
+      "en": "Each member had valuable input, and indicated their contributions by adding his/her initials to the bottom of the rough draft.",
+      "zh": "每位成員都有寶貴的意見，並在草稿底部簽上自己姓名的首字母，標示自己的貢獻。"
+     },
+     {
+      "en": "Together, they constituted a well-rounded perspective on the topic.",
+      "zh": "他們共同構成了一個對這個主題全面而均衡的觀點。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "With their research and ideas in place, the group began to write.",
+      "zh": "研究和想法都就緒後，這群人開始寫作。"
+     },
+     {
+      "en": "Each member took turns curling up next to their fireplace and spending hours writing about the importance of transportation and its impact on society.",
+      "zh": "每位成員輪流蜷縮在壁爐旁，花好幾個小時寫交通的重要性及其對社會的影響。"
+     },
+     {
+      "en": "The article took shape, with beautiful literary elements intertwined with intelligent analysis.",
+      "zh": "文章逐漸成形，美麗的文學元素與聰慧的分析交織在一起。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Once the article was complete, the group submitted it to the magazine.",
+      "zh": "文章完成後，這群人把它寄給雜誌。"
+     },
+     {
+      "en": "They eagerly awaited the response, hoping that their hard work would be appreciated.",
+      "zh": "他們熱切地等待回覆，希望自己的辛勞能獲得賞識。"
+     },
+     {
+      "en": "Weeks later, they received a response from the magazine, praising their magnificent piece and offering them an investment opportunity to extend their reach to a wider audience.",
+      "zh": "幾週後，他們收到雜誌的回覆，讚揚他們出色的作品，並提供一個投資機會，讓他們能觸及更廣大的讀者。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "The group's success in the literary world not only brought them financial rewards but also fulfilled their passion for writing and research.",
+      "zh": "這群人在文學界的成功，不僅為他們帶來經濟上的回報，也滿足了他們對寫作和研究的熱情。"
+     },
+     {
+      "en": "They continued to drift through the world of words, using their talents to educate and entertain.",
+      "zh": "他們繼續在文字的世界裡漂流，用自己的天分教育和娛樂大眾。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "financial",
+    "pos": "adj.",
+    "zh": "財政的；金融的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 12,
+      "form": "financial",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Financial stability is important for long-term security and peace of mind.",
+    "example_zh": "金融穩定對於長期安全和安心很重要。"
+   },
+   {
+    "n": 2,
+    "word": "healthful",
+    "pos": "adj.",
+    "zh": "有益於健康的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 20,
+      "form": "healthful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Eating a healthful diet and exercising regularly contribute to overall well-being.",
+    "example_zh": "健康飲食和定期鍛鍊有助於整體健康。"
+   },
+   {
+    "n": 3,
+    "word": "intelligent",
+    "pos": "adj.",
+    "zh": "有才智的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "intelligent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She is known for her intelligent insights and thoughtful analysis.",
+    "example_zh": "她以睿智的洞察力和深思熟慮的分析而聞名。"
+   },
+   {
+    "n": 4,
+    "word": "literary",
+    "pos": "adj.",
+    "zh": "文學的；文藝的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 10,
+      "form": "literary",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He has a deep appreciation for literary works and enjoys reading novels and poetry.",
+    "example_zh": "他對文學作品有很深的鑑賞力，喜歡閱讀小說和詩歌。"
+   },
+   {
+    "n": 5,
+    "word": "magnificent",
+    "pos": "adj.",
+    "zh": "壯麗的；宏偉的",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 2,
+      "token": 11,
+      "form": "magnificent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The grand palace showcased magnificent architecture and exquisite artwork.",
+    "example_zh": "宏偉的宮殿展示了宏偉的建築和精美的藝術品。"
+   },
+   {
+    "n": 6,
+    "word": "tough",
+    "pos": "adj.",
+    "zh": "堅韌的；牢固的；頑固的；棘手的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 11,
+      "form": "tough",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The tough competition pushed him to work harder and improve his skills.",
+    "example_zh": "激烈的競爭促使他更加努力地工作並提高自己的技能。"
+   },
+   {
+    "n": 7,
+    "word": "constitute",
+    "pos": "v.",
+    "zh": "構成；組成",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 2,
+      "form": "constituted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Various factors constitute the overall success of a project or endeavor.",
+    "example_zh": "各種因素構成了專案或努力的整體成功。"
+   },
+   {
+    "n": 8,
+    "word": "correspond",
+    "pos": "v.",
+    "zh": "符合；一致",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 2,
+      "form": "corresponding",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Your account of events does not correspond with hers.",
+    "example_zh": "你對事件的描述與她的不符。"
+   },
+   {
+    "n": 9,
+    "word": "curl",
+    "pos": "v.",
+    "zh": "使(頭髮等)捲曲",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 4,
+      "form": "curling",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The cat curled into a ball and went to sleep.",
+    "example_zh": "貓蜷縮成一團，睡著了。"
+   },
+   {
+    "n": 10,
+    "word": "drift",
+    "pos": "v.",
+    "zh": "漂；漂流",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 1,
+      "token": 3,
+      "form": "drift",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The boat started to drift aimlessly on the open sea.",
+    "example_zh": "小船開始在大海上漫無目的地漂流。"
+   },
+   {
+    "n": 11,
+    "word": "exhibit",
+    "pos": "v.",
+    "zh": "展示；陳列",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 14,
+      "form": "exhibit",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The art museum will exhibit a collection of contemporary paintings.",
+    "example_zh": "美術館將展出一批當代繪畫作品。"
+   },
+   {
+    "n": 12,
+    "word": "extend",
+    "pos": "v.",
+    "zh": "延長；延伸",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 8,
+      "form": "extended",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to extend the deadline to give participants more time to submit their entries.",
+    "example_zh": "他們決定延長截止日期，讓參與者有更多時間提交參賽作品。"
+   },
+   {
+    "n": 13,
+    "word": "frost",
+    "pos": "v.",
+    "zh": "結霜於",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 5,
+      "form": "frosted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The window was frosted up.",
+    "example_zh": "窗戶上蒙了一層霜。"
+   },
+   {
+    "n": 14,
+    "word": "furnish",
+    "pos": "v.",
+    "zh": "給(房間)配置(傢俱等)；供應；提供",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "furnished",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The fully furnished apartment had everything they needed for a comfortable stay.",
+    "example_zh": "傢俱齊全的公寓擁有舒適住宿所需的一切。"
+   },
+   {
+    "n": 15,
+    "word": "regulate",
+    "pos": "v.",
+    "zh": "為...制訂規章；調節",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 16,
+      "form": "regulated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Laws are in place to regulate the behavior of individuals and maintain order in society.",
+    "example_zh": "法律是用來規範個人行為和維護社會秩序的。"
+   },
+   {
+    "n": 16,
+    "word": "circumstance",
+    "pos": "n.",
+    "zh": "境況；境遇",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 2,
+      "form": "circumstances",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The outcome of the trial depended on the specific circumstances of the case.",
+    "example_zh": "審判的結果取決於案件的具體情況。"
+   },
+   {
+    "n": 17,
+    "word": "classification",
+    "pos": "n.",
+    "zh": "分類；分級",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "classification",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The classification of animals into different species is based on specific characteristics.",
+    "example_zh": "將動物分為不同的物種是基於特定的特徵。"
+   },
+   {
+    "n": 18,
+    "word": "feast",
+    "pos": "n.",
+    "zh": "盛宴；筵席",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 10,
+      "form": "feasts",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They gathered around the table to enjoy a festive feast together.",
+    "example_zh": "他們圍坐在桌子旁，一起享受節日的盛宴。"
+   },
+   {
+    "n": 19,
+    "word": "frown",
+    "pos": "n.",
+    "zh": "蹙額；不悅之色",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 18,
+      "form": "frown",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His frown showed his disapproval and discontent.",
+    "example_zh": "他的皺眉表明了他的不贊成和不滿。"
+   },
+   {
+    "n": 20,
+    "word": "initial",
+    "pos": "n.",
+    "zh": "(字的)起首字母；起初",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 13,
+      "form": "initials",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The initial stages of a project require careful planning and preparation.",
+    "example_zh": "專案的初始階段需要仔細規劃和準備。"
+   },
+   {
+    "n": 21,
+    "word": "input",
+    "pos": "n.",
+    "zh": "輸入；投入",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 4,
+      "form": "input",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Input from various stakeholders is crucial for making informed decisions.",
+    "example_zh": "來自不同利益相關者的意見對於做出明智的決定至關重要。"
+   },
+   {
+    "n": 22,
+    "word": "investment",
+    "pos": "n.",
+    "zh": "投資；投資額",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 13,
+      "form": "investment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Smart investment strategies can lead to financial growth and security.",
+    "example_zh": "明智的投資策略可以帶來財務增長和安全。"
+   },
+   {
+    "n": 23,
+    "word": "prompt",
+    "pos": "n.",
+    "zh": "催促；提醒",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 5,
+      "form": "prompt",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The teacher gave a prompt to the students, asking them to write a short story.",
+    "example_zh": "老師提示學生寫一篇短篇小說。"
+   },
+   {
+    "n": 24,
+    "word": "research",
+    "pos": "n.",
+    "zh": "(學術)研究；調查；探究",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 15,
+      "form": "research",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Extensive research was conducted to gather relevant data and insights.",
+    "example_zh": "進行了廣泛的研究以收集相關資料和見解。"
+   },
+   {
+    "n": 25,
+    "word": "retirement",
+    "pos": "n.",
+    "zh": "退休",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 13,
+      "form": "retirement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He looked forward to his retirement and enjoying a life of leisure.",
+    "example_zh": "他盼望退休，享受悠閒的生活。"
+   },
+   {
+    "n": 26,
+    "word": "surf",
+    "pos": "n.",
+    "zh": "海浪",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 15,
+      "form": "surf",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The sound of surf is breaking on the beach.",
+    "example_zh": "海灘上傳來海浪拍打的聲音。"
+   },
+   {
+    "n": 27,
+    "word": "transportation",
+    "pos": "n.",
+    "zh": "運輸；輸送；交通車輛",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 25,
+      "form": "transportation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Public transportation plays a vital role in connecting people and reducing traffic congestion.",
+    "example_zh": "大眾運輸在連接人們和減少交通壅塞方面發揮著至關重要的作用。"
+   }
+  ]
+ }
+}

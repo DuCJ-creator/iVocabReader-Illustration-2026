@@ -1,0 +1,892 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 44,
+  "code": "L4U44",
+  "title_en": "From Desperation to Triumph",
+  "title_zh": "從絕望到勝利",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In an old, dusty town, there lived a young man named Jack.",
+      "zh": "在一個古老、滿是灰塵的小鎮，住著一個名叫傑克的年輕人。"
+     },
+     {
+      "en": "He felt that his life was filled with financial hardship.",
+      "zh": "他覺得自己的生活充滿了財務困境。"
+     },
+     {
+      "en": "Although hardship is relative, to him he needed to earn a minimum of twenty US dollars an hour before he considered himself financially secure.",
+      "zh": "雖然困苦是相對的，但對他而言，他需要每小時至少賺二十美元，才會覺得自己財務上安穩。"
+     },
+     {
+      "en": "Jack had always been desperate for becoming a successful manufacturer, but his current financial situation seemed to counter his ambitions.",
+      "zh": "傑克一直極度渴望成為成功的製造商，但他目前的財務狀況似乎與他的雄心相牴觸。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "After encountering several rejections, Jack finally got a favorable opportunity: a friend who always wore a disguise of being stingy offered Jack a small loan for him to input into his business.",
+      "zh": "在遭遇幾次拒絕後，傑克終於得到一個有利的機會：一位總是裝作小氣的朋友，提供傑克一筆小額貸款，讓他投入自己的事業。"
+     },
+     {
+      "en": "A pink flush of gratitude spread on his face, and Jack accepted the offer, as otherwise he might find himself unable to make ends meet.",
+      "zh": "一抹粉紅的感激紅暈在他臉上蔓延，傑克接受了這個提議，否則他可能無法維持生計。"
+     },
+     {
+      "en": "With the offer, Jack decided to tap into his creativity and manufacture his own line of cosmetics products.",
+      "zh": "有了這筆錢，傑克決定發揮創造力，製造自己的化妝品系列。"
+     },
+     {
+      "en": "He believed that this venture could be his ticket to financial stability and the key to overcoming his desperate circumstances.",
+      "zh": "他相信這項事業能成為他通往財務穩定的門票，也是克服絕望處境的關鍵。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Jack's plan was to produce a lotion that would absorb flawlessly into wrinkled skin.",
+      "zh": "傑克的計畫是生產一種能完美吸收進有皺紋皮膚的乳液。"
+     },
+     {
+      "en": "He wanted to counter the perception that affordable cosmetics were of lower quality.",
+      "zh": "他想扭轉人們認為平價化妝品品質較低的印象。"
+     },
+     {
+      "en": "With this theme in mind, he began researching and experimenting to develop the perfect formula.",
+      "zh": "抱著這個主題，他開始研究和實驗，開發完美的配方。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Months went by, and Jack's hard work paid off.",
+      "zh": "幾個月過去，傑克的努力得到回報。"
+     },
+     {
+      "en": "He successfully created his products, and the results were remarkable.",
+      "zh": "他成功創造了產品，成果非凡。"
+     },
+     {
+      "en": "Word spread quickly, and soon his products became very popular due to their high concentration of quality ingredients and the affordable prices.",
+      "zh": "消息迅速傳開，很快他的產品因高濃度的優質成分和平價而非常受歡迎。"
+     },
+     {
+      "en": "Many stores sold out of his products, even the spares in the storage warehouses were sold.",
+      "zh": "許多商店把他的產品賣光了，連倉庫裡的備品也賣掉了。"
+     },
+     {
+      "en": "Some of the products were even shipped overseas in large shipping vessels.",
+      "zh": "有些產品甚至用大型貨船運往海外。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "With the increasing demand for his products, Jack's finances improved significantly.",
+      "zh": "隨著產品需求增加，傑克的財務大幅改善。"
+     },
+     {
+      "en": "He was no longer a desperate young man.",
+      "zh": "他不再是那個絕望的年輕人了。"
+     },
+     {
+      "en": "Jack's determination and diligence had saved him from being financially ruined.",
+      "zh": "傑克的決心與勤奮使他免於財務破產。"
+     },
+     {
+      "en": "He became a happy groom, marrying his beautiful wife.",
+      "zh": "他成為一位幸福的新郎，娶了美麗的妻子。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "As a gesture of gratitude to the community, Jack decided to sponsor a firecracker show during the town's annual festival.",
+      "zh": "為了感謝社區，傑克決定在小鎮年度慶典期間贊助一場鞭炮秀。"
+     },
+     {
+      "en": "The colorful explosions lit up the night sky, symbolizing the triumph over hardship and the foundation of a brighter future.",
+      "zh": "五彩繽紛的爆炸照亮夜空，象徵著戰勝困苦，以及更光明未來的基礎。"
+     },
+     {
+      "en": "The event attracted thousands of visitors, bringing positive publicity to the town and boosting its economy.",
+      "zh": "這場活動吸引了數千名訪客，為小鎮帶來正面宣傳，也提振了經濟。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Jack had become a beloved figure in the town, not just for his successful business but also for his generosity.",
+      "zh": "傑克已成為小鎮上受愛戴的人物，不只因為他事業成功，也因為他的慷慨。"
+     },
+     {
+      "en": "The town, once desperate and dusty, had now blossomed into a vibrant and thriving place.",
+      "zh": "這個曾經絕望而塵土飛揚的小鎮，如今已綻放成充滿活力、蓬勃發展的地方。"
+     },
+     {
+      "en": "Jack's story had inspired many, and new settlers arrived, to witness the transformation firsthand.",
+      "zh": "傑克的故事激勵了許多人，新的定居者到來，親眼見證這場轉變。"
+     },
+     {
+      "en": "The town became a bustling hub of commerce and sightseeing, attracting tourists from across the globe.",
+      "zh": "小鎮成為商業與觀光的繁忙中心，吸引來自世界各地的遊客。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Jack's journey taught everyone that even in the most desperate of times, a little enthusiasm and some courage could lead to remarkable achievements and overthrow all hardship.",
+      "zh": "傑克的旅程教導大家，即使在最絕望的時刻，一點熱情和一些勇氣也能帶來非凡成就，推翻一切困苦。"
+     },
+     {
+      "en": "It was a tale of perseverance and the triumph of the human spirit, reminding us that sometimes, the most favorable outcomes arise from the most unexpected places.",
+      "zh": "這是一個關於毅力與人類精神勝利的故事，提醒我們，有時最有利的結果來自最意想不到的地方。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "desperate",
+    "pos": "adj.",
+    "zh": "極度渴望的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 4,
+      "form": "desperate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was desperate for a job and applied everywhere.",
+    "example_zh": "他急需一份工作，到處應徵。"
+   },
+   {
+    "n": 2,
+    "word": "dusty",
+    "pos": "adj.",
+    "zh": "滿是灰塵的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "dusty",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The old attic was filled with dusty furniture and boxes.",
+    "example_zh": "舊閣樓裡堆滿了滿是灰塵的家具和箱子。"
+   },
+   {
+    "n": 3,
+    "word": "favorable",
+    "pos": "adj.",
+    "zh": "適合的（美式拼寫）",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "favorable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The favorable weather conditions made for a pleasant day.",
+    "example_zh": "有利的天氣條件造就了愉快的一天。"
+   },
+   {
+    "n": 4,
+    "word": "relative",
+    "pos": "adj.",
+    "zh": "有關的；相對的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 3,
+      "form": "relative",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "This position needs one or two years' relative experience.",
+    "example_zh": "這個職位需要一到兩年的相關經驗。"
+   },
+   {
+    "n": 5,
+    "word": "stingy",
+    "pos": "adj.",
+    "zh": "小氣的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 19,
+      "form": "stingy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was known for being stingy and rarely spent money.",
+    "example_zh": "他以小氣著稱，很少花錢。"
+   },
+   {
+    "n": 6,
+    "word": "absorb",
+    "pos": "v.",
+    "zh": "吸收（液體；氣體；光；聲等）",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 9,
+      "form": "absorb",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The sponge can absorb a large amount of water.",
+    "example_zh": "海綿可以吸收大量的水。"
+   },
+   {
+    "n": 7,
+    "word": "arise",
+    "pos": "v.",
+    "zh": "升起",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 1,
+      "token": 21,
+      "form": "arise",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Problems arise when there is a lack of communication.",
+    "example_zh": "當缺乏溝通時就會出現問題。"
+   },
+   {
+    "n": 8,
+    "word": "blossom",
+    "pos": "v.",
+    "zh": "開花；發展成",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 8,
+      "form": "blossomed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The flowers began to blossom in the spring.",
+    "example_zh": "春天花朵開始綻放。"
+   },
+   {
+    "n": 9,
+    "word": "counter",
+    "pos": "v.",
+    "zh": "反對；反擊",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 17,
+      "form": "counter",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Such arguments are not easily countered.",
+    "example_zh": "這樣的論點不容易被反駁。"
+   },
+   {
+    "n": 10,
+    "word": "encounter",
+    "pos": "v.",
+    "zh": "遭遇（敵人）；遇到（困難；危險等）",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 1,
+      "form": "encountering",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "We encountered a number of difficulties in the first week.",
+    "example_zh": "第一週我們遇到了很多困難。"
+   },
+   {
+    "n": 11,
+    "word": "input",
+    "pos": "v.",
+    "zh": "將（資料等）輸入電腦",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 28,
+      "form": "input",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She asked her team members to input their ideas and suggestions into the shared document.",
+    "example_zh": "她要求她的團隊成員將他們的想法和建議輸入到共用文件中。"
+   },
+   {
+    "n": 12,
+    "word": "manufacture",
+    "pos": "v.",
+    "zh": "（大量）製造；加工",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 9,
+      "form": "manufacturer",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The company manufactures cars in their factory.",
+    "example_zh": "公司在他們的工廠生產汽車。"
+   },
+   {
+    "n": 13,
+    "word": "overthrow",
+    "pos": "v.",
+    "zh": "打倒；推翻；廢除",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 24,
+      "form": "overthrow",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The rebels plotted to overthrow the government.",
+    "example_zh": "叛亂分子密謀推翻政府。"
+   },
+   {
+    "n": 14,
+    "word": "ruin",
+    "pos": "v.",
+    "zh": "毀滅",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 10,
+      "form": "ruined",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The storm caused extensive damage and ruined many buildings.",
+    "example_zh": "風暴造成了廣泛的破壞，並摧毀了許多建築物。"
+   },
+   {
+    "n": 15,
+    "word": "tap",
+    "pos": "v.",
+    "zh": "輕拍；輕叩",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 6,
+      "form": "tap",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He kept tapping his fingers on the table.",
+    "example_zh": "他的手指不停地敲擊著桌子。"
+   },
+   {
+    "n": 16,
+    "word": "wrinkle",
+    "pos": "v.",
+    "zh": "起皺紋",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 12,
+      "form": "wrinkled",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Her stockings were wrinkling at the knees.",
+    "example_zh": "她的長筒襪在膝蓋處起皺了。"
+   },
+   {
+    "n": 17,
+    "word": "otherwise",
+    "pos": "adv.",
+    "zh": "除此以外；否則；不然",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 15,
+      "form": "otherwise",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "We need to make a decision; otherwise, we'll run out of time.",
+    "example_zh": "我們需要做出決定，否則我們就沒時間了。"
+   },
+   {
+    "n": 18,
+    "word": "concentration",
+    "pos": "n.",
+    "zh": "專心；濃縮",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 14,
+      "form": "concentration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He focused his concentration on the task at hand.",
+    "example_zh": "他將注意力集中在手頭的任務上。"
+   },
+   {
+    "n": 19,
+    "word": "determination",
+    "pos": "n.",
+    "zh": "堅定；果斷",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 1,
+      "form": "determination",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She approached the project with determination and worked diligently.",
+    "example_zh": "她堅定地著手這個專案並努力工作。"
+   },
+   {
+    "n": 20,
+    "word": "diligence",
+    "pos": "n.",
+    "zh": "勤勉；勤奮",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 3,
+      "form": "diligence",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Little by little his diligence was rewarded.",
+    "example_zh": "漸漸地，他的勤奮得到了回報。"
+   },
+   {
+    "n": 21,
+    "word": "disguise",
+    "pos": "n.",
+    "zh": "假扮；偽裝",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 16,
+      "form": "disguise",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She wore glasses and a wig as a disguise.",
+    "example_zh": "她戴著眼鏡和假髮作為偽裝。"
+   },
+   {
+    "n": 22,
+    "word": "enthusiasm",
+    "pos": "n.",
+    "zh": "熱心；熱情",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 14,
+      "form": "enthusiasm",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her enthusiasm for the project was contagious.",
+    "example_zh": "她對這個專案的熱情具有感染力。"
+   },
+   {
+    "n": 23,
+    "word": "finance",
+    "pos": "n.",
+    "zh": "財政；金融",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 8,
+      "form": "finances",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He managed his personal finance wisely and saved money.",
+    "example_zh": "他明智地管理個人財務並存錢。"
+   },
+   {
+    "n": 24,
+    "word": "firecracker",
+    "pos": "n.",
+    "zh": "爆竹；鞭炮",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 13,
+      "form": "firecracker",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The firecracker exploded with a loud bang.",
+    "example_zh": "鞭炮砰的一聲炸開了。"
+   },
+   {
+    "n": 25,
+    "word": "flush",
+    "pos": "n.",
+    "zh": "紅暈",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 2,
+      "form": "flush",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "A pink flush spread over his cheeks.",
+    "example_zh": "他的臉頰上泛起粉紅色的紅暈。"
+   },
+   {
+    "n": 26,
+    "word": "foundation",
+    "pos": "n.",
+    "zh": "建立；創辦；基礎；基金會",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 15,
+      "form": "foundation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The foundation of the building was solid and stable.",
+    "example_zh": "建築物的地基堅固而穩定。"
+   },
+   {
+    "n": 27,
+    "word": "globe",
+    "pos": "n.",
+    "zh": "地球儀；地球",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 3,
+      "token": 15,
+      "form": "globe",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The globe shows the different countries and continents.",
+    "example_zh": "地球儀展示了不同的國家和大陸。"
+   },
+   {
+    "n": 28,
+    "word": "groom",
+    "pos": "n.",
+    "zh": "馬夫；新郎",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 4,
+      "form": "groom",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The groom looked dashing in his suit on his wedding day.",
+    "example_zh": "婚禮當天，新郎身穿西裝，顯得英氣十足。"
+   },
+   {
+    "n": 29,
+    "word": "hardship",
+    "pos": "n.",
+    "zh": "艱難；困苦",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 9,
+      "form": "hardship",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They endured many hardships during their journey.",
+    "example_zh": "他們在旅途中經歷了很多艱辛。"
+   },
+   {
+    "n": 30,
+    "word": "minimum",
+    "pos": "n.",
+    "zh": "最小數；最低限度",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 11,
+      "form": "minimum",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The class needs a minimum of six students to continue.",
+    "example_zh": "該班級至少需要六名學生才能繼續上課。"
+   },
+   {
+    "n": 31,
+    "word": "publicity",
+    "pos": "n.",
+    "zh": "名聲；宣傳",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 8,
+      "form": "publicity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The movie received a lot of publicity before its release.",
+    "example_zh": "這部電影在上映前受到了很多宣傳。"
+   },
+   {
+    "n": 32,
+    "word": "rejection",
+    "pos": "n.",
+    "zh": "拒絕；退回",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "rejections",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She faced rejection after rejection but didn't give up.",
+    "example_zh": "她面臨著一次又一次的拒絕，但她沒有放棄。"
+   },
+   {
+    "n": 33,
+    "word": "settler",
+    "pos": "n.",
+    "zh": "殖民者；開拓者",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 2,
+      "token": 7,
+      "form": "settlers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The settlers built a new community on the frontier.",
+    "example_zh": "定居者在邊境建立了一個新社區。"
+   },
+   {
+    "n": 34,
+    "word": "sightseeing",
+    "pos": "n.",
+    "zh": "觀光；遊覽",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 3,
+      "token": 9,
+      "form": "sightseeing",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They went sightseeing to explore the city's landmarks.",
+    "example_zh": "他們去觀光探索城市的地標。"
+   },
+   {
+    "n": 35,
+    "word": "spare",
+    "pos": "n.",
+    "zh": "備用品；備用零件",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 9,
+      "form": "spares",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I 've lost my key and I haven't got a spare.",
+    "example_zh": "我丟了鑰匙，而且沒有備用鑰匙。"
+   },
+   {
+    "n": 36,
+    "word": "theme",
+    "pos": "n.",
+    "zh": "主題思想；題材",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "theme",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The theme of the party was “Under the Sea“.",
+    "example_zh": "晚會的主題是「海底」。"
+   },
+   {
+    "n": 37,
+    "word": "vessel",
+    "pos": "n.",
+    "zh": "船；艦；器皿；血管",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 11,
+      "form": "vessels",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The ship sailed across the ocean, a large vessel on the water.",
+    "example_zh": "船駛過大洋，是水面上的一艘大船。"
+   }
+  ]
+ }
+}

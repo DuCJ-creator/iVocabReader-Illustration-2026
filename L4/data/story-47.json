@@ -1,0 +1,580 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 47,
+  "code": "L4U47",
+  "title_en": "Richard: The Gangster's Transformation",
+  "title_zh": "理查：歹徒的蛻變",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small village, there lived a gangster named Tony.",
+      "zh": "在一個小村莊，住著一個名叫東尼的歹徒。"
+     },
+     {
+      "en": "Tony was known for his coarse manners and offensive language, making him a feared and envious figure in the town.",
+      "zh": "東尼以粗魯的舉止和冒犯的言語聞名，使他成為鎮上令人畏懼又令人嫉妒的人物。"
+     },
+     {
+      "en": "However, his eventual downfall was a consequence of his own actions.",
+      "zh": "然而，他最終的垮台是自己行為的後果。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, Tony received a circular monitor with an application from an anonymous sender.",
+      "zh": "有一天，東尼收到一個圓形螢幕，附帶一個來自匿名寄件者的應用程式。"
+     },
+     {
+      "en": "Curiosity got the better of him, and he decided to install the application on his computer.",
+      "zh": "好奇心占了上風，他決定把應用程式安裝到電腦上。"
+     },
+     {
+      "en": "Little did he know, this would be a fundamental turning point in his life.",
+      "zh": "他萬萬沒想到，這將成為他人生根本的轉捩點。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As Tony clicked on the application, there was a brief lag, and a subsequent view resembling a nuclear explosion appeared on his screen.",
+      "zh": "當東尼點開應用程式時，出現短暫的延遲，接著螢幕上出現了類似核爆的畫面。"
+     },
+     {
+      "en": "He could feel his muscles tense as his surroundings began to transform.",
+      "zh": "當周遭開始轉變時，他能感覺自己的肌肉繃緊。"
+     },
+     {
+      "en": "The village turned into an imaginary realm filled with witches and mythical creatures.",
+      "zh": "村莊變成一個充滿女巫和神話生物的想像領域。"
+     },
+     {
+      "en": "Tony found himself in a land of wonders and dangers.",
+      "zh": "東尼發現自己身處一個充滿奇蹟與危險的土地。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In this new world, Tony, the once evil and experienced gangster became a virgin, leaving all his coarse ways behind.",
+      "zh": "在這個新世界裡，曾經邪惡而老練的歹徒東尼變成了一個處子，把他所有粗魯的方式都拋在身後。"
+     },
+     {
+      "en": "He was confronted by a group of witches who cast a spell on him, turning his body into a durable stone.",
+      "zh": "他面對一群女巫，她們對他施了咒語，把他的身體變成耐久的石頭。"
+     },
+     {
+      "en": "He was now a landmark in this enchanted realm, serving as a reminder of his past actions.",
+      "zh": "他現在是這個魔法領域的一個地標，提醒人們他過去的行為。"
+     },
+     {
+      "en": "Neither rainfall or wind had an effect on his stony figure.",
+      "zh": "降雨或風都對他的石像沒有影響。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "The villagers, once envious of Tony's power, now saw his life as a sad, cautionary tale.",
+      "zh": "村民們曾經嫉妒東尼的權力，現在把他的人生看作一個悲傷的警世故事。"
+     },
+     {
+      "en": "They realized the importance of regulations and living harmoniously with the community.",
+      "zh": "他們意識到規章以及與社區和諧共處的重要性。"
+     },
+     {
+      "en": "Tony's transformation served as a wake-up call for the community, reminding them that their actions had consequences.",
+      "zh": "東尼的蛻變為社區敲響了警鐘，提醒他們行為是有後果的。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Then, amid a cloud of smog, all the witches and mythical creatures disappeared, and Tony found himself sitting in front of his computer, as if nothing had happened.",
+      "zh": "然後，在一團煙霧中，所有女巫和神話生物都消失了，東尼發現自己坐在電腦前，彷彿什麼都沒發生過。"
+     },
+     {
+      "en": "Unable to believe what had happened, Tony touched his knuckles to feel whether he had turned into stone or not.",
+      "zh": "東尼不敢相信發生了什麼事，摸了摸自己的指關節，感覺自己是否變成了石頭。"
+     },
+     {
+      "en": "He was not relieved until he was sure that everything was fine.",
+      "zh": "直到確定一切都好，他才鬆了一口氣。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the end, in this eventual twist of fate, the once offensive gangster became a symbol of change and redemption.",
+      "zh": "最後，在這場命運的最終轉折中，曾經冒犯他人的歹徒成為改變與救贖的象徵。"
+     },
+     {
+      "en": "Tony learned from his mistake and turned a new leaf in his life, and the village thrived again under the newfound harmony, all thanks to the unknown monitor application.",
+      "zh": "東尼從錯誤中學習，人生翻開了新頁，村莊在新發現的和諧下再次繁榮，這一切都要感謝那個未知的螢幕應用程式。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "circular",
+    "pos": "adj.",
+    "zh": "圓形的；環形的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "circular",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The circular motion of the Ferris wheel provided a thrilling experience.",
+    "example_zh": "摩天輪的圓周運動提供了驚險刺激的體驗。"
+   },
+   {
+    "n": 2,
+    "word": "coarse",
+    "pos": "adj.",
+    "zh": "粗的；粗糙的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 5,
+      "form": "coarse",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The fabric was coarse to the touch.",
+    "example_zh": "織物摸起來很粗糙。"
+   },
+   {
+    "n": 3,
+    "word": "consequent",
+    "pos": "adj.",
+    "zh": "隨之發生的",
+    "marks": [],
+    "example_en": "The delay in the shipment had consequent effects on the production timeline.",
+    "example_zh": "發貨延遲對生產時間表產生了影響。"
+   },
+   {
+    "n": 4,
+    "word": "durable",
+    "pos": "adj.",
+    "zh": "經久的；耐用的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 19,
+      "form": "durable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The durable material of the backpack made it suitable for outdoor activities.",
+    "example_zh": "背包的耐用材料使其適合戶外活動。"
+   },
+   {
+    "n": 5,
+    "word": "envious",
+    "pos": "adj.",
+    "zh": "嫉妒的；羨慕的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 15,
+      "form": "envious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She couldn't help but feel envious of her friend's success.",
+    "example_zh": "她忍不住羨慕朋友的成功。"
+   },
+   {
+    "n": 6,
+    "word": "eventual",
+    "pos": "adj.",
+    "zh": "最後的；結果的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "eventual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Despite the challenges, they remained hopeful for an eventual solution.",
+    "example_zh": "儘管面臨挑戰，他們仍然對最終的解決方案抱有希望。"
+   },
+   {
+    "n": 7,
+    "word": "imaginary",
+    "pos": "adj.",
+    "zh": "虛構的；幻想的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 5,
+      "form": "imaginary",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He had an imaginary friend that he would play with.",
+    "example_zh": "他有一個假想的朋友，他會和他一起玩。"
+   },
+   {
+    "n": 8,
+    "word": "nuclear",
+    "pos": "adj.",
+    "zh": "原子能的；細胞核的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 17,
+      "form": "nuclear",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The nuclear power plant was closely monitored for safety.",
+    "example_zh": "核電廠受到嚴密監控以確保安全。"
+   },
+   {
+    "n": 9,
+    "word": "offensive",
+    "pos": "adj.",
+    "zh": "冒犯的；唐突的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 8,
+      "form": "offensive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His offensive remarks caused a lot of controversy.",
+    "example_zh": "他的攻擊性言論引起了很多爭議。"
+   },
+   {
+    "n": 10,
+    "word": "monitor",
+    "pos": "v.",
+    "zh": "監控；監聽；監測",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 6,
+      "form": "monitor",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Your doctor will monitor your blood pressure.",
+    "example_zh": "您的醫生會監測您的血壓。"
+   },
+   {
+    "n": 11,
+    "word": "tense",
+    "pos": "v.",
+    "zh": "使拉緊；使繃緊",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "tense",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He tensed his muscles, preparing for the challenging physical task ahead.",
+    "example_zh": "他繃緊肌肉，為接下來充滿挑戰的體力任務做準備。"
+   },
+   {
+    "n": 12,
+    "word": "application",
+    "pos": "n.",
+    "zh": "申請",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "application",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She submitted her application for the job.",
+    "example_zh": "她遞交了這份工作的申請。"
+   },
+   {
+    "n": 13,
+    "word": "fundamental",
+    "pos": "n.",
+    "zh": "基本原則（或原理）；綱要",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 8,
+      "form": "fundamental",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He taught me the fundamentals of the job.",
+    "example_zh": "他教了我這項工作的基本知識。"
+   },
+   {
+    "n": 14,
+    "word": "gangster",
+    "pos": "n.",
+    "zh": "歹徒；匪盜；流氓",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 7,
+      "form": "gangster",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The gangster was known for his criminal activities.",
+    "example_zh": "這個歹徒以其犯罪活動而聞名。"
+   },
+   {
+    "n": 15,
+    "word": "knuckle",
+    "pos": "n.",
+    "zh": "關節；肘；蹄；（鉸鏈的）關節",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 9,
+      "form": "knuckles",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He cracked his knuckles before starting the task.",
+    "example_zh": "在開始任務之前，他捏響了指關節。"
+   },
+   {
+    "n": 16,
+    "word": "lag",
+    "pos": "n.",
+    "zh": "滯後；衰退",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 10,
+      "form": "lag",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There was a lag in the video streaming due to a slow internet connection.",
+    "example_zh": "由於網際網路連接速度慢，影片串流有延遲。"
+   },
+   {
+    "n": 17,
+    "word": "landmark",
+    "pos": "n.",
+    "zh": "地標；陸標；里程碑",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 4,
+      "form": "landmark",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The historical landmark attracted many tourists.",
+    "example_zh": "這座歷史地標吸引了眾多遊客。"
+   },
+   {
+    "n": 18,
+    "word": "rainfall",
+    "pos": "n.",
+    "zh": "降雨；下雨；降雨量",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 1,
+      "form": "rainfall",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The region experienced heavy rainfall during the monsoon season.",
+    "example_zh": "該地區在季風季節經歷了強降雨。"
+   },
+   {
+    "n": 19,
+    "word": "regulation",
+    "pos": "n.",
+    "zh": "規章；規則；規定；條例",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 5,
+      "form": "regulations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The government imposed new regulations to control air pollution and smog.",
+    "example_zh": "政府實施了新的法規來控制空氣污染和煙霧。"
+   },
+   {
+    "n": 20,
+    "word": "smog",
+    "pos": "n.",
+    "zh": "煙霧",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 5,
+      "form": "smog",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The new policy attempts to reduce smog caused by traffic fumes.",
+    "example_zh": "新政策試圖減少交通煙霧造成的煙霧。"
+   },
+   {
+    "n": 21,
+    "word": "virgin",
+    "pos": "n.",
+    "zh": "處女",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 13,
+      "form": "virgin",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She is a virgin.",
+    "example_zh": "她是處女。"
+   },
+   {
+    "n": 22,
+    "word": "witch",
+    "pos": "n.",
+    "zh": "女巫；巫婆",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 9,
+      "form": "witches",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The witch cast a spell on the villagers.",
+    "example_zh": "女巫對村民施了咒語。"
+   }
+  ]
+ }
+}

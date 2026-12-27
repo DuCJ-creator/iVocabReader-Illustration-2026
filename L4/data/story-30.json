@@ -1,0 +1,649 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 30,
+  "code": "L4U30",
+  "title_en": "The Clumsy but Realistic Detective",
+  "title_zh": "笨拙但務實的偵探",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Jack was a detective.",
+      "zh": "傑克是一名偵探。"
+     },
+     {
+      "en": "Although he was sometimes clumsy and not very professional at his detective work, he was realistic and always got the job done.",
+      "zh": "雖然他有時笨拙，偵探工作做得不太專業，但他務實，總能把事情辦好。"
+     },
+     {
+      "en": "Plus, his sympathetic nature made him well-liked within the tribal community he served.",
+      "zh": "此外，他富有同情心的個性，讓他在所服務的部落社區裡很受歡迎。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, however, Jack was accused of stealing classified documents.",
+      "zh": "然而有一天，傑克被指控偷竊機密文件。"
+     },
+     {
+      "en": "Determined to clear his name, he set out to acquire evidence that would prove his innocence.",
+      "zh": "為了洗清自己的名聲，他決心取得能證明自己清白的證據。"
+     },
+     {
+      "en": "As he gathered clues, he couldn't help but giggle at the absurdity of the situation.",
+      "zh": "當他蒐集線索時，他忍不住對這種情況的荒謬感到好笑，咯咯笑了起來。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "With the evidence in hand, Jack installed a hidden camera to catch the real culprit.",
+      "zh": "有了證據在手，傑克安裝了一台隱藏攝影機，要抓到真正的犯人。"
+     },
+     {
+      "en": "The investigation involved several suspects, but Jack's sharp wit made him knuckle down on the case.",
+      "zh": "調查涉及幾名嫌疑人，但傑克敏銳的機智讓他埋頭投入這個案子。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "After carefully landscaping the investigation, Jack soon realized that he had misunderstood the motives of the accused suspect.",
+      "zh": "在仔細梳理調查後，傑克很快意識到，他誤解了那名被指控嫌疑人的動機。"
+     },
+     {
+      "en": "The true criminal with guilt was someone Jack had had several encounters before.",
+      "zh": "真正有罪的罪犯，是傑克以前遇過好幾次的人。"
+     },
+     {
+      "en": "The suspected criminal was with a foreign nationality, and he had then deceived many people into believing that he could help them immigrate to his country.",
+      "zh": "那名涉嫌的罪犯具有外國國籍，他曾欺騙許多人，讓他們相信他能幫助他們移民到他的國家。"
+     },
+     {
+      "en": "That was how many classified documents were lost.",
+      "zh": "許多機密文件就是這樣遺失的。"
+     },
+     {
+      "en": "Luckily, he was caught by Jack.",
+      "zh": "幸運的是，他被傑克抓到了。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Jack had solved numerous mysteries throughout his career.",
+      "zh": "傑克在職業生涯中解開了許多謎團。"
+     },
+     {
+      "en": "His popularity grew as his recognition as a detective professional increased.",
+      "zh": "隨著他作為偵探專業人士的認可度提高，他的人氣也隨之上升。"
+     },
+     {
+      "en": "His achievements were celebrated on the anniversary of his first major appointment as a detective.",
+      "zh": "他的成就在他首次擔任偵探重要職務的週年紀念日上受到慶祝。"
+     },
+     {
+      "en": "He also became a senior figure in the law enforcement community, always offering his wit and expertise to those in need, including delivering speeches on graduations, until he retired from his detective career.",
+      "zh": "他也成為執法界的資深人物，總是為有需要的人提供他的機智與專業，包括在畢業典禮上發表演說，直到他從偵探生涯退休。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "clumsy",
+    "pos": "adj.",
+    "zh": "笨拙的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 4,
+      "form": "clumsy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He is known for being clumsy, often tripping over his own feet.",
+    "example_zh": "他以笨拙著稱，經常被自己的腳絆倒。"
+   },
+   {
+    "n": 2,
+    "word": "detective",
+    "pos": "adj.",
+    "zh": "偵查用的；探測用的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 11,
+      "form": "detective",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The detective work required a keen eye, sharp intuition, and a methodical approach to unraveling complex mysteries.",
+    "example_zh": "偵探工作需要敏銳的眼光、敏銳的直覺和有條不紊的方法來解開複雜的謎團。"
+   },
+   {
+    "n": 3,
+    "word": "professional",
+    "pos": "adj.",
+    "zh": "職業性的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 8,
+      "form": "professional",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She is professional in her field and has years of experience.",
+    "example_zh": "她在所在領域內是專業的，擁有多年的經驗。"
+   },
+   {
+    "n": 4,
+    "word": "realistic",
+    "pos": "adj.",
+    "zh": "現實的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 15,
+      "form": "realistic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The movie portrayed a realistic depiction of life in a small town.",
+    "example_zh": "這部電影描繪了一個小鎮生活的真實寫照。"
+   },
+   {
+    "n": 5,
+    "word": "sympathetic",
+    "pos": "adj.",
+    "zh": "同情的；有同情心的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "sympathetic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The sympathetic counselor listened attentively to her client's concerns.",
+    "example_zh": "富有同情心的諮詢師專心傾聽客戶的擔憂。"
+   },
+   {
+    "n": 6,
+    "word": "tribal",
+    "pos": "adj.",
+    "zh": "部落的；種族的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 9,
+      "form": "tribal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The tribal council gathered to discuss important matters affecting their community.",
+    "example_zh": "部落理事會聚集在一起討論影響其社區的重要事務。"
+   },
+   {
+    "n": 7,
+    "word": "accuse",
+    "pos": "v.",
+    "zh": "指控",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "accused",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He accused her of stealing his wallet without any evidence.",
+    "example_zh": "他在沒有任何證據的情況下指控她偷了他的錢包。"
+   },
+   {
+    "n": 8,
+    "word": "acquire",
+    "pos": "v.",
+    "zh": "取得；獲得",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 9,
+      "form": "acquire",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She worked hard to acquire new skills and improve herself.",
+    "example_zh": "她努力學習新技能並提高自己。"
+   },
+   {
+    "n": 9,
+    "word": "giggle",
+    "pos": "v.",
+    "zh": "咯咯地笑；傻笑",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 8,
+      "form": "giggle",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The children couldn't help but giggle at the clown's funny antics.",
+    "example_zh": "孩子們對小丑滑稽動作忍不住咯咯地笑。"
+   },
+   {
+    "n": 10,
+    "word": "install",
+    "pos": "v.",
+    "zh": "安裝；設定",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 6,
+      "form": "installed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They hired a technician to install the new software on their computers.",
+    "example_zh": "他們聘請了一名技術人員在他們的電腦上安裝新軟體。"
+   },
+   {
+    "n": 11,
+    "word": "involve",
+    "pos": "v.",
+    "zh": "使捲入；連累；牽涉",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 2,
+      "form": "involved",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The project will involve various stakeholders from different departments.",
+    "example_zh": "該專案將涉及來自不同部門的各種利害關係人。"
+   },
+   {
+    "n": 12,
+    "word": "knuckle",
+    "pos": "v.",
+    "zh": "用指關節敲打",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 11,
+      "form": "knuckle",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He knuckled down and focused on his studies, determined to improve his grades and achieve academic success.",
+    "example_zh": "他埋頭苦幹，專心學習，決心提高成績，取得學業成功。"
+   },
+   {
+    "n": 13,
+    "word": "landscape",
+    "pos": "v.",
+    "zh": "在（一片土地）上造園",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 2,
+      "form": "landscaping",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to landscape their backyard, planting trees, flowers, and shrubs.",
+    "example_zh": "他們決定美化後院，種植樹木、花卉和灌木。"
+   },
+   {
+    "n": 14,
+    "word": "misunderstand",
+    "pos": "v.",
+    "zh": "誤會；曲解",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 11,
+      "form": "misunderstood",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I completely misunderstood her intentions.",
+    "example_zh": "我完全誤解了她的意圖。"
+   },
+   {
+    "n": 15,
+    "word": "retire",
+    "pos": "v.",
+    "zh": "退休；退役",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 28,
+      "form": "retired",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "After many years of hard work, he decided to retire and enjoy his golden years.",
+    "example_zh": "經過多年的努力，他決定退休安享晚年。"
+   },
+   {
+    "n": 16,
+    "word": "including",
+    "pos": "prep.",
+    "zh": "包括",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 21,
+      "form": "including",
+      "occurrence": 1,
+      "pos": "prep."
+     }
+    ],
+    "example_en": "Six people were killed in the riot, including a policeman.",
+    "example_zh": "騷亂中有六人死亡，其中包括一名警察。"
+   },
+   {
+    "n": 17,
+    "word": "anniversary",
+    "pos": "n.",
+    "zh": "週年紀念日",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 6,
+      "form": "anniversary",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They celebrated their 25th wedding anniversary with a romantic dinner.",
+    "example_zh": "他們用浪漫的晚宴慶祝結婚25週年。"
+   },
+   {
+    "n": 18,
+    "word": "appointment",
+    "pos": "n.",
+    "zh": "（尤指正式的）約會；約定",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 11,
+      "form": "appointment",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She scheduled an appointment with the doctor to discuss her health concerns.",
+    "example_zh": "她安排了與醫生的約會，討論她的健康問題。"
+   },
+   {
+    "n": 19,
+    "word": "encounter",
+    "pos": "n.",
+    "zh": "遭遇；衝突",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 11,
+      "form": "encounters",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They had an unexpected encounter while traveling in a foreign country.",
+    "example_zh": "他們在異國他鄉旅行時遇到了意想不到的相遇。"
+   },
+   {
+    "n": 20,
+    "word": "graduation",
+    "pos": "n.",
+    "zh": "畢業；畢業典禮",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 25,
+      "form": "graduations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The graduation ceremony marked the end of their academic journey and the beginning of a new chapter.",
+    "example_zh": "畢業典禮標誌著他們學業之旅的結束和新篇章的開始。"
+   },
+   {
+    "n": 21,
+    "word": "guilt",
+    "pos": "n.",
+    "zh": "有罪；犯罪；過失",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 4,
+      "form": "guilt",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He carried a sense of guilt for his past mistakes and tried to make amends.",
+    "example_zh": "他對自己過去的錯誤感到內疚，並試圖彌補。"
+   },
+   {
+    "n": 22,
+    "word": "nationality",
+    "pos": "n.",
+    "zh": "國籍",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 7,
+      "form": "nationality",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She proudly embraced her nationality and celebrated her cultural heritage.",
+    "example_zh": "她自豪地接納自己的國籍，慶祝自己的文化遺產。"
+   },
+   {
+    "n": 23,
+    "word": "popularity",
+    "pos": "n.",
+    "zh": "普及；流行；聲望",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 1,
+      "form": "popularity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The singer's popularity skyrocketed after the release of her hit single.",
+    "example_zh": "這位歌手的熱門單曲發行後，人氣飆升。"
+   },
+   {
+    "n": 24,
+    "word": "professional",
+    "pos": "n.",
+    "zh": "專家；內行",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 9,
+      "form": "professional",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He is a top professional within the industry.",
+    "example_zh": "他是業內頂尖的專業人士。"
+   },
+   {
+    "n": 25,
+    "word": "recognition",
+    "pos": "n.",
+    "zh": "認出；識別；承認",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 5,
+      "form": "recognition",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There is a general recognition of the urgent need for reform.",
+    "example_zh": "人們普遍認識到改革的迫切性。"
+   },
+   {
+    "n": 26,
+    "word": "senior",
+    "pos": "n.",
+    "zh": "資深人士；（大學）四年級生",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 4,
+      "form": "senior",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "My brother is my senior by two years.",
+    "example_zh": "我哥哥比我大兩歲。"
+   },
+   {
+    "n": 27,
+    "word": "wit",
+    "pos": "n.",
+    "zh": "機智；風趣",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 14,
+      "form": "wit",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The game was a long battle of wits.",
+    "example_zh": "這場遊戲是智力的拉鋸戰。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,678 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 35,
+  "code": "L4U35",
+  "title_en": "From Broke to Blooming",
+  "title_zh": "從身無分文到繁花盛開",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Lily possessed a flower shop.",
+      "zh": "莉莉擁有一間花店。"
+     },
+     {
+      "en": "Her business had always been good, as she sold fragrant flowers all year round.",
+      "zh": "她的生意一直很好，因為她全年都賣芬芳的花朵。"
+     },
+     {
+      "en": "Her favorite customers were brides who wanted flowers for their wedding.",
+      "zh": "她最喜歡的顧客是想要婚禮用花的新娘。"
+     },
+     {
+      "en": "She always started to feel excited as she awaited the brides arriving in their beautiful white gowns to pick up their flowers.",
+      "zh": "每當她等著新娘穿著美麗的白紗來取花時，她總是開始感到興奮。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Lily took very good care of her plants, with mechanical precision in the steps of seeding, watering, fertilizing, and so on.",
+      "zh": "莉莉非常用心照顧她的植物，在播種、澆水、施肥等步驟上都有機械般的精準。"
+     },
+     {
+      "en": "Each morning Lily felt refreshed as she walked into her flower shop, saw the colorful display, and smelled a fragrant scent.",
+      "zh": "每天早晨，莉莉走進花店，看到五彩繽紛的展示，聞到芬芳的香氣，都感到神清氣爽。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Just as things were going well for Lily, a disaster struck.",
+      "zh": "就在莉莉一切順利的時候，一場災難降臨了。"
+     },
+     {
+      "en": "A strong storm hit the town, destroying her garden and leaving her devastated.",
+      "zh": "一場強烈的暴風雨襲擊了小鎮，摧毀了她的花園，讓她深受打擊。"
+     },
+     {
+      "en": "Overnight, she went broke, which was a nightmare indeed.",
+      "zh": "一夜之間，她變得身無分文，那真是一場惡夢。"
+     },
+     {
+      "en": "Choosing to forget all her disgust, hatred, and terror, Lily was determined to have hope and turn her business into a profitable venture again.",
+      "zh": "莉莉選擇忘掉所有的厭惡、憎恨和恐懼，決心懷抱希望，讓她的生意再次成為有利可圖的事業。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "She took prompt action.",
+      "zh": "她迅速採取行動。"
+     },
+     {
+      "en": "First, she dismissed most of her employees, leaving only two who were assigned the most essential tasks.",
+      "zh": "首先，她遣散了大部分員工，只留下兩名負責最重要工作的員工。"
+     },
+     {
+      "en": "Then, she rebuilt her garden, and began to research flower genes and flower species.",
+      "zh": "然後，她重建花園，開始研究花的基因和花的物種。"
+     },
+     {
+      "en": "She wanted to identify the flowers that would thrive best in her garden and breed them scientifically.",
+      "zh": "她想找出最適合在她的花園裡茁壯成長的花，並以科學方法培育它們。"
+     },
+     {
+      "en": "Lily's garden became an invention in itself, a phenomena, as well as a symbol of hope and beauty in the town.",
+      "zh": "莉莉的花園本身成了一項發明、一種現象，也是小鎮希望與美麗的象徵。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Gradually, Lily's hard work soon paid off as her garden began to dominate the town's floral market.",
+      "zh": "漸漸地，莉莉的努力很快得到回報，她的花園開始主導小鎮的花卉市場。"
+     },
+     {
+      "en": "People from all over the town came to see her beautiful and fragrant flowers.",
+      "zh": "小鎮各地的人都來看她美麗芬芳的花。"
+     },
+     {
+      "en": "She also attracted the attention of researchers and botanists who wanted to study her unique catalog of flowers.",
+      "zh": "她也吸引了研究人員和植物學家的注意，他們想研究她獨特的花卉目錄。"
+     },
+     {
+      "en": "She was invited to speak at a prestigious conference where she shared her journey from being a broke shop owner to a profitable garden owner.",
+      "zh": "她受邀在一場聲望崇高的會議上演講，分享她從身無分文的店主到獲利花園主人的歷程。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "With the success, Lily reopened her shop, inviting her previous employees back.",
+      "zh": "成功之後，莉莉重新開了她的店，邀請以前的員工回來。"
+     },
+     {
+      "en": "She was so proud to have such good employees that she took pictures of each of them and stuck them to a bulletin for all of her customers to see.",
+      "zh": "她以擁有這麼好的員工為榮，拍下他們每個人的照片，貼在布告欄上讓所有顧客看見。"
+     },
+     {
+      "en": "At the opening ceremony, Lily hired a renowned pianist to play soothing music, in which she gave a powerful speech with clear pronunciation, speaking words of strength and resilience to pursue her passions.",
+      "zh": "在開幕典禮上，莉莉聘請了一位知名鋼琴家演奏舒緩的音樂，她在典禮上以清晰的發音發表了一場有力的演講，說出追求熱情所需的力量與韌性。"
+     },
+     {
+      "en": "Her story became an example of perseverance and triumph, reminding us that even in the face of adversity, with determination and hard work, one can turn their dreams into reality.",
+      "zh": "她的故事成為毅力與勝利的典範，提醒我們，即使面對逆境，只要有決心和努力，也能把夢想變成現實。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "broke",
+    "pos": "adj.",
+    "zh": "一文不名的；破了產的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 3,
+      "form": "broke",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "After losing his job, he was broke and struggled to make ends meet.",
+    "example_zh": "失業後，他身無分文，掙扎著維持生計。"
+   },
+   {
+    "n": 2,
+    "word": "fragrant",
+    "pos": "adj.",
+    "zh": "香的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 9,
+      "form": "fragrant",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The flowers emitted a fragrant scent that filled the room.",
+    "example_zh": "花朵散發出芬芳的香氣，充滿了整個房間。"
+   },
+   {
+    "n": 3,
+    "word": "mechanical",
+    "pos": "adj.",
+    "zh": "機械的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "mechanical",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The mechanical device was designed to automate repetitive tasks.",
+    "example_zh": "該機械設備旨在自動執行重複性任務。"
+   },
+   {
+    "n": 4,
+    "word": "profitable",
+    "pos": "adj.",
+    "zh": "有利的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 21,
+      "form": "profitable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The business venture proved to be profitable and generated significant revenue.",
+    "example_zh": "這家企業被證明是有利可圖的，並產生了可觀的收入。"
+   },
+   {
+    "n": 5,
+    "word": "prompt",
+    "pos": "adj.",
+    "zh": "敏捷的；即時的；即期的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 2,
+      "form": "prompt",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Please be prompt in submitting your assignments by the given deadline.",
+    "example_zh": "請在給定的截止日期前及時提交你的作業。"
+   },
+   {
+    "n": 6,
+    "word": "assign",
+    "pos": "v.",
+    "zh": "分配；分派",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 12,
+      "form": "assigned",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The teacher will assign different tasks to each student.",
+    "example_zh": "老師會給每個學生分配不同的任務。"
+   },
+   {
+    "n": 7,
+    "word": "await",
+    "pos": "v.",
+    "zh": "等候；期待",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 8,
+      "form": "awaited",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He anxiously awaited the arrival of his loved ones at the airport.",
+    "example_zh": "他在機場焦急地等待親人的到來。"
+   },
+   {
+    "n": 8,
+    "word": "breed",
+    "pos": "v.",
+    "zh": "使繁殖；飼養",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 14,
+      "form": "breed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to breed their dogs to produce puppies with desirable traits.",
+    "example_zh": "他們決定讓他們的狗繁殖，產下具有理想特徵的小狗。"
+   },
+   {
+    "n": 9,
+    "word": "dismiss",
+    "pos": "v.",
+    "zh": "解散；遣散；解雇；開除",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 2,
+      "form": "dismissed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The manager had to dismiss the employee due to repeated misconduct.",
+    "example_zh": "由於多次不當行為，經理不得不解雇該員工。"
+   },
+   {
+    "n": 10,
+    "word": "dominate",
+    "pos": "v.",
+    "zh": "支配；統治；控制",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 12,
+      "form": "dominate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The country's largest corporation continued to dominate the market.",
+    "example_zh": "該國最大的公司繼續主導市場。"
+   },
+   {
+    "n": 11,
+    "word": "identify",
+    "pos": "v.",
+    "zh": "確認；識別",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 3,
+      "form": "identify",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It was difficult to identify the source of the strange noise in the dark.",
+    "example_zh": "黑暗中很難辨認出這奇怪聲音的來源。"
+   },
+   {
+    "n": 12,
+    "word": "possess",
+    "pos": "v.",
+    "zh": "擁有；持有；具有",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 1,
+      "form": "possessed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She was proud to possess a collection of rare antique books.",
+    "example_zh": "她以擁有珍稀古董藏書而自豪。"
+   },
+   {
+    "n": 13,
+    "word": "refresh",
+    "pos": "v.",
+    "zh": "使得到補充；更新",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 4,
+      "form": "refreshed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Taking a short break can refresh your mind and increase productivity.",
+    "example_zh": "短暫的休息可以提神醒腦，提高工作效率。"
+   },
+   {
+    "n": 14,
+    "word": "research",
+    "pos": "v.",
+    "zh": "調查；探究",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 8,
+      "form": "research",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They're researching into ways of improving people's diet.",
+    "example_zh": "他們正在研究改善人們飲食的方法。"
+   },
+   {
+    "n": 15,
+    "word": "bulletin",
+    "pos": "n.",
+    "zh": "公報；公告",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 22,
+      "form": "bulletin",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The latest news was announced through a bulletin posted on the bulletin board.",
+    "example_zh": "最新消息是透過張貼在布告欄上的公告公佈的。"
+   },
+   {
+    "n": 16,
+    "word": "catalog",
+    "pos": "n.",
+    "zh": "目錄 (美式拼寫)",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 15,
+      "form": "catalog",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She flipped through the catalog to find the product she was looking for.",
+    "example_zh": "她翻閱了目錄，找到了她要找的產品。"
+   },
+   {
+    "n": 17,
+    "word": "conference",
+    "pos": "n.",
+    "zh": "(正式)會議；討論會；協商會",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 8,
+      "form": "conference",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Experts from around the world gathered at the conference to share their knowledge.",
+    "example_zh": "來自世界各地的專家聚集在會議上分享他們的知識。"
+   },
+   {
+    "n": 18,
+    "word": "disaster",
+    "pos": "n.",
+    "zh": "災害；災難；不幸",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 9,
+      "form": "disaster",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The natural disaster caused widespread destruction and loss of life.",
+    "example_zh": "自然災害造成了廣泛的破壞和生命損失。"
+   },
+   {
+    "n": 19,
+    "word": "disgust",
+    "pos": "n.",
+    "zh": "厭惡；憎惡",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 5,
+      "form": "disgust",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The gruesome details of the crime filled him with disgust.",
+    "example_zh": "犯罪的可怕細節使他感到厭惡。"
+   },
+   {
+    "n": 20,
+    "word": "gene",
+    "pos": "n.",
+    "zh": "基因；遺傳因子",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 10,
+      "form": "genes",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Geneticists study the role of genes in determining traits and characteristics.",
+    "example_zh": "遺傳學家研究基因在決定性狀和特徵方面的作用。"
+   },
+   {
+    "n": 21,
+    "word": "hatred",
+    "pos": "n.",
+    "zh": "憎恨；憎惡；敵意",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 6,
+      "form": "hatred",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The intense hatred between the rival factions led to violent conflicts.",
+    "example_zh": "敵對派系之間的強烈仇恨導致了暴力衝突。"
+   },
+   {
+    "n": 22,
+    "word": "invention",
+    "pos": "n.",
+    "zh": "發明；創造",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 4,
+      "form": "invention",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The invention of the light bulb revolutionized the way we live.",
+    "example_zh": "燈泡的發明徹底改變了我們的生活方式。"
+   },
+   {
+    "n": 23,
+    "word": "nightmare",
+    "pos": "n.",
+    "zh": "夢魘；惡夢",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 7,
+      "form": "nightmare",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She had a recurring nightmare that haunted her sleep",
+    "example_zh": "她有一個反覆出現的噩夢，困擾著她的睡眠。"
+   },
+   {
+    "n": 24,
+    "word": "phenomenon",
+    "pos": "n.",
+    "zh": "現象",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 8,
+      "form": "phenomena",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The phenomenon of the Northern Lights is a breathtaking natural display.",
+    "example_zh": "北極光現象是一種令人嘆為觀止的自然現象。"
+   },
+   {
+    "n": 25,
+    "word": "pianist",
+    "pos": "n.",
+    "zh": "鋼琴家；鋼琴演奏者",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 8,
+      "form": "pianist",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The talented pianist performed a beautiful concerto to a captivated audience.",
+    "example_zh": "這位才華橫溢的鋼琴家為著迷的觀眾演奏了一首優美的協奏曲。"
+   },
+   {
+    "n": 26,
+    "word": "pronunciation",
+    "pos": "n.",
+    "zh": "發音；發音法；讀法",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 22,
+      "form": "pronunciation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He practiced the pronunciation of difficult words to improve his language skills.",
+    "example_zh": "他練習困難單字的發音以提高他的語言技能。"
+   },
+   {
+    "n": 27,
+    "word": "terror",
+    "pos": "n.",
+    "zh": "恐怖；驚駭",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 8,
+      "form": "terror",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The city was gripped by terror as a series of bombings occurred.",
+    "example_zh": "隨著一系列爆炸事件的發生，這座城市籠罩在恐怖之中。"
+   }
+  ]
+ }
+}

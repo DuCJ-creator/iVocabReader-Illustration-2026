@@ -1,0 +1,472 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 26,
+  "code": "L4U26",
+  "title_en": "The Importance of Cushioning the Unexpected",
+  "title_zh": "為意外留緩衝的重要性",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a technological world where everything seems to be advancing at lightning speed, it's easy to overlook the importance of cushioning the unexpected challenges.",
+      "zh": "在一個一切似乎都以閃電般速度進步的科技世界裡，人們很容易忽略為意外挑戰留緩衝的重要性。"
+     },
+     {
+      "en": "However, recent events have shown us that even the most stable systems can collapse under unexpected circumstances.",
+      "zh": "然而，最近的事件告訴我們，即使是最穩定的系統，也可能在意想不到的情況下崩潰。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Take, for example, the recent hurricane that hosed down and struck Japan (a coastal location) with such destructive force.",
+      "zh": "舉例來說，最近那場以強大破壞力侵襲日本（一個沿海地點）的颶風。"
+     },
+     {
+      "en": "The frequency of natural disasters seems to be on the rise, and it's crucial that we strive to be prepared for the worst.",
+      "zh": "自然災害的頻率似乎正在上升，我們必須努力做好最壞的準備，這一點至關重要。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "In the midst of chaos and destruction, one can often find solace in the presence of a loyal companion.",
+      "zh": "在混亂與毀滅之中，人往往能在忠誠夥伴的陪伴下找到慰藉。"
+     },
+     {
+      "en": "Whether it's a furry friend or a trusted family member, having someone to refer to in times of trouble can make all the difference.",
+      "zh": "無論是毛茸茸的朋友，還是值得信賴的家人，在困難時刻有個可以依靠的人，能帶來截然不同的結果。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "In the business world, competitors are constantly vying for the top spot.",
+      "zh": "在商業界，競爭者不斷爭奪第一名的位置。"
+     },
+     {
+      "en": "It's important to remember that in this context, a stroke of luck can change the game.",
+      "zh": "重要的是要記住，在這種情況下，一次幸運的機緣就能改變局面。"
+     },
+     {
+      "en": "Just like a skilled golfer who drills a hole-in-one, sometimes success comes from unexpected places.",
+      "zh": "就像技術高超的高爾夫球手打出一桿進洞一樣，成功有時來自意想不到的地方。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "As we navigate the gulf between ambition and achievement, let's not forget the importance of staying grounded.",
+      "zh": "當我們跨越雄心與成就之間的鴻溝時，不要忘記腳踏實地的重要性。"
+     },
+     {
+      "en": "It’s crucial to let go of the murmurs of people around us and focus instead on our personal road.",
+      "zh": "放下周圍人們的低聲抱怨，轉而專注於自己的人生道路，這一點至關重要。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "So, let us embrace the challenges that lie ahead, armed with the knowledge that even in the face of adversity, there is always a way to cushion the fall and rise again.",
+      "zh": "所以，讓我們擁抱前方等待著我們的挑戰，帶著這樣的認識：即使面對逆境，也總有辦法緩衝跌落，再次站起來。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "technological",
+    "pos": "adj.",
+    "zh": "技術（學）的；工藝（學）的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 2,
+      "form": "technological",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Technological advancements have revolutionized various industries.",
+    "example_zh": "技術進步已經徹底改變了各個行業。"
+   },
+   {
+    "n": 2,
+    "word": "collapse",
+    "pos": "v.",
+    "zh": "倒塌；昏倒；崩潰；躺下放鬆",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 13,
+      "form": "collapse",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Talks between management and unions have collapsed.",
+    "example_zh": "管理層和工會之間的談判已經破裂。"
+   },
+   {
+    "n": 3,
+    "word": "cushion",
+    "pos": "v.",
+    "zh": "緩和……的衝擊",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 20,
+      "form": "cushioning",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She carefully cushioned the fragile item with bubble wrap to protect it during transit.",
+    "example_zh": "她小心翼翼地用氣泡包裝紙為這件易碎物品作緩衝，以在運輸過程中保護它。"
+   },
+   {
+    "n": 4,
+    "word": "drill",
+    "pos": "v.",
+    "zh": "鑽（孔）；在……上鑽孔；訓練",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 6,
+      "form": "drills",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The children were drilled to leave the classroom quickly when the fire bell rang.",
+    "example_zh": "孩子們接受了訓練，消防鈴一響就迅速離開教室。"
+   },
+   {
+    "n": 5,
+    "word": "hose",
+    "pos": "v.",
+    "zh": "用軟管淋澆",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 7,
+      "form": "hosed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The firefighter hosed the burning car.",
+    "example_zh": "消防員用水管澆滅著火的汽車。"
+   },
+   {
+    "n": 6,
+    "word": "overlook",
+    "pos": "v.",
+    "zh": "眺望；俯瞰；忽略",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 16,
+      "form": "overlook",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Sometimes, we overlook the small details that can make a big difference.",
+    "example_zh": "有時，我們忽略了可以產生重大影響的小細節。"
+   },
+   {
+    "n": 7,
+    "word": "refer",
+    "pos": "v.",
+    "zh": "論及；談到；參考",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 13,
+      "form": "refer",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I will refer to the manual for instructions on how to assemble the furniture.",
+    "example_zh": "我將參考手冊以獲取有關如何組裝家具的說明。"
+   },
+   {
+    "n": 8,
+    "word": "strive",
+    "pos": "v.",
+    "zh": "努力；苦幹；奮鬥；反抗；鬥爭",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 16,
+      "form": "strive",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She strives for excellence in everything she does.",
+    "example_zh": "她所做的每一件事都追求卓越。"
+   },
+   {
+    "n": 9,
+    "word": "companion",
+    "pos": "n.",
+    "zh": "同伴；伴侶",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 18,
+      "form": "companion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His loyal dog was a faithful companion.",
+    "example_zh": "他忠誠的狗是忠實的伴侶。"
+   },
+   {
+    "n": 10,
+    "word": "competitor",
+    "pos": "n.",
+    "zh": "競爭者；對手",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 4,
+      "form": "competitors",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He faced his major competitor in the race.",
+    "example_zh": "他在比賽中面臨著主要競爭者。"
+   },
+   {
+    "n": 11,
+    "word": "context",
+    "pos": "n.",
+    "zh": "上下文；文章脈絡",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 7,
+      "form": "context",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The context of the situation provided a better understanding of the issue.",
+    "example_zh": "這種情況的背景使人們更好地理解了這個問題。"
+   },
+   {
+    "n": 12,
+    "word": "destruction",
+    "pos": "n.",
+    "zh": "破壞；毀滅；消滅",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 6,
+      "form": "destruction",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The natural disaster caused widespread destruction.",
+    "example_zh": "自然災害造成了廣泛的破壞。"
+   },
+   {
+    "n": 13,
+    "word": "frequency",
+    "pos": "n.",
+    "zh": "頻率；次數",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 1,
+      "form": "frequency",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The radio operates at a high frequency.",
+    "example_zh": "收音機以高頻工作。"
+   },
+   {
+    "n": 14,
+    "word": "gulf",
+    "pos": "n.",
+    "zh": "海灣；鴻溝；分歧；隔閡",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 4,
+      "form": "gulf",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The gulf between their opinions seemed impossible to bridge.",
+    "example_zh": "他們意見之間的鴻溝似乎無法彌合。"
+   },
+   {
+    "n": 15,
+    "word": "hurricane",
+    "pos": "n.",
+    "zh": "颶風；暴風雨",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "hurricane",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The hurricane brought strong winds and heavy rainfall.",
+    "example_zh": "颶風帶來強風和暴雨。"
+   },
+   {
+    "n": 16,
+    "word": "location",
+    "pos": "n.",
+    "zh": "位置；場所",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 14,
+      "form": "location",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The location of the meeting was changed at the last minute.",
+    "example_zh": "會議地點在最後一刻被更改。"
+   },
+   {
+    "n": 17,
+    "word": "murmur",
+    "pos": "n.",
+    "zh": "低聲抱怨",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 7,
+      "form": "murmurs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They spoke in a low murmur, making it difficult to hear.",
+    "example_zh": "他們說話的聲音很低，讓人聽不清。"
+   },
+   {
+    "n": 18,
+    "word": "stroke",
+    "pos": "n.",
+    "zh": "中風；打；擊；（寫字、繪畫的）一筆",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 9,
+      "form": "stroke",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He suffered a stroke and was hospitalized.",
+    "example_zh": "他中風了，住進了醫院。"
+   }
+  ]
+ }
+}

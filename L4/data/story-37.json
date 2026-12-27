@@ -1,0 +1,1009 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 37,
+  "code": "L4U37",
+  "title_en": "Amateur Photographer Discovers Passion in Underwater",
+  "title_zh": "業餘攝影師在水下世界發現熱情",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "World",
+      "zh": "世界"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Emily, a junior high school student, was an amateur in digital photography.",
+      "zh": "艾蜜莉是一名國中生，是數位攝影的業餘愛好者。"
+     },
+     {
+      "en": "Her skills were slightly awkward because she hadn’t had a lot of practice.",
+      "zh": "她的技巧有點笨拙，因為她練習得不多。"
+     },
+     {
+      "en": "Living in a mountainous village, she had recently developed an interest in capturing the beauty of nature, and taking pictures with her digital camera became her dominant pastime hobby.",
+      "zh": "她住在一個多山的村莊，最近培養出捕捉大自然之美的興趣，用數位相機拍照成了她主要的消遣嗜好。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As Emily's passion for photography grew, it became evident in every picture she took.",
+      "zh": "隨著艾蜜莉對攝影的熱情增長，這一點在她拍的每一張照片中都顯而易見。"
+     },
+     {
+      "en": "She became fluent in the use of her camera, knowing exactly what settings and lighting worked best in different locations.",
+      "zh": "她變得熟練使用相機，確切知道在不同地點什麼設定和光線效果最好。"
+     },
+     {
+      "en": "Her photographs were full of life, showcasing the colorful flowers, elastic leaves, and bouncing waterfalls.",
+      "zh": "她的照片充滿生命力，展現五彩繽紛的花朵、有彈性的葉子和飛濺的瀑布。"
+     },
+     {
+      "en": "She would often spend hours concentrating on capturing the perfect shot, demanding perfection from herself.",
+      "zh": "她常常花好幾個小時專心捕捉完美的畫面，要求自己做到完美。"
+     },
+     {
+      "en": "She also taught herself to fix her photography equipment, just like a mechanic.",
+      "zh": "她也自學修理攝影設備，就像一名技師一樣。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "One day, Emily received an opportunity to associate with a professional photographer.",
+      "zh": "有一天，艾蜜莉得到一個與專業攝影師共事的機會。"
+     },
+     {
+      "en": "This was a privilege she had only dreamed of.",
+      "zh": "這是她夢寐以求的殊榮。"
+     },
+     {
+      "en": "The photographer, Mr. Johnson, was known for his expertise in underwater photography.",
+      "zh": "這位攝影師強森先生以水下攝影的專業聞名。"
+     },
+     {
+      "en": "He invited Emily to join him on an exciting submarine adventure to document marine life.",
+      "zh": "他邀請艾蜜莉加入他一趟刺激的海底冒險，記錄海洋生物。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Emily was excited and nervous, and hoped the professional couldn’t sense her nerves by the higher intonation of her voice.",
+      "zh": "艾蜜莉既興奮又緊張，希望這位專業人士不會從她聲音較高的語調察覺她的緊張。"
+     },
+     {
+      "en": "She packed all her equipment into a cargo container, including earphones/headphones, and a microscope, and then embarked on the adventure of a lifetime.",
+      "zh": "她把所有設備裝進一個貨物貨櫃，包括耳機／頭戴式耳機和一台顯微鏡，然後踏上畢生難忘的冒險。"
+     },
+     {
+      "en": "As they descended into the depths of the ocean, it was like they were immigrating into a whole new world.",
+      "zh": "當他們沉入海洋深處時，就像移民到一個全新的世界。"
+     },
+     {
+      "en": "The clarity of the water and the vibrant colors of the coral reefs left Emily speechless.",
+      "zh": "海水的清澈和珊瑚礁鮮豔的色彩讓艾蜜莉說不出話來。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "During the expedition, Mr. Johnson instructed Emily on various techniques to capture the essence of the underwater world.",
+      "zh": "在這次探險期間，強森先生指導艾蜜莉各種捕捉水下世界精髓的技巧。"
+     },
+     {
+      "en": "He taught her how to lean against the currents, pedal with the fishes, and peer into the lives of the marine creatures.",
+      "zh": "他教她如何倚著水流、與魚兒一起踩水前進，並窺探海洋生物的生活。"
+     },
+     {
+      "en": "Although all the instructions sounded complicated, Emily's skills improved rapidly under Mr. Johnson's guidance.",
+      "zh": "雖然所有指示聽起來都很複雜，艾蜜莉的技巧在強森先生的指導下進步迅速。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "When they resurfaced, Emily realized that her journey had transformed her into a more confident and skilled photographer.",
+      "zh": "當他們浮出水面時，艾蜜莉意識到這趟旅程已把她變成一位更自信、更有技巧的攝影師。"
+     },
+     {
+      "en": "She had eliminated her doubts and embraced her passion wholeheartedly.",
+      "zh": "她消除了疑慮，全心擁抱自己的熱情。"
+     },
+     {
+      "en": "Her photographs from the expedition showcased the beauty and sincerity of the underwater world.",
+      "zh": "她在探險中拍的照片展現了水下世界的美麗與真誠。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "Back in her homeland, Emily's photographs gained recognition, which spread through her village like a positive infection.",
+      "zh": "回到家鄉後，艾蜜莉的照片獲得肯定，像正面的感染一樣在村莊裡傳開。"
+     },
+     {
+      "en": "Her photos were featured in various monthly magazines and yearly exhibitions.",
+      "zh": "她的照片刊登在各種月刊雜誌上，也在年度展覽中展出。"
+     },
+     {
+      "en": "Her work efficiency and dedication to her craft made her a respected figure in the photography community.",
+      "zh": "她的工作效率和對技藝的投入，使她成為攝影界受人尊敬的人物。"
+     },
+     {
+      "en": "She became an inspiration to aspiring photographers worldwide.",
+      "zh": "她成為全世界有志攝影師的靈感來源。"
+     }
+    ]
+   },
+   {
+    "page": 9,
+    "sentences": [
+     {
+      "en": "After the exposure to the underwater marine life, Emily also realized the importance of environmental protection.",
+      "zh": "接觸水下海洋生物之後，艾蜜莉也意識到環境保護的重要性。"
+     },
+     {
+      "en": "She first started helping the environment in her own household with recycling and making recipes for vegetarians, in the hopes that she would see a decrease in unnecessary meat consumption.",
+      "zh": "她先從自己家裡做起，回收資源，並為素食者設計食譜，希望看到不必要的肉類消費減少。"
+     },
+     {
+      "en": "And of course, telling stories to the public through pictures was always her emphasis.",
+      "zh": "當然，透過照片向大眾說故事一直是她的重點。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "awkward",
+    "pos": "adj.",
+    "zh": "笨拙的；尷尬的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 4,
+      "form": "awkward",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He felt awkward in social situations and often didn't know what to say.",
+    "example_zh": "他在社交場合感到尷尬，常常不知道該說什麼。"
+   },
+   {
+    "n": 2,
+    "word": "digital",
+    "pos": "adj.",
+    "zh": "數字的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 10,
+      "form": "digital",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Digital technology has revolutionized the way we communicate and access information.",
+    "example_zh": "數位技術徹底改變了我們交流和獲取資訊的方式。"
+   },
+   {
+    "n": 3,
+    "word": "dominant",
+    "pos": "adj.",
+    "zh": "佔優勢的；支配的；統治的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 26,
+      "form": "dominant",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The dominant team won the game with a significant lead.",
+    "example_zh": "佔主導地位的球隊以明顯的領先優勢贏得了比賽。"
+   },
+   {
+    "n": 4,
+    "word": "elastic",
+    "pos": "adj.",
+    "zh": "有彈性的；有彈力的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 10,
+      "form": "elastic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The elastic band stretched easily and then snapped back into place.",
+    "example_zh": "鬆緊帶很容易拉長， 然後彈回原位。"
+   },
+   {
+    "n": 5,
+    "word": "evident",
+    "pos": "adj.",
+    "zh": "明顯的；明白的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 8,
+      "form": "evident",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "It was evident from his actions that he was not happy with the situation.",
+    "example_zh": "從他的行為中可以看出，他對這種情況並不滿意。"
+   },
+   {
+    "n": 6,
+    "word": "fluent",
+    "pos": "adj.",
+    "zh": "流利的；流暢的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 2,
+      "form": "fluent",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She spoke fluent French and impressed everyone with her language skills.",
+    "example_zh": "她說一口流利的法語，她的語言能力給每個人留下了深刻的印象。"
+   },
+   {
+    "n": 7,
+    "word": "junior",
+    "pos": "adj.",
+    "zh": "年紀較輕的；資淺的；三年級(生)的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 2,
+      "form": "junior",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was a junior member of the team, but he showed great potential.",
+    "example_zh": "他是球隊的初級成員，但他表現出了巨大的潛力。"
+   },
+   {
+    "n": 8,
+    "word": "mountainous",
+    "pos": "adj.",
+    "zh": "多山的；巨大的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "mountainous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The region was known for its mountainous terrain and scenic beauty.",
+    "example_zh": "該地區以其多山的地形和美麗的風景而聞名。"
+   },
+   {
+    "n": 9,
+    "word": "slight",
+    "pos": "adj.",
+    "zh": "輕微的；微小的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 3,
+      "form": "slightly",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "There was only a slight difference between the two options.",
+    "example_zh": "兩種選擇之間只有細微差別。"
+   },
+   {
+    "n": 10,
+    "word": "submarine",
+    "pos": "adj.",
+    "zh": "海底的",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 9,
+      "form": "submarine",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Submarine cables transmit vast amounts of data across the world, facilitating global communication and internet connectivity.",
+    "example_zh": "海底電纜在世界各地傳輸大量資料，促進全球通訊和網際網路連接。"
+   },
+   {
+    "n": 11,
+    "word": "yearly",
+    "pos": "adj.",
+    "zh": "每年的；按年的",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 1,
+      "token": 9,
+      "form": "yearly",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She received a yearly bonus as part of her employment contract.",
+    "example_zh": "作為僱用合約的一部分，她每年都會收到一筆獎金。"
+   },
+   {
+    "n": 12,
+    "word": "associate",
+    "pos": "v.",
+    "zh": "聯想；把...聯想在一起",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 7,
+      "form": "associate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She decided to associate herself with a reputable organization that aligned with her values and goals.",
+    "example_zh": "她決定與一個符合她的價值觀和目標、信譽良好的組織合作。"
+   },
+   {
+    "n": 13,
+    "word": "bounce",
+    "pos": "v.",
+    "zh": "彈起；彈回",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 13,
+      "form": "bouncing",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The ball bounced off the wall and rolled across the room.",
+    "example_zh": "球從牆上彈開，滾過房間。"
+   },
+   {
+    "n": 14,
+    "word": "complicate",
+    "pos": "v.",
+    "zh": "使複雜化",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 5,
+      "form": "complicated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The issue is complicated by the fact that a vital document is missing.",
+    "example_zh": "由於重要文件缺失， 問題變得更加複雜。"
+   },
+   {
+    "n": 15,
+    "word": "concentrate",
+    "pos": "v.",
+    "zh": "濃縮；全神貫注",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 5,
+      "form": "concentrating",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She needed to concentrate and focus on her studies to achieve her goals.",
+    "example_zh": "她需要集中精力學習以實現自己的目標。"
+   },
+   {
+    "n": 16,
+    "word": "demand",
+    "pos": "v.",
+    "zh": "要求；請求",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 11,
+      "form": "demanding",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The UN has demanded that all troops be withdrawn.",
+    "example_zh": "聯合國要求撤回所有部隊。"
+   },
+   {
+    "n": 17,
+    "word": "eliminate",
+    "pos": "v.",
+    "zh": "排除；消除",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 1,
+      "token": 2,
+      "form": "eliminated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The goal was to eliminate waste and promote sustainability.",
+    "example_zh": "目標是消除浪費並促進可持續性。"
+   },
+   {
+    "n": 18,
+    "word": "immigrate",
+    "pos": "v.",
+    "zh": "遷移；遷入",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 14,
+      "form": "immigrating",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Many people immigrate to new countries in search of better opportunities.",
+    "example_zh": "許多人移民到新的國家尋找更好的機會。"
+   },
+   {
+    "n": 19,
+    "word": "instruct",
+    "pos": "v.",
+    "zh": "指示",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 5,
+      "form": "instructed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The teacher instructed the students on how to solve the math problem.",
+    "example_zh": "老師指導學生如何解決數學問題。"
+   },
+   {
+    "n": 20,
+    "word": "lean",
+    "pos": "v.",
+    "zh": "倚；靠",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 5,
+      "form": "lean",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He leaned against the wall and took a moment to rest.",
+    "example_zh": "他靠在牆上，休息了片刻。"
+   },
+   {
+    "n": 21,
+    "word": "pedal",
+    "pos": "v.",
+    "zh": "踩踏板",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 9,
+      "form": "pedal",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He pedaled his bicycle uphill, exerting great effort.",
+    "example_zh": "他騎著自行車上坡，使出了很大的力氣。"
+   },
+   {
+    "n": 22,
+    "word": "peer",
+    "pos": "v.",
+    "zh": "凝視；盯著看",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 14,
+      "form": "peer",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She kept peering over her shoulder.",
+    "example_zh": "她不斷地回頭看。"
+   },
+   {
+    "n": 23,
+    "word": "recycle",
+    "pos": "v.",
+    "zh": "回收",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 1,
+      "token": 11,
+      "form": "recycling",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Recycling helps to reduce waste and protect the environment.",
+    "example_zh": "回收有助於減少浪費和保護環境。"
+   },
+   {
+    "n": 24,
+    "word": "amateur",
+    "pos": "n.",
+    "zh": "業餘從事者；外行",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 8,
+      "form": "amateur",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The tournament is open to both amateurs and professionals.",
+    "example_zh": "比賽對業餘愛好者和專業人士開放。"
+   },
+   {
+    "n": 25,
+    "word": "cargo",
+    "pos": "n.",
+    "zh": "(船；飛機；車輛裝載的)貨物",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 7,
+      "form": "cargo",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The cargo was carefully loaded into the container for transportation.",
+    "example_zh": "貨物被小心地裝進貨櫃進行運輸。"
+   },
+   {
+    "n": 26,
+    "word": "container",
+    "pos": "n.",
+    "zh": "容器；貨櫃",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 8,
+      "form": "container",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Food will last longer if kept in an airtight container.",
+    "example_zh": "如果將食物保存在密封容器中，則可以保存更長時間。"
+   },
+   {
+    "n": 27,
+    "word": "decrease",
+    "pos": "n.",
+    "zh": "減少；減小；減少額；減小量",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 1,
+      "token": 25,
+      "form": "decrease",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There has been some decrease in the number of visitors since the COVID-19.",
+    "example_zh": "自新冠肺炎 (COVID-19) 疫情爆發以來，遊客數量有所減少。"
+   },
+   {
+    "n": 28,
+    "word": "earphone",
+    "pos": "n.",
+    "zh": "耳機",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 10,
+      "form": "earphones",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She put on her earphones and listened to her favorite music.",
+    "example_zh": "她戴上耳機，聽著自己喜歡的音樂。"
+   },
+   {
+    "n": 29,
+    "word": "efficiency",
+    "pos": "n.",
+    "zh": "效率；效能",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 2,
+      "token": 2,
+      "form": "efficiency",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The efficiency of the new system improved productivity.",
+    "example_zh": "新系統的效率提高了生產力。"
+   },
+   {
+    "n": 30,
+    "word": "emphasis",
+    "pos": "n.",
+    "zh": "強調；重視；重點",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 2,
+      "token": 13,
+      "form": "emphasis",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There has been a shift of emphasis from manufacturing to service industries.",
+    "example_zh": "重點已經從製造業轉向服務業。"
+   },
+   {
+    "n": 31,
+    "word": "exposure",
+    "pos": "n.",
+    "zh": "暴露；暴曬；亮相",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 0,
+      "token": 2,
+      "form": "exposure",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The photographer's work received wide exposure in art galleries.",
+    "example_zh": "這位攝影師的作品在藝術畫廊中受到廣泛關注。"
+   },
+   {
+    "n": 32,
+    "word": "headphone",
+    "pos": "n.",
+    "zh": "頭戴式耳機",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 11,
+      "form": "headphones",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She put on her headphones and enjoyed her favorite songs.",
+    "example_zh": "她戴上耳機，欣賞著她最喜歡的歌曲。"
+   },
+   {
+    "n": 33,
+    "word": "homeland",
+    "pos": "n.",
+    "zh": "祖國；家鄉",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 3,
+      "form": "homeland",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His homeland held a special place in his heart, and he missed it dearly.",
+    "example_zh": "他的家鄉在他心中佔有特殊的位置，他非常想念它。"
+   },
+   {
+    "n": 34,
+    "word": "household",
+    "pos": "n.",
+    "zh": "一家人；家眷；家庭；戶",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 1,
+      "token": 9,
+      "form": "household",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They divided the household chores among family members.",
+    "example_zh": "他們把家務分攤給家庭成員。"
+   },
+   {
+    "n": 35,
+    "word": "infection",
+    "pos": "n.",
+    "zh": "傳染；侵染",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 16,
+      "form": "infection",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The doctor prescribed antibiotics to treat the infection.",
+    "example_zh": "醫生開了抗生素治療感染。"
+   },
+   {
+    "n": 36,
+    "word": "intonation",
+    "pos": "n.",
+    "zh": "語調；抑揚之聲",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 16,
+      "form": "intonation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The singer's intonation and expression conveyed the emotion of the song.",
+    "example_zh": "歌手的語調和表情傳達了歌曲的情感。"
+   },
+   {
+    "n": 37,
+    "word": "mechanic",
+    "pos": "n.",
+    "zh": "技工",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 12,
+      "form": "mechanic",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The mechanic repaired the car's engine and got it running smoothly.",
+    "example_zh": "技師修理了汽車的引擎，使它運轉平穩。"
+   },
+   {
+    "n": 38,
+    "word": "microscope",
+    "pos": "n.",
+    "zh": "顯微鏡",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 14,
+      "form": "microscope",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The scientist examined the specimen under the microscope.",
+    "example_zh": "科學家在顯微鏡下檢查了標本。"
+   },
+   {
+    "n": 39,
+    "word": "perfection",
+    "pos": "n.",
+    "zh": "完美；盡善盡美",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 12,
+      "form": "perfection",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She strived for perfection in everything she did.",
+    "example_zh": "她所做的每一件事都力求完美。"
+   },
+   {
+    "n": 40,
+    "word": "privilege",
+    "pos": "n.",
+    "zh": "特權；優待",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "privilege",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Access to education is a privilege that should be available to all.",
+    "example_zh": "接受教育是一種特權，所有人都應該享有。"
+   },
+   {
+    "n": 41,
+    "word": "recipe",
+    "pos": "n.",
+    "zh": "食譜",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 1,
+      "token": 14,
+      "form": "recipes",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She followed the recipe and prepared a delicious meal.",
+    "example_zh": "她按照食譜做了一頓美味的飯菜。"
+   },
+   {
+    "n": 42,
+    "word": "sincerity",
+    "pos": "n.",
+    "zh": "真實；誠心誠意",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 2,
+      "token": 9,
+      "form": "sincerity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her sincerity and honesty won the trust of those around her.",
+    "example_zh": "她的真誠和誠實贏得了周圍人的信任。"
+   },
+   {
+    "n": 43,
+    "word": "vegetarian",
+    "pos": "n.",
+    "zh": "素食者",
+    "marks": [
+     {
+      "page": 9,
+      "sentence": 1,
+      "token": 16,
+      "form": "vegetarians",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He decided to become a vegetarian and stopped eating meat.",
+    "example_zh": "他決定成為一名素食者，不再吃肉。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,751 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 29,
+  "code": "L4U29",
+  "title_en": "Brave Act Leads to New Path and Inspiration",
+  "title_zh": "勇敢之舉開啟新道路與啟發",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Lily was a composer.",
+      "zh": "莉莉是一位作曲家。"
+     },
+     {
+      "en": "She had a music diploma hanging proudly on her wall and worked as an associate professor in music composition.",
+      "zh": "她有一張音樂文憑自豪地掛在牆上，並擔任音樂作曲的副教授。"
+     },
+     {
+      "en": "With incredible creativity, she was pioneering a new field of music, but at the same time, kept mutual interest with her colleagues.",
+      "zh": "憑藉驚人的創造力，她正在開創一個新的音樂領域，同時也與同事保持共同的興趣。"
+     },
+     {
+      "en": "Her compositions were like a psychological bond between her emotions, expressing the depths of her soul.",
+      "zh": "她的作品就像她情感之間的一條心理紐帶，表達她靈魂的深處。"
+     },
+     {
+      "en": "She had received numerous awards for her work.",
+      "zh": "她因自己的作品獲得許多獎項。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Then she was pregnant.",
+      "zh": "然後她懷孕了。"
+     },
+     {
+      "en": "The upcoming expansion of her family led her to classify her priorities differently.",
+      "zh": "家庭即將擴大，讓她以不同的方式排列自己的優先順序。"
+     },
+     {
+      "en": "Namely, she was thinking about a change in her life.",
+      "zh": "也就是說，她正在思考人生的一次改變。"
+     },
+     {
+      "en": "I congratulated Lily on her decision, knowing that it was not an easy one.",
+      "zh": "我祝賀莉莉做出這個決定，因為我知道這並不容易。"
+     },
+     {
+      "en": "It was an exception to see someone with such talent and potential stepping away from the spotlight, but I admired her for choosing what was best for her and her baby.",
+      "zh": "看到這樣有才華、有潛力的人離開聚光燈，實屬例外，但我欽佩她為自己和寶寶選擇了最好的路。"
+     },
+     {
+      "en": "If not for the tragic incident that happened later, everything would have been so perfect.",
+      "zh": "如果不是後來發生的悲慘事件，一切本來都會那麼完美。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, as Lily was on her way to work, she noticed a pickpocket targeting someone in the outer district of the city.",
+      "zh": "有一天，莉莉在上班的路上，注意到一名扒手在城市外圍地區盯上某個人。"
+     },
+     {
+      "en": "Lily immediately rushed to the scene, bravely confronting the thief.",
+      "zh": "莉莉立刻衝到現場，勇敢地與小偷對峙。"
+     },
+     {
+      "en": "The thief knocked Lily roughly down on the ground.",
+      "zh": "小偷粗暴地把莉莉推倒在地。"
+     },
+     {
+      "en": "She was alive, but her baby didn’t make it.",
+      "zh": "她活了下來，但她的寶寶沒能保住。"
+     },
+     {
+      "en": "When she found out the news, she was shocked.",
+      "zh": "當她得知這個消息時，她震驚不已。"
+     },
+     {
+      "en": "She paced the room back and forth in disbelief.",
+      "zh": "她難以置信地在房間裡來回踱步。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "After the tragedy, Lily decided to take a break.",
+      "zh": "悲劇之後，莉莉決定休息一下。"
+     },
+     {
+      "en": "She wanted to be temporarily away from the hustle and bustle of the city.",
+      "zh": "她想暫時離開城市的喧囂忙碌。"
+     },
+     {
+      "en": "Due to rapid inflation and medical bills, she couldn’t afford to stay there anymore.",
+      "zh": "由於通貨膨脹快速上升，加上醫療費用，她再也負擔不起住在那裡。"
+     },
+     {
+      "en": "So, we bid farewell to her career for the time being.",
+      "zh": "於是，我們暫時告別了她的事業。"
+     },
+     {
+      "en": "After receiving some home estimates, Lily moved to a small fort in the countryside.",
+      "zh": "在收到一些房屋估價後，莉莉搬到鄉間一座小堡壘。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "In this tranquil environment, Lily found solace in nature.",
+      "zh": "在這個寧靜的環境裡，莉莉在大自然中找到慰藉。"
+     },
+     {
+      "en": "She spent her days writing and reading, finding inspiration in the beauty that surrounded her.",
+      "zh": "她整天寫作、閱讀，在周圍的美景中尋找靈感。"
+     },
+     {
+      "en": "She would often take long walks along the river, her thoughts drifting like the water.",
+      "zh": "她常沿著河邊長途散步，思緒如水般漂流。"
+     },
+     {
+      "en": "The register of her words was mysterious and used many adverbs, which attracted many readers to her work.",
+      "zh": "她文字的語體神祕，運用許多副詞，吸引許多讀者閱讀她的作品。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Her words, together with her act of bravery, caught the attention of the local publication.",
+      "zh": "她的文字，加上她的勇敢之舉，引起當地刊物的注意。"
+     },
+     {
+      "en": "They offered many different translations of her works, and wrote articles about her heroic act, praising her for her courage and mercy.",
+      "zh": "他們提供她作品的許多不同譯本，並撰寫文章報導她的英勇行為，讚揚她的勇氣與慈悲。"
+     },
+     {
+      "en": "Lily's story touched the hearts of many, and she became a symbol of triumph over adversity.",
+      "zh": "莉莉的故事觸動許多人的心，她成為戰勝逆境的象徵。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Lily's life had taken a different path than she had initially planned.",
+      "zh": "莉莉的人生走上了與最初計畫不同的道路。"
+     },
+     {
+      "en": "Luckily, she found a new purpose, and she became a source of inspiration for those around her.",
+      "zh": "幸運的是，她找到新的目標，成為周圍人們靈感的來源。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "associate",
+    "pos": "adj.",
+    "zh": "夥伴的；共事的；副的；聯合的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 14,
+      "form": "associate",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He is an associate professor at the university.",
+    "example_zh": "他是該大學的副教授。"
+   },
+   {
+    "n": 2,
+    "word": "mutual",
+    "pos": "adj.",
+    "zh": "相互的；共同的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 17,
+      "form": "mutual",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They have a mutual understanding and support each other in their endeavors.",
+    "example_zh": "他們相互理解，在各自的努力中相互支持。"
+   },
+   {
+    "n": 3,
+    "word": "mysterious",
+    "pos": "adj.",
+    "zh": "神祕的；不可思議的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 6,
+      "form": "mysterious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The disappearance of the painting remains mysterious, with no clear explanation.",
+    "example_zh": "這幅畫的失蹤仍然神祕，沒有明確的解釋。"
+   },
+   {
+    "n": 4,
+    "word": "pregnant",
+    "pos": "adj.",
+    "zh": "懷孕的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 3,
+      "form": "pregnant",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She is pregnant and expecting her first child in a few months.",
+    "example_zh": "她懷孕了，幾個月後她將迎來第一個孩子。"
+   },
+   {
+    "n": 5,
+    "word": "psychological",
+    "pos": "adj.",
+    "zh": "心理的；精神的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 5,
+      "form": "psychological",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The psychological impact of the event was significant and required therapy.",
+    "example_zh": "該事件的心理影響很大，需要治療。"
+   },
+   {
+    "n": 6,
+    "word": "tragic",
+    "pos": "adj.",
+    "zh": "悲慘的；不幸的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 4,
+      "form": "tragic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "It was a tragic accident that claimed the lives of several people.",
+    "example_zh": "這是一場悲慘的事故，奪去了數人的生命。"
+   },
+   {
+    "n": 7,
+    "word": "classify",
+    "pos": "v.",
+    "zh": "將……分類",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 9,
+      "form": "classify",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "It is important to classify information properly for easy retrieval.",
+    "example_zh": "將資訊正確分類以便於檢索很重要。"
+   },
+   {
+    "n": 8,
+    "word": "congratulate",
+    "pos": "v.",
+    "zh": "祝賀；恭禧",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 1,
+      "form": "congratulated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "I would like to congratulate you on your well-deserved success.",
+    "example_zh": "我想祝賀你當之無愧的成功。"
+   },
+   {
+    "n": 9,
+    "word": "pace",
+    "pos": "v.",
+    "zh": "踱步於",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 5,
+      "token": 1,
+      "form": "paced",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He paced back and forth in the room.",
+    "example_zh": "他在房間裡來回踱步。"
+   },
+   {
+    "n": 10,
+    "word": "pioneer",
+    "pos": "v.",
+    "zh": "當先驅；成為開拓者",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 5,
+      "form": "pioneering",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She bravely pioneered new ideas and techniques in her field.",
+    "example_zh": "她在她的領域勇敢地開創了新的想法和技術。"
+   },
+   {
+    "n": 11,
+    "word": "namely",
+    "pos": "adv.",
+    "zh": "即；那就是",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 0,
+      "form": "Namely",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Namely, I am referring to the specific incident that occurred last week.",
+    "example_zh": "也就是說，我指的是上週發生的具體事件。"
+   },
+   {
+    "n": 12,
+    "word": "roughly",
+    "pos": "adv.",
+    "zh": "粗糙地；粗暴地；大約",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 4,
+      "form": "roughly",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Roughly speaking, the project is expected to take around six months to complete.",
+    "example_zh": "粗略地說，該專案預計需要大約六個月的時間才能完成。"
+   },
+   {
+    "n": 13,
+    "word": "adverb",
+    "pos": "n.",
+    "zh": "副詞",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 10,
+      "form": "adverbs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The adverb modifies the verb and provides additional information about the action.",
+    "example_zh": "副詞修飾動詞並提供有關動作的附加資訊。"
+   },
+   {
+    "n": 14,
+    "word": "composer",
+    "pos": "n.",
+    "zh": "作曲家",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "composer",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He is a talented composer, known for his beautiful melodies.",
+    "example_zh": "他是一位才華橫溢的作曲家，以優美的旋律著稱。"
+   },
+   {
+    "n": 15,
+    "word": "creativity",
+    "pos": "n.",
+    "zh": "創造力",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 2,
+      "form": "creativity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Creativity is the driving force behind innovative ideas and artistic expression.",
+    "example_zh": "創造力是創新思想和藝術表達背後的驅動力。"
+   },
+   {
+    "n": 16,
+    "word": "diploma",
+    "pos": "n.",
+    "zh": "畢業文憑",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 4,
+      "form": "diploma",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She proudly displayed her diploma on the wall, symbolizing her educational achievement.",
+    "example_zh": "她自豪地在牆上展示她的文憑，象徵著她的教育成就。"
+   },
+   {
+    "n": 17,
+    "word": "district",
+    "pos": "n.",
+    "zh": "地區；區域；地帶",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 19,
+      "form": "district",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They live in the same district and attend the same school.",
+    "example_zh": "他們住在同一個區，上同一所學校。"
+   },
+   {
+    "n": 18,
+    "word": "estimate",
+    "pos": "n.",
+    "zh": "估計；估價",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 4,
+      "form": "estimates",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The estimate for the project cost was higher than expected.",
+    "example_zh": "專案成本的估計高於預期。"
+   },
+   {
+    "n": 19,
+    "word": "exception",
+    "pos": "n.",
+    "zh": "例外",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 3,
+      "form": "exception",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She is an exception to the rule and stands out from the crowd.",
+    "example_zh": "她是規則的例外，在人群中脫穎而出。"
+   },
+   {
+    "n": 20,
+    "word": "expansion",
+    "pos": "n.",
+    "zh": "擴展；擴張",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 2,
+      "form": "expansion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The company announced plans for expansion into new markets.",
+    "example_zh": "該公司宣布了向新市場擴張的計畫。"
+   },
+   {
+    "n": 21,
+    "word": "farewell",
+    "pos": "n.",
+    "zh": "告別；告別辭",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 3,
+      "form": "farewell",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The farewell party was an emotional event as they bid goodbye to their dear friend.",
+    "example_zh": "告別晚會是一場激動人心的活動，因為他們向親愛的朋友道別。"
+   },
+   {
+    "n": 22,
+    "word": "fort",
+    "pos": "n.",
+    "zh": "堡壘；要塞",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 4,
+      "token": 10,
+      "form": "fort",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The fort was strategically built to defend against enemy attacks.",
+    "example_zh": "這座堡壘是為了抵禦敵人的進攻而建造的。"
+   },
+   {
+    "n": 23,
+    "word": "inflation",
+    "pos": "n.",
+    "zh": "通貨膨脹",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 3,
+      "form": "inflation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Inflation has caused prices to rise steadily over the years.",
+    "example_zh": "多年來，通貨膨脹導致價格穩步上漲。"
+   },
+   {
+    "n": 24,
+    "word": "mercy",
+    "pos": "n.",
+    "zh": "慈悲；憐憫；仁慈",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 21,
+      "form": "mercy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They showed mercy and forgave him for his mistakes.",
+    "example_zh": "他們憐憫他，原諒他的錯誤。"
+   },
+   {
+    "n": 25,
+    "word": "pickpocket",
+    "pos": "n.",
+    "zh": "扒手",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 13,
+      "form": "pickpocket",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He was the victim of a pickpocket who stole his wallet in the crowded street.",
+    "example_zh": "他是扒手的受害者，扒手在擁擠的街道上偷了他的錢包。"
+   },
+   {
+    "n": 26,
+    "word": "publication",
+    "pos": "n.",
+    "zh": "出版；發表；宣布",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 14,
+      "form": "publication",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her latest publication received critical acclaim and positive reviews.",
+    "example_zh": "她的最新出版物獲得了一致好評和積極評價。"
+   },
+   {
+    "n": 27,
+    "word": "register",
+    "pos": "n.",
+    "zh": "登記；註冊；語體風格",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 1,
+      "form": "register",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The teacher called the register.",
+    "example_zh": "老師點了名。"
+   },
+   {
+    "n": 28,
+    "word": "translation",
+    "pos": "n.",
+    "zh": "譯文；譯本",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 4,
+      "form": "translations",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The translation of the book was accurate and captured the essence of the original text.",
+    "example_zh": "這本書的翻譯準確無誤，抓住了原文的精髓。"
+   },
+   {
+    "n": 29,
+    "word": "triumph",
+    "pos": "n.",
+    "zh": "勝利",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 13,
+      "form": "triumph",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "It was a great triumph for the team, winning the championship after years of hard work.",
+    "example_zh": "這對球隊來說是一次偉大的勝利，經過多年的努力贏得了冠軍。"
+   }
+  ]
+ }
+}

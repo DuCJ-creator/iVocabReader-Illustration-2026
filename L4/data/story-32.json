@@ -1,0 +1,598 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 32,
+  "code": "L4U32",
+  "title_en": "From Porter to Renowned Artist",
+  "title_zh": "從搬運工到知名藝術家",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "John was a porter.",
+      "zh": "約翰是一名搬運工。"
+     },
+     {
+      "en": "Although he was loyal and hardworking, he was still leading a sorrowful life where he had to chose to be economical rather than using his money to enjoy the good things life can offer.",
+      "zh": "雖然他忠誠又勤奮，卻仍過著悲傷的生活，不得不選擇節儉，而不能把錢花在享受生活所能提供的美好事物上。"
+     },
+     {
+      "en": "He carried heavy loads for the villagers and never complained, but the villagers were ignorant of his existence, sometimes even showing offense when John spoke to them directly, which made him doubt himself.",
+      "zh": "他為村民搬運沉重的貨物，從不抱怨，但村民卻對他的存在視而不見，有時約翰直接跟他們說話時，他們甚至表現出被冒犯的樣子，這讓他開始懷疑自己。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, the village council announced that they would be organizing a gallery showcasing the tremendous landscape of their village.",
+      "zh": "有一天，村議會宣布將舉辦一場藝廊展覽，展示他們村莊壯麗的風景。"
+     },
+     {
+      "en": "The gallery would be filled with paintings and sculptures depicting the beauty of nature.",
+      "zh": "藝廊裡將擺滿描繪大自然之美的畫作和雕塑。"
+     },
+     {
+      "en": "John, knowing his village so well and always having a passion about art, decided to clarify his self-doubts by attending the gallery.",
+      "zh": "約翰非常了解自己的村莊，也一直對藝術充滿熱情，決定去參觀藝廊，釐清對自己的懷疑。"
+     },
+     {
+      "en": "He made up his mind so firmly that he would go to the gallery that nothing could sway his decision.",
+      "zh": "他下定決心一定要去藝廊，堅定得沒有任何事能動搖他的決定。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As John entered the gallery, his eyes widened with awe.",
+      "zh": "約翰走進藝廊時，眼睛因敬畏而睜大。"
+     },
+     {
+      "en": "The paintings were so vibrant and full of life.",
+      "zh": "那些畫作如此鮮活，充滿生命力。"
+     },
+     {
+      "en": "He stood there, quaking with emotion.",
+      "zh": "他站在那裡，因激動而顫抖。"
+     },
+     {
+      "en": "The colors were so spicy and lively that he was itching to try painting himself.",
+      "zh": "那些色彩如此鮮明生動，讓他心癢難耐，想自己試著畫畫。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Inspired by the gallery, John decided to retreat from his porter duties and voyage to the world of artistry.",
+      "zh": "受到藝廊的啟發，約翰決定放下搬運工的工作，航向藝術的世界。"
+     },
+     {
+      "en": "He purchased some paint and brushes and began his pursuit of art.",
+      "zh": "他買了一些顏料和畫筆，開始追求藝術。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Days turned into months, and John's artwork improved significantly.",
+      "zh": "日子變成幾個月，約翰的作品有了顯著進步。"
+     },
+     {
+      "en": "His paintings became explosive with colors, showing intensity of emotion through shapes, tones, and shades.",
+      "zh": "他的畫作色彩奔放，透過形狀、色調和陰影展現情感的強度。"
+     },
+     {
+      "en": "The villagers were amazed by his talent and started encouraging him to paint their landscapes.",
+      "zh": "村民對他的天分感到驚嘆，開始鼓勵他畫他們的風景。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Months turned into years; John's passion and talent in art paid off.",
+      "zh": "幾個月變成幾年，約翰對藝術的熱情和天分得到了回報。"
+     },
+     {
+      "en": "He became a renowned figure in the art world.",
+      "zh": "他成為藝術界的知名人物。"
+     },
+     {
+      "en": "Just like a sportsman in the field of sports, he was dedicated and practiced daily.",
+      "zh": "就像運動場上的運動員一樣，他全心投入，每天練習。"
+     },
+     {
+      "en": "His sorrowful days as a porter were long gone.",
+      "zh": "他當搬運工的悲傷日子早已遠去。"
+     },
+     {
+      "en": "His art not only brought him considerable wealth (even enough for him to afford a helicopter) but also helped raise awareness about pollution and the importance of preserving nature, which was a true testament to the power of pursuing one's dreams.",
+      "zh": "他的藝術不僅為他帶來可觀的財富（甚至足以讓他買得起一架直昇機），還幫助人們提高對污染的意識，以及保護大自然的重要性，這真正證明了追求夢想的力量。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "economical",
+    "pos": "adj.",
+    "zh": "經濟的；節約的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 20,
+      "form": "economical",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Buying energy-efficient appliances can lead to more economical energy consumption.",
+    "example_zh": "購買節能電器可以帶來更經濟的能源消耗。"
+   },
+   {
+    "n": 2,
+    "word": "ignorant",
+    "pos": "adj.",
+    "zh": "無知的；不學無術的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 14,
+      "form": "ignorant",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was ignorant of the facts and made false assumptions.",
+    "example_zh": "他不了解事實，做出錯誤的假設。"
+   },
+   {
+    "n": 3,
+    "word": "loyal",
+    "pos": "adj.",
+    "zh": "忠誠的；忠心的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "loyal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The loyal dog stayed by his owner's side through thick and thin.",
+    "example_zh": "忠誠的狗，風雨同舟，始終陪伴在主人身邊。"
+   },
+   {
+    "n": 4,
+    "word": "sorrowful",
+    "pos": "adj.",
+    "zh": "悲傷的；令人傷心的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 11,
+      "form": "sorrowful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She had a sorrowful expression on her face after hearing the bad news.",
+    "example_zh": "聽到這個噩耗後，她的臉上露出悲傷的表情。"
+   },
+   {
+    "n": 5,
+    "word": "spicy",
+    "pos": "adj.",
+    "zh": "辛辣的；痛快的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 4,
+      "form": "spicy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The spicy food made his taste buds tingle.",
+    "example_zh": "辛辣的食物讓他的味蕾發麻。"
+   },
+   {
+    "n": 6,
+    "word": "tremendous",
+    "pos": "adj.",
+    "zh": "巨大的；極度的；驚人的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 15,
+      "form": "tremendous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The team's performance was tremendous, winning by a large margin.",
+    "example_zh": "球隊的表現非常出色，大比分獲勝。"
+   },
+   {
+    "n": 7,
+    "word": "clarify",
+    "pos": "v.",
+    "zh": "澄清；闡明",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 15,
+      "form": "clarify",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Could you please clarify what you meant by that statement?",
+    "example_zh": "你能澄清一下你所說的是什麼意思嗎？"
+   },
+   {
+    "n": 8,
+    "word": "itch",
+    "pos": "v.",
+    "zh": "發癢",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 10,
+      "form": "itching",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "This sweater really itches.",
+    "example_zh": "這件毛衣很刺癢。"
+   },
+   {
+    "n": 9,
+    "word": "quake",
+    "pos": "v.",
+    "zh": "顫抖；震動；搖晃",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 3,
+      "form": "quaking",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The earthquake caused buildings to quake and people to panic.",
+    "example_zh": "地震導致建築物搖晃，人們感到恐慌。"
+   },
+   {
+    "n": 10,
+    "word": "retreat",
+    "pos": "v.",
+    "zh": "撤退；退卻",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 7,
+      "form": "retreat",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to retreat and find a safer location.",
+    "example_zh": "他們決定撤退，找一個更安全的地方。"
+   },
+   {
+    "n": 11,
+    "word": "voyage",
+    "pos": "v.",
+    "zh": "航行；旅行",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 13,
+      "form": "voyage",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The explorers voyaged across the vast ocean in search of new lands.",
+    "example_zh": "探險家們跨越浩瀚的海洋，尋找新的陸地。"
+   },
+   {
+    "n": 12,
+    "word": "council",
+    "pos": "n.",
+    "zh": "委員會；理事會；議會",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 4,
+      "form": "council",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The council members gathered to discuss important matters of the community.",
+    "example_zh": "理事會成員聚集在一起討論社區的重要事項。"
+   },
+   {
+    "n": 13,
+    "word": "explosive",
+    "pos": "n.",
+    "zh": "爆炸物；炸藥",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "explosive",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The bomb was packed with several pounds of high explosive.",
+    "example_zh": "炸彈內裝有數磅的烈性炸藥。"
+   },
+   {
+    "n": 14,
+    "word": "gallery",
+    "pos": "n.",
+    "zh": "畫廊；美術館",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 12,
+      "form": "gallery",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The art gallery exhibited stunning paintings and sculptures.",
+    "example_zh": "藝術畫廊展出了令人驚嘆的繪畫和雕塑。"
+   },
+   {
+    "n": 15,
+    "word": "helicopter",
+    "pos": "n.",
+    "zh": "直昇機",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 4,
+      "token": 15,
+      "form": "helicopter",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The helicopter hovered above the ground, ready for takeoff.",
+    "example_zh": "直昇機懸停在地面上空，準備起飛。"
+   },
+   {
+    "n": 16,
+    "word": "intensity",
+    "pos": "n.",
+    "zh": "強度；極度",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 7,
+      "form": "intensity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The intensity of the storm was felt through strong winds and heavy rain.",
+    "example_zh": "透過強風和大雨可以感受到風暴的強度。"
+   },
+   {
+    "n": 17,
+    "word": "landscape",
+    "pos": "n.",
+    "zh": "風景；景色",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 16,
+      "form": "landscape",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The landscape was filled with lush green fields and towering mountains.",
+    "example_zh": "風景充滿了鬱鬱蔥蔥的綠色田野和高聳的山脈。"
+   },
+   {
+    "n": 18,
+    "word": "offense",
+    "pos": "n.",
+    "zh": "進攻；攻擊；冒犯；觸怒",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 21,
+      "form": "offense",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His insensitive remark caused offense among his colleagues.",
+    "example_zh": "他遲鈍的言論冒犯了同事們。"
+   },
+   {
+    "n": 19,
+    "word": "pollution",
+    "pos": "n.",
+    "zh": "污染",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 4,
+      "token": 22,
+      "form": "pollution",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Environmental measures were taken to reduce pollution in the city.",
+    "example_zh": "採取了環境措施來減少城市的污染。"
+   },
+   {
+    "n": 20,
+    "word": "porter",
+    "pos": "n.",
+    "zh": "搬運工人；腳夫",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "porter",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The porter helped carry their luggage to the hotel room.",
+    "example_zh": "行李員幫忙把行李搬到飯店房間。"
+   },
+   {
+    "n": 21,
+    "word": "pursuit",
+    "pos": "n.",
+    "zh": "追蹤；追擊",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 9,
+      "form": "pursuit",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She was in pursuit of her dreams and never gave up.",
+    "example_zh": "她一直在追求自己的夢想，從未放棄。"
+   },
+   {
+    "n": 22,
+    "word": "sportsman",
+    "pos": "n.",
+    "zh": "運動家；願意冒險的人",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 3,
+      "form": "sportsman",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He was a skilled sportsman, excelling in various athletic competitions.",
+    "example_zh": "他是一位技術嫻熟的運動員，在各種體育比賽中表現出色。"
+   },
+   {
+    "n": 23,
+    "word": "sway",
+    "pos": "n.",
+    "zh": "搖動；搖擺；影響",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 17,
+      "form": "sway",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The sway of the trees in the breeze created a calming effect.",
+    "example_zh": "樹木在微風中搖曳，營造出一種平靜的效果。"
+   }
+  ]
+ }
+}

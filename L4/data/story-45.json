@@ -1,0 +1,753 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 45,
+  "code": "L4U45",
+  "title_en": "The Athletic Championship",
+  "title_zh": "運動錦標賽",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "The Athletic Championship was both a contest and a memorial event for all past participants.",
+      "zh": "運動錦標賽既是一場競賽，也是紀念所有過去參賽者的活動。"
+     },
+     {
+      "en": "The current competitors were highly skilled and demonstrated their athletic abilities throughout the tournament.",
+      "zh": "目前的參賽者技術高超，在整個錦標賽中展現了運動能力。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "The athletes, being grouped and coded, were ready to compete.",
+      "zh": "運動員們被分組和編碼，準備競賽。"
+     },
+     {
+      "en": "Each team emphasized fair play and respect for the opponents.",
+      "zh": "每支隊伍都強調公平競賽和尊重對手。"
+     },
+     {
+      "en": "A sense of tension filled the atmosphere as everyone eagerly sought to showcase their skills and triumph over their opponents.",
+      "zh": "當每個人都渴望展現技巧、戰勝對手時，空氣中充滿緊張感。"
+     },
+     {
+      "en": "There was also a sense of romance in the atmosphere as the past participants remembered their days of competition.",
+      "zh": "空氣中也有一種浪漫感，因為過去的參賽者回憶起他們競賽的日子。"
+     },
+     {
+      "en": "Jealousy and misfortune had no place in this competition.The participants embodied the true spirit of sportsmanship.",
+      "zh": "嫉妒和不幸在這場比賽中沒有立足之地。參賽者體現了真正的運動家精神。"
+     },
+     {
+      "en": "The crowd cheered and applauded, showing their appreciation for the exceptional performance.",
+      "zh": "群眾歡呼鼓掌，表達對卓越表現的讚賞。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "The combination of physical strength and mental agility was constant throughout the championship.",
+      "zh": "體力與心智敏捷的結合，貫穿整個錦標賽始終如一。"
+     },
+     {
+      "en": "The athletes pushed themselves to the limit and put on a spectacular show that one would be likely to forget.",
+      "zh": "運動員們把自己推向極限，呈現了一場精彩的表演，讓人很可能會忘記。"
+     },
+     {
+      "en": "In the minds of the audience members this competition was like dye spreading through fabric, leaving a lasting impression.",
+      "zh": "在觀眾心中，這場比賽就像染料在布料中擴散，留下持久的印象。"
+     },
+     {
+      "en": "In the final round, one team managed to overtake their competitors and won the game.",
+      "zh": "在最後一輪，一支隊伍成功超越對手，贏得了比賽。"
+     },
+     {
+      "en": "Excited, all the team members gathered like a herd and used hoses to spray water on each other.",
+      "zh": "興奮的隊員們像一群牲畜般聚集在一起，用水管互相噴水。"
+     },
+     {
+      "en": "The cold water was a relief for the athletes competing in the hot and sticky humidity.",
+      "zh": "在炎熱黏膩的濕氣中競賽的運動員來說，冷水是一種解脫。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Following the competition was an experience-sharing event.",
+      "zh": "比賽之後是一場經驗分享活動。"
+     },
+     {
+      "en": "The participants were asked to give an oral presentation to express their thoughts regarding the competition, around a fireplace.",
+      "zh": "參賽者被要求圍著壁爐做口頭報告，表達他們對比賽的想法。"
+     },
+     {
+      "en": "Each was given about five minutes, with a 5-minute timer to alert them when their time ran out.",
+      "zh": "每個人大約有五分鐘，並有一個五分鐘計時器，在時間用完時提醒他們。"
+     },
+     {
+      "en": "They were allowed to speak the whole five minutes without any interruption.",
+      "zh": "他們可以不受任何打擾地說滿整整五分鐘。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Some participants focused on how sports impacted society.",
+      "zh": "一些參賽者聚焦於運動如何影響社會。"
+     },
+     {
+      "en": "Their speeches were logical and philosophical, with the use of many rhetorical devices.",
+      "zh": "他們的演講合乎邏輯且富有哲理，運用了許多修辭手法。"
+     },
+     {
+      "en": "One participant, just like a technician in language, impressed the audience by comparing the championship to the voyage of a refugees seeking refuge (victory).",
+      "zh": "一位參賽者就像語言的技師，把錦標賽比作難民尋求庇護（勝利）的航程，令觀眾印象深刻。"
+     },
+     {
+      "en": "In his speech he kept repeating the same consonant to add emphasis to his speech.",
+      "zh": "他在演講中不斷重複同一個子音，為演講增添強調效果。"
+     },
+     {
+      "en": "Moreover, he quoted several scriptural proverbs and even some terms from physics to support his point, leaving some of his teammates confused, and thinking he was talking nonsense.",
+      "zh": "此外，他引用了幾句經文諺語，甚至一些物理術語來支持自己的觀點，讓一些隊友感到困惑，覺得他在胡說八道。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "The Athletic Championship was not just about physical prowess.",
+      "zh": "運動錦標賽不只是體能的展現。"
+     },
+     {
+      "en": "It was a celebration of sports, the philosophical lessons learned, and the triumph over adversity.",
+      "zh": "它是運動的慶典、所學到的哲學課題，以及戰勝逆境的勝利。"
+     },
+     {
+      "en": "The competitors showcased their dedication and determination, inspiring others to pursue their dreams.",
+      "zh": "參賽者展現了投入與決心，激勵他人追求夢想。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "athletic",
+    "pos": "adj.",
+    "zh": "運動的；體育的；行動敏捷的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 1,
+      "form": "Athletic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was a talented and athletic player on the basketball team.",
+    "example_zh": "他是籃球隊中一位才華洋溢、運動能力強的球員。"
+   },
+   {
+    "n": 2,
+    "word": "logical",
+    "pos": "adj.",
+    "zh": "合邏輯的；合理的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "logical",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "His argument was logical and well-reasoned.",
+    "example_zh": "他的論點合乎邏輯，理由充分。"
+   },
+   {
+    "n": 3,
+    "word": "memorial",
+    "pos": "adj.",
+    "zh": "追悼的；記憶的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "memorial",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The memorial service will be held at a local church.",
+    "example_zh": "追悼會將在當地教堂舉行。"
+   },
+   {
+    "n": 4,
+    "word": "oral",
+    "pos": "adj.",
+    "zh": "口頭的；口述的；口部的；口試",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 7,
+      "form": "oral",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She gave an engaging and informative oral presentation.",
+    "example_zh": "她進行了引人入勝且資訊豐富的口頭報告。"
+   },
+   {
+    "n": 5,
+    "word": "philosophical",
+    "pos": "adj.",
+    "zh": "哲學的",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 5,
+      "form": "philosophical",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The philosophical debate lasted for hours.",
+    "example_zh": "哲學辯論持續了幾個小時。"
+   },
+   {
+    "n": 6,
+    "word": "alert",
+    "pos": "v.",
+    "zh": "向……報警；使警覺",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 11,
+      "form": "alert",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Alerted by a noise downstairs, he sat up and turned on the light.",
+    "example_zh": "聽到樓下有響動，他坐了起來，打開了燈。"
+   },
+   {
+    "n": 7,
+    "word": "assume",
+    "pos": "v.",
+    "zh": "假定",
+    "marks": [],
+    "example_en": "Let's assume that the plan will be successful.",
+    "example_zh": "讓我們假設該計畫會成功。"
+   },
+   {
+    "n": 8,
+    "word": "code",
+    "pos": "v.",
+    "zh": "為……編碼",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 5,
+      "form": "coded",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The software developer spent hours coding, meticulously writing and testing lines of programming instructions.",
+    "example_zh": "軟體開發人員花費數小時進行編碼，精心編寫和測試程式指令行。"
+   },
+   {
+    "n": 9,
+    "word": "impact",
+    "pos": "v.",
+    "zh": "對……有影響",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 6,
+      "form": "impacted",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Her father's death impacted greatly on her childhood years.",
+    "example_zh": "父親的去世對她的童年影響很大。"
+   },
+   {
+    "n": 10,
+    "word": "overtake",
+    "pos": "v.",
+    "zh": "追上；趕上；超過",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 8,
+      "form": "overtake",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The runner managed to overtake his competitors and win the race.",
+    "example_zh": "賽跑者設法超越了他的競爭對手並贏得了比賽。"
+   },
+   {
+    "n": 11,
+    "word": "triumph",
+    "pos": "v.",
+    "zh": "獲得勝利",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 16,
+      "form": "triumph",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Against all odds, she triumphed over adversity, overcoming obstacles and achieving success in her pursuit of her goals.",
+    "example_zh": "面對一切困難，她戰勝了逆境，克服了困難，在追求目標的過程中取得了成功。"
+   },
+   {
+    "n": 12,
+    "word": "moreover",
+    "pos": "adv.",
+    "zh": "並且；加之；此外",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 0,
+      "form": "Moreover",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Moreover, the new system will improve efficiency.",
+    "example_zh": "此外，新系統將提高效率。"
+   },
+   {
+    "n": 13,
+    "word": "appreciation",
+    "pos": "n.",
+    "zh": "欣賞；鑑賞；賞識",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 5,
+      "token": 7,
+      "form": "appreciation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He expressed his appreciation for their hard work.",
+    "example_zh": "他對他們的辛勤工作表示讚賞。"
+   },
+   {
+    "n": 14,
+    "word": "combination",
+    "pos": "n.",
+    "zh": "組合",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 1,
+      "form": "combination",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The combination of flavors in the dish was delicious.",
+    "example_zh": "這道菜的口味組合很美味。"
+   },
+   {
+    "n": 15,
+    "word": "consonant",
+    "pos": "n.",
+    "zh": "子音",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 8,
+      "form": "consonant",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The word “cat“starts with the consonant sound /k/. “cat”",
+    "example_zh": "「cat」這個詞以子音 /k/ 開頭。"
+   },
+   {
+    "n": 16,
+    "word": "dye",
+    "pos": "n.",
+    "zh": "染料；染色",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 11,
+      "form": "dye",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The hair dye she used gave her a vibrant and eye-catching new look.",
+    "example_zh": "她使用的染髮劑給她帶來了充滿活力、引人注目的新面貌。"
+   },
+   {
+    "n": 17,
+    "word": "fireplace",
+    "pos": "n.",
+    "zh": "壁爐",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 18,
+      "form": "fireplace",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They gathered around the fireplace to keep warm.",
+    "example_zh": "他們聚集在壁爐旁取暖。"
+   },
+   {
+    "n": 18,
+    "word": "herd",
+    "pos": "n.",
+    "zh": "畜群；牧群",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 8,
+      "form": "herd",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The herd of cattle grazed peacefully in the field.",
+    "example_zh": "牛群在田野裡安靜地吃草。"
+   },
+   {
+    "n": 19,
+    "word": "hose",
+    "pos": "n.",
+    "zh": "軟管；長統襪；短統襪",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 11,
+      "form": "hoses",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He used a hose to water the plants in the garden.",
+    "example_zh": "他用軟管給花園裡的植物澆水。"
+   },
+   {
+    "n": 20,
+    "word": "humidity",
+    "pos": "n.",
+    "zh": "濕氣；濕度",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 5,
+      "token": 15,
+      "form": "humidity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The humidity was high, making the air feel heavy.",
+    "example_zh": "濕度很大，讓人感覺空氣很沉重。"
+   },
+   {
+    "n": 21,
+    "word": "interruption",
+    "pos": "n.",
+    "zh": "中止；干擾",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 11,
+      "form": "interruption",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The unexpected interruption disrupted the flow of the conversation.",
+    "example_zh": "突如其來的干擾打斷了談話的進行。"
+   },
+   {
+    "n": 22,
+    "word": "jealousy",
+    "pos": "n.",
+    "zh": "妒忌；猜忌",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 0,
+      "form": "Jealousy",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Her success sparked jealousy among her peers.",
+    "example_zh": "她的成功引起了同齡人的嫉妒。"
+   },
+   {
+    "n": 23,
+    "word": "misfortune",
+    "pos": "n.",
+    "zh": "不幸；惡運",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 4,
+      "token": 2,
+      "form": "misfortune",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He experienced a stroke of misfortune when he lost his wallet.",
+    "example_zh": "當他丟了錢包時，他經歷了一場不幸。"
+   },
+   {
+    "n": 24,
+    "word": "nonsense",
+    "pos": "n.",
+    "zh": "胡說；胡鬧",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 27,
+      "form": "nonsense",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "You're talking nonsense !",
+    "example_zh": "你在胡說八道！"
+   },
+   {
+    "n": 25,
+    "word": "physics",
+    "pos": "n.",
+    "zh": "物理",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 11,
+      "form": "physics",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He studied physics at university.",
+    "example_zh": "他在大學學習物理。"
+   },
+   {
+    "n": 26,
+    "word": "proverb",
+    "pos": "n.",
+    "zh": "諺語；俗語",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 4,
+      "token": 5,
+      "form": "proverbs",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The proverb “Actions speak louder than words“ holds true.",
+    "example_zh": "諺語「行動勝於雄辯」是正確的。"
+   },
+   {
+    "n": 27,
+    "word": "refugee",
+    "pos": "n.",
+    "zh": "難民；流亡者",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 20,
+      "form": "refugees",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The country provided refuge for the refugees fleeing the war.",
+    "example_zh": "該國為逃離戰爭的難民提供了避難所。"
+   },
+   {
+    "n": 28,
+    "word": "romance",
+    "pos": "n.",
+    "zh": "戀愛；風流韻事；愛情小說",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 6,
+      "form": "romance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They had a whirlwind romance and got married quickly.",
+    "example_zh": "他們有一段旋風式的浪漫，很快就結婚了。"
+   },
+   {
+    "n": 29,
+    "word": "technician",
+    "pos": "n.",
+    "zh": "技術人員；技師",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 5,
+      "form": "technician",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The technician fixed the computer in no time.",
+    "example_zh": "技術人員很快就修好了電腦。"
+   },
+   {
+    "n": 30,
+    "word": "tension",
+    "pos": "n.",
+    "zh": "緊張；張力",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 3,
+      "form": "tension",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "There was a sense of tension in the room before the exam.",
+    "example_zh": "考試前的房間裡有一種緊張的感覺。"
+   },
+   {
+    "n": 31,
+    "word": "voyage",
+    "pos": "n.",
+    "zh": "乘船旅遊；空中旅行",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 17,
+      "form": "voyage",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They embarked on a long voyage to explore new lands.",
+    "example_zh": "他們踏上了探索新大陸的遠航。"
+   }
+  ]
+ }
+}

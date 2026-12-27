@@ -1,0 +1,566 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 31,
+  "code": "L4U31",
+  "title_en": "Uncovering the Secrets",
+  "title_zh": "揭開祕密",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Once upon a time, in a rural village, there stood an old house.",
+      "zh": "從前，在一個鄉村裡，矗立著一棟老房子。"
+     },
+     {
+      "en": "The villagers always found it suspicious and would often make up ghost stories about the secrets hidden within its concrete walls.",
+      "zh": "村民們總覺得它很可疑，常常編造鬼故事，講述藏在它混凝土牆內的祕密。"
+     },
+     {
+      "en": "However, no one would dare to ever set foot inside, for the house was known to feast on the souls of those who dared to enter.",
+      "zh": "然而，沒有人敢踏進去，因為據說這棟房子會吞噬那些敢進去的人的靈魂。"
+     },
+     {
+      "en": "For a long time, the house remained empty and messy, yet highly defensible against intruders.",
+      "zh": "很長一段時間，這棟房子一直空著、亂糟糟的，卻又非常能抵禦入侵者。"
+     },
+     {
+      "en": "There was even a warning sign put in front of the gates that cued people to the danger of the home by reading, “BEWARE HAUNTED HOUSE.",
+      "zh": "大門前甚至立了一塊警告牌，提醒人們這棟房子的危險，上面寫著：「小心鬧鬼的房子。"
+     },
+     {
+      "en": "LEAVE NOW OR LOOSE YOUR SOUL!”",
+      "zh": "現在離開，否則失去你的靈魂！」"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Nowadays, with more and more people moving to the countryside for the simplicity of a rural life, the popularity of the haunted home increased and the villager’s curiosity about what was inside that concrete structure was stronger than ever.",
+      "zh": "如今，越來越多人搬到鄉下追求鄉村生活的簡樸，這棟鬧鬼房子的名氣越來越大，村民對那棟混凝土建築裡有什麼的好奇心也比以往更強烈。"
+     },
+     {
+      "en": "With the composition of trust and cooperation, along with the false assurance of safety, some villagers then decided to venture into the house.",
+      "zh": "憑著彼此的信任與合作，再加上虛假的安全保證，一些村民決定冒險進入這棟房子。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Although they damned the moment they ever set foot inside, they continued their investigation, which led them to a hidden basement.",
+      "zh": "雖然他們咒罵自己踏進來的那一刻，卻還是繼續調查，結果發現了一間隱藏的地下室。"
+     },
+     {
+      "en": "In the basement they found a deformed cube sitting on a round wooden table.",
+      "zh": "在地下室裡，他們發現一張圓形木桌上放著一個變形的立方體。"
+     },
+     {
+      "en": "Little did they know, a curse was placed on the cube that haunted the minds of all those who laid eyes upon it.",
+      "zh": "他們不知道，立方體上被下了一道詛咒，會纏繞所有看見它的人的心智。"
+     },
+     {
+      "en": "The weight of depression seemed to fill the air, suffocating their hopes and dreams, but no one gave up.",
+      "zh": "沉重的沮喪感彷彿充滿空氣，扼殺了他們的希望與夢想，但沒有人放棄。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "The further investigation into the house led them to a room filled with messy papers and scattered drawings.",
+      "zh": "對這棟房子的進一步調查，讓他們來到一間堆滿凌亂紙張和散落圖畫的房間。"
+     },
+     {
+      "en": "To their great confusion and unease, the nouns of all the papers were strangely addressed in plural form.",
+      "zh": "令他們大惑不解又不安的是，所有紙張上的名詞都奇怪地以複數形式稱呼。"
+     },
+     {
+      "en": "They also found papers which showed the construction plans and distribution record of ancient engineering marvels such as the Egyption pyramids, the Roman Colosseum, and the Greek Parthenon.",
+      "zh": "他們還發現一些紙張，上面顯示埃及金字塔、羅馬競技場和希臘帕德嫩神廟等古代工程奇蹟的建造計畫與分布紀錄。"
+     },
+     {
+      "en": "Who had written up these designs?",
+      "zh": "這些設計是誰寫的？"
+     },
+     {
+      "en": "Was it a magical being in charge of all those ancient engineering wonders?",
+      "zh": "難道是一位掌管所有那些古代工程奇蹟的魔法存在？"
+     },
+     {
+      "en": "They couldn't help but be amazed at such findings in a place that held so much terror.",
+      "zh": "在一個如此充滿恐懼的地方有這樣的發現，他們忍不住驚嘆。"
+     },
+     {
+      "en": "They realized that their previous slight against the old house was wrong.",
+      "zh": "他們意識到，先前對這棟老房子的輕蔑是錯的。"
+     },
+     {
+      "en": "Relaxing giggles filled the air as there was a reduction in the darkness that had been looming over them during the investigation, bringing a glimmer of hope to their hearts.",
+      "zh": "輕鬆的咯咯笑聲充滿空氣，因為調查期間籠罩著他們的黑暗減弱了，為他們的心帶來一絲希望。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "concrete",
+    "pos": "adj.",
+    "zh": "具體的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 19,
+      "form": "concrete",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "It is easier to think in concrete terms rather than in the abstract.",
+    "example_zh": "用具體的方式思考比用抽象的方式思考更容易。"
+   },
+   {
+    "n": 2,
+    "word": "defensible",
+    "pos": "adj.",
+    "zh": "可防禦的；可辯護的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 12,
+      "form": "defensible",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The defendant's lawyer presented a defensible argument in court.",
+    "example_zh": "被告的律師在法庭上提出了站得住腳的論據。"
+   },
+   {
+    "n": 3,
+    "word": "messy",
+    "pos": "adj.",
+    "zh": "混亂的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 9,
+      "form": "messy",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The room was messy with clothes and papers strewn all over the floor.",
+    "example_zh": "房間裡亂糟糟的，衣服和文件散落一地。"
+   },
+   {
+    "n": 4,
+    "word": "rural",
+    "pos": "adj.",
+    "zh": "農村的；田園的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 6,
+      "form": "rural",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "They lived in a rural area surrounded by vast fields and farms.",
+    "example_zh": "他們住在被廣闊的田野和農場包圍的農村地區。"
+   },
+   {
+    "n": 5,
+    "word": "suspicious",
+    "pos": "adj.",
+    "zh": "猜疑的；疑心的；多疑的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 5,
+      "form": "suspicious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Her suspicious behavior raised concerns among her colleagues.",
+    "example_zh": "她的可疑行為引起了同事們的關注。"
+   },
+   {
+    "n": 6,
+    "word": "cue",
+    "pos": "v.",
+    "zh": "給...暗示",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 4,
+      "token": 13,
+      "form": "cued",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Can you cue me when you want me to begin speaking?",
+    "example_zh": "要我開始說話時，你可以提示我一下嗎？"
+   },
+   {
+    "n": 7,
+    "word": "damn",
+    "pos": "v.",
+    "zh": "罵……該死；咒罵",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 2,
+      "form": "damned",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Damn it!” he exclaimed in frustration. “",
+    "example_zh": "「該死的！」他沮喪地叫道。"
+   },
+   {
+    "n": 8,
+    "word": "feast",
+    "pos": "v.",
+    "zh": "盛宴款待",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 16,
+      "form": "feast",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The family gathered around the table to feast on a bountiful Thanksgiving dinner.",
+    "example_zh": "一家人圍坐在餐桌旁，享用豐盛的感恩節大餐。"
+   },
+   {
+    "n": 9,
+    "word": "nowadays",
+    "pos": "adv.",
+    "zh": "現今；時下",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 0,
+      "form": "Nowadays",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Nowadays, people rely heavily on technology for communication and daily tasks.",
+    "example_zh": "如今，人們嚴重依賴技術進行交流和日常工作。"
+   },
+   {
+    "n": 10,
+    "word": "assurance",
+    "pos": "n.",
+    "zh": "保證",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 11,
+      "form": "assurance",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She provided assurance that everything would be taken care of.",
+    "example_zh": "她保證一切都會得到妥善處理。"
+   },
+   {
+    "n": 11,
+    "word": "composition",
+    "pos": "n.",
+    "zh": "寫作；作曲；作品；作文",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 2,
+      "form": "composition",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The composition of the painting was a blend of vibrant colors and intricate details.",
+    "example_zh": "這幅畫的構圖融合了鮮豔的色彩和複雜的細節。"
+   },
+   {
+    "n": 12,
+    "word": "cooperation",
+    "pos": "n.",
+    "zh": "合作；協力",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 6,
+      "form": "cooperation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The success of the project relied on the cooperation of all team members.",
+    "example_zh": "專案的成功有賴於所有團隊成員的通力合作。"
+   },
+   {
+    "n": 13,
+    "word": "cube",
+    "pos": "n.",
+    "zh": "立方體；立方",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 7,
+      "form": "cube",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He solved the Rubik's Cube puzzle in record time.",
+    "example_zh": "他以創紀錄的時間解決了魔術方塊難題。"
+   },
+   {
+    "n": 14,
+    "word": "curse",
+    "pos": "n.",
+    "zh": "咒語；詛咒",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 5,
+      "form": "curse",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He muttered a curse at the other driver.",
+    "example_zh": "他低聲咒罵另一個司機。"
+   },
+   {
+    "n": 15,
+    "word": "depression",
+    "pos": "n.",
+    "zh": "沮喪；意氣消沈",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 3,
+      "form": "depression",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She sought professional help for her depression and received treatment.",
+    "example_zh": "她為自己的憂鬱症尋求專業幫助並接受了治療。"
+   },
+   {
+    "n": 16,
+    "word": "distribution",
+    "pos": "n.",
+    "zh": "分發；分配",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 10,
+      "form": "distribution",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The distribution of the products was carefully planned to reach a wide audience.",
+    "example_zh": "產品的分發經過精心策劃，以覆蓋廣泛的受眾。"
+   },
+   {
+    "n": 17,
+    "word": "engineering",
+    "pos": "n.",
+    "zh": "工程；工程學",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 14,
+      "form": "engineering",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He pursued a career in engineering, designing innovative solutions.",
+    "example_zh": "他從事工程事業，設計創新解決方案。"
+   },
+   {
+    "n": 18,
+    "word": "giggle",
+    "pos": "n.",
+    "zh": "咯咯地笑；傻笑",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 7,
+      "token": 1,
+      "form": "giggles",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She gave a nervous giggle.",
+    "example_zh": "她緊張地咯咯傻笑。"
+   },
+   {
+    "n": 19,
+    "word": "investigation",
+    "pos": "n.",
+    "zh": "調查",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 13,
+      "form": "investigation",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The detective conducted a thorough investigation to solve the crime.",
+    "example_zh": "偵探進行了徹底的調查以破案。"
+   },
+   {
+    "n": 20,
+    "word": "plural",
+    "pos": "n.",
+    "zh": "複數",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 16,
+      "form": "plural",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Apples is the plural of “apple“.“Apples”",
+    "example_zh": "「Apples」是「apple」的複數形式。"
+   },
+   {
+    "n": 21,
+    "word": "reduction",
+    "pos": "n.",
+    "zh": "減少；削減",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 7,
+      "token": 9,
+      "form": "reduction",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They implemented cost reduction strategies to improve profitability.",
+    "example_zh": "他們實施了降低成本的策略以提高盈利能力。"
+   },
+   {
+    "n": 22,
+    "word": "slight",
+    "pos": "n.",
+    "zh": "輕蔑；怠慢",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 6,
+      "token": 5,
+      "form": "slight",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "John took her comment as a slight on his abilities as a manager.",
+    "example_zh": "約翰認為她的評論是對他作為經理的能力的蔑視。"
+   }
+  ]
+ }
+}

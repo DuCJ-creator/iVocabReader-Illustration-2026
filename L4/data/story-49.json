@@ -1,0 +1,519 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 49,
+  "code": "L4U49",
+  "title_en": "Emma's Journey: From Anxiety to Prosperity",
+  "title_zh": "艾瑪的旅程：從焦慮到繁榮",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Emma was an anxious and defensive person, always on guard and wary of the world around her.",
+      "zh": "艾瑪是一個焦慮而防衛心重的人，總是保持警戒，對周遭世界充滿戒心。"
+     },
+     {
+      "en": "She was not only worried about her own life but also had a deep desire to make a positive impact on her community and the people she cared about.",
+      "zh": "她不只擔心自己的生活，也深深渴望對社區和她關心的人產生正面影響。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "Emma's village was going through a tough economic period, with many families struggling to make ends meet.",
+      "zh": "艾瑪的村莊正經歷艱難的經濟時期，許多家庭努力維持生計。"
+     },
+     {
+      "en": "The intimate knowledge of her neighbors' hardships disturbed Emma greatly.",
+      "zh": "對鄰居困苦的深入了解讓艾瑪非常不安。"
+     },
+     {
+      "en": "She couldn't bear to see others grieve over their financial difficulties, so she decided to take matters into her own hands.",
+      "zh": "她不忍看到別人為財務困難悲傷，於是決定親自處理。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Determined to prosper and bring hope back to her village, Emma embarked on a mission to create a local support system.",
+      "zh": "決心要繁榮起來並為村莊帶回希望，艾瑪踏上建立當地支援系統的使命。"
+     },
+     {
+      "en": "She began by organizing a community gathering where everyone could come together and share their ideas and concerns.",
+      "zh": "她先組織一場社區聚會，讓每個人聚在一起分享想法和憂慮。"
+     },
+     {
+      "en": "During this event, Emma made it a point to remark on the strengths and talents of each individual and then to reward those who could work together effectively as a group, as she was aware that the prosperity of the village could not rely on individuals.",
+      "zh": "在這場活動中，艾瑪特別指出每個人的優勢和才能，然後獎勵那些能有效團隊合作的人，因為她知道村莊的繁榮不能只靠個人。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "As the villagers started to work together, Emma's initial anxiety began to fade away.",
+      "zh": "隨著村民開始一起工作，艾瑪最初的焦慮開始消退。"
+     },
+     {
+      "en": "Emma's efforts were like a battery charging the village with renewed energy and determination, addressing the economic challenges by creating local jobs and supporting small businesses.",
+      "zh": "艾瑪的努力就像一顆電池，為村莊充滿 嶄新的能量和決心，透過創造當地工作和支持小企業來應對經濟挑戰。"
+     },
+     {
+      "en": "Emma also encouraged the community to focus on their emotional well-being, emphasizing the importance of self-care and proper nutrition for digestion.",
+      "zh": "艾瑪也鼓勵社區關注情感健康，強調自我照顧和適當營養對消化的重要性。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "To maintain the positive momentum, Emma introduced a system of discipline and accountability.",
+      "zh": "為了維持正向動能，艾瑪引入一套紀律與責任制度。"
+     },
+     {
+      "en": "She devised a formula for success that included regular check-ins and milestones.",
+      "zh": "她設計了一套成功配方，包括定期檢視和里程碑。"
+     },
+     {
+      "en": "The village embraced this structure, recognizing the need for consistent effort and involvement in order to overcome their shared struggles.",
+      "zh": "村莊接受了這套結構，認識到需要持續努力和參與，才能克服共同的掙扎。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Similar to a parachute, Emma's support system provided a safety net for the villagers, giving them the confidence to take risks and pursue their dreams.",
+      "zh": "就像降落傘一樣，艾瑪的支援系統為村民提供安全網，給他們信心去冒險和追求夢想。"
+     },
+     {
+      "en": "They realized that by working together, they could act as a pedal to move towards a brighter future, leaving behind the darkness of grief and uncertainty.",
+      "zh": "他們意識到，透過一起工作，他們可以像踏板一樣邁向更光明的未來，把悲傷與不確定性的黑暗拋在身後。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "In the end, feeling the power of unity and collective effort as solid as concrete, all the villagers started to sob with tears of joy as they realized the economic challenges were overcome.",
+      "zh": "最後，感受到團結與集體努力的力量如混凝土般堅實，所有村民都開始喜極而泣，因為他們意識到經濟挑戰已被克服。"
+     },
+     {
+      "en": "Emma's determination and compassion transformed her village into a thriving community.",
+      "zh": "艾瑪的決心與同情心把她的村莊轉變成一個蓬勃發展的社區。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "anxious",
+    "pos": "adj.",
+    "zh": "焦慮的；掛念的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "anxious",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She felt anxious about the upcoming presentation.",
+    "example_zh": "她對即將到來的演講感到焦慮。"
+   },
+   {
+    "n": 2,
+    "word": "defensive",
+    "pos": "adj.",
+    "zh": "防禦的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "defensive",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He adopted a defensive posture during the argument.",
+    "example_zh": "他在爭論中採取了防禦姿態。"
+   },
+   {
+    "n": 3,
+    "word": "economic",
+    "pos": "adj.",
+    "zh": "經濟上的；經濟學的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 7,
+      "form": "economic",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The economic situation improved after implementing new policies.",
+    "example_zh": "實施新政策後，經濟形勢有所好轉。"
+   },
+   {
+    "n": 4,
+    "word": "intimate",
+    "pos": "adj.n.",
+    "zh": "親密的；熟悉的；密友",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 1,
+      "form": "intimate",
+      "occurrence": 1,
+      "pos": "adj.n."
+     }
+    ],
+    "example_en": "They shared an intimate moment together.",
+    "example_zh": "他們一起分享了一個親密的時刻。"
+   },
+   {
+    "n": 5,
+    "word": "disturb",
+    "pos": "v.",
+    "zh": "妨礙；打擾",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 7,
+      "form": "disturbed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The loud noise disturbed her concentration.",
+    "example_zh": "巨大的噪音打擾了她的注意力。"
+   },
+   {
+    "n": 6,
+    "word": "grieve",
+    "pos": "v.",
+    "zh": "使悲傷；使苦惱",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 6,
+      "form": "grieve",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She couldn't help but grieve the loss of her loved one.",
+    "example_zh": "她忍不住為失去親人而悲痛。"
+   },
+   {
+    "n": 7,
+    "word": "prosper",
+    "pos": "v.",
+    "zh": "繁榮；昌盛",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 2,
+      "form": "prosper",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The business began to prosper after implementing a new marketing strategy.",
+    "example_zh": "實施新的行銷策略後，業務開始蓬勃發展。"
+   },
+   {
+    "n": 8,
+    "word": "remark",
+    "pos": "v.",
+    "zh": "議論；評論",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 9,
+      "form": "remark",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Critics remarked that the play was not original.",
+    "example_zh": "評論家指出該劇並非原創。"
+   },
+   {
+    "n": 9,
+    "word": "reward",
+    "pos": "v.",
+    "zh": "酬謝；獎勵",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 21,
+      "form": "reward",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They were rewarded with money for their exceptional performance.",
+    "example_zh": "他們因出色的表現而獲得金錢獎勵。"
+   },
+   {
+    "n": 10,
+    "word": "sob",
+    "pos": "v.",
+    "zh": "嗚咽；啜泣",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 20,
+      "form": "sob",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She couldn't help but sob uncontrollably after hearing the news.",
+    "example_zh": "聽到這個消息，她忍不住失聲痛哭起來。"
+   },
+   {
+    "n": 11,
+    "word": "battery",
+    "pos": "n.",
+    "zh": "電池",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 5,
+      "form": "battery",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The battery in his phone ran out of power.",
+    "example_zh": "他手機裡的電池沒電了。"
+   },
+   {
+    "n": 12,
+    "word": "concrete",
+    "pos": "n.",
+    "zh": "混凝土",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 14,
+      "form": "concrete",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The construction workers poured concrete to create the foundation.",
+    "example_zh": "建築工人澆築混凝土來打地基。"
+   },
+   {
+    "n": 13,
+    "word": "digestion",
+    "pos": "n.",
+    "zh": "消化；（知識等的）領悟；吸收",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 20,
+      "form": "digestion",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Proper digestion is essential for a healthy body.",
+    "example_zh": "適當的消化對於健康的身體至關重要。"
+   },
+   {
+    "n": 14,
+    "word": "discipline",
+    "pos": "n.",
+    "zh": "紀律；風紀；教養",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 10,
+      "form": "discipline",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He maintained a strict discipline in his daily routine.",
+    "example_zh": "他在日常生活中保持著嚴格的紀律。"
+   },
+   {
+    "n": 15,
+    "word": "formula",
+    "pos": "n.",
+    "zh": "配方；處方；公式",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 3,
+      "form": "formula",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The scientist developed a new formula to solve the problem.",
+    "example_zh": "科學家開發了一個新的公式來解決這個問題。"
+   },
+   {
+    "n": 16,
+    "word": "grief",
+    "pos": "n.",
+    "zh": "悲痛；悲傷",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 23,
+      "form": "grief",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The grief of losing a loved one is a profound emotion.",
+    "example_zh": "失去親人的悲傷是一種深刻的情感。"
+   },
+   {
+    "n": 17,
+    "word": "involvement",
+    "pos": "n.",
+    "zh": "介入",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 12,
+      "form": "involvement",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "His involvement in the project was crucial for its success.",
+    "example_zh": "他參與該專案對其成功至關重要。"
+   },
+   {
+    "n": 18,
+    "word": "parachute",
+    "pos": "n.",
+    "zh": "降落傘",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 3,
+      "form": "parachute",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The skydiver jumped out of the plane with a parachute.",
+    "example_zh": "跳傘員帶著降落傘從飛機上跳了下來。"
+   },
+   {
+    "n": 19,
+    "word": "pedal",
+    "pos": "n.",
+    "zh": "踏板；腳蹬",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 11,
+      "form": "pedal",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She pressed her foot down sharply on the brake pedal.",
+    "example_zh": "她猛地踩下煞車踏板。"
+   }
+  ]
+ }
+}

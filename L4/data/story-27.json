@@ -1,0 +1,465 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 27,
+  "code": "L4U27",
+  "title_en": "Emma's Inspirational Journey",
+  "title_zh": "艾瑪的勵志之旅",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Emma, a delightful and graceful young girl, had a modest outlook on life.",
+      "zh": "艾瑪是個討人喜歡、優雅的年輕女孩，對人生有著謙遜的看法。"
+     },
+     {
+      "en": "Positivity was of prime importance.",
+      "zh": "積極樂觀是最重要的。"
+     },
+     {
+      "en": "Emma had a youthful energy that seemed to radiate from her, bringing joy to everyone she encountered.",
+      "zh": "艾瑪身上散發著青春的活力，為她遇到的每個人帶來喜悅。"
+     },
+     {
+      "en": "For those with contrary opinions of her, Emma dreamed of bridging the gap like a diplomat.",
+      "zh": "對於那些對她持相反意見的人，艾瑪夢想著像外交官一樣搭起橋梁，跨越隔閡。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One day, after dealing with a dispute between two consumers, Emma suddenly felt tired and then decided to cork her worries by setting out on an adventure.",
+      "zh": "有一天，在處理完兩位消費者之間的糾紛後，艾瑪突然感到疲倦，於是決定把煩惱塞住，踏上冒險之旅。"
+     },
+     {
+      "en": "She wanted to disorder normal events of her day and explore the world around her.",
+      "zh": "她想打亂自己日常生活的正常事件，探索周圍的世界。"
+     },
+     {
+      "en": "With a heart full of curiosity, she ventured into the unknown, ready to imitate the great explorers of the past.",
+      "zh": "懷著滿滿的好奇心，她勇闖未知，準備效仿過去偉大的探險家。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "As she traveled, Emma encountered various challenges that tested her strength; some challenges were nearly fatal.",
+      "zh": "旅途中，艾瑪遇到各種考驗她力量的挑戰，有些挑戰幾乎致命。"
+     },
+     {
+      "en": "But she remained determined to strengthen her resolve and push forward.",
+      "zh": "但她依然堅定，要強化自己的決心，繼續向前。"
+     },
+     {
+      "en": "She believed that every obstacle was a good blend of growth and self-discovery.",
+      "zh": "她相信，每個障礙都是成長與自我探索的美好融合。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "Inspired by her newfound passion, Emma continued her adventure, participating in various activities along the way.",
+      "zh": "受到新燃起的熱情激勵，艾瑪繼續她的冒險，沿途參加各種活動。"
+     },
+     {
+      "en": "She ran a marathon to challenge her physical limits and honor the memory of her grandfather.",
+      "zh": "她跑了一場馬拉松，挑戰自己的體能極限，也紀念她的祖父。"
+     },
+     {
+      "en": "She visited a memorial to pay her respects to those who had sacrificed their lives for the greater good.",
+      "zh": "她參觀了一座紀念碑，向那些為更偉大的善而犧牲生命的人致敬。"
+     },
+     {
+      "en": "And she even tried her hand at riding a sledge down a snowy hill, embracing the joy of simple pleasures.",
+      "zh": "她甚至嘗試坐雪橇滑下雪坡，享受簡單樂趣帶來的喜悅。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Emma returned to her small town, eager to share her stories and inspire others to embark on their own adventures.",
+      "zh": "艾瑪回到她的小鎮，渴望分享自己的故事，激勵他人踏上屬於自己的冒險。"
+     },
+     {
+      "en": "Her youthful spirit and contagious enthusiasm touched the hearts of many, reminding them to embrace life's wonders and seek joy in the simplest of things.",
+      "zh": "她青春的精神與富有感染力的熱情觸動了許多人的心，提醒他們擁抱生命的奇蹟，在最簡單的事物中尋找喜悅。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "delightful",
+    "pos": "adj.",
+    "zh": "令人愉快的；令人高興的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 2,
+      "form": "delightful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The garden was filled with delightful flowers and vibrant colors.",
+    "example_zh": "花園裡開滿了宜人的鮮花和鮮豔的色彩。"
+   },
+   {
+    "n": 2,
+    "word": "fatal",
+    "pos": "adj.",
+    "zh": "致命的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 15,
+      "form": "fatal",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Unfortunately, the accident proved to be fatal.",
+    "example_zh": "不幸的是，事故證明是致命的。"
+   },
+   {
+    "n": 3,
+    "word": "graceful",
+    "pos": "adj.",
+    "zh": "優美的；雅緻的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 4,
+      "form": "graceful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The ballet dancer moved across the stage with graceful movements.",
+    "example_zh": "芭蕾舞演員以優美的動作穿過舞台。"
+   },
+   {
+    "n": 4,
+    "word": "modest",
+    "pos": "adj.",
+    "zh": "審慎的；適度的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 9,
+      "form": "modest",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She had a modest demeanor and didn't seek attention.",
+    "example_zh": "她舉止謙虛，不尋求關注。"
+   },
+   {
+    "n": 5,
+    "word": "prime",
+    "pos": "adj.",
+    "zh": "最初的；原始的；基本的；上等的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 3,
+      "form": "prime",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The care of the environment is of prime importance.",
+    "example_zh": "保護環境至關重要。"
+   },
+   {
+    "n": 6,
+    "word": "youthful",
+    "pos": "adj.",
+    "zh": "年輕的；富青春活力的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 3,
+      "form": "youthful",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The energetic child had a youthful spirit.",
+    "example_zh": "精力充沛的孩子有著朝氣蓬勃的精神。"
+   },
+   {
+    "n": 7,
+    "word": "cork",
+    "pos": "v.",
+    "zh": "用軟木塞塞住；抑制",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 18,
+      "form": "cork",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He skillfully corked the bottle of wine, twisting the cork firmly into the neck to seal it.",
+    "example_zh": "他熟練地給酒瓶塞上軟木塞，將軟木塞牢牢地擰進瓶頸，將酒瓶密封起來。"
+   },
+   {
+    "n": 8,
+    "word": "disorder",
+    "pos": "v.",
+    "zh": "使混亂；擾亂",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 3,
+      "form": "disorder",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The strong winds disorder the neatly arranged papers on the desk, scattering them in all directions and creating a mess.",
+    "example_zh": "狂風吹亂了桌上整齊的文件，散落四方，一片狼藉。"
+   },
+   {
+    "n": 9,
+    "word": "imitate",
+    "pos": "v.",
+    "zh": "模仿",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 13,
+      "form": "imitate",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She could imitate the voices of various celebrities.",
+    "example_zh": "她可以模仿各種名人的聲音。"
+   },
+   {
+    "n": 10,
+    "word": "strengthen",
+    "pos": "v.",
+    "zh": "加強；增強",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 1,
+      "token": 5,
+      "form": "strengthen",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "Regular exercise can help strengthen your muscles.",
+    "example_zh": "定期鍛鍊可以幫助增強肌肉。"
+   },
+   {
+    "n": 11,
+    "word": "blend",
+    "pos": "n.",
+    "zh": "混合；混雜；交融；混合物",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 8,
+      "form": "blend",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The chef used a blend of spices to enhance the flavor of the dish.",
+    "example_zh": "廚師使用混合香料來增強菜餚的風味。"
+   },
+   {
+    "n": 12,
+    "word": "consumer",
+    "pos": "n.",
+    "zh": "消費者；消耗者",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 9,
+      "form": "consumers",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The consumer had the right to return the faulty product.",
+    "example_zh": "消費者有權退回有缺陷的產品。"
+   },
+   {
+    "n": 13,
+    "word": "contrary",
+    "pos": "n.",
+    "zh": "相反；反面；對立的一方",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 3,
+      "form": "contrary",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "In the end the contrary was proved true.",
+    "example_zh": "最終證明事實恰恰相反。"
+   },
+   {
+    "n": 14,
+    "word": "diplomat",
+    "pos": "n.",
+    "zh": "外交官",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 3,
+      "token": 15,
+      "form": "diplomat",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The diplomat worked on building international relations.",
+    "example_zh": "這位外交官致力於建立國際關係。"
+   },
+   {
+    "n": 15,
+    "word": "marathon",
+    "pos": "n.",
+    "zh": "馬拉松賽跑",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 3,
+      "form": "marathon",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She trained for months to participate in the marathon.",
+    "example_zh": "為了參加馬拉松，她訓練了幾個月。"
+   },
+   {
+    "n": 16,
+    "word": "memorial",
+    "pos": "n.",
+    "zh": "紀念碑；紀念物",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 2,
+      "token": 3,
+      "form": "memorial",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The memorial was erected to honor the fallen soldiers.",
+    "example_zh": "紀念碑是為了紀念陣亡將士而建立的。"
+   },
+   {
+    "n": 17,
+    "word": "sledge",
+    "pos": "n.",
+    "zh": "雪橇（=sled）",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 3,
+      "token": 9,
+      "form": "sledge",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They rode down the hill on a sledge, enjoying the snow.",
+    "example_zh": "他們騎著雪橇下山，享受著雪。"
+   }
+  ]
+ }
+}

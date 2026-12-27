@@ -1,0 +1,612 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 42,
+  "code": "L4U42",
+  "title_en": "Sarah's Journey of Versatility and Determination",
+  "title_zh": "莎拉的多才多藝與決心之旅",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "Sarah was an admirable and gifted sportswoman, known for her numerous achievements in various sports.",
+      "zh": "莎拉是一位令人欽佩、才華洋溢的女運動員，以在各種運動中的眾多成就聞名。"
+     },
+     {
+      "en": "She had won several championships and had established herself as a role model for many aspiring athletes.",
+      "zh": "她贏得過幾次冠軍，並已成為許多有志運動員的榜樣。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "However, Sarah's personal life was not as successful as her professional life.",
+      "zh": "然而，莎拉的個人生活不如她的職業生涯成功。"
+     },
+     {
+      "en": "Her husband divorced her, which left her heartbroken and a crack  in her spirit.",
+      "zh": "她的丈夫與她離婚，讓她心碎，精神上也出現了一道裂縫。"
+     },
+     {
+      "en": "It was as if her life took a doze, and nothing mattered to her anymore.",
+      "zh": "彷彿她的生活打起了瞌睡，什麼都不再重要了。"
+     },
+     {
+      "en": "Every day she just sat and waited for life to end for quite a long time.",
+      "zh": "很長一段時間，她每天只是坐著，等待生命結束。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "One day, Sarah received an invitation to lecture at a prestigious sports conference.",
+      "zh": "有一天，莎拉收到邀請，要在一場聲望卓著的運動會議上演講。"
+     },
+     {
+      "en": "It was this invitation that made her realize that she needed to keep living life.",
+      "zh": "正是這份邀請讓她意識到，自己需要繼續好好活下去。"
+     },
+     {
+      "en": "She walked to the mirror and gazed at herself, wondering how she let herself sink this low.",
+      "zh": "她走到鏡子前凝視自己，想著自己怎麼會讓自己沉淪到這種地步。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "She accepted the invitation and was thrilled and motivated to share her experiences and inspire young athletes.",
+      "zh": "她接受了邀請，興奮又充滿動力地分享自己的經驗，激勵年輕運動員。"
+     },
+     {
+      "en": "The conference was attended by a large audience whose excited murmuring sounded like a roaring ocean.",
+      "zh": "會議有大批聽眾參加，他們興奮的低語聲聽起來像咆哮的海洋。"
+     },
+     {
+      "en": "Sarah was nervous and wasn’t sure if she could do it, but in the end her speech received a thunderous applause.",
+      "zh": "莎拉很緊張，不確定自己能不能做到，但最後她的演講獲得了雷鳴般的掌聲。"
+     },
+     {
+      "en": "After her lecture, Sarah mingled with the attendees and listened to their stories.",
+      "zh": "演講結束後，莎拉與與會者交流，聆聽他們的故事。"
+     },
+     {
+      "en": "It reminded her of her own journey and the challenges she had overcome.",
+      "zh": "這讓她想起自己的旅程，以及她所克服的挑戰。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Sarah knew that lately in her life she had not been living up to her potential.",
+      "zh": "莎拉知道，近來她的人生並沒有發揮出自己的潛力。"
+     },
+     {
+      "en": "She realized that she needed a change.",
+      "zh": "她意識到自己需要改變。"
+     },
+     {
+      "en": "She decided to take a break from competitive sports and explore other avenues.",
+      "zh": "她決定暫時離開競技運動，探索其他道路。"
+     },
+     {
+      "en": "Sarah's love for art led her to pursue a new passion - decoration design.",
+      "zh": "莎拉對藝術的熱愛引領她追求新的熱情——裝潢設計。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "Starting with her natural talent and creativity, Sarah quickly became an expert in interior decoration.",
+      "zh": "憑著天賦與創造力，莎拉很快成為室內裝潢專家。"
+     },
+     {
+      "en": "She started her own business and developed innovative devices to enhance the aesthetics of homes and offices.",
+      "zh": "她創立了自己的事業，開發出創新的裝置來提升住宅和辦公室的美感。"
+     },
+     {
+      "en": "Her creativity and labor soon paid off, and she gained a reputation for her exceptional work.",
+      "zh": "她的創造力與努力很快得到回報，她因出色的工作贏得了名聲。"
+     }
+    ]
+   },
+   {
+    "page": 7,
+    "sentences": [
+     {
+      "en": "Sarah's successful transition from a sportswoman to a decorator caught the attention of a software company.",
+      "zh": "莎拉從女運動員成功轉型為裝潢設計師，引起了一家軟體公司的注意。"
+     },
+     {
+      "en": "They offered her a position to design user-friendly software for interior designers.",
+      "zh": "他們提供她一個職位，為室內設計師設計好用的軟體。"
+     },
+     {
+      "en": "Sarah gladly accepted the opportunity and joined the company.",
+      "zh": "莎拉欣然接受這個機會，加入了公司。"
+     }
+    ]
+   },
+   {
+    "page": 8,
+    "sentences": [
+     {
+      "en": "One day, while working on a new software project, Sarah came across a grammatical term - participle, which made her pause for a while.",
+      "zh": "有一天，莎拉在做一個新的軟體專案時，遇到一個文法術語——分詞，這讓她停頓了一會兒。"
+     },
+     {
+      "en": "Although her recall was slow, she eventually remembered what it meant.",
+      "zh": "雖然她回想得很慢，但最終想起了它的意思。"
+     },
+     {
+      "en": "She was sure that she wasn’t the only person who forgot what a participle was.",
+      "zh": "她確信自己不是唯一忘記分詞是什麼的人。"
+     },
+     {
+      "en": "Sarah suddenly came up with the idea of developing a software program that helped people learn different languages, including the pronunciation of vowels.",
+      "zh": "莎拉突然想到開發一套軟體程式，幫助人們學習不同語言，包括母音的發音。"
+     },
+     {
+      "en": "Sarah's journey from a sportswoman to a decorator, and finally to a software developer, showcased her versatility and determination.",
+      "zh": "莎拉從女運動員到裝潢設計師，最後成為軟體開發者的旅程，展現了她的多才多藝與決心。"
+     },
+     {
+      "en": "Her story inspired many, and her success percentage continued to rise.",
+      "zh": "她的故事激勵了許多人，她的成功百分比持續上升。"
+     },
+     {
+      "en": "She proved that with determination and hard work, anyone can achieve their dreams, no matter the obstacles they face.",
+      "zh": "她證明了，只要有決心和努力，無論面對什麼障礙，任何人都能實現夢想。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "admirable",
+    "pos": "adj.",
+    "zh": "值得讚揚的；絕妙的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "admirable",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Her selflessness and generosity were admirable qualities.",
+    "example_zh": "她的無私和慷慨是令人欽佩的品質。"
+   },
+   {
+    "n": 2,
+    "word": "gifted",
+    "pos": "adj.",
+    "zh": "有天資的；有天賦的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 5,
+      "form": "gifted",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was a gifted musician, able to play multiple instruments with skill.",
+    "example_zh": "他是一位有天賦的音樂家，能夠熟練地演奏多種樂器。"
+   },
+   {
+    "n": 3,
+    "word": "numerous",
+    "pos": "adj.",
+    "zh": "許多的；很多的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 10,
+      "form": "numerous",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "The company had numerous branches all over the country.",
+    "example_zh": "公司在全國設有多家分公司。"
+   },
+   {
+    "n": 4,
+    "word": "divorce",
+    "pos": "v.",
+    "zh": "與……離婚；使離婚",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 2,
+      "form": "divorced",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They decided to divorce after years of unhappiness.",
+    "example_zh": "經過多年的不愉快，他們決定離婚。"
+   },
+   {
+    "n": 5,
+    "word": "establish",
+    "pos": "v.",
+    "zh": "建立；設立",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 7,
+      "form": "established",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "They worked hard to establish their reputation in the industry.",
+    "example_zh": "他們努力工作以在業界中建立自己的聲譽。"
+   },
+   {
+    "n": 6,
+    "word": "gaze",
+    "pos": "v.",
+    "zh": "凝視；注視；盯",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 6,
+      "form": "gazed",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He gazed out of the window, lost in thought.",
+    "example_zh": "他看著窗外，陷入了沉思。"
+   },
+   {
+    "n": 7,
+    "word": "lecture",
+    "pos": "v.",
+    "zh": "講課；訓斥",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 7,
+      "form": "lecture",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He's always lecturing me about the way I dress.",
+    "example_zh": "他總是對我的衣著指手畫腳。"
+   },
+   {
+    "n": 8,
+    "word": "motivate",
+    "pos": "v.",
+    "zh": "給……動機；刺激",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 8,
+      "form": "motivated",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The teacher is very good at motivating her students.",
+    "example_zh": "這個老師很擅長激勵她的學生。"
+   },
+   {
+    "n": 9,
+    "word": "murmur",
+    "pos": "v.",
+    "zh": "私下抱怨；咕噥",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 10,
+      "form": "murmuring",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "The wind murmured in the trees.",
+    "example_zh": "風在樹林裡低語。"
+   },
+   {
+    "n": 10,
+    "word": "lately",
+    "pos": "adv.",
+    "zh": "近來；最近；不久前",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 0,
+      "token": 3,
+      "form": "lately",
+      "occurrence": 1,
+      "pos": "adv."
+     }
+    ],
+    "example_en": "Lately, she had been feeling tired and overwhelmed.",
+    "example_zh": "最近，她一直感到疲倦和不知所措。"
+   },
+   {
+    "n": 11,
+    "word": "crack",
+    "pos": "n.",
+    "zh": "裂縫；爆裂聲",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 1,
+      "token": 10,
+      "form": "crack",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "This cup has a crack in it.",
+    "example_zh": "這個杯子有一條裂縫。"
+   },
+   {
+    "n": 12,
+    "word": "decoration",
+    "pos": "n.",
+    "zh": "裝飾；裝潢",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 3,
+      "token": 11,
+      "form": "decoration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She picked a large bunch of flowers for table decoration.",
+    "example_zh": "她挑選了一大束鮮花作為餐桌裝飾。"
+   },
+   {
+    "n": 13,
+    "word": "device",
+    "pos": "n.",
+    "zh": "儀器；裝置",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 1,
+      "token": 8,
+      "form": "devices",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The device was designed to simplify everyday tasks.",
+    "example_zh": "該裝置旨在簡化日常任務。"
+   },
+   {
+    "n": 14,
+    "word": "doze",
+    "pos": "n.",
+    "zh": "瞌睡；假寐",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 8,
+      "form": "doze",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I had a doze on the train.",
+    "example_zh": "我在火車上打了個盹。"
+   },
+   {
+    "n": 15,
+    "word": "labor",
+    "pos": "n.",
+    "zh": "勞工；分娩；陣痛（美式拼寫）",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 2,
+      "token": 3,
+      "form": "labor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The company wants to keep down labor costs .",
+    "example_zh": "該公司希望降低勞動力成本。"
+   },
+   {
+    "n": 16,
+    "word": "participle",
+    "pos": "n.",
+    "zh": "分詞",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 0,
+      "token": 15,
+      "form": "participle",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The participle is a versatile grammatical form.",
+    "example_zh": "分詞是一種通用的文法形式。"
+   },
+   {
+    "n": 17,
+    "word": "percentage",
+    "pos": "n.",
+    "zh": "百分率；百分比",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 5,
+      "token": 7,
+      "form": "percentage",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She received a percentage of the sales as commission.",
+    "example_zh": "她收到一定比例的銷售額作為佣金。"
+   },
+   {
+    "n": 18,
+    "word": "recall",
+    "pos": "n.",
+    "zh": "回想；收回",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 1,
+      "token": 2,
+      "form": "recall",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She has amazing powers of recall.",
+    "example_zh": "她有驚人的記憶力。"
+   },
+   {
+    "n": 19,
+    "word": "software",
+    "pos": "n.",
+    "zh": "軟體",
+    "marks": [
+     {
+      "page": 7,
+      "sentence": 0,
+      "token": 14,
+      "form": "software",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They developed software to automate the process.",
+    "example_zh": "他們開發了軟體來自動化這個過程。"
+   },
+   {
+    "n": 20,
+    "word": "sportswoman",
+    "pos": "n.",
+    "zh": "女運動家",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 6,
+      "form": "sportswoman",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She was a talented sportswoman, excelling in various athletic disciplines.",
+    "example_zh": "她是一位才華洋溢的女運動員，擅長各種運動項目。"
+   },
+   {
+    "n": 21,
+    "word": "vowel",
+    "pos": "n.",
+    "zh": "母音字母",
+    "marks": [
+     {
+      "page": 8,
+      "sentence": 3,
+      "token": 22,
+      "form": "vowels",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The English language has five vowels: A, E, I, O, and U.",
+    "example_zh": "英語有五個母音：A、E、I、O 和 U。"
+   }
+  ]
+ }
+}

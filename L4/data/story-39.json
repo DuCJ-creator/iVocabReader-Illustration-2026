@@ -1,0 +1,588 @@
+{
+ "all_story_titles": [
+  "Rising Above the Storm",
+  "The Rise of AI",
+  "Stepping into the Unknown",
+  "Emily’s Fragrant Journey",
+  "Preserving Paradise",
+  "The Great Escape",
+  "A Memorable Honeymoon",
+  "The Accidental Doctor",
+  "From Minimum Admiration to Delight",
+  "The Remarkable Transformation",
+  "A Journey of Passion and Perseverance in Art",
+  "From Bankruptcy to Success",
+  "A Junior Student's Honorable Pursuit of Knowledge",
+  "From a Lousy Comic to a Masterpiece",
+  "Shining Copper",
+  "The Words that United",
+  "A Fantastic Day at the Experimental Zoo",
+  "A Journey of Determination",
+  "The Influential Dr.’s Legacy",
+  "Embracing Adjustment",
+  "Sparkling Shadows",
+  "From Tragedy to Triumph",
+  "The Rise of A Costume Salesman",
+  "The Journey of an Amateur Detective",
+  "Passion, Determination, and Innovation",
+  "The Importance of Cushioning the Unexpected",
+  "Emma's Inspirational Journey",
+  "Defeat and Unity",
+  "Brave Act Leads to New Path and Inspiration",
+  "The Clumsy but Realistic Detective",
+  "Uncovering the Secrets",
+  "From Porter to Renowned Artist",
+  "From Nursing Home to Literary Success",
+  "The Adventures of Travelers",
+  "From Broke to Blooming",
+  "Love Blossoms at the Library",
+  "Amateur Photographer Discovers Passion in Underwater",
+  "The Ice Ballet Dancer",
+  "From a Housewife to a Gardner",
+  "Revolutions of Respect: Embracing Change in a New Era",
+  "From Accountant to Translator",
+  "Sarah's Journey of Versatility and Determination",
+  "From Consultant to Star",
+  "From Desperation to Triumph",
+  "The Athletic Championship",
+  "Richard: A Spy's Tale",
+  "Richard: The Gangster's Transformation",
+  "The Artistic Journey of a Wood Carver",
+  "Emma's Journey: From Anxiety to Prosperity",
+  "Willow Creek's Annual Fireworks Display"
+ ],
+ "book": {
+  "format": "English + Traditional Chinese translation (toggle) + English read-aloud",
+  "title_en": "iVocab Reader Essential Level 4",
+  "title_zh": "高中核心單字四級",
+  "total_stories": 50
+ },
+ "story": {
+  "unit": 39,
+  "code": "L4U39",
+  "title_en": "From a Housewife to a Gardner",
+  "title_zh": "從家庭主婦到園藝家",
+  "pages": [
+   {
+    "page": 1,
+    "sentences": [
+     {
+      "en": "In a small cottage nestled in the countryside, there lived an earnest housewife named Mary.",
+      "zh": "在一間坐落在鄉間的小屋裡，住著一位誠摯的家庭主婦，名叫瑪麗。"
+     },
+     {
+      "en": "She had been a housewife ever since she got married and she put in maximum effort to complete daily chores and make dinner before her husband got home each night.",
+      "zh": "她從結婚以來就是家庭主婦，每天竭盡全力完成家務，並在丈夫每晚回家前做好晚餐。"
+     },
+     {
+      "en": "Mary believed that every task she completed was essential for maintaining her household, although nearly nothing was appreciated by her family.",
+      "zh": "瑪麗相信，她完成的每一項工作對維持家庭都至關重要，雖然家人幾乎從不感謝她。"
+     }
+    ]
+   },
+   {
+    "page": 2,
+    "sentences": [
+     {
+      "en": "One sunny morning, as Mary was making coffee for her husband's morning brew, she caught a glimpse of something out of the corner of her eye, despite the fact that she was actually nearsighted.",
+      "zh": "一個晴朗的早晨，瑪麗正為丈夫煮早晨的咖啡時，眼角瞥見了某樣東西，儘管她其實是近視。"
+     },
+     {
+      "en": "Curiosity filled her as she set the coffee machine aside and walked outside.",
+      "zh": "好奇心充滿了她，她把咖啡機放在一旁，走到外面。"
+     },
+     {
+      "en": "Walking closer, to her surprise, she discovered a beautiful rose bush with vibrant petals blooming in her garden.",
+      "zh": "走近一看，她驚訝地發現花園裡有一叢美麗的玫瑰，鮮豔的花瓣正在綻放。"
+     },
+     {
+      "en": "She didn’t know where it came from; it reminded her of her grandmother’s stories of her immigration from Northwest Africa to Europe.",
+      "zh": "她不知道它從哪裡來；它讓她想起祖母講述從西北非移民到歐洲的故事。"
+     },
+     {
+      "en": "She had told Mary that even though living in Europe was so different, one of the things that was the same were the beautiful blooming rose bushes.",
+      "zh": "祖母告訴瑪麗，即使在歐洲的生活如此不同，其中一件相同的事情就是美麗綻放的玫瑰叢。"
+     }
+    ]
+   },
+   {
+    "page": 3,
+    "sentences": [
+     {
+      "en": "Overwhelmed with joy, Mary couldn't help but shrug off and curse her usual routine.",
+      "zh": "瑪麗喜不自勝，忍不住聳聳肩，咒罵自己平常的例行生活。"
+     },
+     {
+      "en": "She spent the entire day tending to the rose bush.",
+      "zh": "她花了一整天照料那叢玫瑰。"
+     },
+     {
+      "en": "With a vain attempt, she tried going back to her chores, but couldn’t stop thinking about the rose bush.",
+      "zh": "她徒勞地試著回到家務上，卻無法停止想著那叢玫瑰。"
+     },
+     {
+      "en": "She watered it, removed any weeds, and even gave all the leaves a polish to perfection.",
+      "zh": "她為它澆水、除掉雜草，甚至把所有葉子擦亮到完美。"
+     },
+     {
+      "en": "Mary's dedication to nurturing this rose bush met with the approval of her family, who supported her to grow more roses.",
+      "zh": "瑪麗照料這叢玫瑰的投入得到家人的認可，他們支持她種更多玫瑰。"
+     },
+     {
+      "en": "Her husband even started to accompany her in the garden during his free time.",
+      "zh": "她的丈夫甚至開始在空閒時陪她待在花園裡。"
+     },
+     {
+      "en": "When all the roses were in their prime, the whole garden was like a paradise.",
+      "zh": "當所有玫瑰都盛開到最美的時候，整個花園就像天堂一樣。"
+     },
+     {
+      "en": "Seeing how much meaning and family connection tending to her roses brought, Mary cursed her old life and promised herself she would never go back to that life again.",
+      "zh": "看到照料玫瑰帶來這麼多意義和家庭連結，瑪麗咒罵自己的舊生活，並向自己保證永遠不再回到那種生活。"
+     }
+    ]
+   },
+   {
+    "page": 4,
+    "sentences": [
+     {
+      "en": "As word spread about Mary's newfound skill as a gardener, she was invited to join the local assembly of gardening enthusiasts.",
+      "zh": "隨著瑪麗作為園藝家的新技能傳開，她受邀加入當地園藝愛好者的集會。"
+     },
+     {
+      "en": "Excited to learn from and associate with like-minded individuals, Mary eagerly accepted the invitation.",
+      "zh": "瑪麗很高興能向志同道合的人學習並與他們往來，熱切地接受了邀請。"
+     },
+     {
+      "en": "She attended the assembly regularly, absorbing every piece of advice and knowledge shared by her fellow gardeners.",
+      "zh": "她定期參加集會，吸收園藝同好分享的每一份建議和知識。"
+     }
+    ]
+   },
+   {
+    "page": 5,
+    "sentences": [
+     {
+      "en": "Mary's passion for gardening continued to grow, just like the rose bush she had nurtured.",
+      "zh": "瑪麗對園藝的熱情繼續增長，就像她照料的那叢玫瑰一樣。"
+     },
+     {
+      "en": "Her skills flourished, and she even became a monitor for the assembly, helping other members with their own gardening endeavors.",
+      "zh": "她的技巧日益精進，甚至成為集會的督導，幫助其他成員進行自己的園藝工作。"
+     },
+     {
+      "en": "Mary's journey from a humble housewife to a respected gardener was a testament to her earnest nature and the prosperity that can come from pursuing one's passions.",
+      "zh": "瑪麗從謙遜的家庭主婦到受人尊敬的園藝家的歷程，證明了她誠摯的性格，以及追求熱情所能帶來的繁榮。"
+     }
+    ]
+   },
+   {
+    "page": 6,
+    "sentences": [
+     {
+      "en": "In the end, through her love for gardening, she gained a new perspective on life and discovered that one’s dedication to daily grind should never overshadow the joy coming from pursuing what truly makes one happy.",
+      "zh": "最後，透過對園藝的愛，她對人生有了新的看法，並發現一個人對日常苦差事的投入，永遠不該掩蓋追求真正讓自己快樂的事物所帶來的喜悅。"
+     }
+    ]
+   }
+  ],
+  "vocabulary": [
+   {
+    "n": 1,
+    "word": "earnest",
+    "pos": "n.",
+    "zh": "誠摯(的)；熱心(的)",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 11,
+      "form": "earnest",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He spoke with earnest sincerity, expressing his true feelings.",
+    "example_zh": "他說話真摯誠懇，道出了自己的真情實感。"
+   },
+   {
+    "n": 2,
+    "word": "essential",
+    "pos": "adj.",
+    "zh": "必要的；實質的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 8,
+      "form": "essential",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Education is an essential aspect of personal and professional development.",
+    "example_zh": "教育是個人和職業發展的重要方面。"
+   },
+   {
+    "n": 3,
+    "word": "maximum",
+    "pos": "adj.",
+    "zh": "最大限度的",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 1,
+      "token": 14,
+      "form": "maximum",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "She pushed herself to her maximum potential during the race.",
+    "example_zh": "她在比賽中將自己的潛力發揮到了極致。"
+   },
+   {
+    "n": 4,
+    "word": "nearsighted",
+    "pos": "adj.",
+    "zh": "近視的",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 33,
+      "form": "nearsighted",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "Without her glasses, she was nearsighted and had difficulty seeing things far away.",
+    "example_zh": "沒有她的眼鏡，她是近視的，看遠處的東西有困難。"
+   },
+   {
+    "n": 5,
+    "word": "vain",
+    "pos": "adj.",
+    "zh": "愛虛榮的；徒然的",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 2,
+      "token": 2,
+      "form": "vain",
+      "occurrence": 1,
+      "pos": "adj."
+     }
+    ],
+    "example_en": "He was so vain that he spent hours admiring himself in the mirror.",
+    "example_zh": "他太虛榮了，以至於他花了好幾個小時對著鏡子欣賞自己。"
+   },
+   {
+    "n": 6,
+    "word": "accompany",
+    "pos": "v.",
+    "zh": "陪同；伴隨",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 5,
+      "token": 5,
+      "form": "accompany",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She asked her friend to accompany her to the party.",
+    "example_zh": "她讓她的朋友陪她去參加聚會。"
+   },
+   {
+    "n": 7,
+    "word": "curse",
+    "pos": "v.",
+    "zh": "詛咒；咒罵",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 10,
+      "form": "curse",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "He hit his head as he stood up and cursed loudly.",
+    "example_zh": "他站起來時撞到了頭，大聲咒罵著。"
+   },
+   {
+    "n": 8,
+    "word": "glimpse",
+    "pos": "v.",
+    "zh": "看一眼；瞥見；開始領悟",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 0,
+      "token": 16,
+      "form": "glimpse",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "She glimpsed a shooting star streaking across the night sky.",
+    "example_zh": "她瞥見一顆流星劃過夜空。"
+   },
+   {
+    "n": 9,
+    "word": "shrug",
+    "pos": "v.",
+    "zh": "聳(肩)",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 0,
+      "token": 7,
+      "form": "shrug",
+      "occurrence": 1,
+      "pos": "v."
+     }
+    ],
+    "example_en": "When asked about his plans, he just shrugged and said he hadn't decided yet.",
+    "example_zh": "當被問及他的計劃時，他只是聳聳肩說他還沒有決定。"
+   },
+   {
+    "n": 10,
+    "word": "approval",
+    "pos": "n.",
+    "zh": "批准；認可",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 4,
+      "token": 10,
+      "form": "approval",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "She eagerly awaited her parents' approval of her achievements.",
+    "example_zh": "她急切地等待著父母對她的成就的認可。"
+   },
+   {
+    "n": 11,
+    "word": "assembly",
+    "pos": "n.",
+    "zh": "集會；集合",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 0,
+      "token": 17,
+      "form": "assembly",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The students gathered in the auditorium for the assembly.",
+    "example_zh": "學生們聚集在禮堂進行集會。"
+   },
+   {
+    "n": 12,
+    "word": "associate",
+    "pos": "n.",
+    "zh": "夥伴；同事",
+    "marks": [
+     {
+      "page": 4,
+      "sentence": 1,
+      "token": 5,
+      "form": "associate",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He works as an associate at a law firm.",
+    "example_zh": "他在一家律師事務所擔任助理。"
+   },
+   {
+    "n": 13,
+    "word": "cottage",
+    "pos": "n.",
+    "zh": "小屋",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 3,
+      "form": "cottage",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "They spent their vacation in a cozy cottage by the lake.",
+    "example_zh": "他們在湖邊舒適的小屋裡度過了假期。"
+   },
+   {
+    "n": 14,
+    "word": "essential",
+    "pos": "n.",
+    "zh": "要素；要點；本質；實質",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 2,
+      "token": 8,
+      "form": "essential",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The studio had all the essentials like heating and running water.",
+    "example_zh": "工作室擁有所有必需品，例如暖氣和自來水。"
+   },
+   {
+    "n": 15,
+    "word": "grind",
+    "pos": "n.",
+    "zh": "研磨；苦差事",
+    "marks": [
+     {
+      "page": 6,
+      "sentence": 0,
+      "token": 22,
+      "form": "grind",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The constant grind of daily responsibilities and obligations can sometimes leave us feeling overwhelmed and exhausted.",
+    "example_zh": "日常責任和義務不斷的勞累，有時會讓我們感到不知所措和疲憊不堪。"
+   },
+   {
+    "n": 16,
+    "word": "housewife",
+    "pos": "n.",
+    "zh": "家庭主婦",
+    "marks": [
+     {
+      "page": 1,
+      "sentence": 0,
+      "token": 12,
+      "form": "housewife",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The housewife took care of the household chores and responsibilities.",
+    "example_zh": "家庭主婦負責家務和責任。"
+   },
+   {
+    "n": 17,
+    "word": "immigration",
+    "pos": "n.",
+    "zh": "移居",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 3,
+      "token": 16,
+      "form": "immigration",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "Immigration policies are subject to government regulations and procedures.",
+    "example_zh": "移民政策受政府法規和程序的約束。"
+   },
+   {
+    "n": 18,
+    "word": "monitor",
+    "pos": "n.",
+    "zh": "監視器",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 1,
+      "token": 8,
+      "form": "monitor",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "He kept a close eye on the monitor to track the progress of the experiment.",
+    "example_zh": "他一直盯著螢幕，追蹤實驗的進展。"
+   },
+   {
+    "n": 19,
+    "word": "petal",
+    "pos": "n.",
+    "zh": "花瓣",
+    "marks": [
+     {
+      "page": 2,
+      "sentence": 2,
+      "token": 13,
+      "form": "petals",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The rose petal had a delicate and pleasant fragrance.",
+    "example_zh": "玫瑰花瓣散發著清香宜人的香氣。"
+   },
+   {
+    "n": 20,
+    "word": "polish",
+    "pos": "n.",
+    "zh": "磨光；擦亮",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 3,
+      "token": 13,
+      "form": "polish",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "I give the vase a polish now and again.",
+    "example_zh": "我時不時地擦亮花瓶。"
+   },
+   {
+    "n": 21,
+    "word": "prime",
+    "pos": "n.",
+    "zh": "最初；初期",
+    "marks": [
+     {
+      "page": 3,
+      "sentence": 6,
+      "token": 7,
+      "form": "prime",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "In his prime, he was a successful athlete at the peak of his career.",
+    "example_zh": "在他的巔峰時期，他是一位處於職業生涯巔峰的成功運動員。"
+   },
+   {
+    "n": 22,
+    "word": "prosperity",
+    "pos": "n.",
+    "zh": "興旺；繁榮；昌盛；成功",
+    "marks": [
+     {
+      "page": 5,
+      "sentence": 2,
+      "token": 19,
+      "form": "prosperity",
+      "occurrence": 1,
+      "pos": "n."
+     }
+    ],
+    "example_en": "The country experienced a period of prosperity with a booming economy.",
+    "example_zh": "該國經歷了一段繁榮時期，經濟蓬勃發展。"
+   }
+  ]
+ }
+}
