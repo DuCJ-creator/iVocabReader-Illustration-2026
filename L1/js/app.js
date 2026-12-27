@@ -216,6 +216,7 @@
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
   function coverSrc(unit) { return "images/story-" + pad2(unit) + "/cover.webp"; }
   function pageSrc(unit, page) { return "images/story-" + pad2(unit) + "/p" + page + ".webp"; }
+  function quizUrl(unit) { return "https://ducj-creator.github.io/iVocab-Readers/L1.html?unit=" + unit; }
 
   var ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg>';
   var ICON_BOOK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>';
@@ -464,7 +465,7 @@
         "<h2>" + esc(story.titleEn) + "</h2>" +
         '<p class="zh">' + esc(story.titleZh) + "</p>" +
         '<button type="button" class="btn-start" id="btn-start">' + ICON_BOOK + "開始閱讀</button>" +
-        '</div>';
+        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">閱讀理解測驗（Unit ' + story.unit + "）</a></p></div>";
     } else if (page) {
       var seenVocab = {};
       story.pages.slice(0, slide - 1).forEach(function (pg) {
@@ -516,6 +517,7 @@
         '<div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
         '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
         '<button type="button" class="solid" id="btn-shelf">回到書架</button></div>' +
+        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">完成閱讀理解測驗（Unit ' + story.unit + "）</a></p>" +
         "<p class='quiz-link'><button type='button' class='solid' id='btn-storychart'>📝 Story Chart 故事圖表</button></p></div></section>";
     }
 
