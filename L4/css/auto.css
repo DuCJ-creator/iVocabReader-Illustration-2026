@@ -1,0 +1,39 @@
+/* Auto-read controls (auto-scroll / auto-flip / follow-aloud), shared by
+   L1, L2 and Junior 2000. Buttons reuse each site's chip/btn class; this
+   file only adds the group layout, the "on" state and the speed select. */
+.auto-controls {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+}
+.auto-controls button { white-space: nowrap; }
+.auto-controls button.auto-on {
+  background: var(--accent, #4f9994) !important;
+  border-color: var(--accent, #4f9994) !important;
+  color: #fff !important;
+  font-weight: 700;
+}
+.auto-controls .auto-play { font-weight: 700; }
+.auto-speed {
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 1px solid var(--border, var(--line, #c8a96f));
+  background: var(--surface, var(--card, #fbf0d2));
+  color: inherit;
+  padding: .32rem .5rem;
+  min-height: 2.25rem;
+  cursor: pointer;
+}
+.auto-status {
+  font-size: .78rem;
+  color: var(--dim, var(--muted, #6f5a3e));
+  min-width: 3.2em;
+}
+@media (max-width: 560px) {
+  .auto-controls { gap: .3rem; }
+  .auto-controls button { padding-left: .6rem; padding-right: .6rem; }
+  .auto-status { min-width: 0; }
+}
