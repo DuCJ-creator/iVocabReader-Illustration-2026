@@ -199,7 +199,8 @@
     all[unit] = { lastPage: lastPage, finished: finished, updatedAt: new Date().toISOString() };
     try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(all)); } catch (e) { /* private mode */ }
   }
-  function lastSlideOf(story) { return story.pages.length + 1; }
+  function doneSlideOf(story) { return story.pages.length + 1; }
+  function lastSlideOf(story) { return story.pages.length + 2; }
   function progressLabel(p, meta) {
     if (!p) return "尚未開始";
     if (p.finished) return "已讀完";
@@ -400,8 +401,8 @@
     stopSpeech();
     closePopover();
     current.slide = clamped;
-    saveProgress(current.story.unit, clamped, current.alreadyFinished || clamped >= LAST);
-    if (clamped >= LAST) current.alreadyFinished = true;
+    saveProgress(current.story.unit, clamped, current.alreadyFinished || clamped >= doneSlideOf(current.story));
+    if (clamped >= doneSlideOf(current.story)) current.alreadyFinished = true;
     var swap = function () { renderReader(); window.scrollTo(0, 0); };
     if (window.PageFlip) {
       PageFlip.turn({
@@ -464,7 +465,7 @@
     var LAST = lastSlideOf(story);
     var zh = showZh();
     var slow = isSlow();
-    var slideLabel = slide === 0 ? "封面" : slide === LAST ? "生詞表" : "第 " + slide + " 頁，共 " + pageCount + " 頁";
+    var slideLabel = slide === 0 ? "封面" : slide === LAST ? "生詞表" : slide === doneSlideOf(story) ? "讀完了" : "第 " + slide + " 頁，共 " + pageCount + " 頁";
     var page = slide >= 1 && slide <= pageCount ? story.pages[slide - 1] : null;
 
     var body = "";
@@ -476,7 +477,7 @@
         '<p class="zh">' + esc(story.titleZh) + "</p>" +
         '<button type="button" class="btn-start" id="btn-start">' + ICON_BOOK + "開始閱讀</button>" +
         '<p class="quiz-link"><a href="' + courseUrl(story.unit) + '" target="_blank" rel="noopener">社會科學課程（L2U' + story.unit + "）</a></p>" +
-        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">閱讀理解測驗（Unit ' + story.unit + "）</a></p></div>";
+        "</div>";
     } else if (page) {
       var seenVocab = {};
       story.pages.slice(0, slide - 1).forEach(function (pg) {
@@ -508,6 +509,13 @@
         '<img class="page-img" src="' + pageSrc(story.unit, slide) + '" alt="《' + esc(story.titleEn) + "》第 " + slide + ' 頁插圖">' +
         '<div class="sentences">' + sentences + "</div>" +
         '<p class="hint">點句子可以聽單句朗讀 · 點有底線的生詞看中文意思，右上角數字對應生詞表編號</p></article>';
+    } else if (slide === doneSlideOf(story)) {
+      body = '<section aria-label="讀完故事"><div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
+        '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
+        '<button type="button" class="solid" id="btn-shelf">回到書架</button></div>' +
+        '<p class="quiz-link"><a href="' + courseUrl(story.unit) + '" target="_blank" rel="noopener">進入社會科學課程（L2U' + story.unit + "）</a></p>" +
+        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">完成閱讀理解測驗（Unit ' + story.unit + "）</a></p>" +
+        "<p class='quiz-link'><button type='button' class='solid' id='btn-storychart'>📝 Story Chart 故事圖表</button></p></div></section>";
     } else if (slide === LAST) {
       var items = story.vocabulary.map(function (v) {
         return '<li><button type="button" class="vocab-main" data-vocab-word="' + esc(v.word) + '" aria-label="播放生詞 ' + esc(v.word) + ' 的發音">' +
@@ -525,11 +533,9 @@
       body = '<section aria-label="本課生詞"><h2 style="font-family:var(--font-story);font-size:1.5rem;margin:0">本課生詞</h2>' +
         '<p style="margin:.25rem 0 0;font-size:.875rem;color:var(--dim)">Unit ' + story.unit + " · 共 " + story.vocabulary.length + " 個生詞 · 點單字聽發音 · 點例句旁的喇叭聽例句</p>" +
         '<ul class="vocab-list">' + items + "</ul>" +
-        '<div class="done-box"><p>' + ICON_CHECK + " 你讀完這個故事了！</p>" +
+        '<div class="done-box">' +
         '<div class="done-actions"><button type="button" class="ghost" id="btn-again">再看一次封面</button>' +
-        '<button type="button" class="solid" id="btn-shelf">回到書架</button></div>' +
-        '<p class="quiz-link"><a href="' + courseUrl(story.unit) + '" target="_blank" rel="noopener">進入社會科學課程（L2U' + story.unit + "）</a></p>" +
-        '<p class="quiz-link"><a href="' + quizUrl(story.unit) + '" target="_blank" rel="noopener">完成閱讀理解測驗（Unit ' + story.unit + "）</a></p><p class='quiz-link'><button type='button' class='solid' id='btn-storychart'>📝 Story Chart 故事圖表</button></p></div></section>";
+        '<button type="button" class="solid" id="btn-shelf">回到書架</button></div></div></section>';
     }
 
     app.innerHTML =
