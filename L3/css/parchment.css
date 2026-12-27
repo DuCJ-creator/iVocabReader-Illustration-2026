@@ -297,9 +297,16 @@ body:has(#reader-main) footer.site { color: #6f5a3e; }
 }
 .cover-slide .zh, .cover-slide .title-zh { color: #f0dfb4; }
 .cover-slide .facts { color: rgba(245, 233, 201, .82); }
-.cover-slide .quiz-link a, .cover-slide .course-link a {
-  color: var(--gilt);
-  text-decoration-color: var(--gilt-dim);
+/* ID selector required: #reader-main a (parchment link colour) otherwise
+   wins over the class rule and paints this link in the dark accent on the
+   dark cover board (L4 measured 1.38:1). Solid #f0dfb4 = cover title
+   colour; contrast vs cover-mid: L1 8.8:1, L2 5.4:1, L4 9.1:1. */
+#reader-main .cover-slide .quiz-link a,
+#reader-main .cover-slide .course-link a {
+  color: #f0dfb4;
+  font-weight: 700;
+  text-decoration-color: var(--gilt);
+  text-decoration-thickness: 2px;
 }
 .cover-slide .btn-start,
 .cover-slide .start-row .btn.primary {
@@ -391,8 +398,8 @@ body:has(#reader-main) footer.site { color: #6f5a3e; }
 :root[data-site="l3"] .cover-slide .zh,
 :root[data-site="l3"] .cover-slide .title-zh { color: #232a5e; font-weight: 600; }
 :root[data-site="l3"] .cover-slide .facts { color: #3d3a2a; }
-:root[data-site="l3"] .cover-slide .quiz-link a,
-:root[data-site="l3"] .cover-slide .course-link a {
+:root[data-site="l3"] #reader-main .cover-slide .quiz-link a,
+:root[data-site="l3"] #reader-main .cover-slide .course-link a {
   color: #232a5e;
   font-weight: 700;
   text-decoration-color: #8a6414;
