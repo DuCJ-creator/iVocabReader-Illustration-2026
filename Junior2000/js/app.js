@@ -260,7 +260,10 @@
       '<p class="meta">四冊共 20 篇閱讀 · 英文故事 · 中文翻譯 · 英文朗讀<br>' +
       "粗體單字點按看詞性與中文 · Tr. Shirley Du 杜老師</p>" +
       '<p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length +
-      " 篇 · 全書用到單字 " + totalVocab.toLocaleString() + " 個</p></header>";
+      " 篇 · 全書用到單字 " + totalVocab.toLocaleString() + " 個</p>" +
+      '<p class="odyssey-row"><a class="btn primary odyssey-btn" ' +
+      'href="https://ducj-creator.github.io/iVocab-Self-Practice/odyssey-junior2000/" ' +
+      'target="_blank" rel="noopener">🏝️ 環島挑戰 Junior 2000</a></p></header>';
     BOOKS.forEach(function (book) {
       var items = CATALOG.filter(function (c) { return c.book === book; });
       if (!items.length) return;

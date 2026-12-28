@@ -23,6 +23,8 @@ button{font:inherit;cursor:pointer}
 .progress-summary{display:inline-block;margin-top:.9rem;background:var(--card);
   border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem;box-shadow:var(--shadow);
   font-size:.92rem}
+.odyssey-row{margin:1rem 0 0}
+.odyssey-btn{font-size:1.05rem;padding:.6rem 1.6rem}
 .book-head{display:flex;align-items:baseline;gap:.7rem;margin:2.2rem 0 1rem;
   border-bottom:2px solid var(--accent);padding-bottom:.4rem}
 .book-head h2{margin:0;font-size:1.5rem}
