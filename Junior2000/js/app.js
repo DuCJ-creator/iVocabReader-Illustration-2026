@@ -262,7 +262,7 @@
       '<p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length +
       " 篇 · 全書用到單字 " + totalVocab.toLocaleString() + " 個</p>" +
       '<p class="odyssey-row"><a class="btn primary odyssey-btn" ' +
-      'href="https://ducj-creator.github.io/iVocab-Self-Practice/odyssey-junior2000/" ' +
+      'href="https://ducj-creator.github.io/iVocab-Self-Practice/odyssey/junior2000.html" ' +
       'target="_blank" rel="noopener">🏝️ 環島挑戰 Junior 2000</a></p></header>';
     BOOKS.forEach(function (book) {
       var items = CATALOG.filter(function (c) { return c.book === book; });
