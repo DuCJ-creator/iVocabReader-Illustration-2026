@@ -294,8 +294,82 @@
   /* ---------------- reader (paged, like L1/L2) ---------------- */
   function showZhDefault() { return localStorage.getItem(ZH_KEY) !== "0"; }
 
-  // Slides: 0 = cover, 1..N = one paragraph each, N+1 = vocabulary/end.
-  function lastSlide(story) { return story.paragraphs.length + 1; }
+  // Slides: 0 = cover, 1..N = one paragraph each,
+  // N+1 = 「讀完了」completion (Reading Comprehension + Story Chart),
+  // N+2 = vocabulary list. Quiz/Story Chart live only on the
+  // completion page, never after the word list (DU 2026-12-27).
+  function lastSlide(story) { return story.paragraphs.length + 2; }
+  function completionSlide(story) { return story.paragraphs.length + 1; }
+
+  /* ---------------- Reading Comprehension ---------------- */
+  var rcCache = null, rcPromise = null;
+  function loadRC() {
+    if (rcCache) return Promise.resolve(rcCache);
+    if (!rcPromise) {
+      rcPromise = fetch("data/rc.json?v=1")
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) { rcCache = d; return d; })
+        .catch(function () { rcPromise = null; return null; });
+    }
+    return rcPromise;
+  }
+  var RC_TYPE = { main_idea: "主旨 Main Idea", detail: "細節 Detail",
+    inference: "推論 Inference", vocabulary: "字彙 Vocabulary",
+    reference: "指涉 Reference", author_purpose: "作者目的 Author's Purpose" };
+  function renderRC(story) {
+    var box = document.getElementById("rc-box");
+    if (!box) return;
+    loadRC().then(function (data) {
+      if (!document.getElementById("rc-box")) return; // page changed
+      var entry = data && data[story.id];
+      if (!entry || !entry.questions || !entry.questions.length) {
+        box.innerHTML = '<p class="rc-note">Reading Comprehension 載入失敗，' +
+          '可以先看單字表，稍後再回來。</p>';
+        return;
+      }
+      var qs = entry.questions, answered = 0, correct = 0, done = {};
+      var html = '<div class="rc-progress"><i id="rc-bar"></i></div>' +
+        '<p class="rc-score" id="rc-score">已答 0 / ' + qs.length + "</p>";
+      qs.forEach(function (q, qi) {
+        html += '<div class="rc-q"><div class="rc-type">' + (qi + 1) + " · " +
+          esc(RC_TYPE[q.type] || q.type_zh || "") + "</div>" +
+          '<h3 class="rc-stem">' + esc(q.stem) + '</h3><div class="rc-opts">';
+        q.options.forEach(function (o, oi) {
+          html += '<button type="button" class="rc-opt" data-q="' + qi +
+            '" data-o="' + oi + '"><span class="rc-k">(' + "ABCD"[oi] +
+            ")</span>" + esc(o) + "</button>";
+        });
+        html += '</div><p class="rc-fb" id="rc-fb-' + qi + '"></p></div>';
+      });
+      box.innerHTML = html;
+      box.querySelectorAll(".rc-opt").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var qi = +btn.getAttribute("data-q"), oi = +btn.getAttribute("data-o");
+          if (done[qi]) return;
+          done[qi] = true; answered++;
+          var q = qs[qi], right = oi === q.answer;
+          if (right) correct++;
+          box.querySelectorAll('.rc-opt[data-q="' + qi + '"]').forEach(function (el) {
+            el.disabled = true;
+            if (+el.getAttribute("data-o") === q.answer) el.classList.add("correct");
+          });
+          if (!right) btn.classList.add("wrong");
+          var fb = document.getElementById("rc-fb-" + qi);
+          fb.innerHTML = (right ? '<b class="ok">✓ 答對了！</b> '
+            : '<b class="no">再想想，正確答案是 (' + "ABCD"[q.answer] + ")。</b> ") +
+            esc(q.explanation_zh || "");
+          fb.classList.add("show");
+          document.getElementById("rc-bar").style.width =
+            Math.round(answered / qs.length * 100) + "%";
+          document.getElementById("rc-score").textContent = answered < qs.length
+            ? "已答 " + answered + " / " + qs.length + " · 答對 " + correct
+            : "完成！答對 " + correct + " / " + qs.length +
+              (correct === qs.length ? " 🌟 全部答對，太棒了！"
+                : " 💪 很好的嘗試，解析看完就記住了。");
+        });
+      });
+    });
+  }
 
   function renderStory(story, slide) {
     var meta = BY_ID[story.id] || {};
@@ -304,6 +378,7 @@
     var LAST = lastSlide(story);
     slide = Math.max(0, Math.min(LAST, slide || 0));
     var label = slide === 0 ? "封面" : slide === LAST ? "生詞表"
+      : slide === completionSlide(story) ? "讀完了"
       : "第 " + slide + " 頁，共 " + story.paragraphs.length + " 頁";
     var courseLink = '<p class="course-link"><a href="https://ducj-creator.github.io/iVocab-Self-Practice/Junior2000ns.html?unit=' +
       story.id + '" target="_blank" rel="noopener">自然科學課程（' + story.id + "）</a></p>";
@@ -339,6 +414,18 @@
           "</span></p>";
       });
       body += "</div>";
+    } else if (slide === completionSlide(story)) {
+      body = '<section class="endbox rc-box-wrap">' +
+        '<span class="range">Book ' + story.book + " · " + story.id + " · " +
+        (meta.range || "") + " · 讀完了</span>" +
+        "<h2>" + esc(story.title_en) + "</h2>" +
+        '<p class="rc-done">🎉 你讀完這個故事了！來試試 Reading Comprehension（5 題）</p>' +
+        '<div id="rc-box"><p class="rc-note">題目載入中…</p></div>' +
+        '<p class="rc-actions"><button class="btn primary" id="btn-vocab">📖 看本篇單字表 →</button> ' +
+        '<button class="btn" id="btn-storychart">📝 Story Chart 故事圖表</button> ' +
+        '<button class="btn" id="btn-cover">再看一次封面</button></p>' +
+        '<p class="rc-note">不作答也可以直接往下看單字表，不擋進度。</p>' +
+        courseLink.replace("自然科學課程", "進入自然科學課程") + "</section>";
     } else {
       var vocab = story.vocabulary || [];
       var usedCount = vocab.filter(function (v) { return v.used; }).length;
@@ -369,9 +456,8 @@
         });
         body += "</ul></div>";
       });
-      body += '<p><button class="btn primary" id="btn-done">✓ 我讀完了</button> ' +
-        '<button class="btn" id="btn-storychart">📝 Story Chart 故事圖表</button></p>' +
-        courseLink.replace("自然科學課程", "進入自然科學課程") + "</section>";
+      body += '<p><button class="btn" id="btn-cover">再看一次封面</button> ' +
+        '<a class="btn" href="#/">回到書架</a></p></section>';
       var idx = CATALOG.findIndex(function (c) { return c.id === story.id; });
       var prev = CATALOG[idx - 1], next = CATALOG[idx + 1];
       body += '<nav class="pager">';
@@ -412,7 +498,7 @@
     fixImages(app);
     window.scrollTo(0, 0);
     current = { story: story, slide: slide };
-    saveProgress(story.id, (slide + 1) / (LAST + 1), slide >= LAST);
+    saveProgress(story.id, (slide + 1) / (LAST + 1), slide >= completionSlide(story));
     wireReader(story, slide);
     if (window.AutoRead) {
       var isContent = slide >= 1 && slide <= story.paragraphs.length;
@@ -520,6 +606,13 @@
       saveProgress(story.id, 1, true);
       this.textContent = "✓ 已記錄讀完";
     });
+    var vocabBtn = document.getElementById("btn-vocab");
+    if (vocabBtn) vocabBtn.addEventListener("click", function () {
+      goToSlide(slide + 1);
+    });
+    var coverBtn = document.getElementById("btn-cover");
+    if (coverBtn) coverBtn.addEventListener("click", function () { goToSlide(0); });
+    if (slide === completionSlide(story)) renderRC(story);
     var startBtn = document.getElementById("btn-start");
     if (startBtn) startBtn.addEventListener("click", function () { goToSlide(1); });
     document.getElementById("btn-prev").addEventListener("click", function () {

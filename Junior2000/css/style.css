@@ -161,3 +161,25 @@ footer.site p{margin:.3rem 0}
 .vocab-list .btn-ex-speak{width:2.25rem;padding:0}
 .pop .example-row .example{margin:.35rem 0 0}
 .pop .btn-ex-speak{margin-top:.2rem}
+
+/* ---------- Reading Comprehension (completion page) ---------- */
+.rc-done{font-size:1.08rem;margin:.4rem 0}
+.rc-progress{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin:.8rem 0 .4rem}
+.rc-progress i{display:block;height:100%;width:0;background:var(--accent-dark);transition:width .3s}
+.rc-score{color:var(--muted);margin:0 0 .4rem}
+.rc-q{border-top:1px solid var(--line);padding:1rem 0 .3rem}
+.rc-type{color:var(--accent-dark);font-size:.82rem;letter-spacing:.05em;font-weight:700}
+.rc-stem{font-size:1.12rem;line-height:1.45;margin:.35rem 0 .7rem}
+.rc-opts{display:grid;gap:.55rem}
+.rc-opt{text-align:left;font:inherit;font-size:1rem;line-height:1.4;background:#fff8e7;
+  border:1.5px solid var(--line);border-radius:.75rem;padding:.65rem .9rem;cursor:pointer;color:var(--ink)}
+.rc-opt:hover{border-color:var(--accent-dark)}
+.rc-k{font-weight:700;color:var(--accent-dark);margin-right:.5rem}
+.rc-opt.correct{background:#dcefe4;border-color:#2f7a73}
+.rc-opt.wrong{background:#f7e3da;border-color:#b4654a}
+.rc-opt:disabled{cursor:default;opacity:.94}
+.rc-fb{display:none;margin:.6rem 0 .4rem;line-height:1.6}
+.rc-fb.show{display:block}
+.rc-fb b.ok{color:#25665f}.rc-fb b.no{color:#a03d24}
+.rc-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.rc-note{color:var(--muted);font-size:.92rem}

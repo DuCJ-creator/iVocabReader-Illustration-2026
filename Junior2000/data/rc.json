@@ -1,0 +1,1502 @@
+{
+ "I-R1": {
+  "title_en": "The Adventure of the Nature Walk",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How Maria chose the right clothes for a school meeting.",
+     "A nature walk Maria took with her friends and what she learned from it.",
+     "Why old maps should not be used on a hiking trail.",
+     "How Maria's mother prepared breakfast for the family."
+    ],
+    "answer": 1,
+    "explanation_zh": "全文從瑪麗亞出發、與朋友健行，到最後領悟每段經驗都為生活增添了些什麼，主軸是這趟自然步道之旅與她的體會。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "Why did Jake make a mistake when he read the map?",
+    "options": [
+     "He left the map at home.",
+     "Emma took the map away from him.",
+     "The map was old, and one path on it no longer existed.",
+     "He could not see the map clearly without his glasses."
+    ],
+    "answer": 2,
+    "explanation_zh": "原文直接說明原因：地圖太舊，上面的一條小徑已經不存在了。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn about Emma from the shorts and the swimsuit?",
+    "options": [
+     "She planned to swim in the creek no matter how cold it was.",
+     "She prepared for a possible creek, but she also thought about the cold water.",
+     "She forgot to bring the right clothes for the hike.",
+     "She wanted Maria and Jake to change their clothes at the creek."
+    ],
+    "answer": 1,
+    "explanation_zh": "艾瑪帶短褲是「以防找到小溪」，又說泳裝大概不必，因為水太冷——可推論她有準備、也考慮實際情況。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “breathtaking” in the passage is closest in meaning to ____.",
+    "options": [
+     "very dangerous",
+     "hard to climb",
+     "so beautiful that it surprises you",
+     "quiet and empty"
+    ],
+    "answer": 2,
+    "explanation_zh": "登頂後藍天與綠地展開，景色令人屏息，breathtaking 指美得令人驚嘆。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to understand at the end of the story?",
+    "options": [
+     "Small experiences with friends can make life richer.",
+     "Hiking is only fun when the weather is cold.",
+     "Friends should always follow the sound of water.",
+     "People should pack as many things as possible before a trip."
+    ],
+    "answer": 0,
+    "explanation_zh": "結尾瑪麗亞領悟每段經驗無論多小都為生活增添些什麼，也呼應她說的友誼是分享經驗、互相鼓勵。"
+   }
+  ]
+ },
+ "I-R2": {
+  "title_en": "The Incredible Journey of Water",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "A class visit to a water treatment plant and a poster contest at school.",
+     "Why snow on a mountain melts only in spring.",
+     "How water moves through nature, supports life, and why people should protect it.",
+     "How farmers wait for rain during a dry year."
+    ],
+    "answer": 2,
+    "explanation_zh": "全文從水的流動、對農作物與植物的幫助，談到淨水與節水，主軸是水的旅程、它對生命的重要性，以及人們為什麼要保護水。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, why is it important to keep the environment clean?",
+    "options": [
+     "Because waterfalls sound more comforting in a clean place.",
+     "Because water flowing into a river may carry poison from the land.",
+     "Because plants need poison to make their own food.",
+     "Because clean rocks always leave white powder behind."
+    ],
+    "answer": 1,
+    "explanation_zh": "原文直接說明：水流進河流時可能從土地帶來毒物，所以保持環境清潔很重要。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn about the students from the visit and the poster activity?",
+    "options": [
+     "They believed only the government should take care of water.",
+     "They thought a small robot could do all the work of clean water.",
+     "They believed posters alone could clean every river.",
+     "They learned that clean water takes much work and that students can lead the way."
+    ],
+    "answer": 3,
+    "explanation_zh": "參觀讓他們記住乾淨的水需要多少努力，演講者也說學生可以帶頭行動，之後他們還做了海報，可推論他們學到這兩點。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “crucial” in the passage is closest in meaning to ____.",
+    "options": [
+     "very important",
+     "dangerous",
+     "usual",
+     "difficult to see"
+    ],
+    "answer": 0,
+    "explanation_zh": "水帶著的礦物質和養分對環境「crucial」，農民也靠水生產作物，crucial 指非常重要。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Learn how to build a water treatment plant.",
+     "Stay away from lakes and rivers on warm days.",
+     "Protect water through small actions repeated every day.",
+     "Watch snow melt on a mountain every spring."
+    ],
+    "answer": 2,
+    "explanation_zh": "結尾舉刷牙時關水龍頭等習慣，強調每天重複的小行動能保護大家需要的水。"
+   }
+  ]
+ },
+ "I-R3": {
+  "title_en": "The Mystery of Disappearing Bees",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "Lily investigates why bees are disappearing and helps start a bee-friendly garden.",
+     "A farmer cancels his plan to spray near a school.",
+     "Mr. Thompson teaches students how to download a guide to local bees.",
+     "Jake is chased by a bee around a flower bed."
+    ],
+    "answer": 0,
+    "explanation_zh": "全文從蜜蜂消失、莉莉調查與觀察，到全班打造對蜜蜂友善的花園，主軸是她追查原因並採取行動。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "Which advice did Mr. Thompson give Lily?",
+    "options": [
+     "Make up numbers when she cannot find enough bees.",
+     "Spray chemicals near flowers to help the bees.",
+     "Borrow a magnifying glass from the science room.",
+     "Close the park gate and cut the flowers."
+    ],
+    "answer": 2,
+    "explanation_zh": "湯普森老師建議莉莉向科學教室借放大鏡；他還提醒絕不要捏造數字作弊。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn about Lily from her presentation at school?",
+    "options": [
+     "She gave up as soon as some classmates doubted her idea.",
+     "She only wanted to win a prize for her garden plan.",
+     "She was not interested in bees anymore.",
+     "She was nervous, but she had prepared well and spoke from what she had seen."
+    ],
+    "answer": 3,
+    "explanation_zh": "她說結論根據親眼所見而非猜測，演講時雖緊張，卻已努力準備，可推論她認真而有根據。"
+   },
+   {
+    "n": 4,
+    "type": "reference",
+    "type_zh": "指涉",
+    "stem": "In the sentence “Without them, many plants would disappear,” the word “them” refers to ____.",
+    "options": [
+     "the flowers",
+     "the bees",
+     "the classmates",
+     "the gardens"
+    ],
+    "answer": 1,
+    "explanation_zh": "莉莉演講先說蜜蜂幫助食物生長，接著說沒有「牠們」許多植物會消失，them 指蜜蜂。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to understand?",
+    "options": [
+     "Students should always carry a magnifying glass in a park.",
+     "Farmers should always be blamed when bees disappear.",
+     "Even children can make a difference by protecting nature.",
+     "A school garden is only a place to relax."
+    ],
+    "answer": 2,
+    "explanation_zh": "結尾明說他們學到即使只是孩子，也能為世界帶來改變，並要尊重自然、保護環境。"
+   }
+  ]
+ },
+ "I-R4": {
+  "title_en": "The Adventure of the Nature Scouts",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "Tom tries to catch a fish with a small stick.",
+     "Jake invents a talking flying squirrel.",
+     "The students repair an old wooden sign on the way back.",
+     "The Nature Scouts explore a forest and learn to observe and respect nature."
+    ],
+    "answer": 3,
+    "explanation_zh": "全文寫自然童軍進入森林觀察樹木、溪流與鹿，並學到保育的重要性，主軸是這趟探索與學習。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "What did the sign at the forest gate mean?",
+    "options": [
+     "Cars could enter the path after the gate was locked.",
+     "The group had to stay on the marked paths.",
+     "The students had to keep their voices low to see deer.",
+     "Everyone had to hope to see deer that day."
+    ],
+    "answer": 1,
+    "explanation_zh": "李女士解釋標誌的意思：活動範圍必須限制在標示的小徑上。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn about Sarah from what happened at the stream?",
+    "options": [
+     "She understood that they came to observe, not to harm, and she spoke up.",
+     "She was afraid of water and wanted to leave the stream.",
+     "She wanted to catch a fish by herself.",
+     "She did not want Tom to join the Nature Scouts again."
+    ],
+    "answer": 0,
+    "explanation_zh": "莎拉立刻反對湯姆抓魚，說他們是來觀察而非傷害，李女士還稱讚她勇於發言。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “graceful” in the passage is closest in meaning to ____.",
+    "options": [
+     "noisy and quick",
+     "dangerous and wild",
+     "moving in a beautiful, smooth way",
+     "hidden and hard to see"
+    ],
+    "answer": 2,
+    "explanation_zh": "他們安靜看著遠處的鹿，米婭說牠們多「graceful」，指動作優雅、流暢而美。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to understand?",
+    "options": [
+     "Students should never go into a forest.",
+     "Respecting nature matters, and every little action can make a big difference.",
+     "Catching fish is the best part of a forest trip.",
+     "Phones are more important than notebooks on a walk."
+    ],
+    "answer": 1,
+    "explanation_zh": "回程時老師提醒永遠尊重大自然，每個小行動都能帶來大改變，這也是全篇的重點。"
+   }
+  ]
+ },
+ "I-R5": {
+  "title_en": "The Importance of Recycling and Environmental Conservation",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "Sports and games at a park festival.",
+     "Why recycling and environmental conservation matter, and how daily and school actions can help.",
+     "How families camp by a lake during their vacation.",
+     "How a school band plays different kinds of music."
+    ],
+    "answer": 1,
+    "explanation_zh": "全文從回收的好處、日常習慣與學校清潔週，談到合作保護環境，主軸是回收與保育的重要性及做法。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "What did the volunteers learn from the visit to the recycling center?",
+    "options": [
+     "How to paint old bottles and use them as flower vases.",
+     "How to play the piano, the violin, and the trumpet.",
+     "That the principal would thank everyone at school.",
+     "That plastic bags can trap birds and other animals, so reusable bags are better when shopping."
+    ],
+    "answer": 3,
+    "explanation_zh": "志工參觀回收中心後了解到塑膠袋會困住鳥類和其他動物，也學會購物時使用可重複使用的袋子。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the advice to select a few items each week to recycle?",
+    "options": [
+     "People must recycle everything at once or do nothing.",
+     "Recycling is too difficult for anyone to start.",
+     "Starting small is a good way to make a difference.",
+     "Only schools, not families, should recycle."
+    ],
+    "answer": 2,
+    "explanation_zh": "原文說工作有時令人不知所措，但每週挑幾樣物品回收就能帶來改變，可推論從小處開始是好方法。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “overwhelming” in the passage is closest in meaning to ____.",
+    "options": [
+     "so much that it feels hard to deal with",
+     "relaxing and quiet",
+     "not important at all",
+     "already finished"
+    ],
+    "answer": 0,
+    "explanation_zh": "下文說每週挑幾樣物品來做就能帶來改變，可知 overwhelming 指多到讓人覺得難以應付。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Shout in the street about pollution every day.",
+     "Stop enjoying outdoor sports and music.",
+     "Give up the dream of a cleaner environment when the work is hard.",
+     "Put recycling into daily life and work together to protect the Earth."
+    ],
+    "answer": 3,
+    "explanation_zh": "結尾呼籲把回收融入日常生活、致力於這些做法，並透過合作把更乾淨環境的夢想變成現實。"
+   }
+  ]
+ },
+ "II-R1": {
+  "title_en": "The Great Food Adventure",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How students choose a hamburger, hot dog, or buffet lunch at school.",
+     "Why families should eat brunch together every weekend morning.",
+     "How food fills daily life and brings people together to share and create.",
+     "How cooks use flour, oil, and onions to make cakes and other dishes."
+    ],
+    "answer": 2,
+    "explanation_zh": "全文從學校餐廳、家庭餐桌寫到週末早午餐，最後點出食物不只是營養，也是享受與人際連結。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, what does a balanced diet need?",
+    "options": [
+     "Meat, vegetables, and fruit, not only sweet things.",
+     "Sweet treats such as candy and ice cream after every meal.",
+     "Meat at every meal, with no fruit or vegetables.",
+     "Nuts and honey instead of regular meals."
+    ],
+    "answer": 0,
+    "explanation_zh": "原文直接說均衡飲食需要肉類、蔬菜和水果，不能只有甜食。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we infer about cooking at home from the passage?",
+    "options": [
+     "Ordering pizza is always healthier than cooking at home.",
+     "Families should never share stories while they eat dinner.",
+     "Leftovers from dinner cannot be eaten the next day.",
+     "Cooking at home gives people more room to be creative."
+    ],
+    "answer": 3,
+    "explanation_zh": "作者把訂披薩和在家煮飯對比，指出在家煮飯有更多發揮創意的空間。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “unwind” in the passage is closest in meaning to ____.",
+    "options": [
+     "eat dinner quickly",
+     "relax after a long day",
+     "cook a grand feast",
+     "share dessert with friends"
+    ],
+    "answer": 1,
+    "explanation_zh": "前文說忙了一天後喝杯飲料放鬆，unwind 在這裡就是放鬆下來的意思。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do at the end of the passage?",
+    "options": [
+     "Choose a fancy restaurant whenever they want a good meal.",
+     "Eat cake or ice cream after every meal.",
+     "See meals as chances to connect with others and be creative.",
+     "Think only about where the ingredients were bought."
+    ],
+    "answer": 2,
+    "explanation_zh": "結尾提醒讀者，食物能表達愛與創意，每一餐都可以是難忘的冒險，也呼應前文分享經驗的連結。"
+   }
+  ]
+ },
+ "II-R2": {
+  "title_en": "The Importance of Healthy Eating",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How to keep leftovers fresh in a refrigerator at home.",
+     "How healthy eating can be tasty, good for us, and shared with others.",
+     "Why people should tip servers well when they eat out.",
+     "How children can make a colorful food chart with crayons."
+    ],
+    "answer": 1,
+    "explanation_zh": "全文談健康食物的營養、料理與分享，最後總結吃得健康既有趣、也對身體好。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, when you are thirsty in summer, which drink is usually the best choice?",
+    "options": [
+     "Soda.",
+     "Iced tea.",
+     "Watermelon juice.",
+     "Water."
+    ],
+    "answer": 3,
+    "explanation_zh": "夏天口渴時文中提到冰茶、汽水和西瓜汁，但明說水通常是最好的選擇。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the sentence about good food and medicine?",
+    "options": [
+     "Healthy food helps, but sick people still need to see a doctor.",
+     "Healthy food can take the place of medicine.",
+     "Doctors should tell people never to eat out.",
+     "Cage-free eggs can cure people who are sick."
+    ],
+    "answer": 0,
+    "explanation_zh": "作者提醒好食物能支持健康，但不能代替藥物，生病時還是要看醫生。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “crave” in the passage is closest in meaning to ____.",
+    "options": [
+     "are afraid to eat",
+     "know how to cook",
+     "really want to eat",
+     "share with friends"
+    ],
+    "answer": 2,
+    "explanation_zh": "想吃甜的時候可以吃爆米花或沾糖草莓，crave 指非常想吃。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Never eat dessert or drink soda again.",
+     "Enjoy healthy food and the time they share with other people.",
+     "Eat alone so they can use their cellphones freely.",
+     "Only eat healthy food at a picnic outside."
+    ],
+    "answer": 1,
+    "explanation_zh": "作者希望讀者用餐時放下手機，享受健康食物，也享受和身邊的人相處的時光。"
+   }
+  ]
+ },
+ "II-R3": {
+  "title_en": "The Wonders of Nature: Exploring Life in the Forest",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How farm animals live beside a forest and rest in the shade.",
+     "What visitors can learn from dinosaur fossils in a museum.",
+     "Which tools people need for climbing and staying safe outdoors.",
+     "How forest life is connected and why we should protect forests."
+    ],
+    "answer": 3,
+    "explanation_zh": "全文介紹森林裡的動物、植物與生態平衡，最後強調欣賞並保護森林的重要。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "Why must visitors never leave a campfire burning?",
+    "options": [
+     "Because trees are needed to make paper and wooden toys.",
+     "Because fire can destroy a forest quickly.",
+     "Because rain can make visitors' boots sink into mud.",
+     "Because forest animals go to sleep at dusk."
+    ],
+    "answer": 1,
+    "explanation_zh": "原文直接說明原因：火能在短時間內摧毀森林，所以營火絕不能留著燃燒。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we infer from the description of the forest's layers?",
+    "options": [
+     "Only the tallest trees matter to the forest.",
+     "Roots are more important than all the animals.",
+     "Different parts of the forest work together as a whole.",
+     "Forest layers never affect one another."
+    ],
+    "answer": 2,
+    "explanation_zh": "從樹根到樹冠，每一層都對整體有貢獻，可推論森林各部分是彼此連結、共同運作的。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “pesky” in the passage is closest in meaning to ____.",
+    "options": [
+     "annoying or troublesome",
+     "friendly and helpful",
+     "colorful and graceful",
+     "quiet and harmless"
+    ],
+    "answer": 0,
+    "explanation_zh": "蟑螂和蚊子不像蜜蜂、蝴蝶那麼友善，還可能咬人，pesky 指討厭、令人困擾。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Stay away from forests so that animals can live alone.",
+     "Build more farms at the edge of every forest.",
+     "Draw every layer of the forest on a sheet of paper.",
+     "Explore and appreciate nature, and help protect it."
+    ],
+    "answer": 3,
+    "explanation_zh": "結尾邀請讀者走進森林探索大自然，同時記得保護這些自然空間。"
+   }
+  ]
+ },
+ "II-R4": {
+  "title_en": "The Wonders of the Ocean",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "Why the ocean is important to life and why we should protect it.",
+     "How artists use colors to paint waves and shimmering water.",
+     "Why people keep puppies, kittens, and rabbits as pets.",
+     "How rivers carry nutrients and seeds through valleys."
+    ],
+    "answer": 0,
+    "explanation_zh": "全文介紹海洋的生物與價值，也談污染的危害，最後呼籲保護海洋。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, how much of the oxygen in the air comes from the ocean?",
+    "options": [
+     "Almost none of it.",
+     "All of it.",
+     "About half of it.",
+     "Only the oxygen near the shore."
+    ],
+    "answer": 2,
+    "explanation_zh": "原文直接寫出比例：空氣中約一半的氧氣來自海洋。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we infer from the example of the zebra mussel?",
+    "options": [
+     "Tiger sharks are the only danger to ocean life.",
+     "Even a small species can upset the balance of an ecosystem.",
+     "Zebra mussels help local ecosystems stay balanced.",
+     "Scientists have already found every species in the ocean."
+    ],
+    "answer": 1,
+    "explanation_zh": "斑馬貽貝雖然小，卻能快速擴散並擾亂當地生態，可推論小物種也可能破壞生態平衡。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “vital” in “protecting this vital resource” is closest in meaning to ____.",
+    "options": [
+     "mysterious",
+     "deep and dark",
+     "salty",
+     "very important"
+    ],
+    "answer": 3,
+    "explanation_zh": "海洋對地球健康不可或缺，是必須保護的資源，vital 指非常重要的。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to understand at the end of the passage?",
+    "options": [
+     "Everyone's small actions can help keep the ocean healthy for the future.",
+     "Only people who live near the beach can do anything for the ocean.",
+     "Visitors should take living animals home from the shore.",
+     "Saving water at home has nothing to do with the ocean."
+    ],
+    "answer": 0,
+    "explanation_zh": "結尾提醒讀者，撿垃圾、省水等每個小行動都有意義，能讓海洋之美留給下一代。"
+   }
+  ]
+ },
+ "II-R5": {
+  "title_en": "The Wonders of Photosynthesis",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How Dr. Lin studied forests and talked with a farmer.",
+     "When students should water the seedlings by the school gate.",
+     "How photosynthesis works and why life on Earth depends on it.",
+     "How wheat is turned into bread, sandwiches, and salads."
+    ],
+    "answer": 2,
+    "explanation_zh": "全文說明光合作用如何運作，以及它對食物、氧氣和氣候的重要，是地球生命的基礎。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, what does chlorophyll do?",
+    "options": [
+     "It absorbs sunlight.",
+     "It carries minerals up from the roots.",
+     "It changes glucose into soil.",
+     "It releases carbon dioxide into the air."
+    ],
+    "answer": 0,
+    "explanation_zh": "原文直接說明葉綠素這種綠色色素會吸收陽光，是光合作用不可或缺的一步。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we infer from the passage about cutting down forests?",
+    "options": [
+     "Pollution helps plants make more glucose.",
+     "Forests have little effect on the climate.",
+     "Fallen leaves stop photosynthesis in daylight.",
+     "Cutting down many trees can weaken a process that supports life."
+    ],
+    "answer": 3,
+    "explanation_zh": "砍太多樹或排放有害化學物質，會讓能行光合作用的植物變少，可推論這會削弱支撐生命的過程。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “seldom” in the passage is closest in meaning to ____.",
+    "options": [
+     "often",
+     "rarely",
+     "quickly",
+     "completely"
+    ],
+    "answer": 1,
+    "explanation_zh": "葉子裡的工作有時快、有時慢，但在白天很少完全停下來，seldom 指很少、難得。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Memorize the equation and stop thinking about trees.",
+     "Cut down healthy forests whenever we need land.",
+     "Plant seedlings but never check the soil or water them.",
+     "Take care of plants and the environment for ourselves and future generations."
+    ],
+    "answer": 3,
+    "explanation_zh": "結尾呼籲讀者保護環境、照顧植物，讓光合作用持續支撐我們與下一代的生活。"
+   }
+  ]
+ },
+ "III-R1": {
+  "title_en": "The Importance of Air Quality in Our Homes",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How to choose furniture for every room in a house.",
+     "Why the air inside our homes matters and how daily care keeps it clean and safe.",
+     "Why families should eat dinner on the balcony every day.",
+     "How to build a tall building with a lift."
+    ],
+    "answer": 1,
+    "explanation_zh": "全文從各房間談到清潔、檢查與開窗，結尾歸結為好的設計與日常照顧能保持空氣乾淨健康，所以主旨是室內空氣的重要與維護方法。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, what should we do if we smell gas?",
+    "options": [
+     "Open the curtain and go to sleep.",
+     "Turn on a heater and check it often.",
+     "Leave at once and use a telephone outside to call for help.",
+     "Put green plants in the room and wait."
+    ],
+    "answer": 2,
+    "explanation_zh": "原文直接說明聞到瓦斯味要立刻離開，並在戶外用電話求助。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the part about green plants?",
+    "options": [
+     "Plants alone are not enough; we still need to open the windows for fresh air.",
+     "Plants can take the place of windows in every room.",
+     "Green plants make cooking smoke go away at once.",
+     "Rooms with plants do not need to be cleaned."
+    ],
+    "answer": 0,
+    "explanation_zh": "原文說植物不能取代新鮮空氣，每天仍應開窗，可推論只放植物並不夠。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “harmful” in the passage is closest in meaning to ____.",
+    "options": [
+     "useful for cooking",
+     "easy to clean",
+     "quiet and comfortable",
+     "able to hurt people or things"
+    ],
+    "answer": 3,
+    "explanation_zh": "機器不定期清潔，灰塵和其他有害物質會散布全屋；harmful 指可能造成傷害的。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Buy a bigger house with more rooms.",
+     "Take care of their homes every day so the air stays clean and the rooms stay safe.",
+     "Keep all windows closed to save electricity.",
+     "Use a dryer instead of fresh air on the balcony."
+    ],
+    "answer": 1,
+    "explanation_zh": "結尾強調乾淨空氣、安全房間與每天一點家事，作者希望讀者日常照顧住家。"
+   }
+  ]
+ },
+ "III-R2": {
+  "title_en": "The Wonders of Natural Science",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How students can earn money at a school fair.",
+     "Why television programs are better than science books.",
+     "How natural science is part of school, daily life, and our future.",
+     "How to choose a major and a minor at college."
+    ],
+    "answer": 2,
+    "explanation_zh": "全文談科學在學校、媒體、金錢、文化與未來工作中的角色，主旨是自然科學與學習及生活的關係。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, if an item costs ten dollars and students give the shop eleven dollars, how much change do they receive?",
+    "options": [
+     "One dollar.",
+     "Fifty cents.",
+     "Ten dollars.",
+     "One pound."
+    ],
+    "answer": 0,
+    "explanation_zh": "原文以十元物品付十一元為例，找零是一元。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the sentence about grades?",
+    "options": [
+     "Students do not need to do homework before an exam.",
+     "A science club is more important than every lesson.",
+     "Grades show everything a student has learned.",
+     "Learning science is about more than getting a good grade."
+    ],
+    "answer": 3,
+    "explanation_zh": "成績只顯示所學的一部分，不是教育的唯一目標，可推論學科學不只是為了好成績。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The phrase “wipe out” in the passage is closest in meaning to ____.",
+    "options": [
+     "clean with a towel",
+     "destroy completely",
+     "write down carefully",
+     "turn off at night"
+    ],
+    "answer": 1,
+    "explanation_zh": "污染可能使一個物種滅絕，wipe out 在此指完全消滅、摧毀。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to understand?",
+    "options": [
+     "Science is only for students who will go to college.",
+     "Experiments should always use the most expensive materials.",
+     "Science helps us think carefully and also asks us to protect our world.",
+     "Students should watch films instead of doing experiments."
+    ],
+    "answer": 2,
+    "explanation_zh": "結尾把科學連到謹慎思考、合作與保護世界的義務，這是作者希望讀者體會的重點。"
+   }
+  ]
+ },
+ "III-R3": {
+  "title_en": "The Marvels of Mathematics in Nature",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How mathematics helps us measure, count, and see patterns in nature and daily life.",
+     "Why students should write poems about numbers.",
+     "How to prepare stationery before a test.",
+     "Why physics is more important than mathematics."
+    ],
+    "answer": 0,
+    "explanation_zh": "全文舉角度、運算、測量與形狀等例子，說明數學幫助我們看見自然與生活中的規律。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, what is the area of a rectangle that is ten centimeters long and five centimeters wide?",
+    "options": [
+     "Fifteen square centimeters.",
+     "Twenty-five square centimeters.",
+     "One hundred square centimeters.",
+     "Fifty square centimeters."
+    ],
+    "answer": 3,
+    "explanation_zh": "原文直接給出長十公分、寬五公分的長方形面積是五十平方公分。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn about mathematics from the passage?",
+    "options": [
+     "It is only about memorizing numbers and equations.",
+     "It is also a creative way to solve problems and think.",
+     "It is useful only in physical education classes.",
+     "It becomes easy when students stop measuring things."
+    ],
+    "answer": 1,
+    "explanation_zh": "原文說數學不只是記憶，也是有創意的問題解決，學生同時在學習如何思考。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “circumference” in the passage means ____.",
+    "options": [
+     "the center of a circle",
+     "a sharp corner of a shape",
+     "the line around a circle",
+     "the width of a rectangle"
+    ],
+    "answer": 2,
+    "explanation_zh": "原文直接定義：圓周圍的那條線就是 circumference（圓周）。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to see at the end of the passage?",
+    "options": [
+     "Mathematics is a language for describing the world, not just a list of numbers.",
+     "Students should finish every quiz in forty minutes.",
+     "A cake should always be divided into four equal parts.",
+     "Vocabulary is more important than mathematics at university."
+    ],
+    "answer": 0,
+    "explanation_zh": "結尾明說數學不只是一串數字和方程式，而是描述世界的語言。"
+   }
+  ]
+ },
+ "III-R4": {
+  "title_en": "The Amazing World of Shapes in Nature",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How Mei counted bees and ants in a garden.",
+     "Why a farm is better than a garden.",
+     "How engineers build bridges and boats.",
+     "How shapes in nature are beautiful and help living things survive."
+    ],
+    "answer": 3,
+    "explanation_zh": "小梅在花園觀察三角形、圓形、葉子與動物形狀，結尾歸結形狀不只美麗，也幫助生物生存。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "Why are triangles useful in bridges and roofs?",
+    "options": [
+     "They have no beginning and no end.",
+     "They are strong and able to hold heavy loads.",
+     "They catch more sunlight than other shapes.",
+     "They help rain flow down a roof."
+    ],
+    "answer": 1,
+    "explanation_zh": "原文說明三角形堅固、能承受沉重負荷，所以用在橋樑和屋頂。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the part about broad and narrow leaves?",
+    "options": [
+     "All plants need the same amount of water and light.",
+     "Broad leaves are always better than narrow leaves.",
+     "The shape of a leaf can fit the place where the plant lives.",
+     "Plants in a deep forest do not need sunlight."
+    ],
+    "answer": 2,
+    "explanation_zh": "寬葉接收更多陽光，窄葉或小葉減少水分流失，可推論葉形與生長環境相配合。"
+   },
+   {
+    "n": 4,
+    "type": "reference",
+    "type_zh": "指涉",
+    "stem": "In the sentence “Its broad wings helped it make a fast flight,” what does “Its” refer to?",
+    "options": [
+     "The butterfly's",
+     "The flower's",
+     "The triangle's",
+     "The garden's"
+    ],
+    "answer": 0,
+    "explanation_zh": "前一句主角是蝴蝶，Its 指蝴蝶的寬闊翅膀。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do at the end of the passage?",
+    "options": [
+     "Draw only triangles, circles, and spirals.",
+     "Count every seed and dry leaf on the ground.",
+     "Stay away from animals that are asleep.",
+     "Notice the shapes around them and see the wonderful designs in the ordinary world."
+    ],
+    "answer": 3,
+    "explanation_zh": "結尾邀請讀者留意身邊形狀，發現平凡世界充滿奇妙設計。"
+   }
+  ]
+ },
+ "III-R5": {
+  "title_en": "The Marvelous World of Gold in Nature",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How ancient kings kept gold in private rooms.",
+     "Why gold is valuable, how people use it, and why we must get and use it with care.",
+     "How visitors can hold a copy of a gold coin in a museum.",
+     "Why phones should contain as much gold as possible."
+    ],
+    "answer": 1,
+    "explanation_zh": "全文談黃金的價值、用途、開採問題與回收，結尾歸結其真正價值取決於取得與使用方式。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, why do engineers choose gold for phones and other devices?",
+    "options": [
+     "It is easy to find in narrow lines inside rock.",
+     "It looks pale in old paintings.",
+     "It is the cheapest metal for mass production.",
+     "It does not rust and carries signals very well."
+    ],
+    "answer": 3,
+    "explanation_zh": "原文直接說明工程師選黃金的主要原因：不生鏽且傳導訊號效果好。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn about recycling gold from the passage?",
+    "options": [
+     "Recycling old devices can reduce the need for new mines and their harm.",
+     "Recycled gold cannot be used in new products.",
+     "Mining is harmless if new machines are quiet.",
+     "Old phones contain no gold at all."
+    ],
+    "answer": 0,
+    "explanation_zh": "回收黃金能減少新礦場需求；配合前文開採對土地的負面影響，可推論回收有助減少傷害。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “precious” in the passage is closest in meaning to ____.",
+    "options": [
+     "ordinary and easy to find",
+     "loud and noisy",
+     "very valuable",
+     "smooth to the touch"
+    ],
+    "answer": 2,
+    "explanation_zh": "黃金稀有，即使一小塊也值很多錢，precious 指非常珍貴、有價值。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to remember?",
+    "options": [
+     "Gold should be used only for jewelry and coins.",
+     "Gold's bright color should remind us of wealth and also of our duty to protect the earth.",
+     "Hope is enough proof that a medical treatment works.",
+     "Museums should keep the largest amount of gold possible."
+    ],
+    "answer": 1,
+    "explanation_zh": "結尾明說黃金的明亮顏色提醒我們的不只是財富，還有保護地球的責任。"
+   }
+  ]
+ },
+ "IV-R1": {
+  "title_en": "The Journey of Transportation in Our World",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "Why buses stop at every bus stop in a busy city.",
+     "How different kinds of transportation connect us and shape our daily lives.",
+     "Why Taipei built the MRT instead of more parking lots.",
+     "How tunnels and underpasses were built in China."
+    ],
+    "answer": 1,
+    "explanation_zh": "全文依序談汽車、機車、飛機、火車、船、電動車與步行，結尾說每種交通方式都在我們與世界的連結中扮演重要角色。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, why do some people call a taxi instead of taking a bus?",
+    "options": [
+     "Because buses do not go to the station.",
+     "Because taxi drivers know every road sign.",
+     "Because there are no seats left on the bus.",
+     "Because an accident may block the way and cause long delays."
+    ],
+    "answer": 3,
+    "explanation_zh": "原文說事故可能擋住道路、造成長時間延誤，所以有些人改叫計程車。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the fact that many cities are building dedicated bike lanes?",
+    "options": [
+     "Cities want to make riding bicycles safer for cyclists.",
+     "Cities want bicycles to replace all buses and trains.",
+     "Cyclists are not allowed to ride near sidewalks.",
+     "Electric bicycles can only be parked at department stores."
+    ],
+    "answer": 0,
+    "explanation_zh": "原文說城市在人行道旁建專用腳踏車道，是為了確保騎士的安全，可推論城市重視騎車安全。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “leisurely” in the passage is closest in meaning to ____.",
+    "options": [
+     "very fast",
+     "quite dangerous",
+     "relaxed and not hurried",
+     "crowded with people"
+    ],
+    "answer": 2,
+    "explanation_zh": "文中說想有較悠閒的體驗可以搭船，感受輕柔的波浪，leisurely 指輕鬆、不匆忙。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do at the end of the passage?",
+    "options": [
+     "Choose airplanes for every trip, near or far.",
+     "Appreciate the many ways transportation helps us reach our destinations.",
+     "Walk to school instead of taking any vehicle.",
+     "Stay in a hotel near the airport when they travel."
+    ],
+    "answer": 1,
+    "explanation_zh": "結尾請讀者下次出門時花一點時間欣賞我們抵達目的地（無論遠近）的種種方式。"
+   }
+  ]
+ },
+ "IV-R2": {
+  "title_en": "The Wonders of Our Natural World",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How to plan a birthday party in a park.",
+     "Why museums should show ancient artifacts.",
+     "The natural world around us, and why we should appreciate and protect it.",
+     "How the calendar divides the year into months and weeks."
+    ],
+    "answer": 2,
+    "explanation_zh": "全文從公園、動物園、博物館、節慶談到四季與日常，最後呼籲欣賞並保護環境，主軸是身邊的自然世界。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, what does a visit to the zoo help us understand?",
+    "options": [
+     "The importance of conservation.",
+     "How to build exhibits for animals.",
+     "Why children like sunny Saturdays.",
+     "Where animals sleep at night."
+    ],
+    "answer": 0,
+    "explanation_zh": "原文說動物園是教育場所，幫助我們了解保育的重要性。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the part about museums?",
+    "options": [
+     "Museums are only for studying ancient temples.",
+     "Signs in a museum are more important than the exhibits.",
+     "People should visit museums only on holidays.",
+     "Learning about the past can encourage us to protect our future."
+    ],
+    "answer": 3,
+    "explanation_zh": "原文說這些經驗讓我們珍惜過去的世代，同時鼓勵我們保護未來，可推論認識過去與守護未來有關。"
+   },
+   {
+    "n": 4,
+    "type": "reference",
+    "type_zh": "指涉",
+    "stem": "The words “These efforts” in the passage refer to ____.",
+    "options": [
+     "visiting markets to buy fresh produce",
+     "projects to clean up parks, plant trees, and maintain public areas",
+     "celebrating festivals with music and food",
+     "writing the date on a calendar"
+    ],
+    "answer": 1,
+    "explanation_zh": "前一句說每年都有清理公園、種樹、維護公共區域的計畫，下一句的「這些努力」正是指這些計畫。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to understand?",
+    "options": [
+     "Famous sights are more interesting than everyday scenes.",
+     "Nature can only be enjoyed in national parks.",
+     "Every part of our lives connects to nature, so we should value and protect it.",
+     "People in villages and cities should celebrate the same festivals."
+    ],
+    "answer": 2,
+    "explanation_zh": "結尾說從圖書館到市場，我們生活的每個部分都與自然相連，要欣賞美景並承諾保護它。"
+   }
+  ]
+ },
+ "IV-R3": {
+  "title_en": "The Wonders of Weather",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How weather affects our feelings, daily lives, and work, and how we should face it.",
+     "Why snowmen are fun to build in winter.",
+     "How a cowboy takes care of a ranch in a typhoon.",
+     "Why actors sometimes film love scenes in the rain."
+    ],
+    "answer": 0,
+    "explanation_zh": "全文談天氣如何影響情緒、健康、人際與工作，結尾呼籲以負責、謹慎、友善的態度面對每個季節。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, why are storms essential for nature?",
+    "options": [
+     "They make people feel sad or angry.",
+     "They bring dark clouds to the sky.",
+     "When it rains, plants can grow.",
+     "They help children build snowmen."
+    ],
+    "answer": 2,
+    "explanation_zh": "原文說有些人覺得暴風雨不好，但它對自然不可或缺，因為下雨時植物能生長。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the part about umbrellas on a rainy day?",
+    "options": [
+     "Everyone becomes rude when it rains.",
+     "Bad weather can show whether people are generous or selfish.",
+     "People should always carry two umbrellas.",
+     "A polite word can stop the rain."
+    ],
+    "answer": 1,
+    "explanation_zh": "文中對比慷慨分享雨傘的人與自私、吝嗇、貪心的人，可推論壞天氣會顯露人的品格。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “humid” in the passage is closest in meaning to ____.",
+    "options": [
+     "cold and dry",
+     "bright and clear",
+     "windy and noisy",
+     "hot with a lot of water in the air"
+    ],
+    "answer": 3,
+    "explanation_zh": "文中說夏天熱氣使空氣又熱又潮濕，人們渴望涼爽的晚風，humid 指空氣潮濕。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Respect the weather and face every season responsibly, carefully, and kindly.",
+     "Blame the weather whenever they feel lonely.",
+     "Stay inside whenever the sky is cloudy.",
+     "Love winter more than summer."
+    ],
+    "answer": 0,
+    "explanation_zh": "結尾說只要負責、謹慎、友善，就能享受每個季節，並提醒讀者尊重天氣、向它學習。"
+   }
+  ]
+ },
+ "IV-R4": {
+  "title_en": "The Role of Scientists in Society",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How scientists choose a leader for a research team.",
+     "Why children dream of becoming musicians or writers.",
+     "How e-mail changed the way journals send news.",
+     "How scientists influence society and many different professions."
+    ],
+    "answer": 3,
+    "explanation_zh": "全文談科學家與農夫、記者、政治人物及各行各業的關係，結尾說科學家與各種職業的連結深厚而重要。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, why might a politician or a diplomat seek a scientist's advice?",
+    "options": [
+     "To learn how to write for a science magazine.",
+     "To ask about environmental matters that affect society.",
+     "To hire a student for a future job.",
+     "To design machines that extract resources."
+    ],
+    "answer": 1,
+    "explanation_zh": "原文說政治人物或外交官可能就影響社會的環境議題，請教科學家的意見。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn about scientists who become journalists?",
+    "options": [
+     "They stop doing research completely.",
+     "They only write letters to other scientists.",
+     "They help the public understand complex topics.",
+     "They work only in laboratories."
+    ],
+    "answer": 2,
+    "explanation_zh": "原文說他們列出最新發現並解釋其意義，讓複雜主題更容易被大眾理解，可推論他們是科學與公眾之間的橋梁。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “groundbreaking” in the passage is closest in meaning to ____.",
+    "options": [
+     "leading to new and important discoveries",
+     "very difficult to understand",
+     "done by one person alone",
+     "related to farming"
+    ],
+    "answer": 0,
+    "explanation_zh": "文中說科學家之間的合作能帶來開創性的發現，groundbreaking 指帶來全新而重要的突破。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to understand at the end of the passage?",
+    "options": [
+     "Only people in laboratories can contribute to science.",
+     "Sending messages has nothing to do with science.",
+     "Scientists work only for personal achievement.",
+     "Science influences our everyday life, and everyone plays a part in discovery."
+    ],
+    "answer": 3,
+    "explanation_zh": "結尾說科學家的旅程不只是個人成就，而是為更大的公益貢獻，每位工作者都參與其中，也請讀者想想科學如何影響日常。"
+   }
+  ]
+ },
+ "IV-R5": {
+  "title_en": "The Amazing World of Human Health",
+  "questions": [
+   {
+    "n": 1,
+    "type": "main_idea",
+    "type_zh": "主旨",
+    "stem": "What is the passage mainly about?",
+    "options": [
+     "How a grandfather told stories about his youth.",
+     "Understanding our bodies and sharing the responsibility to stay healthy.",
+     "Why a hunter should be careful in the woods.",
+     "How to organize a health fair for neighbors."
+    ],
+    "answer": 1,
+    "explanation_zh": "全文從身體運作、疾病、預防保健談到共同責任，結尾說健康是過著快樂積極的生活。"
+   },
+   {
+    "n": 2,
+    "type": "detail",
+    "type_zh": "細節",
+    "stem": "According to the passage, what may happen if a hunter does not clean the skin around a wound?",
+    "options": [
+     "The wound will stop hurting at once.",
+     "He will become a hero in his community.",
+     "Germs may enter his blood and cause an infection.",
+     "He will need to drink plenty of fluids."
+    ],
+    "answer": 2,
+    "explanation_zh": "原文說若不清理傷口周圍的皮膚，細菌可能進入血液並引起感染。"
+   },
+   {
+    "n": 3,
+    "type": "inference",
+    "type_zh": "推論",
+    "stem": "What can we learn from the part about grandparents and relatives?",
+    "options": [
+     "Healthy habits can be shared and passed on within a family.",
+     "Only doctors can teach people about health.",
+     "Children should not listen to old stories.",
+     "Cooking vegetables is the only healthy habit."
+    ],
+    "answer": 0,
+    "explanation_zh": "文中祖父母講故事、教煮蔬菜，叔叔帶晚輩健行，並說每位親人都能分享健康習慣，可推論健康習慣能在家人之間傳承。"
+   },
+   {
+    "n": 4,
+    "type": "vocabulary",
+    "type_zh": "字彙",
+    "stem": "The word “resilient” in the passage is closest in meaning to ____.",
+    "options": [
+     "very tired",
+     "easy to hurt",
+     "quiet and shy",
+     "able to recover and stay strong"
+    ],
+    "answer": 3,
+    "explanation_zh": "結尾說每個小努力都能讓我們的人口更強壯、更有韌性，resilient 指能恢復並保持強健。"
+   },
+   {
+    "n": 5,
+    "type": "author_purpose",
+    "type_zh": "作者目的",
+    "stem": "What does the writer most likely want readers to do?",
+    "options": [
+     "Wait until they are sick before seeing a doctor.",
+     "Take small steps toward better health, because every little effort counts.",
+     "Become a genius before helping others stay healthy.",
+     "Ignore the signs when their bodies feel weak or dizzy."
+    ],
+    "answer": 1,
+    "explanation_zh": "結尾呼籲今天就朝更好的健康邁出一步，並說散步、喝水、睡好等小選擇都能保護健康。"
+   }
+  ]
+ }
+}
