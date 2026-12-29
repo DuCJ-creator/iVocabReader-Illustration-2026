@@ -16,7 +16,8 @@ button{font:inherit;cursor:pointer}
 
 /* ---------- home ---------- */
 .hero{text-align:center;padding:2.2rem 1rem 1.4rem}
-.eyebrow{letter-spacing:.18em;font-size:.78rem;font-weight:700;color:var(--accent-dark);margin:0 0 .6rem}
+.eyebrow{margin:0 0 .7rem}
+.cap-pill{display:inline-block;border:1.5px solid var(--accent);color:var(--accent-dark);border-radius:999px;padding:.15rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.14em;background:var(--card)}
 .hero h1{font-size:2.4rem;margin:0 0 .35rem;line-height:1.2}
 .slogan{font-size:1.05rem;margin:.2rem 0 .5rem}
 .hero .meta{color:var(--muted);margin:.2rem 0}

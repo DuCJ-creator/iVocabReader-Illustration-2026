@@ -225,7 +225,7 @@
   /* ---------------- shared chrome ---------------- */
   function footerHtml() {
     return '<footer class="site">' +
-      "<p>提問、觀察、發現。Ask. Observe. Discover.</p>" +
+      "<p>會考2000單 · Junior 2000</p>" +
       "<p>線上閱讀，尊重版權 · © Tr. Shirley Du 杜老師，保留所有權利</p>" +
       "</footer>";
   }
@@ -245,7 +245,7 @@
     if (window.AutoRead) AutoRead.leave();
     stopSpeech();
     current = null;
-    document.title = "Junior 2000 線上繪本 · 共舞科學園 To Dance with Science";
+    document.title = "會考2000單 · Junior 2000 線上繪本";
     var progress = loadProgress();
     var doneCount = CATALOG.filter(function (c) {
       var p = progress[c.id];
@@ -254,9 +254,9 @@
     var totalVocab = CATALOG.reduce(function (s, c) { return s + c.vocabCount; }, 0);
     var html =
       '<main class="wrap"><header class="hero">' +
-      '<p class="eyebrow">共舞科學園 · TO DANCE WITH SCIENCE</p>' +
-      "<h1>Junior 2000 線上繪本</h1>" +
-      '<p class="slogan">提問、觀察、發現。Ask. Observe. Discover.</p>' +
+      '<p class="eyebrow"><span class="cap-pill">會考字彙 CAP</span></p>' +
+      "<h1>會考2000單</h1>" +
+      '<p class="slogan">Junior 2000 線上繪本 · 讀故事，記單字</p>' +
       '<p class="meta">四冊共 20 篇閱讀 · 英文故事 · 中文翻譯 · 英文朗讀<br>' +
       "粗體單字點按看詞性與中文 · Tr. Shirley Du 杜老師</p>" +
       '<p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length +
@@ -376,7 +376,7 @@
 
   function renderStory(story, slide) {
     var meta = BY_ID[story.id] || {};
-    document.title = story.title_en + " · Junior 2000 線上繪本";
+    document.title = story.title_en + " · 會考2000單";
     var zhOn = showZhDefault();
     var LAST = lastSlide(story);
     slide = Math.max(0, Math.min(LAST, slide || 0));
