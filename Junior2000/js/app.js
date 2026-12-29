@@ -263,7 +263,10 @@
       " 篇 · 全書用到單字 " + totalVocab.toLocaleString() + " 個</p>" +
       '<p class="odyssey-row"><a class="btn primary odyssey-btn" ' +
       'href="https://ducj-creator.github.io/iVocab-Self-Practice/odyssey/junior2000.html" ' +
-      'target="_blank" rel="noopener">🏝️ 環島挑戰 Junior 2000</a></p></header>';
+      'target="_blank" rel="noopener">🏝️ 環島挑戰 Junior 2000</a>' +
+      '<a class="btn primary odyssey-btn" ' +
+      'href="https://ducj-creator.github.io/Grammar/cap-grammar/" ' +
+      'target="_blank" rel="noopener">📘 會考文法</a></p></header>';
     BOOKS.forEach(function (book) {
       var items = CATALOG.filter(function (c) { return c.book === book; });
       if (!items.length) return;
