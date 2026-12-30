@@ -266,7 +266,20 @@
       'target="_blank" rel="noopener">🏝️ 環島挑戰 Junior 2000</a>' +
       '<a class="btn primary odyssey-btn" ' +
       'href="https://ducj-creator.github.io/Grammar/cap-grammar/" ' +
-      'target="_blank" rel="noopener">📘 會考文法</a></p></header>';
+      'target="_blank" rel="noopener">📘 會考文法</a></p></header>' +
+      '<section class="cap-practice"><div class="book-head"><h2>會考考古題練習</h2>' +
+      "<span>CAP Past Papers</span></div>" +
+      '<div class="cap-cards">' +
+      '<a class="cap-card" href="https://ducj-creator.github.io/Standard-Tests/cap/listening.html" ' +
+      'target="_blank" rel="noopener"><span class="cap-icon">🎧</span>' +
+      '<span class="cap-name">聽力理解</span><span class="cap-en">Listening</span></a>' +
+      '<a class="cap-card" href="https://ducj-creator.github.io/Standard-Tests/cap/vocabulary-grammar.html" ' +
+      'target="_blank" rel="noopener"><span class="cap-icon">📝</span>' +
+      '<span class="cap-name">詞彙與文法</span><span class="cap-en">Vocabulary &amp; Grammar</span></a>' +
+      '<a class="cap-card" href="https://ducj-creator.github.io/Standard-Tests/cap/reading.html" ' +
+      'target="_blank" rel="noopener"><span class="cap-icon">📖</span>' +
+      '<span class="cap-name">閱讀理解</span><span class="cap-en">Reading</span></a>' +
+      "</div></section>";
     BOOKS.forEach(function (book) {
       var items = CATALOG.filter(function (c) { return c.book === book; });
       if (!items.length) return;

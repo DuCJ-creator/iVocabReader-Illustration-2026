@@ -26,6 +26,18 @@ button{font:inherit;cursor:pointer}
   font-size:.92rem}
 .odyssey-row{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin:1rem 0 0}
 .odyssey-btn{font-size:1.05rem;padding:.6rem 1.6rem}
+.cap-practice .book-head{margin-top:1.6rem}
+.cap-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.cap-card{display:flex;flex-direction:column;align-items:center;gap:.15rem;text-align:center;
+  background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);
+  border-radius:1rem;padding:1.1rem .8rem 1rem;text-decoration:none;color:inherit;
+  box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .15s ease}
+.cap-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(23,59,57,.18)}
+.cap-icon{font-size:1.7rem;line-height:1.2}
+.cap-name{font-size:1.12rem;font-weight:700}
+.cap-en{font-size:.85rem;color:var(--muted)}
+@media (max-width:560px){.cap-cards{grid-template-columns:1fr;gap:.7rem}
+  .cap-card{flex-direction:row;justify-content:center;gap:.6rem;padding:.85rem .8rem}}
 .book-head{display:flex;align-items:baseline;gap:.7rem;margin:2.2rem 0 1rem;
   border-bottom:2px solid var(--accent);padding-bottom:.4rem}
 .book-head h2{margin:0;font-size:1.5rem}
