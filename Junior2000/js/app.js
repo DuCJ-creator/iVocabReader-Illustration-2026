@@ -252,23 +252,63 @@
       return p && (p.done || p.pct >= 95);
     }).length;
     var totalVocab = CATALOG.reduce(function (s, c) { return s + c.vocabCount; }, 0);
+    function stepHead(n, cls, title, en, note) {
+      return '<div class="step-head ' + cls + '"><span class="step-num">' + n + "</span>" +
+        "<h2>" + title + '</h2><span class="step-en">' + en + "</span>" +
+        '<span class="step-note">' + note + "</span></div>";
+    }
     var html =
       '<main class="wrap"><header class="hero">' +
       '<p class="eyebrow"><span class="cap-pill">會考字彙 CAP</span></p>' +
       "<h1>會考2000單</h1>" +
-      '<p class="slogan">Junior 2000 線上繪本 · 讀故事，記單字</p>' +
-      '<p class="meta">四冊共 20 篇閱讀 · 英文故事 · 中文翻譯 · 英文朗讀<br>' +
-      "粗體單字點按看詞性與中文 · Tr. Shirley Du 杜老師</p>" +
-      '<p class="progress-summary">已讀完 ' + doneCount + " / " + CATALOG.length +
-      " 篇 · 全書用到單字 " + totalVocab.toLocaleString() + " 個</p>" +
-      '<p class="odyssey-row"><a class="btn primary odyssey-btn" ' +
-      'href="https://ducj-creator.github.io/iVocab-Self-Practice/odyssey/junior2000.html" ' +
-      'target="_blank" rel="noopener">🏝️ 環島挑戰 Junior 2000</a>' +
-      '<a class="btn primary odyssey-btn" ' +
-      'href="https://ducj-creator.github.io/Grammar/cap-grammar/" ' +
-      'target="_blank" rel="noopener">📘 會考文法</a></p></header>' +
-      '<section class="cap-practice"><div class="book-head"><h2>會考考古題練習</h2>' +
-      "<span>CAP Past Papers</span></div>" +
+      '<p class="slogan">讀故事 · 練單字 · 補文法 · 做考古題</p>' +
+      '<p class="meta">Junior 2000 · 四冊共 20 篇 · Tr. Shirley Du 杜老師</p>' +
+      "</header>" +
+      '<nav class="path-nav" aria-label="學習路徑">' +
+      '<button type="button" data-go="step-read"><b>1</b>讀繪本</button><span class="path-arrow">→</span>' +
+      '<button type="button" data-go="step-game"><b>2</b>單字環島</button><span class="path-arrow">→</span>' +
+      '<button type="button" data-go="step-grammar"><b>3</b>會考文法</button><span class="path-arrow">→</span>' +
+      '<button type="button" data-go="step-cap"><b>4</b>考古題練習</button></nav>' +
+      '<section class="step" id="step-read">' +
+      stepHead(1, "s1", "讀繪本", "Reading", "已讀完 " + doneCount + " / " + CATALOG.length +
+        " 篇 · 全書用到單字 " + totalVocab.toLocaleString() + " 個");
+    html += '<div class="book-cards">';
+    BOOKS.forEach(function (book) {
+      var items = CATALOG.filter(function (c) { return c.book === book; });
+      if (!items.length) return;
+      var bookDone = items.filter(function (c) {
+        var pr = progress[c.id];
+        return pr && (pr.done || pr.pct >= 95);
+      }).length;
+      html += '<a class="book-card" href="#/book/' + book + '">' +
+        '<div class="book-cover"><img data-ph="Book ' + book + '" src="' +
+        imgPath(items[0].id, "cover") + '" alt="Book ' + book + ' 封面" loading="lazy">' +
+        '<span class="book-roman">' + book + "</span></div>" +
+        '<div class="book-body"><h3>Book ' + book + "</h3>" +
+        '<p class="book-meta">' + items.length + " 篇 · 已讀完 " + bookDone + " / " + items.length + "</p>" +
+        '<div class="book-progress"><i style="width:' +
+        Math.round(bookDone / items.length * 100) + '%"></i></div>' +
+        '<span class="book-go">進入 →</span></div></a>';
+    });
+    html += "</div>";
+    html += "</section>" +
+      '<div class="step-pair">' +
+      '<section class="step" id="step-game">' +
+      stepHead(2, "s2", "單字環島", "Word Odyssey", "練單字") +
+      '<a class="zone-card z2" href="https://ducj-creator.github.io/iVocab-Self-Practice/odyssey/junior2000.html" ' +
+      'target="_blank" rel="noopener"><span class="zone-icon">🏝️</span>' +
+      '<span class="zone-name">環島挑戰 Junior 2000</span>' +
+      '<span class="zone-note">闖關練單字，看成長軌跡</span>' +
+      '<span class="zone-go">開始 →</span></a></section>' +
+      '<section class="step" id="step-grammar">' +
+      stepHead(3, "s3", "會考文法", "CAP Grammar", "補知識") +
+      '<a class="zone-card z3" href="https://ducj-creator.github.io/Grammar/cap-grammar/" ' +
+      'target="_blank" rel="noopener"><span class="zone-icon">📘</span>' +
+      '<span class="zone-name">會考文法</span>' +
+      '<span class="zone-note">Key Points 一次看懂</span>' +
+      '<span class="zone-go">開始 →</span></a></section></div>' +
+      '<section class="step" id="step-cap">' +
+      stepHead(4, "s4", "考古題練習", "CAP Past Papers", "用歷屆題驗收") +
       '<div class="cap-cards">' +
       '<a class="cap-card" href="https://ducj-creator.github.io/Standard-Tests/cap/listening.html" ' +
       'target="_blank" rel="noopener"><span class="cap-icon">🎧</span>' +
@@ -280,27 +320,53 @@
       'target="_blank" rel="noopener"><span class="cap-icon">📖</span>' +
       '<span class="cap-name">閱讀理解</span><span class="cap-en">Reading</span></a>' +
       "</div></section>";
-    BOOKS.forEach(function (book) {
-      var items = CATALOG.filter(function (c) { return c.book === book; });
-      if (!items.length) return;
-      html += '<section><div class="book-head"><h2>Book ' + book + "</h2>" +
-        "<span>第 " + book + " 冊 · " + items.length + " 篇 · " +
-        items[0].range + " – " + items[items.length - 1].range + "</span></div>" +
-        '<div class="cards">';
-      items.forEach(function (c) {
-        html += '<a class="card" href="#/story/' + c.id + '">' +
-          '<div class="cover"><img data-ph="' + c.id + '" src="' +
-          imgPath(c.id, "cover") + '" alt="' + esc(c.titleEn) + ' 封面" loading="lazy"></div>' +
-          '<div class="body"><span class="range">' + c.id + " · " + c.range + "</span>" +
-          "<h3>" + esc(c.titleEn) + "</h3>" +
-          '<p class="zh">' + esc(c.titleZh) + "</p>" +
-          '<p class="facts"><span>用到單字 ' + c.vocabCount + " 個</span>" +
-          "<span>" + c.paragraphCount + " 段</span>" +
-          statusText(progress[c.id]) + "</p></div></a>";
-      });
-      html += "</div></section>";
-    });
     html += "</main>" + footerHtml();
+    var app = document.getElementById("app");
+    app.innerHTML = html;
+    fixImages(app);
+    app.querySelectorAll(".path-nav button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var t = document.getElementById(b.getAttribute("data-go"));
+        if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    window.scrollTo(0, 0);
+  }
+
+  function storyCard(c, progress) {
+    return '<a class="card" href="#/story/' + c.id + '">' +
+      '<div class="cover"><img data-ph="' + c.id + '" src="' +
+      imgPath(c.id, "cover") + '" alt="' + esc(c.titleEn) + ' 封面" loading="lazy"></div>' +
+      '<div class="body"><span class="range">' + c.id + " · " + c.range + "</span>" +
+      "<h3>" + esc(c.titleEn) + "</h3>" +
+      '<p class="zh">' + esc(c.titleZh) + "</p>" +
+      '<p class="facts"><span>用到單字 ' + c.vocabCount + " 個</span>" +
+      "<span>" + c.paragraphCount + " 段</span>" +
+      statusText(progress[c.id]) + "</p></div></a>";
+  }
+
+  /* ---------------- one book: its 5 readings ---------------- */
+  function renderBook(book) {
+    if (window.AutoRead) AutoRead.leave();
+    stopSpeech();
+    current = null;
+    document.title = "Book " + book + " · 會考2000單";
+    var progress = loadProgress();
+    var items = CATALOG.filter(function (c) { return c.book === book; });
+    var bookDone = items.filter(function (c) {
+      var pr = progress[c.id];
+      return pr && (pr.done || pr.pct >= 95);
+    }).length;
+    var html = '<main class="wrap">' +
+      '<p class="book-back-row"><a class="btn" href="#/">← 回四冊</a></p>' +
+      '<header class="book-page-head"><p class="eyebrow">' +
+      '<span class="cap-pill">讀繪本 Reading</span></p>' +
+      "<h1>Book " + book + "</h1>" +
+      '<p class="meta">第 ' + book + " 冊 · " + items.length + " 篇 · 已讀完 " +
+      bookDone + " / " + items.length + "</p></header>" +
+      '<div class="cards">';
+    items.forEach(function (c) { html += storyCard(c, progress); });
+    html += "</div></main>" + footerHtml();
     var app = document.getElementById("app");
     app.innerHTML = html;
     fixImages(app);
@@ -473,7 +539,7 @@
         body += "</ul></div>";
       });
       body += '<p><button class="btn" id="btn-cover">再看一次封面</button> ' +
-        '<a class="btn" href="#/">回到書架</a></p></section>';
+        '<a class="btn" href="#/book/' + story.book + '">← 回 Book ' + story.book + "</a></p></section>";
       var idx = CATALOG.findIndex(function (c) { return c.id === story.id; });
       var prev = CATALOG[idx - 1], next = CATALOG[idx + 1];
       body += '<nav class="pager">';
@@ -490,7 +556,7 @@
 
     var html =
       '<div class="topbar"><div class="topbar-in">' +
-      '<a class="btn" href="#/">← 目錄</a>' +
+      '<a class="btn" href="#/book/' + story.book + '">← Book ' + story.book + "</a>" +
       (slide >= 1 && slide <= story.paragraphs.length
         ? '<button class="btn primary" id="btn-read-page">🔊 朗讀整頁</button>' : "") +
       '<button class="btn" id="btn-stop">⏹ 停止</button>' +
@@ -691,6 +757,8 @@
   /* ---------------- routing ---------------- */
   function route() {
     closePopover();
+    var bm = location.hash.match(/^#\/book\/(I|II|III|IV)$/);
+    if (bm) { renderBook(bm[1]); return; }
     var m = location.hash.match(/^#\/story\/([A-Za-z0-9-]+)/);
     if (!m || !BY_ID[m[1]]) { renderHome(); return; }
     var id = m[1];
