@@ -302,11 +302,17 @@
       '<span class="zone-go">開始 →</span></a></section>' +
       '<section class="step" id="step-grammar">' +
       stepHead(3, "s3", "會考文法", "CAP Grammar", "補知識") +
+      '<div class="grammar-cards">' +
       '<a class="zone-card z3" href="https://ducj-creator.github.io/Grammar/cap-grammar/" ' +
       'target="_blank" rel="noopener"><span class="zone-icon">📘</span>' +
       '<span class="zone-name">會考文法</span>' +
       '<span class="zone-note">Key Points 一次看懂</span>' +
-      '<span class="zone-go">開始 →</span></a></section></div>' +
+      '<span class="zone-go">開始 →</span></a>' +
+      '<a class="zone-card z3" href="https://ducj-creator.github.io/Grammar/music-garden/learning/" ' +
+      'target="_blank" rel="noopener"><span class="zone-icon">🎵</span>' +
+      '<span class="zone-name">聽歌學文法</span>' +
+      '<span class="zone-note">11 首歌學文法</span>' +
+      '<span class="zone-go">開始 →</span></a></div></section></div>' +
       '<section class="step" id="step-cap">' +
       stepHead(4, "s4", "考古題練習", "CAP Past Papers", "用歷屆題驗收") +
       '<div class="cap-cards">' +

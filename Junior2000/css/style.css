@@ -275,6 +275,16 @@ footer.site p{margin:.3rem 0}
 .book-progress i{display:block;height:100%;background:var(--accent);border-radius:99px}
 .book-go{display:inline-block;margin-top:.55rem;font-weight:800;color:var(--accent-dark)}
 .zone-card{padding:1.15rem 1rem 1rem}
+.grammar-cards{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.grammar-cards .zone-card{padding:1rem .6rem .9rem}
+.grammar-cards .zone-icon{font-size:1.8rem}
+.grammar-cards .zone-name{font-size:1.12rem}
+.grammar-cards .zone-note{font-size:.92rem}
+@media (max-width:700px){
+  .grammar-cards{gap:.6rem}
+  .grammar-cards .zone-name{font-size:1.05rem}
+  .grammar-cards .zone-note{font-size:.88rem}
+}
 .book-back-row{margin:.2rem 0 0}
 .book-page-head{text-align:center;padding:1rem 1rem 1.4rem}
 .book-page-head h1{font-size:2.4rem;margin:0 0 .3rem;line-height:1.2}
